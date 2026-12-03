@@ -89,16 +89,27 @@ function visual(x, k, priority = false) {
   return '<img class="news-photo" src="media/haber/' + photo + '.webp" alt="" ' +
     (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">';
 }
-/* Canlı video döngüleri: media/haber/video/<görsel adı>.mp4 dosyası olan görseller manşette ve
-   alan bölümlerinin başında sessiz video olarak oynar. Hareket azaltma ya da veri tasarrufu açıksa
+/* Canlı video döngüleri: media/haber/video/<görsel adı>.mp4 dosyası olan görseller manşet slaytında,
+   gümrük masasının başında ve alan bölümlerinin başında sessiz video olarak oynar. Haberin kendi
+   fotoğrafı yoksa aynı alandaki videolardan biri seçilir. Hareket azaltma ya da veri tasarrufu açıksa
    yalnızca görsel gösterilir. Yeni video eklerken adını bu listeye yazın. */
-const VIDS = new Set([]);
+const VIDS = ["alan/distic-1", "alan/distic-2", "alan/lojistik-1", "alan/depolama-2", "alan/finans-3", "alan/gumruk-2"];
 const SAVE = !!(navigator.connection && navigator.connection.saveData);
 const vidSrc = p => "media/haber/video/" + p.replace("/", "-") + ".mp4";
-function media(x, k, first) {
+function vidFor(x, k) {
   const p = photoOf(x, k);
-  if (p && VIDS.has(p) && !RM && !SAVE)
-    return '<video class="news-photo" muted loop playsinline preload="' + (first ? "auto" : "none") + '" poster="media/haber/' + p + '.webp" aria-hidden="true" tabindex="-1"><source src="' + vidSrc(p) + '" type="video/mp4"></video>';
+  if (p && VIDS.indexOf(p) >= 0) return p;
+  if (photos[x.id]) return null;
+  const c = kc(x, k), list = VIDS.filter(v => v.indexOf("alan/" + c + "-") === 0);
+  if (!list.length) return null;
+  let h = 0;
+  for (let i = 0; i < x.id.length; i++) h = (h * 31 + x.id.charCodeAt(i)) >>> 0;
+  return list[h % list.length];
+}
+function media(x, k, first) {
+  const v = RM || SAVE ? null : vidFor(x, k);
+  if (v)
+    return '<video class="news-photo" muted loop playsinline preload="' + (first ? "auto" : "metadata") + '" poster="media/haber/' + v + '.webp" aria-hidden="true" tabindex="-1"><source src="' + vidSrc(v) + '" type="video/mp4"></video>';
   return visual(x, k, first);
 }
 const art = (x, cls, withBadge, k, vid) => { k = kc(x, k); return '<a class="img' + (cls ? " " + cls : "") + '" href="' + href(x) + '" tabindex="-1" aria-hidden="true" style="--c:' + cv(k) + '">' + (vid ? media(x, k, false) : visual(x, k, withBadge)) + (withBadge ? badge(x) : "") + "</a>"; };
@@ -274,7 +285,7 @@ function pageHome() {
     "</aside></div></div>";
 
   if (gLead) h += '<section class="blk wrap">' + sech('<a href="#kategori-gumruk">Gümrük ve dış ticaret</a>', "Son 7 günde " + gCount + " gelişme: tebliğler, genelgeler, GGM yazıları ve AB kararları", ["#kategori-gumruk", "Tüm gümrük haberleri"], cv("gumruk")) +
-    '<div class="desk">' + stMd(gLead, { spot: true }) + "<div>" + gList.map(stSm).join("") + "</div>" +
+    '<div class="desk">' + stMd(gLead, { spot: true, video: true }) + "<div>" + gList.map(stSm).join("") + "</div>" +
     '<div class="dates"><h3>Yaklaşan tarihler</h3><ul class="dl">' + up.slice(0, 5).map(x => dlItem(x)).join("") + '</ul><p style="margin:10px 0 8px"><a class="more" href="#takvim">Takvimin tamamı</a></p></div></div></section>';
 
   h += '<section class="blk wrap">' + sech("Haftanın rakamları", M.WEEK.label + ": " + WEEKM.length + " mevzuat değişikliği, " + M.WEEK.rgCount + " Resmî Gazete sayısı", ["#bu-hafta", "Son 7 günün panosu"]) +
