@@ -123,10 +123,14 @@ const stRow = (x, k) => { k = typeof k === "string" ? k : null; return '<article
 
 const sech = (title, sub, more, c) => '<div class="sech"' + (c ? ' style="--c:' + c + '"' : "") + "><div><h2>" + title + "</h2>" + (sub ? "<p>" + sub + "</p>" : "") + "</div>" + (more ? '<a class="more" href="' + more[0] + '">' + more[1] + "</a>" : "") + "</div>";
 
+/* Takvim satırı. ay: true olan kayıtlarda yalnızca ay bellidir (ör. "Mart 2027, bayram sonrası");
+   kutuda gün yerine ay ve yıl, geri sayım yerine "Mart 2027 içinde" yazar. Bu kayıtlarda d ayın son günüdür. */
 function dlItem(x, long) {
-  const n = until(x.d), h = x.id ? "#haber-" + x.id : x.u, ext = !x.id;
-  return '<li><a href="' + esc(h) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + ' style="--c:' + cv(x.c) + '"><span class="dd"><b>' + pd(x.d).getDate() + "</b><span>" + MONS[pd(x.d).getMonth()] + '</span></span><span><span class="tt">' + esc(x.t) + "</span>" +
-    (long ? '<span class="cd" style="display:block;font-weight:500">' + esc(x.s) + "</span>" : "") + '<span class="cd' + (n <= 7 ? " soon" : "") + '">' + cdLabel(n) + "</span>" + (ext ? '<span class="sr"> (yeni sekmede açılır)</span>' : "") + "</span></a></li>";
+  const n = until(x.d), h = x.id ? "#haber-" + x.id : x.u, ext = !x.id, dt = pd(x.d);
+  const box = x.ay ? "<b>" + MONS[dt.getMonth()] + "</b><span>" + dt.getFullYear() + "</span>" : "<b>" + dt.getDate() + "</b><span>" + MONS[dt.getMonth()] + "</span>";
+  const cd = x.ay ? (n < 0 ? "Geçti" : MON[dt.getMonth()] + " " + dt.getFullYear() + " içinde") : cdLabel(n);
+  return '<li><a href="' + esc(h) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + ' style="--c:' + cv(x.c) + '"><span class="dd' + (x.ay ? " ay" : "") + '">' + box + '</span><span><span class="tt">' + esc(x.t) + "</span>" +
+    (long ? '<span class="cd" style="display:block;font-weight:500">' + esc(x.s) + "</span>" : "") + '<span class="cd' + (!x.ay && n <= 7 ? " soon" : "") + '">' + cd + "</span>" + (ext ? '<span class="sr"> (yeni sekmede açılır)</span>' : "") + "</span></a></li>";
 }
 
 function bars(active) {
