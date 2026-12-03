@@ -30,7 +30,14 @@ if (by[M.LEAD] && !inW(by[M.LEAD])) warn.push("LEAD son 7 günün dışında");
 M.TOP.forEach(i => { if (by[i] && !inW(by[i])) warn.push("TOP öğesi son 7 günün dışında: " + i); });
 if (M.TILES.length !== 4) err.push("TILES tam 4 kart olmalı");
 M.TILES.forEach(t => { if (!CAT.has(t.c)) err.push("TILES kategori geçersiz: " + t.c); });
-M.DATES.forEach(x => { if (!isD(x.d)) err.push("DATES tarih biçimi hatalı: " + x.t); if (x.id && !by[x.id]) err.push("DATES bulunamayan id: " + x.id); });
+M.DATES.forEach(x => {
+  if (!isD(x.d)) err.push("DATES tarih biçimi hatalı: " + x.t);
+  if (x.id && !by[x.id]) err.push("DATES bulunamayan id: " + x.id);
+  if (!x.id && !/^https?:\/\//.test(x.u || "")) err.push("DATES kaydında id ya da u (bağlantı) olmalı: " + x.t);
+  if (!CAT.has(x.c)) err.push("DATES kategori geçersiz: " + x.c + " (" + x.t + ")");
+  if (x.ay !== undefined && x.ay !== true) err.push("DATES ay alanı yalnızca true olabilir: " + x.t);
+  if (x.ay && isD(x.d) && new Date(Date.UTC(+x.d.slice(0, 4), +x.d.slice(5, 7), 0)).getUTCDate() !== +x.d.slice(8)) err.push("DATES ay: true kaydında d ayın son günü olmalı: " + x.t);
+});
 const w = M.ITEMS.filter(inW);
 console.log("Pencere:", W.label, "| öğe:", w.length, "| mevzuat değişikliği:", w.filter(x => x.kind === "m").length);
 console.log("Günlere göre:", M.DAYS.map(o => o.d.slice(8) + ":" + w.filter(x => x.kind === "m" && x.d === o.d).length).join(" "));

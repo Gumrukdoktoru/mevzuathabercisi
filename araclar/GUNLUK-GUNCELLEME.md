@@ -47,7 +47,7 @@ Takip alanları: gümrük, dış ticaret, vergi, muhasebe/SGK/İK, finansman, lo
 - `ITEMS`: yeni haberleri dosyada ilgili gün başlığının altına ekle (`/* ───────── 19 KASIM ───────── */` gibi). Eski haberleri silme; pencereden çıkanlar sitede "Önceki haftalardan" ve arşivde görünmeye devam eder. data.js 1 MB'ı geçerse 90 günden eski ve hiçbir listede kullanılmayan haberleri silebilirsin.
 - `LEAD`: son 7 günün en geniş etkili değişikliği. `GUMRUK_LEAD`: son 7 günün en önemli gümrük ya da dış ticaret haberi. `TOP`: son 7 günden 4 haber (LEAD hariç). `ARCHIVE_PICKS`: pencereden yeni çıkmış, hâlâ gündemde olan 4 haber.
 - `TILES`: tam 4 kart, son 7 günün en çarpıcı rakamları: `{ id, c, v, l, old? }`. `v` kısa olsun (en çok 12 karakter idealdir, ör. "50.000 TL", "%3 – %7,8", "12 ay", "0,80 $/kg"). Eski değer varsa `old: "5.000"`. `l` en çok 60 karakter.
-- `DATES`: yaklaşan son tarihler `{ d, t, s, c, id? }`. Yeni haberlerde son tarih varsa ekle; 30 günden eski tarihleri temizle.
+- `DATES`: yaklaşan son tarihler `{ d, t, s, c, id?, u?, ay? }`. Her kayıtta ya `id` (habere bağlanır) ya da `u` (dış bağlantı, yeni sekmede açılır) bulunur. `ay: true` yalnızca ayı belli olan kayıtlar içindir (ör. "Mart 2027, bayram sonrası"); bu kayıtlarda `d` ayın son günüdür ve takvimde gün yerine ay gösterilir. Yeni haberlerde son tarih varsa ekle; 30 günden eski tarihleri temizle. `u` bağlantılı eğitim ve kurs duyurularını (Can'lı 7/24, Gümrük Koçu, Altınsoy gibi) kullanıcı ekletir; tarihleri geçmeden silme, değiştirme.
 - `MARKET`: dünkü kapanış değerleri ve `asof` metni ("17 Kasım kapanışı, kaynak Bloomberg HT" gibi). Bulunamazsa olduğu gibi bırak.
 
 Haber şeması:
