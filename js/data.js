@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (15–21 Kasım 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (27 Kasım – 3 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-11-15", to: "2026-11-21", label: "15–21 Kasım 2026", rgCount: 7, kurumCount: 12, srcCount: 32,
-  updated: "21 Kasım 2026, 07:20", note: "21 Kasım sayısında takip alanlarında düzenleme yok; e-ihracat destekleri genelgesindeki değişiklikler, YKTS poliçe onayı yazısı, yeni BTB'ler ve Türk Eximbank-NEXI anlaşması eklendi." };
+const WEEK = { from: "2026-11-27", to: "2026-12-03", label: "27 Kasım – 3 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 38,
+  updated: "3 Aralık 2026, 15:40", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gecikme zammı ve tecil faizinde indirim, AB ile YYS karşılıklı tanımanın onayı ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-11-15", rg: "33431" },
-  { d: "2026-11-16", rg: "33432", note: "4 üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-11-17", rg: "33433", note: "2 yönetmelik ve 1 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-11-18", rg: "33434" },
-  { d: "2026-11-19", rg: "33435", note: "Pilot Lisans Yönetmeliği değişikliği ve 2 üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-11-20", rg: "33436", note: "Belediye Meclisi Çalışma Yönetmeliği değişikliği, 2 EPDK ve 6 Nükleer Düzenleme Kurulu kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-11-21", rg: "33437", note: "4 milletlerarası anlaşma, Suriye'deki bazı üniversite birimlerinin kapatılmasına ilişkin karar, Beşerî Tıbbi Ürünlerin Tanıtım Faaliyetleri Yönetmeliği değişikliği ve vakıf konutlarının tahliyesine ilişkin bir Danıştay kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-11-27", rg: "33443" },
+  { d: "2026-11-28", rg: "33444" },
+  { d: "2026-11-29", rg: "33445", note: "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-11-30", rg: "33446" },
+  { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-03", rg: "33449" }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -662,6 +662,269 @@ const ITEMS = [
   dates: [["2026-11-19", "Yeni BTB'nin başlangıcı"], ["2026-11-20", "Liste güncellemesi"]],
   src: [["mevzuat.net, BTB listesi", "https://www.mevzuat.net/BTB.aspx"]] },
 
+/* ───────── 22–26 KASIM (ARŞİV İÇİN) ───────── */
+{ id: "vuk-599-yeniden-degerleme", d: "2026-11-24", kind: "m", cat: ["vergi", "muhasebe"], imp: "bilgi",
+  kurum: "Gelir İdaresi Başkanlığı", tur: "VUK Genel Tebliği 599", rg: "33440", yur: "Yayım günü",
+  title: "2026 yılı yeniden değerleme oranı %27,83 oldu",
+  spot: "Gelir İdaresi, 599 Sıra No.lu VUK Genel Tebliği ile 2026 yılı yeniden değerleme oranını %27,83 olarak açıkladı. Oran, 2026'nın son geçici vergi döneminde de kullanılacak.",
+  key: { old: "%25,49", neu: "%27,83", ks: "Yeniden değerleme oranı (2025 → 2026)" },
+  body: [
+    "Oran, Vergi Usul Kanunu'nun mükerrer 298. maddesi uyarınca Yİ-ÜFE'nin Ekim ayı dâhil on iki aylık ortalama artışına göre belirleniyor. Tebliğ 24 Kasım 2026 tarihli ve 33440 sayılı Resmî Gazete'de yayımlandı.",
+    "Yeniden değerleme oranı, maktu vergi, harç ve ceza tutarlarının yeni yıla güncellenmesinde esas alınıyor. 2025 için açıklanan %25,49'luk oran, 2026'da MTV, damga vergisi ve harçlarda %18,95 olarak uygulanmıştı."
+  ],
+  who: ["Mükellefler", "Mali müşavirler", "Muhasebe birimleri"],
+  todo: ["Son geçici vergi dönemindeki yeniden değerleme hesaplarında %27,83 oranını kullanın", "2027 harç, damga vergisi ve MTV tutarlarını yıl sonunda yayımlanacak tebliğlerden teyit edin"],
+  dates: [["2026-11-24", "Yayım ve yürürlük"]],
+  src: [["TÜRMOB, Resmî Gazete metni (PDF)", "https://www.turmob.org.tr/arsiv/mbs/resmigazete/33440-vuk-599.pdf"], ["MuhasebeTR, tebliğ metni", "https://www.muhasebetr.com/muhasebeyazilari/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7263"], ["TÜRMOB, 2026 oranları sirküleri", "https://www.turmob.org.tr/ekutuphane/Read/d41567c1-b27d-40cf-9514-20029867b376"]] },
+
+/* ───────── 27 KASIM ───────── */
+{ id: "gecikme-zammi-tecil-faizi", d: "2026-11-27", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı ve Gelir İdaresi Başkanlığı", tur: "CB Kararı 12028 ve Tahsilat Genel Tebliği C-10", rg: "33443", yur: "Yayım günü",
+  title: "Kamu alacaklarında gecikme zammı %3,2'ye, tecil faizi %29'a indi",
+  spot: "Süresinde ödenmeyen kamu alacaklarına uygulanan aylık gecikme zammı %3,7'den %3,2'ye, tecil ve taksitlendirmede uygulanan yıllık tecil faizi %39'dan %29'a düşürüldü. İki düzenleme de 27 Kasım'da yürürlüğe girdi.",
+  key: { old: "%3,7", neu: "%3,2", ks: "Aylık gecikme zammı" },
+  body: [
+    "12028 sayılı Cumhurbaşkanı Kararı, 6183 sayılı Kanun'un 51. maddesindeki gecikme zammı oranını, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirledi.",
+    "Tahsilat Genel Tebliği (Seri: C Sıra No: 10) ile 27 Kasım'dan itibaren yapılan başvurular üzerine tecil edilen alacaklara yıllık %29 tecil faizi uygulanıyor. Daha önceki başvurularda başvuru tarihinden yayım tarihine kadar eski oran, yayım tarihinden sonra %29 uygulanacak.",
+    "Yayımdan önce tecil edilip şartlara uygun ödenen borçların kalan taksitlerine yeni oranın nasıl uygulanacağı, Seri: A Sıra No: 1 Tahsilat Genel Tebliği'ndeki açıklamalara göre belirleniyor. 3 Aralık'ta yayımlanan Seri: B Sıra No: 21 Tebliğ ise vadesi 30 Kasım'a kadar gelen borçlar için ayrıca %18 faizli bir taksit imkânı getirdi."
+  ],
+  tbl: { h: ["Oran", "Önceki", "Yeni"], r: [["Gecikme zammı (aylık)", "%3,7", "%3,2"], ["Tecil faizi (yıllık)", "%39", "%29"]] },
+  who: ["Vergi borcu bulunan mükellefler", "Mali müşavirler", "Şirketlerin finans birimleri"],
+  todo: ["27 Kasım'dan sonraki gecikme zammı hesaplarında %3,2 oranını kullanın", "Sonuçlanmamış tecil başvurularınızda faizi yayım tarihi öncesi ve sonrası için ayrı hesaplayın"],
+  dates: [["2026-11-27", "Yayım ve yürürlük"]],
+  src: [["Resmî Gazete, Tahsilat Genel Tebliği C-10", "https://resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm"], ["Borsagündem", "https://www.borsagundem.com.tr/kamu-borclarinda-gecikme-zammi-ve-tecil-faizi-dusuruldu"], ["NTV, 27.11.2026", "https://www.ntv.com.tr/ntvpara/vergi-borcu-olanlara-iyi-haber-faiz-oranlari-dustu-1752794"]] },
+
+{ id: "ab-yys-karsilikli-tanima", d: "2026-11-27", kind: "m", cat: ["gumruk", "distic", "lojistik"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı ve Ticaret Bakanlığı", tur: "CB Kararı 12025", rg: "33443", yur: "Tarafların bildirimine bağlı",
+  title: "AB ile YYS karşılıklı tanıma kararı Türkiye'de onaylandı",
+  spot: "AB-Türkiye Gümrük İşbirliği Komitesinin yetkilendirilmiş yükümlü programlarının karşılıklı tanınmasına ilişkin kararı Resmî Gazete'de onaylandı. Kolaylıklar, taraflar işlemlerini tamamladıklarını birbirine bildirdikten sonra uygulanmaya başlayacak.",
+  key: { kv: "1/2026", ks: "Komitenin 16 Temmuz 2026 tarihli karşılıklı tanıma kararı" },
+  body: [
+    "12025 sayılı Cumhurbaşkanı Kararı, AB-Türkiye Gümrük İşbirliği Komitesinin 16 Temmuz 2026 tarihli ve 1/2026 sayılı kararını onayladı. Karar AB tarafında 13 Ekim'de AB Resmî Gazetesi'nde yayımlanmıştı.",
+    "Karşılıklı tanımayla bir tarafta verilen statü, diğer tarafın gümrük idaresince güvenlik ve emniyet risk değerlendirmesinde olumlu unsur olarak dikkate alınacak. Muayeneye seçilen sevkiyatlar öncelikli incelenebilecek; yeni YYS veya AEO başvurularında karşı taraftaki statü sahibi iş ortakları da hesaba katılabilecek.",
+    "Kolaylıklar kendiliğinden başlamıyor. Uygulama, tarafların gerekli işlemleri tamamladıklarını birbirine bildirdiği tarihi izleyen ayın ilk gününe bağlı. Firmaların ayrıca YYS E-Başvuru Sistemi'nde sertifika bilgilerinin paylaşımına onay vermesi gerekiyor."
+  ],
+  who: ["YYS belgeli ihracatçı ve ithalatçılar", "Gümrük müşavirleri", "Taşımacılar"],
+  todo: ["YYS E-Başvuru Sistemi'nde veri paylaşım onayını verin", "Sertifikadaki unvan, adres ve statü bilgilerinin güncel olduğunu kontrol edin"],
+  warn: "Veri paylaşım onayı verilmeyen firmalar karşılıklı tanıma kolaylıklarından yararlanamıyor. Kolaylıklar gümrük vergisini kaldırmıyor ve kontrolden muafiyet anlamına gelmiyor.",
+  dates: [["2026-07-16", "Gümrük İşbirliği Komitesi kararı"], ["2026-11-27", "Türkiye'de onay ve yayım"]],
+  src: [["FFK Partner Hukuk değerlendirmesi", "https://www.ffkpartnerhukuk.com.tr/?p=42771"], ["Lexpera, 27.11.2026 Resmî Gazete", "https://www.lexpera.com.tr/resmi-gazete/yayintarihi/27-11-2026"], ["KPMG, GGM veri paylaşım yazısı", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/yetkilendirilmis-yukumlulere-iliskin-veri-paylasim-onay-islemleri-hakkinda-yazi-yayimlanmistir/4525"]] },
+
+{ id: "kkdf-aiib-kredileri", d: "2026-11-27", kind: "m", cat: ["finans"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı", tur: "CB Kararı 12027", rg: "33443", yur: "Yayım günü",
+  title: "Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı",
+  spot: "Bankalar ve finansman şirketleri dışında Türkiye'de yerleşik kişilerin Asya Altyapı Yatırım Bankası'ndan sağladığı kredilerde Kaynak Kullanımını Destekleme Fonu kesintisi %0 olarak belirlendi.",
+  key: { kv: "%0", ks: "AIIB kredilerinde KKDF kesinti oranı" },
+  body: [
+    "26 Kasım'da imzalanan 12027 sayılı Karar, 4684 sayılı Kanun'un geçici 3. maddesine dayanıyor ve yayımı günü yürürlüğe girdi. Karar kredinin türü, tutarı ya da vadesi için ayrıca bir sınır koymuyor.",
+    "Benzer bir düzenleme Nisan 2026'da Asya Kalkınma Bankası kredileri için yapılmış, 11205 sayılı Kararla bu kredilerde de oran %0 olarak belirlenmişti."
+  ],
+  who: ["AIIB kaynaklı kredi kullanan şirketler", "Proje finansmanı yapan firmalar", "Finans birimleri"],
+  todo: ["AIIB kaynaklı kredilerinizde KKDF hesaplamasını yeni orana göre güncelleyin"],
+  dates: [["2026-11-27", "Yayım ve yürürlük"]],
+  src: [["CNBC-e", "https://www.cnbce.com/haberler/asya-altyapi-yatirim-bankasi-kredilerinde-kkdf-kesintisi-sifirlandi-h42736"], ["Endeks24", "https://www.endeks24.com/asya-altyapi-yatirim-bankasi-kredilerinde-kkdf-kesintisi-sifirlandi"], ["Lexpera, 11205 sayılı Karar", "https://www.lexpera.com.tr/mevzuat/cumhurbaskani-kararlari/kaynak-kullanimini-destekleme-fonu-kesintisi-hakkinda-karar-11205"]] },
+
+{ id: "bina-yangin-yonetmeligi", d: "2026-11-27", kind: "m", cat: ["depolama", "denetim"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Yönetmelik (CB Kararı 12041)", rg: "33443", yur: "1 Ocak 2028",
+  title: "Yeni Bina Yangın Yönetmeliği yayımlandı, 1 Ocak 2028'de yürürlüğe girecek",
+  spot: "2007 tarihli Binaların Yangından Korunması Hakkında Yönetmelik'in yerini alan Bina Yangın Yönetmeliği yayımlandı. Elektrikli araç şarj sistemleri için yeni sınırlar getirildi; tehlikeli madde bulunduran depolama tesislerinde yeni hükümler uygulanacak.",
+  key: { kv: "1 Ocak 2028", ks: "Yürürlük tarihi" },
+  body: [
+    "26 Kasım tarihli ve 12041 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan yönetmelik, tüm yapı, bina, tesis ve işletmelerin yangın güvenliği kurallarını yeniden düzenliyor.",
+    "Kapalı otoparklarda doğrudan dışarı çıkışı olan katlarda araç kapasitesinin en fazla %20'sine, diğer katlarda %10'una kadar şarj ünitesi kurulabilecek. Asansörle araç alınan otoparklarda şarj sistemi kurulamayacak; müstakil konutlar dışında ev tipi prizle şarj bağlantısı yasaklandı.",
+    "Mevcut yapılarda eksiklik tespiti veya esaslı tadilat hâlinde bazı istisnalarla eski yönetmelik uygulanabilecek. Tehlikeli madde bulundurulan sanayi ve depolama tesisleri gibi yapılarda ise bu hâllerde yeni yönetmelik uygulanacak."
+  ],
+  who: ["Depo ve antrepo işletmecileri", "Sanayi tesisleri", "Otopark ve AVM işletmecileri", "Yangın güvenliği sorumluları"],
+  todo: ["Depolama tesislerinizin yangın güvenliği önlemlerini yeni yönetmeliğe göre gözden geçirin", "Otoparklardaki şarj ünitesi sayısını kat bazındaki kapasite sınırlarıyla karşılaştırın"],
+  dates: [["2026-11-27", "Yayım"], ["2028-01-01", "Yürürlük"]],
+  src: [["Arkitera", "https://www.arkitera.com/haber/bina-yangin-yonetmeligi-resmi-gazetede-yayinlandi/"], ["Hergüner Avukatlık", "https://herguner.av.tr/yeni-bina-yangin-yonetmeligi-yayimlandi/"], ["itfaiye.org özeti", "https://www.itfaiye.org/yeni-bina-yangin-yonetmeligi-neler-degisti/"]] },
+
+{ id: "ab-dosek-damping-sorusturmasi", d: "2026-11-27", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Avrupa Komisyonu", tur: "Soruşturma bildirimi C/2026/6281", rg: null, yur: "27 Kasım 2026",
+  title: "AB, Türkiye ve Çin menşeli yataklara damping soruşturması açtı",
+  spot: "Avrupa Komisyonu, AB'li üreticilerin şikâyeti üzerine Türkiye ve Çin menşeli döşek (yatak) ithalatına anti-damping soruşturması başlattı. Damping ve zarar tespit edilirse ek vergi uygulanabilecek.",
+  key: { kv: "9404.21 / 9404.29", ks: "Soruşturma kapsamındaki tarife pozisyonları" },
+  body: [
+    "Açılış bildirimi 27 Kasım 2026 tarihli AB Resmî Gazetesi'nde C/2026/6281 sayısıyla yayımlandı. Soruşturma, AB'li yatak üreticilerinin 16 Ekim'de yaptığı şikâyete dayanıyor.",
+    "Kapsamda ex 9404 21 10, ex 9404 21 90, ex 9404 29 10 ve ex 9404 29 90 KN kodlarındaki döşekler var. Dampinge ilişkin inceleme dönemi 1 Temmuz 2025 – 30 Haziran 2026.",
+    "Avrupa Yatak Sanayicileri Birliği verilerine göre Çin'in AB yatak pazarındaki payı 2022'deki %5'ten inceleme döneminde %17'ye çıktı. Türkiye'nin AB'ye yatak ihracatı 2025'te yaklaşık 114 milyon avro oldu."
+  ],
+  who: ["Yatak ve döşek ihracatçıları", "Mobilya sektörü", "İhracatçı birlikleri"],
+  todo: ["AB'ye yatak ihracatı yapıyorsanız açılış bildirimindeki örneklem ve bilgi verme sürelerini takip edin"],
+  dates: [["2026-10-16", "Şikâyet"], ["2026-11-27", "Soruşturma açılışı"]],
+  src: [["DAİB duyurusu", "https://daib.org.tr/ab-anti-damping-sorusturmasi-dosekler/"], ["Dünya", "https://www.dunya.com/ekonomi/abden-turk-yatak-ureticilerine-damping-sorusturmasi-ek-vergi-riski-haberi-849469"], ["Tek Referans", "https://tekreferans.com/haber/turk-yatak-ureticisine-ab-soku-114-milyon-euroluk-ihracat-cin-yuzunden-tehlikede"]] },
+
+/* ───────── 28 KASIM ───────── */
+{ id: "konaklama-vergisi-2027", d: "2026-11-28", kind: "m", cat: ["vergi"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı", tur: "CB Kararı 12059", rg: "33444", yur: "1 Ocak 2027",
+  title: "Konaklama vergisinde %1 oran 2027 sonuna kadar uzatıldı",
+  spot: "Kanunda %2 olan konaklama vergisinin %1 uygulanmasına ilişkin süre 31 Aralık 2026'dan 31 Aralık 2027'ye uzatıldı.",
+  key: { old: "31.12.2026", neu: "31.12.2027", ks: "İndirimli %1 oranın son günü" },
+  body: [
+    "12059 sayılı Cumhurbaşkanı Kararı, 11263 sayılı Kararın 1. maddesindeki '31/12/2026' ibaresini '31/12/2027' olarak değiştirdi. Değişiklik 1 Ocak 2027'de yürürlüğe giriyor.",
+    "Konaklama vergisi Gider Vergileri Kanunu'nun 34. maddesinde %2 olarak belirleniyor; oran 1 Mayıs 2026'dan bu yana %1 uygulanıyordu. Yeni kararla indirimli oran 2027 boyunca da sürecek."
+  ],
+  who: ["Otel ve konaklama işletmeleri", "Turizm acenteleri", "Mali müşavirler"],
+  todo: ["2027 fiyatlandırmasında konaklama vergisini %1 üzerinden hesaplayın"],
+  dates: [["2026-11-28", "Yayım"], ["2027-01-01", "Yürürlük"], ["2027-12-31", "İndirimli oranın sonu"]],
+  src: [["Foreks, 28.11.2026", "https://www.foreks.com/haber/detay/6b0a315b95131d72027e56ae/PICNEWS/tr/gider-vergilerine-iliskin-duzenlemenin-suresi-2027-sonuna-uzatildi-28-11-26/"], ["Hukukçular Evi", "https://hukukcularevi.com/hukuk-gundemi/konaklama-vergisi-yuzde-1-31-12-2027-uzatildi-12059-11263-6802-34-2026/"], ["CNBC-e", "https://www.cnbce.com/gayrimenkul/resmi-gazetede-yayimlandi-konaklama-vergisinde-yuzde-1lik-uygulama-2027-sonuna-kadar-uzatildi-h42822"]] },
+
+{ id: "fintlix-e-para-iptal", d: "2026-11-28", kind: "m", cat: ["finans"], imp: "bilgi",
+  kurum: "TCMB", tur: "Tebliğ", rg: "33444", yur: "Yayım günü",
+  title: "TCMB, Fintlix Elektronik Para'nın faaliyet iznini iptal etti",
+  spot: "Merkez Bankası'nın Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.'nin faaliyet izninin iptaline ilişkin kararı 28 Kasım'da Resmî Gazete'de yayımlandı.",
+  key: { kv: "1 kuruluş", ks: "Faaliyet izni iptal edildi" },
+  body: [
+    "Karar, Resmî Gazete'nin tebliğler bölümünde yer aldı. TCMB 11 Kasım'da da iki elektronik para kuruluşunun faaliyet iznini iptal etmişti."
+  ],
+  who: ["Kuruluşla çalışan üye işyerleri", "Ödeme hizmeti kullanıcıları"],
+  todo: ["Bu kuruluş üzerinden ödeme alıyorsanız başka bir ödeme altyapısına geçişi planlayın"],
+  dates: [["2026-11-28", "Yayım"]],
+  src: [["Bloomberg HT, 28.11.2026 Resmî Gazete özeti", "https://www.bloomberght.com/resmi-gazete-de-bugun-28112026-3795990"]] },
+
+/* ───────── 30 KASIM ───────── */
+{ id: "diib-ekim-2026-listeleri", d: "2026-11-30", kind: "d", cat: ["distic", "gumruk"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ (listeler)", rg: "33446", yur: "Yayım günü",
+  title: "Ekim ayına ait dahilde işleme izin belgesi listeleri yayımlandı",
+  spot: "2026 Ekim ayında düzenlenen dahilde işleme izin belgeleri (D1), yurt içi satış ve teslim belgeleri (D3) ile firma talebiyle ve resen iptal edilen belgelerin listeleri Resmî Gazete'de yayımlandı.",
+  key: { kv: "4 liste", ks: "D1, D3 ve iki iptal listesi" },
+  body: [
+    "Listeler 30 Kasım 2026 tarihli ve 33446 sayılı Resmî Gazete'nin tebliğler bölümünde yer aldı. Firmalar belge bilgilerini ve iptal kayıtlarını bu listelerden kontrol edebiliyor."
+  ],
+  who: ["Dahilde işleme rejimini kullanan ihracatçılar", "Gümrük müşavirleri"],
+  todo: ["Belgenizin listede doğru unvan ve numarayla yer aldığını kontrol edin"],
+  dates: [["2026-11-30", "Yayım"]],
+  src: [["mevzuat.net güncellik", "https://www.mevzuat.net/"], ["Politikam, 30.11.2026 Resmî Gazete", "https://www.politikam.com/30-kasim-2026-resmi-gazete-kararlari-yayimlandi-tam-liste"]] },
+
+/* ───────── 1 ARALIK ───────── */
+{ id: "ab-hibrit-otomobil-kotasi", d: "2026-12-01", kind: "m", cat: ["distic"], imp: "yuk",
+  kurum: "Avrupa Komisyonu", tur: "Uygulama Tüzüğü 2026/2614", rg: null, yur: "1 Aralık 2026",
+  title: "AB, Türkiye'den hibrit otomobil ithalatına 126.320 araçlık geçici kota uyguluyor",
+  spot: "Avrupa Komisyonu'nun geçici korunma önlemiyle Türkiye menşeli belirli yeni hibrit binek otomobillerin AB'ye girişi 1 Aralık 2026 – 18 Haziran 2027 arasında üç dönemde toplam 126.320 araçla sınırlandı. Kota dolarsa kapsamdaki araçların AB'ye ithalatına izin verilmeyecek.",
+  key: { kv: "126.320 araç", ks: "200 günlük dönemde Türkiye menşeli hibritlere ayrılan toplam kota" },
+  body: [
+    "Komisyon, yolcu taşımaya yönelik belirli yeni hibrit araçların ithalatına 30 Ekim'de korunma önlemi soruşturması açmıştı. 23 Kasım tarihli ve 2026/2614 sayılı Uygulama Tüzüğü, soruşturma sürerken uygulanacak geçici kotaları belirliyor; tüzük 24 Kasım'da AB Resmî Gazetesi'nde yayımlandı.",
+    "Önlem Türkiye'ye özgü değil, AB dışındaki başlıca tedarikçileri kapsıyor. Çin ve Japonya'dan sonra en yüksek ülke kotası Türkiye'ye ayrıldı. Ticaret Bakanlığı İthalat Genel Müdürlüğü kararı 26 Kasım tarihli yazısıyla ihracatçı birliklerine duyurdu."
+  ],
+  tbl: { cap: "Türkiye menşeli hibritler için dönemsel kota", h: ["Dönem", "Kota (araç)"], r: [["1 Aralık 2026 – 28 Şubat 2027", "56.844"], ["1 Mart – 31 Mayıs 2027", "58.107"], ["1 – 18 Haziran 2027", "11.369"], ["Toplam", "126.320"]] },
+  who: ["Otomotiv ihracatçıları", "Otomotiv yan sanayi", "Lojistik firmaları"],
+  todo: ["AB'ye hibrit araç sevkiyat planınızı dönemsel kotalara göre yeniden yapın", "Kota doluluk durumunu AB'deki ithalatçınız ve ihracatçı birliğinizle düzenli takip edin"],
+  warn: "Bir dönemin kotası dolduğunda kapsamdaki araçların AB'ye ithalatına izin verilmeyecek.",
+  dates: [["2026-11-24", "AB Resmî Gazetesi'nde yayım"], ["2026-12-01", "Geçici önlemin başlangıcı"], ["2027-06-18", "Geçici önlemin sonu"]],
+  src: [["Doğu Anadolu İhracatçılar Birliği duyurusu", "https://daib.org.tr/ab-hibrit-araclar-korunma-onlemi-sorusturmasi-2/"], ["Dünya", "https://www.dunya.com/ekonomi/abden-turkiyeye-hibrit-otomobil-kotasi-200-gunde-126-bin-320-araclik-ihracat-siniri-haberi-848748"], ["Endeks24", "https://www.endeks24.com/ab-turkiye-den-hibrit-otomobil-ithalatina-126-bin-320-arac-kotasi-getirdi"]] },
+
+{ id: "gurcistan-tekstil-hizmet-bedeli", d: "2026-12-01", kind: "m", cat: ["distic"], imp: "yuk",
+  kurum: "Gürcistan Gelir İdaresi", tur: "Hizmet tarifesi değişikliği", rg: null, yur: "25 Kasım 2026",
+  title: "Gürcistan, giyim ve ayakkabı ithalatına kilogram başına 3 lari bedel getirdi",
+  spot: "Gürcistan'da 61–65. fasıllardaki giyim, ayakkabı ve tekstil ürünlerinin serbest dolaşıma girişinde kilogram başına 3 lari işlem bedeli alınmaya başlandı. AKİB'in duyurusuna göre Türkiye-Gürcistan STA kapsamındaki işlemler muafiyetten yararlanamıyor.",
+  key: { kv: "3 GEL/kg", ks: "61–65. fasıl ürünlerde işlem bedeli" },
+  body: [
+    "Düzenleme 25 Kasım 2026'da yürürlüğe girdi. Daha önce sevkiyat başına en fazla 500 lari olan sabit bedelin yerine artık ağırlık esas alınıyor; bir ton ürün için bedel 3.000 lariye ulaşıyor.",
+    "6309 ve 6310 pozisyonları kapsam dışında. AKİB'in 1 Aralık duyurusuna göre EUR.1 ve Form-4 beyanıyla gelen AB, EFTA ve Birleşik Krallık menşeli eşya muaf tutuluyor; Türkiye-Gürcistan STA kapsamındaki işlemler ise bu muafiyetin dışında."
+  ],
+  who: ["Gürcistan'a hazır giyim ve ayakkabı ihraç eden firmalar", "Taşımacılar"],
+  todo: ["Yeni bedelin hangi tarafça üstleneceğini Gürcistan'daki alıcınızla netleştirin", "Fiyat tekliflerinizi kilogram başına 3 lari maliyeti ekleyerek yeniden hesaplayın"],
+  dates: [["2026-11-25", "Yürürlük"], ["2026-12-01", "AKİB duyurusu"]],
+  src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"], ["Gruziya Online", "https://www.apsny.ge/economics/1796111610/"], ["JNews", "https://jnews.ge/165962/"]] },
+
+{ id: "rusya-meyve-sebze-analiz-sikligi", d: "2026-12-01", kind: "d", cat: ["distic"], imp: "kolay",
+  kurum: "AKİB", tur: "Duyuru", rg: null, yur: "27 Ekim 2026'dan itibaren",
+  title: "Rusya'ya taze meyve sebze ihracatında kalıntı analizi sıklığı azaltıldı",
+  spot: "Türkiye-Rusya tarım görüşmelerinin ardından Rusya'ya ihraç edilen taze meyve ve sebzede pestisit kalıntı analizlerinin sıklığı ürün ve risk durumuna göre düşürüldü.",
+  key: { kv: "Sıklık tablosu", ks: "Analizler ürün ve riske göre belirlenen sıklıkla yapılıyor" },
+  body: [
+    "AKİB'in 1 Aralık duyurusuna göre karar, 4 Ağustos 2026'daki 4. Türkiye-Rusya Tarım Karma Komitesi toplantısı ile 27 Ağustos 2026'da Rosselkhoznadzor ile yapılan görüşmeye dayanıyor. 27 Ekim 2026'dan itibaren analizler yazı ekindeki sıklık tablosuna göre yapılıyor.",
+    "Rusya'da azami kalıntı limiti belirlenmemiş maddelerde Codex değerleri esas alınıyor."
+  ],
+  who: ["Yaş meyve sebze ihracatçıları", "Laboratuvarlar"],
+  todo: ["Ürününüze uygulanacak analiz sıklığını AKİB yazısının ekindeki tablodan kontrol edin"],
+  dates: [["2026-10-27", "Yeni sıklık tablosunun başlangıcı"], ["2026-12-01", "AKİB duyurusu"]],
+  src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"]] },
+
+/* ───────── 2 ARALIK ───────── */
+{ id: "gurbulak-tir-on-beyan", d: "2026-12-02", kind: "d", cat: ["gumruk", "lojistik"], imp: "usul",
+  kurum: "Ticaret Bakanlığı ve UND", tur: "Duyuru", rg: null, yur: "2 Aralık 2026",
+  title: "Gürbulak'a gelen TIR araçlarında ön beyan sahaya varmadan verilecek",
+  spot: "Uluslararası Nakliyeciler Derneği, araçlar Gürbulak gümrük sahasına gelmeden önce LRN'nin oluşturulması ve TIR ön beyan verilerinin iletilmesine ilişkin duyuruyu paylaştı. Kapıda ithalat yönündeki günlük araç girişi 180'den 400'e çıktı.",
+  key: { kv: "400 araç/gün", ks: "Gürbulak'ta ithalat yönünde günlük araç girişi" },
+  body: [
+    "UND'nin 2 Aralık tarihli duyurusu, Gürbulak'a gelen araçlar için yerel referans numarasının (LRN) ve TIR ön beyan verilerinin araç sahaya ulaşmadan hazırlanmasını konu alıyor. TIR karnesi himayesindeki taşımalarda ön beyan, taşıtın giriş gümrük idaresine varışından önce TIRCUS programıyla elektronik ortamda veriliyor.",
+    "UND'ye göre ithalat yönündeki günlük giriş, Ticaret Bakanlığı öncülüğünde Türk ve İran gümrük idareleri ile iki ülkenin taşımacılık dernekleri arasındaki iş birliğiyle 180'den 400 araca yükseldi."
+  ],
+  who: ["Uluslararası taşımacılar", "İran'dan ithalat yapan firmalar", "Gümrük müşavirleri"],
+  todo: ["TIR ön beyanını araç Gürbulak'a varmadan TIRCUS üzerinden gönderin", "Sürücülere LRN bilgisini sefer öncesinde iletin"],
+  dates: [["2026-12-02", "UND duyurusu"]],
+  src: [["UND duyuruları", "https://www.und.org.tr/"], ["Ekonomi Politikası, 1.12.2026", "https://ekonomipolitikasi.com.tr/gurbulakta-gunluk-arac-girisi-180den-400e-yukseldi/"], ["TIR Ön Beyan Programı kılavuzu", "https://uygulama.gtb.gov.tr/TIRCUS/Content/Manuals/UserManual_TR.pdf"]] },
+
+/* ───────── 3 ARALIK ───────── */
+{ id: "tahsilat-b21-72-taksit", d: "2026-12-03", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
+  kurum: "Gelir İdaresi Başkanlığı", tur: "Tahsilat Genel Tebliği B-21", rg: "33449", yur: "Yayım günü",
+  title: "Vergi borçlarına %18 faizle 72 aya kadar taksit: başvuru 5 Şubat 2027'ye kadar",
+  spot: "Vadesi 30 Kasım 2026'ya kadar gelmiş ve ödenmemiş vergi dairesi alacakları, yıllık %18 tecil faiziyle 36 ila 72 eşit taksitte ödenebilecek. Başvurular 5 Şubat 2027'ye kadar yapılabilecek; ilk taksit Şubat 2027'de ödenecek.",
+  key: { kv: "72 taksit", ks: "Azami taksit sayısı; tecil faizi yıllık %18" },
+  body: [
+    "Tahsilat Genel Tebliği (Seri: B Sıra No: 21), 6183 sayılı Kanun'un 48. maddesindeki tecil ve taksitlendirme yetkisine dayanıyor. Kapsamda Hazine ve Maliye Bakanlığı'na bağlı vergi dairelerince takip edilen, vadesi 30 Kasım 2026'ya kadar gelmiş ve yayım tarihine kadar ödenmemiş alacaklar var.",
+    "Özel tüketim vergisi, banka ve sigorta muameleleri vergisi, 2026 yılı gelir veya kurumlar vergisine mahsup edilecek geçici vergi ile bunlara bağlı ceza, faiz ve gecikme zamları kapsam dışında.",
+    "10 milyon TL'ye kadar borçlar için teminat aranmıyor; aşan kısmın yarısı kadar teminat isteniyor. Yayım tarihinde tecilli olan ve şartlara uygun ödenen borçların kalan taksitlerine, Seri: B Sıra No: 20 kapsamındakiler dâhil, başvuru aranmadan %18 faiz uygulanacak.",
+    "Başvurular gib.gov.tr, Dijital Vergi Dairesi veya e-Devlet üzerinden ya da vergi dairesine dilekçeyle yapılabiliyor. Birden fazla vergi dairesine borcu olanlar her biri için ayrı başvuru yapacak ve tüm borçları için tecil isteyecek."
+  ],
+  tbl: { cap: "Taksit sayıları", h: ["Borçlu veya alacak türü", "Taksit"], r: [
+    ["Defter tutan faal mükellef, likidite oranı 0,50 ve üzeri", "48"],
+    ["Likidite oranı 0,30 ile 0,50 arasında", "60"],
+    ["Likidite oranı 0,30 ve altı", "72"],
+    ["Bu kapsama girmeyen diğer borçlular", "60"],
+    ["KDV'ye ilişkin ceza, faiz, gecikme zammı ve damga vergisi", "36"],
+    ["Belediyeler, il özel idareleri, YİKOB'lar ve bağlı şirketler", "72"]] },
+  who: ["Vergi borcu bulunan mükellefler", "Mali müşavirler", "Belediye şirketleri"],
+  todo: ["Başvuruyu 5 Şubat 2027'ye kadar tebliğ ekindeki EK:1 veya EK:2 dilekçesiyle yapın", "Likidite oranınızı hesaplayarak yararlanabileceğiniz taksit sayısını belirleyin", "İlk taksiti Şubat 2027'de ödemeyi nakit planınıza ekleyin"],
+  warn: "Bir takvim yılında en fazla iki taksit, izleyen taksit süresinde ödenirse tecil bozulmuyor. Bunun dışında süresinde ödenmeyen veya eksik ödenen taksit tecili ihlal ediyor.",
+  dates: [["2026-12-03", "Yayım ve yürürlük"], ["2027-02-05", "Başvuru son günü"]],
+  src: [["MuhasebeTR, tebliğ metni", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7270"], ["Endeks24", "https://www.endeks24.com/vadesi-gecmis-vergi-borcu-72-aya-kadar-yuzde-18-faizle-odenebilecek"], ["Hukukçular Evi rehberi", "https://hukukcularevi.com/vergi-borcu-yuzde-18-faizle-taksit-tahsilat-teblig-b-21-likidite-orani-48-60-72-taksit-kdv-36-mevcut-tecil-6183-48-2026/"]] },
+
+{ id: "atik-tasima-yas-siniri", d: "2026-12-03", kind: "m", cat: ["lojistik"], imp: "kolay",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Tebliğ", rg: "33449", yur: "Yayım günü",
+  title: "Atık taşıma araçlarında 10 yaş sınırı kaldırıldı",
+  spot: "Atık taşıma lisansı başvurusunda araçların ilk tescil tarihinden itibaren 10 yaşından büyük olmaması şartı yürürlükten kaldırıldı.",
+  key: { old: "10 yaş", neu: "Sınır yok", ks: "Lisans başvurusunda araç yaşı şartı" },
+  body: [
+    "Değişiklik, 20 Mart 2015 tarihli Atıkların Karayolunda Taşınmasına İlişkin Tebliğ'deki araç yaşı şartını düzenleyen hükmü kaldırdı ve yayımı günü yürürlüğe girdi.",
+    "Kocaeli Ticaret Odası, bakım ve kontrolleri düzenli yapılan, teknik yeterliliği bulunan araçların yalnızca yaş nedeniyle faaliyet dışında kalmasının sektöre ekonomik ve operasyonel zorluk yarattığını belirterek Nisan'da bu değişikliği talep etmişti."
+  ],
+  who: ["Atık taşıma firmaları", "Atık işleme tesisleri", "Filo yöneticileri"],
+  todo: ["Yaş nedeniyle lisans dışında kalan araçlarınız için yeniden başvuru planlayın"],
+  dates: [["2026-12-03", "Yayım ve yürürlük"]],
+  src: [["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/atiklarin-karayolunda-tasinmasina-iliskin-tebligde-degisiklik-yapilmasina-dair-teblig-QgIV4"], ["Kocaeli Gazetesi", "https://www.kocaeligazetesi.com.tr/haber/29270549/kocaeli-ticaret-odasi-talep-etmisti-atik-tasima-araclarinda-10-yas-siniri-kaldirildi"], ["Marmaris Manşet", "https://marmarismanset.com/haber/29267649/atik-tasima-araclarinda-10-yas-siniri-kaldirildi"]] },
+
+{ id: "kasim-2026-enflasyon", d: "2026-12-03", kind: "g", cat: ["finans", "muhasebe"], imp: "bilgi",
+  kurum: "TÜİK", tur: "Veri", rg: null, yur: "3 Aralık 2026",
+  title: "Kasım'da yıllık enflasyon %30,08 oldu, aralık kira artış oranı %31,13",
+  spot: "TÜFE kasımda aylık %1,11, yıllık %30,08 arttı. On iki aylık ortalamalara göre artış %31,13 oldu; Yİ-ÜFE yıllık %28,00 yükseldi.",
+  key: { kv: "%30,08", ks: "Kasım'da yıllık TÜFE" },
+  body: [
+    "TÜİK verilerine göre TÜFE bir önceki yılın Aralık ayına göre %28,94 arttı. Ekim'de %29,77 olan yıllık enflasyon yeniden %30'un üzerine çıktı.",
+    "Yurt içi üretici fiyatları kasımda aylık %1,31, yıllık %28,00 arttı. On iki aylık ortalama TÜFE değişimi olan %31,13, Aralık'ta yenilenen konut kira sözleşmelerinde artış için esas alınıyor."
+  ],
+  tbl: { h: ["Gösterge", "Aylık", "Yıllık"], r: [["TÜFE", "%1,11", "%30,08"], ["Yİ-ÜFE", "%1,31", "%28,00"]] },
+  who: ["Kira sözleşmesi tarafları", "Bordro ve İK birimleri", "Finans birimleri"],
+  todo: ["Aralık'ta yenilenen konut kiralarında artışı %31,13 sınırıyla hesaplayın"],
+  dates: [["2026-12-03", "Veri açıklaması"]],
+  src: [["Forbes Türkiye", "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu"], ["Cumhuriyet", "https://www.cumhuriyet.com.tr/ekonomi/kasim-ayi-enflasyon-orani-aciklandi-mi-2026-kasim-ayi-enflasyon-orani-yuzde-kac-oldu-2561580"], ["Haber3", "https://www.haber3.com/ekonomi/tuik-kasim-2026-enflasyon-rakamlarini-acikladi-yillik-tufe-yuzde-3008-yi-ufe-yuzde-2800-oldu-haberi-6270310"]] },
+
+{ id: "kasim-2026-ihracat", d: "2026-12-03", kind: "g", cat: ["distic"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Veri", rg: null, yur: "3 Aralık 2026",
+  title: "Kasım ihracatı %9,1 artışla 24,6 milyar dolar oldu",
+  spot: "Kasım'da ihracat 24 milyar 562 milyon dolar, ithalat %14,7 artışla 34 milyar 988 milyon dolar oldu. Ocak-kasım ihracatı %5,9 artışla 261,4 milyar dolara ulaştı.",
+  key: { kv: "24,6 mlr $", ks: "Kasım ihracatı, yıllık %9,1 artış" },
+  body: [
+    "Veriler Ticaret Bakanı Ömer Bolat ve TİM Başkanı Mustafa Gültepe'nin katılımıyla İzmir'de açıklandı. Dış ticaret hacmi kasımda %12,3 artışla 59 milyar 550 milyon dolar oldu.",
+    "Bolat'a göre son 12 aylık hizmet ihracatı 127,3 milyar dolara yükseldi; yıllıklandırılmış mal ve hizmet ihracatı toplamı 415 milyar dolarla 410 milyar dolarlık hedefi aştı."
+  ],
+  tbl: { h: ["Kasım 2026", "Tutar", "Değişim"], r: [["İhracat", "24,56 milyar $", "%9,1"], ["İthalat", "34,99 milyar $", "%14,7"], ["Dış ticaret hacmi", "59,55 milyar $", "%12,3"], ["Ocak-kasım ihracatı", "261,40 milyar $", "%5,9"]] },
+  who: ["İhracatçılar", "Dış ticaret birimleri"],
+  todo: [],
+  dates: [["2026-12-03", "Veri açıklaması"]],
+  src: [["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/ekonomi/bolat-ihracat-rakamlarini-acikladi-cumhuriyet-tarihinin-en-yuksek-seviyesi-93690"], ["Manisa Manşet", "https://www.manisamansetgazetesi.com/ekonomi/turkiyeden-kasim-ayinda-ihracat-rekoru/624505"], ["Haberler.com", "https://www.haberler.com/politika/ticaret-bakani-bolat-kasim-ihracat-rekorunun-24-6-20487708-haberi/"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -864,16 +1127,16 @@ const ITEMS = [
   src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] }
 ];
 
-const LEAD = "ihale-borc-siniri";
-const TOP = ["e-ihracat-genelge-guncelleme", "deniz-hava-muafiyet-genelgesi", "iplik-damping-surdurme", "yabanci-yatirimci-ikamet"];
-const GUMRUK_LEAD = "ab-soguk-celik-antidamping";
-const ARCHIVE_PICKS = ["adil-gecis-genelgesi", "vuk-597-borclu-listesi", "taksi-mali-cihaz", "dir-maden-metal-genelgesi"];
+const LEAD = "tahsilat-b21-72-taksit";
+const TOP = ["gecikme-zammi-tecil-faizi", "ab-yys-karsilikli-tanima", "kasim-2026-enflasyon", "bina-yangin-yonetmeligi"];
+const GUMRUK_LEAD = "ab-hibrit-otomobil-kotasi";
+const ARCHIVE_PICKS = ["vuk-599-yeniden-degerleme", "ihale-borc-siniri", "ab-soguk-celik-antidamping", "e-ihracat-genelge-guncelleme"];
 
 const TILES = [
-  { id: "ihale-borc-siniri", c: "vergi", old: "5.000", v: "50.000 TL", l: "Kamu ihalesinde vergi ve SGK borç sınırı" },
-  { id: "ab-soguk-celik-antidamping", c: "distic", v: "%3 – %7,8", l: "AB'de Türk soğuk haddelenmiş çeliğine antidamping vergisi" },
-  { id: "iplik-damping-surdurme", c: "gumruk", v: "0,80 $/kg", l: "Çin menşeli kesik elyaf ipliğinde damping (diğer üreticiler)" },
-  { id: "yabanci-yatirimci-ikamet", c: "finans", v: "150.000 $", l: "Yabancı yatırımcıya 3 yıllık ikamet izni için asgari yatırım" }
+  { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
+  { id: "gecikme-zammi-tecil-faizi", c: "vergi", old: "%3,7", v: "%3,2", l: "Kamu alacaklarında aylık gecikme zammı" },
+  { id: "ab-hibrit-otomobil-kotasi", c: "distic", v: "126.320 araç", l: "AB'nin Türkiye menşeli hibrit otomobillere 200 günlük kotası" },
+  { id: "kasim-2026-ihracat", c: "distic", v: "24,6 mlr $", l: "Kasım ihracatı; geçen yılın aynı ayına göre %9,1 artış" }
 ];
 
 const DATES = [
@@ -885,14 +1148,17 @@ const DATES = [
   { d: "2026-12-01", t: "Borçlu listeleri vergi dairelerinde", s: "1–15 Aralık; GİB sitesinde 16–30 Aralık", c: "vergi", id: "vuk-597-borclu-listesi" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
-  { d: "2026-12-31", t: "Konaklama vergisinde %1 oranı sona eriyor", s: "11263 sayılı Cumhurbaşkanı Kararı", c: "vergi", u: "https://www.alomaliye.com/2026/06/19/konaklama-vergisi-rehberi-2026/" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
-  { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" }
+  { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
+  { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
+  { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
+  { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
+  { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" }
 ];
 
 const MARKET = {
-  asof: "20 Kasım haftalık kapanışı, kaynak AA verileriyle GZT ve CNBC-e",
-  items: [["USD/TRY", "50,58"], ["EUR/TRY", "55,66"], ["Gram altın", "5.812 TL", "Kapalıçarşı"], ["BIST 100", "11.131,32", "20 Kasım kapanışı"]]
+  asof: "2 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "50,86"], ["EUR/TRY", "55,26"], ["Gram altın", "5.972 TL", "Kapalıçarşı"], ["BIST 100", "11.107,58", "2 Aralık kapanışı"]]
 };
 
 const SOURCES = [
