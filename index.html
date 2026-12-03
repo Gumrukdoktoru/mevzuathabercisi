@@ -557,6 +557,91 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
   .hero-img .img{aspect-ratio:1.8}
 }
 
+/* Hareketli ana sayfa: manşet slaytı */
+.cine{position:relative;overflow:hidden}
+.cine-track{display:grid}
+.cine-slide{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s linear .9s}
+.cine-slide.on{opacity:1;visibility:visible;transition:opacity .9s ease,visibility 0s}
+.cine-slide>a{position:relative;isolation:isolate;display:flex;align-items:flex-end;height:100%;min-height:clamp(430px,34vw,510px);color:inherit;text-decoration:none}
+.cine .cover-copy{padding-bottom:clamp(64px,5vw,78px)}
+.cine .cine-h{font:600 clamp(32px,3.65vw,60px)/1.03 var(--serif);letter-spacing:-.028em;text-wrap:balance;margin:0}
+.cine a:hover .cine-h{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.09em}
+.cine .news-photo{transform:scale(1.02);transform-origin:60% 50%;will-change:transform}
+.cine-slide.on .kb0 .news-photo{animation:kb0 calc(var(--cine-ms) + 1.6s) ease-out forwards}
+.cine-slide.on .kb1 .news-photo{animation:kb1 calc(var(--cine-ms) + 1.6s) ease-out forwards}
+@keyframes kb0{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.13) translate(-2.2%,-1.4%)}}
+@keyframes kb1{from{transform:scale(1.13) translate(1.8%,1%)}to{transform:scale(1.03) translate(0,0)}}
+.cine-slide.on .cover-kind,.cine-slide.on .cine-h,.cine-slide.on .cover-copy p,.cine-slide.on .cover-foot{animation:rise .85s cubic-bezier(.2,.7,.2,1) both}
+.cine-slide.on .cine-h{animation-delay:.12s}
+.cine-slide.on .cover-copy p{animation-delay:.26s}
+.cine-slide.on .cover-foot{animation-delay:.38s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.cine-bars{position:absolute;z-index:3;top:14px;left:clamp(22px,2.8vw,42px);right:clamp(22px,2.8vw,42px);display:flex;gap:6px}
+.cine-bar{flex:1;position:relative;height:22px;padding:0;border:0;background:none;cursor:pointer}
+.cine-bar::before,.cine-bar i{content:"";position:absolute;left:0;right:0;top:9px;height:3px;border-radius:2px}
+.cine-bar::before{background:rgba(255,255,255,.32)}
+.cine-bar i{background:#fff;transform:scaleX(0);transform-origin:left}
+.cine-bar.done i{transform:scaleX(1)}
+.cine-bar.on i{animation:cfill var(--cine-ms) linear forwards}
+.cine.paused .cine-bar.on i{animation-play-state:paused}
+@keyframes cfill{to{transform:scaleX(1)}}
+.cine-bar:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cine-ctl{position:absolute;z-index:3;right:clamp(16px,2.4vw,34px);bottom:clamp(16px,2vw,26px);display:flex;gap:8px}
+.cine-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.45);background:rgba(10,22,20,.35);color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+.cine-btn:hover{background:rgba(255,255,255,.16);border-color:#fff}
+.cine-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cine-btn .ic{width:18px;height:18px}
+.ic.flip{transform:scaleX(-1)}
+
+/* Kayan bant */
+.ticker{border-bottom:1px solid var(--rule);background:var(--paper)}
+.tk-wrap{display:flex;align-items:center;gap:14px;min-height:44px}
+.tk-label{flex:none;display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--sans);color:var(--ink)}
+.tk-label::before{content:"";width:8px;height:8px;border-radius:50%;background:#c0392b;box-shadow:0 0 0 0 rgba(192,57,43,.5);animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(192,57,43,.45)}70%{box-shadow:0 0 0 8px rgba(192,57,43,0)}100%{box-shadow:0 0 0 0 rgba(192,57,43,0)}}
+.tk-view{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.tk-track{display:flex;width:max-content;animation:tk 60s linear infinite}
+.ticker:hover .tk-track,.ticker:focus-within .tk-track,.ticker.stop .tk-track{animation-play-state:paused}
+@keyframes tk{to{transform:translateX(-50%)}}
+.tk-g{display:flex;align-items:center;gap:28px;padding-right:28px}
+.tk-m{white-space:nowrap;font-size:13px;color:var(--ink-2)}
+.tk-m b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums;margin-left:4px}
+.tk-n{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font:600 14px/1.2 var(--serif);color:var(--ink);text-decoration:none}
+.tk-n:hover{text-decoration:underline;text-underline-offset:3px}
+.tk-n i{width:6px;height:6px;border-radius:50%;background:var(--c)}
+.tk-btn{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--rule-2);background:var(--paper);color:var(--ink-2);display:grid;place-items:center;cursor:pointer}
+.tk-btn .ic{width:14px;height:14px}
+.tk-btn:hover{color:var(--ink);border-color:var(--ink-3)}
+.tb-mkt:empty{display:none}
+@media (max-width:640px){.tk-label{font-size:0;gap:0}.tk-wrap{gap:10px}}
+
+/* Kaydırınca beliren bölümler ve fotoğraf yakınlaşması */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease var(--rd,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--rd,0ms)}
+.rv.in{opacity:1;transform:none}
+.img .news-photo{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
+.num{transition:transform .25s ease,box-shadow .25s ease}
+.num:hover{transform:translateY(-3px)}
+
+@media (prefers-reduced-motion:reduce){
+  .cine-slide,.cine-slide.on{transition:none}
+  .cine .news-photo,.cine-slide.on .kb0 .news-photo,.cine-slide.on .kb1 .news-photo{animation:none;transform:none}
+  .cine-slide.on .cover-kind,.cine-slide.on .cine-h,.cine-slide.on .cover-copy p,.cine-slide.on .cover-foot{animation:none}
+  .cine-bar.on i{animation:none;transform:scaleX(1)}
+  .tk-view{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .tk-track{animation:none}
+  .tk-label::before{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  .img .news-photo,.num{transition:none}
+  a:hover > .img .news-photo,.img:hover .news-photo,.num:hover{transform:none}
+}
+@media(max-width:720px){
+  .cine-slide>a{min-height:430px}
+  .cine .cover-copy{padding:22px 22px 70px}
+  .cine .cine-h{font-size:clamp(30px,7.6vw,44px)}
+  .cine-bars{left:16px;right:16px;top:8px}
+  .cine-btn{width:36px;height:36px}
+}
 </style>
 </head>
 <body>
@@ -588,6 +673,7 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 </div></header>
 
 <nav class="catnav" aria-label="Ana menü"><div class="wrap" id="catnav"></div></nav>
+<div class="ticker" id="ticker" role="region" aria-label="Son gelişmeler ve piyasa kapanışları"></div>
 
 <main id="icerik" tabindex="-1"></main>
 

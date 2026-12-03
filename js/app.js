@@ -15,7 +15,8 @@ const P = {
   user: '<circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>',
   alert: '<path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
-  play: '<path d="M8 5.5v13l11-6.5z"/>'
+  play: '<path d="M8 5.5v13l11-6.5z"/>',
+  pause: '<path d="M8.5 5.5v13M15.5 5.5v13"/>'
 };
 const ic = (k, cls) => '<svg class="ic' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + P[k] + "</svg>";
 
@@ -88,12 +89,24 @@ function visual(x, k, priority = false) {
   return '<img class="news-photo" src="media/haber/' + photo + '.webp" alt="" ' +
     (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">';
 }
-const art = (x, cls, withBadge, k) => { k = kc(x, k); return '<a class="img' + (cls ? " " + cls : "") + '" href="' + href(x) + '" tabindex="-1" aria-hidden="true" style="--c:' + cv(k) + '">' + visual(x, k, withBadge) + (withBadge ? badge(x) : "") + "</a>"; };
+/* Canlı video döngüleri: media/haber/video/<görsel adı>.mp4 dosyası olan görseller manşette ve
+   alan bölümlerinin başında sessiz video olarak oynar. Hareket azaltma ya da veri tasarrufu açıksa
+   yalnızca görsel gösterilir. Yeni video eklerken adını bu listeye yazın. */
+const VIDS = new Set([]);
+const SAVE = !!(navigator.connection && navigator.connection.saveData);
+const vidSrc = p => "media/haber/video/" + p.replace("/", "-") + ".mp4";
+function media(x, k, first) {
+  const p = photoOf(x, k);
+  if (p && VIDS.has(p) && !RM && !SAVE)
+    return '<video class="news-photo" muted loop playsinline preload="' + (first ? "auto" : "none") + '" poster="media/haber/' + p + '.webp" aria-hidden="true" tabindex="-1"><source src="' + vidSrc(p) + '" type="video/mp4"></video>';
+  return visual(x, k, first);
+}
+const art = (x, cls, withBadge, k, vid) => { k = kc(x, k); return '<a class="img' + (cls ? " " + cls : "") + '" href="' + href(x) + '" tabindex="-1" aria-hidden="true" style="--c:' + cv(k) + '">' + (vid ? media(x, k, false) : visual(x, k, withBadge)) + (withBadge ? badge(x) : "") + "</a>"; };
 const meta = (x, full) => '<div class="meta"><span>' + (full ? fD(x.d) : fDs(x.d)) + "</span>" + (full ? "<span>" + esc(x.kurum) + "</span>" : "") + impP(x) + "</div>";
 const head = (x, tag) => "<" + tag + ' class="hl"><a href="' + href(x) + '">' + esc(x.title) + "</a></" + tag + ">";
 
 const stLead = (x, k) => '<article class="st st-lead">' + art(x, "", true, k) + '<div class="kk">' + kick(x, k) + "</div>" + head(x, "h2") + '<p class="spot">' + esc(x.spot) + "</p>" + meta(x, true) + "</article>";
-const stMd = (x, o) => '<article class="st st-md">' + art(x, "", false, o && o.k) + '<div class="kk">' + kick(x, o && o.k) + "</div>" + head(x, "h3") + (o && o.spot ? '<p class="spot">' + esc(x.spot) + "</p>" : "") + meta(x) + "</article>";
+const stMd = (x, o) => '<article class="st st-md">' + art(x, "", false, o && o.k, o && o.video) + '<div class="kk">' + kick(x, o && o.k) + "</div>" + head(x, "h3") + (o && o.spot ? '<p class="spot">' + esc(x.spot) + "</p>" : "") + meta(x) + "</article>";
 const stSm = (x, k) => '<article class="st st-sm"><div class="kk">' + kick(x, typeof k === "string" ? k : null) + "</div>" + head(x, "h3") + meta(x) + "</article>";
 const stRow = (x, k) => { k = typeof k === "string" ? k : null; return '<article class="st-row"><div class="txt"><div class="kk">' + kick(x, k) + "</div>" + head(x, "h3") + '<p class="spot">' + esc(x.spot) + "</p>" + meta(x, true) + "</div>" + art(x, "r43", false, k) + "</article>"; };
 
@@ -162,12 +175,85 @@ function rgPanel() {
 /* ── sayfalar ── */
 const state = { cat: null, day: null, list: "all", q: "" };
 
+/* Manşet slaytı: haftanın manşeti ve öne çıkan haberler sırayla geçer. */
+const CINE_MS = 7000;
+function cine(slides) {
+  const n = slides.length;
+  return '<section class="cover cine" aria-roledescription="carousel" aria-label="Manşetler" style="--cine-ms:' + CINE_MS + 'ms">' +
+    '<div class="cine-track">' + slides.map((x, i) => {
+      const k = c0(x), H = i === 0 ? "h1" : "h2";
+      return '<article class="cine-slide' + (i === 0 ? " on" : "") + '" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + n + '"' + (i ? ' aria-hidden="true"' : "") + '>' +
+        '<a href="' + href(x) + '"' + (i ? ' tabindex="-1"' : "") + '><span class="cover-image kb' + (i % 2) + '" aria-hidden="true">' + media(x, k, i === 0) + "</span>" +
+        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Haftanın manşeti" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
+        "<" + H + ' class="cine-h">' + esc(x.title) + "</" + H + "><p>" + esc(x.spot) + '</p><div class="cover-foot"><time datetime="' + esc(x.d) + '">' + fD(x.d) + "</time><span>Haberi oku</span></div></div></a></article>";
+    }).join("") + "</div>" +
+    (n > 1 ? '<div class="cine-bars">' + slides.map((x, i) => '<button type="button" class="cine-bar' + (i === 0 ? " on" : "") + '" data-go="' + i + '" aria-label="' + (i + 1) + ". manşet: " + esc(x.title) + '"' + (i === 0 ? ' aria-current="true"' : "") + "><i></i></button>").join("") + "</div>" +
+      '<div class="cine-ctl"><button type="button" class="cine-btn" data-prev aria-label="Önceki manşet">' + ic("chev", "flip") + "</button>" +
+      (RM ? "" : '<button type="button" class="cine-btn" data-pause aria-label="Manşetleri durdur">' + ic("pause") + "</button>") +
+      '<button type="button" class="cine-btn" data-next aria-label="Sonraki manşet">' + ic("chev") + "</button></div>" : "") +
+    "</section>";
+}
+function initCine() {
+  const root = $(".cine");
+  if (!root) return;
+  const slides = $$(".cine-slide", root), bs = $$(".cine-bar", root), n = slides.length;
+  const vid = s => $("video", s);
+  const playV = (s, on) => { const v = vid(s); if (!v) return; if (on) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } else v.pause(); };
+  playV(slides[0], true);
+  if (n < 2) return;
+  const pb = $("[data-pause]", root);
+  let i = 0, userPaused = false, hold = false;
+  const sync = () => root.classList.toggle("paused", userPaused || hold);
+  function go(k) {
+    k = (k + n) % n;
+    if (k === i) return;
+    const a = slides[i], b = slides[k];
+    a.classList.remove("on"); a.setAttribute("aria-hidden", "true"); $("a", a).tabIndex = -1; playV(a, false);
+    bs[i].classList.remove("on"); bs[i].removeAttribute("aria-current");
+    bs.forEach((x, j) => x.classList.toggle("done", j < k));
+    i = k;
+    b.classList.add("on"); b.removeAttribute("aria-hidden"); $("a", b).removeAttribute("tabindex"); playV(b, true);
+    void bs[i].offsetWidth;
+    bs[i].classList.add("on"); bs[i].setAttribute("aria-current", "true");
+  }
+  bs.forEach((b, j) => {
+    b.addEventListener("click", () => go(j));
+    $("i", b).addEventListener("animationend", () => { if (b.classList.contains("on") && !root.classList.contains("paused")) go(i + 1); });
+  });
+  $("[data-prev]", root).addEventListener("click", () => go(i - 1));
+  $("[data-next]", root).addEventListener("click", () => go(i + 1));
+  if (pb) pb.addEventListener("click", () => {
+    userPaused = !userPaused;
+    pb.setAttribute("aria-label", userPaused ? "Manşetleri oynat" : "Manşetleri durdur");
+    pb.innerHTML = ic(userPaused ? "play" : "pause");
+    sync();
+  });
+  root.addEventListener("mouseenter", () => { hold = true; sync(); });
+  root.addEventListener("mouseleave", () => { hold = false; sync(); });
+  root.addEventListener("focusin", () => { hold = true; sync(); });
+  root.addEventListener("focusout", e => { if (!root.contains(e.relatedTarget)) { hold = false; sync(); } });
+  root.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); go(i + 1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); go(i - 1); }
+  });
+  let x0 = null;
+  root.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 45) go(i + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+}
+
 function pageHome() {
   const lead = byId[M.LEAD] || ALL[0];
   const tops = M.TOP.map(id => byId[id]).filter(x => x && x !== lead);
-  const under = tops.slice(0, 3);
-  while (under.length < 3) { const n = ALL.find(x => x !== lead && under.indexOf(x) < 0); if (!n) break; under.push(n); }
-  const flow = ALL.filter(x => x !== lead && !under.includes(x)).slice(0, 4);
+  const slides = [lead].concat(tops).slice(0, 5);
+  while (slides.length < 5) { const n = ALL.find(x => inWeek(x) && slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
+  const under = WEEKM.filter(x => slides.indexOf(x) < 0).slice(0, 3);
+  while (under.length < 3) { const n = ALL.find(x => slides.indexOf(x) < 0 && under.indexOf(x) < 0); if (!n) break; under.push(n); }
+  const flow = ALL.filter(x => slides.indexOf(x) < 0 && !under.includes(x)).slice(0, 4);
   const gLead = byId[M.GUMRUK_LEAD] || ALL.find(x => x.cat.includes("gumruk"));
   const gList = ALL.filter(x => inWeek(x) && x.kind !== "g" && x !== gLead && (x.cat.includes("gumruk") || x.cat.includes("distic"))).slice(0, 5);
   const gCount = ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))).length;
@@ -179,12 +265,10 @@ function pageHome() {
   const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(Boolean);
 
   let h = '<div class="wrap"><div class="edition">' +
-    '<article class="cover"><a href="' + href(lead) + '"><span class="cover-image" aria-hidden="true">' + visual(lead, c0(lead), true) + '</span>' +
-      '<div class="cover-copy"><div class="cover-kind">Haftanın manşeti<span>' + esc(CAT[c0(lead)].ad) + '</span></div>' +
-      '<h1>' + esc(lead.title) + '</h1><p>' + esc(lead.spot) + '</p><div class="cover-foot"><time datetime="' + esc(lead.d) + '">' + fD(lead.d) + '</time><span>Haberi oku</span></div></div></a></article>' +
+    cine(slides) +
     '<section class="latest"><div class="boxh"><h2>Son eklenenler</h2><a class="more" href="#haberler">Tümü</a></div><ol class="flow">' +
       flow.map(x => '<li><a href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><span class="flow-meta"><span class="k">' + esc(CAT[c0(x)].ad) + '</span><time datetime="' + x.d + '">' + fDs(x.d) + '</time></span><span class="t">' + esc(x.title) + "</span></a></li>").join("") + "</ol></section>" +
-    '<section class="picks"><div class="boxh"><h2>Öne çıkanlar</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
+    '<section class="picks"><div class="boxh"><h2>Gündemden</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
     '<aside class="issue-rail" aria-label="Resmî Gazete ve piyasalar">' + rgPanel() +
       '<details><summary>Piyasa kapanışları</summary><table class="mtab"><tbody>' + M.MARKET.items.map(m => "<tr><td>" + esc(m[0]) + (m[2] ? ' <small style="color:var(--ink-3)">(' + esc(m[2]) + ")</small>" : "") + "</td><td>" + esc(m[1]) + "</td></tr>").join("") + '</tbody></table><p class="mnote">' + esc(M.MARKET.asof) + "</p></details>" +
     "</aside></div></div>";
@@ -198,14 +282,14 @@ function pageHome() {
     '<div class="week2"><div><div class="wcap"><b>Günlere göre mevzuat değişikliği</b><span>Bir güne dokunun, o günün haberleri açılsın</span></div>' + bars() + "</div>" +
     '<button class="vcard" id="vplay" type="button" aria-label="Günün özeti videosunu tam ekran izle"><img src="media/poster.jpg" alt=""><span class="vp"><i>' + ic("play") + "</i><span><b>Günün özeti videosu</b><small>Son 7 gün, 15 saniyede</small></span></span></button></div></section>";
 
-  const used = new Set([lead, ...under, gLead].filter(Boolean).map(x => x.id));
+  const used = new Set([...slides, ...under, gLead].filter(Boolean).map(x => x.id));
   h += '<section class="blk wrap"><div class="cgrid">' + cats6.map(c => {
     const list = ALL.filter(x => x.cat.includes(c.k)), wk = list.filter(inWeek).length;
     const top = list.find(x => !used.has(x.id) && c0(x) === c.k) || list.find(x => !used.has(x.id)) || list[0];
     if (top) used.add(top.id);
     const rest = list.filter(x => x !== top).sort((a, b) => (used.has(a.id) ? 1 : 0) - (used.has(b.id) ? 1 : 0) || (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)).slice(0, 3);
     return '<div class="csec">' + sech('<a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a>", wk ? "Son 7 günde " + wk + " haber" : "Son 7 günde haber yok; son düzenlemeler", ["#kategori-" + c.k, "Tümü"], cv(c.k)) +
-      (top ? stMd(top, { k: c.k }) + rest.map(x => stSm(x, c.k)).join("") : '<p class="cempty">Bu alanda henüz haber yok.</p>') + "</div>";
+      (top ? stMd(top, { k: c.k, video: true }) + rest.map(x => stSm(x, c.k)).join("") : '<p class="cempty">Bu alanda henüz haber yok.</p>') + "</div>";
   }).join("") + "</div></section>";
 
   if (chartItem) h += '<section class="blk wrap">' + sech("Ekonomi gündemi", "Mevzuatın arka planındaki rakamlar", ["#haberler", "Tüm haberler"], cv("finans")) +
@@ -334,7 +418,7 @@ const NAVN = { muhasebe: "Muhasebe ve SGK", lojistik: "Lojistik", denetim: "Dene
 function frame() {
   $("#tbdate").innerHTML = "<b>" + fD(M.WEEK.to) + '</b> <span class="dn">' + dayName(M.WEEK.to) + "</span>";
   $("#tbrg").innerHTML = '<i aria-hidden="true"></i>Resmî Gazete ' + esc(rgNo(LASTDAY));
-  $("#tbmkt").innerHTML = M.MARKET.items.slice(0, 4).map(m => "<span>" + esc(m[0]) + "<b>" + esc(m[1]) + "</b></span>").join("");
+  ticker();
   const links = M.CATS.map(c => '<a href="#kategori-' + c.k + '" data-r="kategori-' + c.k + '" style="--c:' + cv(c.k) + '"><i aria-hidden="true"></i>' + esc(NAVN[c.k] || c.ad) + '</a>').join("");
   const extra = '<a href="#takvim" data-r="takvim">Takvim</a><a href="#kaynaklar" data-r="kaynaklar">Kaynaklar</a>';
   $("#catnav").innerHTML = '<a href="#ana" data-r="ana">Ana sayfa</a><a href="#haberler" data-r="haberler">Tüm haberler</a><a href="#bu-hafta" data-r="bu-hafta">Son 7 gün</a>' +
@@ -347,6 +431,87 @@ function frame() {
     if (e.key === "Escape" && areas.open) { areas.open = false; $("summary", areas).focus(); }
   });
   $("#fcats").innerHTML = M.CATS.map(c => '<li><a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a></li>").join("");
+}
+
+/* Kayan bant: son gelişmeler ve piyasa kapanışları. Üzerine gelince ya da düğmeyle durur. */
+function ticker() {
+  const el = $("#ticker");
+  if (!el) return;
+  const mk = M.MARKET.items.map(m => '<span class="tk-m">' + esc(m[0]) + " <b>" + esc(m[1]) + "</b></span>").join("");
+  const news = ALL.slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i>' + esc(x.title) + "</a>").join("");
+  const group = '<div class="tk-g">' + mk + news + "</div>";
+  el.innerHTML = '<div class="wrap tk-wrap"><span class="tk-label">Son gelişmeler</span><div class="tk-view"><div class="tk-track">' + group +
+    (RM ? "" : group.replace('<div class="tk-g">', '<div class="tk-g" aria-hidden="true">').replace(/<a /g, '<a tabindex="-1" ')) + "</div></div>" +
+    (RM ? "" : '<button type="button" class="tk-btn" aria-label="Kayan bandı durdur">' + ic("pause") + "</button>") + "</div>";
+  if (RM) return;
+  const tr = $(".tk-track", el), g = $(".tk-g", el), btn = $(".tk-btn", el);
+  const setSpeed = () => { tr.style.animationDuration = Math.max(30, g.offsetWidth / 55) + "s"; };
+  setSpeed();
+  window.addEventListener("resize", setSpeed);
+  btn.addEventListener("click", () => {
+    const off = el.classList.toggle("stop");
+    btn.setAttribute("aria-label", off ? "Kayan bandı oynat" : "Kayan bandı durdur");
+    btn.innerHTML = ic(off ? "play" : "pause");
+  });
+}
+
+/* Kaydırınca beliren bölümler, sayarak artan rakamlar ve görünürken oynayan videolar */
+const TRNUM = /\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g;
+function fmtTR(v, dec, group) {
+  const s = v.toFixed(dec).split(".");
+  const a = group ? s[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".") : s[0];
+  return s[1] ? a + "," + s[1] : a;
+}
+function countUp(b) {
+  if (!b || b.dataset.cu) return;
+  b.dataset.cu = "1";
+  const nodes = [];
+  const walk = n => n.childNodes.forEach(c => { if (c.nodeType === 3) { if (TRNUM.test(c.nodeValue)) nodes.push([c, c.nodeValue]); TRNUM.lastIndex = 0; } else if (c.nodeName !== "S") walk(c); });
+  walk(b);
+  if (!nodes.length) return;
+  const t0 = performance.now(), dur = 1100;
+  const step = now => {
+    const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    nodes.forEach(([node, txt]) => {
+      node.nodeValue = t >= 1 ? txt : txt.replace(TRNUM, m => {
+        const dec = (m.split(",")[1] || "").length, group = m.indexOf(".") >= 0;
+        return fmtTR(parseFloat(m.replace(/\./g, "").replace(",", ".")) * e, dec, group);
+      });
+    });
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+let rvIO = null, vIO = null;
+function initMotion(root) {
+  if (rvIO) rvIO.disconnect();
+  if (vIO) vIO.disconnect();
+  const vids = $$("video", root).filter(v => !v.closest(".cine"));
+  if (vids.length && "IntersectionObserver" in window) {
+    vIO = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } else v.pause();
+    }), { threshold: 0.25 });
+    vids.forEach(v => vIO.observe(v));
+  }
+  if (RM || !("IntersectionObserver" in window)) { $$(".num b", root).forEach(b => b.dataset.cu = "1"); return; }
+  const els = $$(".blk", root);
+  $$(".nums .num, .cgrid .csec, .row4 .st", root).forEach((el, j, arr) => {
+    const sib = Array.prototype.indexOf.call(el.parentNode.children, el);
+    el.style.setProperty("--rd", sib * 90 + "ms");
+    els.push(el);
+  });
+  els.forEach(el => el.classList.add("rv"));
+  rvIO = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    el.classList.add("in");
+    rvIO.unobserve(el);
+    if (el.classList.contains("num")) countUp($("b", el));
+    const bs = $(".bars.anim", el);
+    if (bs) setTimeout(() => bs.classList.add("go"), 150);
+  }), { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+  els.forEach(el => rvIO.observe(el));
 }
 
 /* ── yönlendirme ── */
@@ -381,8 +546,10 @@ function render(keepScroll) {
   const key = location.hash;
   if (!keepScroll && key !== lastKey) { window.scrollTo(0, 0); try { if (!(R.r === "haberler" && document.activeElement === $("#q"))) main.focus({ preventScroll: true }); } catch (e) {} }
   lastKey = key;
-  growBars(main);
+  if (RM || !("IntersectionObserver" in window) || !$(".bars.anim", main) || !$(".bars.anim", main).closest(".blk")) growBars(main);
   wire(R);
+  initCine();
+  initMotion(main);
   onScroll();
 }
 
