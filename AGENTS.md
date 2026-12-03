@@ -13,6 +13,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` her sabah otomatik güncellenir. Bu dosyaları tasarım çalışmasında değiştirmeyin; aksi hâlde ertesi sabahki güncellemeyle çakışır.
 - `js/data.js` içindeki veri yapısını (alan adları: `WEEK`, `DAYS`, `ITEMS`, `LEAD`, `TOP`, `GUMRUK_LEAD`, `ARCHIVE_PICKS`, `TILES`, `DATES`, `MARKET`, `SOURCES`, `CATS`, `IMP`) değiştirmeyin. Yeni bir alana ihtiyaç varsa önce çekme isteğinde önerin; `araclar/kontrol.js`, `araclar/make_vdata.js` ve `araclar/GUNLUK-GUNCELLEME.md` birlikte güncellenmelidir.
 - `araclar/` klasöründeki dosyalar günlük güncellemenin parçasıdır; değiştirirseniz nedenini çekme isteğinde açıkça yazın.
+- `haber/`, `alan/`, `haberler/` ve `sitemap.xml` arama motorları için `node araclar/seo.js` ile `js/data.js`'ten üretilir; elle düzenlenmez. Sayfaların görünümü `css/statik.css` ve `araclar/seo.js` içindedir; bunları değiştiren tasarım çalışması üreticiyi yeniden çalıştırıp çıktıyı da çekme isteğine ekler. `404.html`, henüz sayfası üretilmemiş `/haber/<id>/` adreslerini `#haber-<id>` görünümüne yönlendirir. `media/paylas/` sosyal medya paylaşım görsellerinin (1280x720 JPEG) kopyalarıdır; `media/haber/` altına yeni görsel eklenirse aynı adla buraya da JPEG kopyası konur.
 
 ## Teknik sınırlar
 
@@ -51,7 +52,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 3. Çekme isteği açın; açıklamada neyi neden değiştirdiğinizi ve mümkünse önce/sonra ekran görüntüsünü Türkçe yazın.
 4. `main` dalına doğrudan yazmayın.
 
-Her sabahki otomatik güncelleme `gunluk/YYYY-AA-GG` dalında "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği açar; yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını değiştirir. ChatGPT incelemesini en çok 15 dakika bekler; inceleme gelirse bulguları kaynağından doğrulayıp düzeltir, gelmezse kendi kaynak denetimiyle devam eder ve isteği kendisi birleştirir. Canlı site GitHub Pages'tir (`main` dalı): https://mevzuathabercin.com (eski adres https://gumrukdoktoru.github.io/mevzuathabercisi/ buraya yönlenir)
+Her sabahki otomatik güncelleme `gunluk/YYYY-AA-GG` dalında "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği açar; yalnızca `js/data.js`, `media/intro.mp4`, `media/poster.jpg` ve `araclar/seo.js`'in ürettiği `haber/`, `alan/`, `haberler/`, `sitemap.xml` dosyalarını değiştirir. ChatGPT incelemesini en çok 15 dakika bekler; inceleme gelirse bulguları kaynağından doğrulayıp düzeltir, gelmezse kendi kaynak denetimiyle devam eder ve isteği kendisi birleştirir. Canlı site GitHub Pages'tir (`main` dalı): https://mevzuathabercin.com (eski adres https://gumrukdoktoru.github.io/mevzuathabercisi/ buraya yönlenir)
 
 Yayına alma: tasarım değişiklikleri (`index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/`) ayrı bir çekme isteğiyle gelir; Claude dener, `main` dalına alır ve canlı siteye taşır.
 
@@ -64,7 +65,7 @@ Haber fotoğrafları: `media/haber/` altındaki görseller `js/app.js` içindeki
 
 ### Günlük haber doğrulama
 
-"Günlük güncelleme: …" başlıklı çekme istekleri haber doğrulama incelemesidir. Bu isteklerde yalnızca `js/data.js` içindeki yeni ve değişen haberleri incele:
+"Günlük güncelleme: …" başlıklı çekme istekleri haber doğrulama incelemesidir. Bu isteklerde yalnızca `js/data.js` içindeki yeni ve değişen haberleri incele (`haber/`, `alan/`, `haberler/` ve `sitemap.xml` bu dosyadan üretilir; ayrıca inceleme):
 
 - Her haberin `title`, `spot`, `key`, `body`, `tbl`, `dates`, `rg`, `kurum` ve `tur` alanlarını, aynı haberin `src` listesindeki bağlantılarla karşılaştır; mümkünse kaynak sayfayı aç.
 - P0 say: kaynakla çelişen ya da yanlış yazılmış oran, tutar, tarih, Resmî Gazete sayısı, karar veya tebliğ numarası, firma ya da ülke adı.

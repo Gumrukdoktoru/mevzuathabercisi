@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı | Mevzuat Habercisi</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="192x192" href="/media/logo-192.png">
+<link rel="stylesheet" href="/css/statik.css">
+<script>
+/* Henüz kalıcı sayfası üretilmemiş bir haber ya da alan adresi açılırsa sitenin etkileşimli görünümüne yönlendir. */
+(function () {
+  var p = location.pathname, m;
+  if ((m = p.match(/^\/haber\/([a-z0-9-]+)\/?$/))) location.replace("/#haber-" + m[1]);
+  else if ((m = p.match(/^\/alan\/([a-z]+)\/?$/))) location.replace("/#kategori-" + m[1]);
+  else if (/^\/mevzuathabercisi(\/|$)/.test(p)) location.replace("/" + location.hash);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="mast"><div class="wrap"><a class="brand" href="/"><span class="seal" aria-hidden="true">§</span><b>Mevzuat <i>Habercisi</i></b></a><nav aria-label="Ana menü"><a href="/">Ana sayfa</a><a href="/haberler/">Tüm haberler</a></nav></div></header>
+<main id="icerik" class="wrap" style="padding-top:48px;padding-bottom:80px">
+<h1>Aradığınız sayfa bulunamadı</h1>
+<p class="lede">Adres değişmiş ya da haber arşivden kaldırılmış olabilir. Güncel haberler için <a href="/">ana sayfaya</a>, eski haberler için <a href="/haberler/">haber arşivine</a> bakın.</p>
+</main>
+</body>
+</html>
