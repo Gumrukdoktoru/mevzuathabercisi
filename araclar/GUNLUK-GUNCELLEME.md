@@ -2,32 +2,22 @@
 
 Bu dosya, her sabah çalışan zamanlanmış görevin izleyeceği adımları anlatır. Görev kendi başına çalışır; kullanıcıya soru sormaz, makul olanı yapar ve sonunda Türkçe bir özet gönderir.
 
-- Site: https://claude.ai/artifact/VQBrDDeueh7iGvP5AVTmxc
-- Artifact slug: `e5fcacbf-119f-4f76-a72b-1d94b0a99639`
-- Marka: Mevzuat Habercisi (mevzuathabercisi.com), bağımsız haber markası. Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.
+- Canlı site: https://gumrukdoktoru.github.io/mevzuathabercisi/ (GitHub Pages, `main` dalından yayımlanır; alan adı bağlanınca o adres de kullanılır)
+- Depo: https://github.com/Gumrukdoktoru/mevzuathabercisi
+- Önizleme kopyası (isteğe bağlı): Claude artifact `e5fcacbf-119f-4f76-a72b-1d94b0a99639`
+- Marka: Mevzuat Habercisi, bağımsız haber markası. Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.
 - Dil: kullanıcıya ve siteye yazılan her şey Türkçe. İngilizce yazma.
 
-## 1. Dosyaları al
+Site `main` dalına giren her değişiklikle birkaç dakika içinde kendiliğinden güncellenir. Bu yüzden günün işi, `js/data.js` ve giriş videosunu depoda güncelleyip günün çekme isteğini `main` dalına almaktır.
 
-1. ToolSearch ile `mcp__claude-artifacts__list_files`, `mcp__claude-artifacts__read_file` ve `mcp__claude-artifacts__publish_files` araçlarını tek çağrıda yükle.
-2. `list_files` ile artifact'ın güncel sürümünü (base_version olarak kullanılacak) not et.
-3. `read_file` aracını `paths` ile bir kez çağır (tek çağrıda en çok 32 dosya, toplam 4 MiB):
-   `js/data.js`, `src/intro.html`, `src/render.py.txt`, `src/make_vdata.js.txt`, `src/kontrol.js.txt`,
-   `fonts/sg-latin-400.woff2`, `fonts/sg-latin-500.woff2`, `fonts/sg-latin-700.woff2`, `fonts/sg-latin-800.woff2`,
-   `fonts/sg-latin-ext-400.woff2`, `fonts/sg-latin-ext-500.woff2`, `fonts/sg-latin-ext-700.woff2`, `fonts/sg-latin-ext-800.woff2`
-4. Araç her dosyayı /tmp/claude-tool-results/... altına rastgele bir adla kaydeder (ör. `mcp-claude-artifacts-blob-...-0e1371c3.js`). Kayıtlar, sonucun başındaki listeyle aynı sırada gelir; eşleştirmeyi bu sırayla yap, gerekirse `sha256sum` ile listedeki sha256 değerine bakarak doğrula. Ardından dosyaları çalışma klasöründe şu düzene kopyala:
+## 1. Depoyu al
 
-```
-is/site/js/data.js
-is/video/intro.html
-is/video/render.py          (render.py.txt)
-is/video/make_vdata.js      (make_vdata.js.txt)
-is/video/kontrol.js         (kontrol.js.txt)
-is/video/fonts/sg-*.woff2   (8 yazı tipi dosyası)
-is/site/media/              (video çıktısı buraya yazılır)
-```
+1. `mcp__claude-code-remote__add_repo` ile `Gumrukdoktoru/mevzuathabercisi` deposunu `access: "push"` ile ekle, verdiği klonlama komutunu çalıştır, ardından `mcp__claude-code-remote__register_repo_root` ile klasörü kaydet. Erişim reddedilirse dur ve raporda bunu yaz; sonuç uydurma.
+2. Klonda `git config user.name "Gumrukdoktoru"` ve `git config user.email "noreply@users.noreply.github.com"` ayarlı değilse ayarla.
+3. `git fetch origin` ve `git checkout -B gunluk/YYYY-AA-GG origin/main` (bugünün İstanbul tarihi). Uzakta aynı adlı dal varsa onun üzerinden devam et.
+4. Düzenlemeden önce `js/data.js` dosyasını depo dışına `is/onceki-data.js` olarak kopyala.
 
-Düzenlemeye başlamadan canlı sürümden okunan veriyi `is/onceki-data.js` olarak ayrıca sakla. Bu dosya, aynı sürüme karşı yapılacak sonraki denemelerde de başlangıç kopyasıdır.
+Gerekli araçlar depodadır: `araclar/kontrol.js`, `araclar/make_vdata.js`, `araclar/render.py`, `araclar/intro.html`, `araclar/fonts/`. Chrome (`/usr/bin/google-chrome`), python playwright ve ffmpeg ortamda hazırdır; eksikse yükle.
 
 ## 2. Bugünü tara
 
@@ -45,6 +35,8 @@ Bakılacak yerler (WebSearch ve WebFetch ile):
 - Piyasa: Bloomberg HT "Piyasalarda günün özeti <dün>" sayfası (USD/TRY, EUR/TRY, gram altın, ons, BIST 100 kapanışı).
 
 Takip alanları: gümrük, dış ticaret, vergi, muhasebe/SGK/İK, finansman, lojistik ve nakliye, depolama, denetim ve uyum. Üniversite yönetmelikleri, atamalar, imar planları gibi alan dışı kalemler haber yapılmaz; günün notuna sayıca yazılır.
+
+**Eksik günler:** `WEEK.to` dünden eskiyse önceki çalışmalar yapılamamış demektir. Yeni pencerenin (bugün − 6 gün ile bugün arası) eksik kalan her günü için Resmî Gazete sayısını ve takip alanlarındaki gelişmeleri ayrı ayrı tara ve ekle. Pencerenin dışında kalan eski eksik günleri geriye dönük doldurma.
 
 ## 3. data.js'i güncelle
 
@@ -89,47 +81,40 @@ Yazım kuralları:
 ## 4. Denetle
 
 ```
-cd is/video
-node kontrol.js ../site/js/data.js        # HATA satırı varsa düzelt, tekrar çalıştır
+node araclar/kontrol.js js/data.js        # HATA satırı varsa düzelt, tekrar çalıştır
 ```
 
 ## 5. ChatGPT ile birlikte kontrol et (GitHub çekme isteği)
 
-Her günün haberleri yayından önce ChatGPT'nin (Codex) incelemesinden geçer. Codex, GitHub'daki çekme isteğini (pull request) okur ve `AGENTS.md` içindeki "Code Review Rules" bölümüne göre her haberi kaynaklarıyla karşılaştırır.
+Her günün haberleri ChatGPT'nin (Codex) incelemesine sunulur. Codex, çekme isteğini `AGENTS.md` içindeki "Code Review Rules" bölümüne göre inceler.
 
-1. Önce bir önceki günün çekme isteğindeki geç gelen bulguları incele. Geçerli düzeltmeleri bugünkü taslağa ekle.
-2. `mcp__claude-code-remote__add_repo` ile `Gumrukdoktoru/mevzuathabercisi` deposunu yazma erişimiyle al. Günün `gunluk/YYYY-AA-GG` dalı varsa onu kullan, yoksa `main` üzerinden aç. Denetlenmiş taslağı klondaki `js/data.js` yoluna kopyala, değişikliği commit edip gönder. Günün dalı için açık çekme isteğini kullan veya `main` hedefli, “Günlük güncelleme: GG Ay YYYY” başlıklı bir istek aç. Açıklamada değişen haberlerin kimliklerini, başlıklarını ve kaynak bağlantılarını ver.
-3. Çekme isteğinde `@codex review` ile inceleme iste. İsteğe taslak commit'ini ekle. Codex'ten her yeni ve değişen haberi kaynak metniyle karşılaştırmasını, günün Resmî Gazete sayısını ve varsa “ilgili haber yok” sonucunu da doğrulamasını iste. Hangi kaynakları okuyabildiğini ve açık kalan konuları Türkçe belirtmesini iste.
-4. En çok 25 dakika boyunca iki dakikada bir çekme isteğinin incelemelerini ve yorumlarını kontrol et. Depoya kurulu Codex uygulamasından gelen, bu taslağa ait tamamlanmış incelemeyi kullan. Başlama tepkisi ve süre dolması yayın onayı sayılmaz. Her bulguyu kaynağından değerlendir, sonucu çekme isteğine yaz. Veri değişirse yapısal denetimi çalıştır, günün dalına gönder ve değişen taslak için yeniden inceleme iste.
-5. GitHub incelemesi gelmezse veya kaynaklara erişilemezse, görev ortamında yetkilendirilmiş Codex CLI ve canlı web araması varsa klonun kökünden aşağıdaki yedek denetimi çalıştır. Dosya yollarını görev klasörüne göre düzenle. Komut günün bülteni ve değişen kayıtlar için bağımsız bir rapor üretir. Başarılı çalışmada verdiği SHA-256 değerini sakla.
-
-   ```sh
-   node araclar/ortak-kontrol.js /tam/yol/is/onceki-data.js /tam/yol/is/site/js/data.js
-   ```
-
-6. Kaynak kontrolü tamamlanmış ve açık bulgusu kalmamış sürümü kullan. GitHub incelemesinde onaylanan commit'teki `js/data.js` içeriğinin SHA-256 değerini, CLI yolunda ise rapordaki değeri yayın dosyasıyla karşılaştır. Değerler eşleşince videoyu o dosyadan üret. Kontrol tamamlanamıyorsa, kaynaklar çelişiyorsa veya son veri tekrar inceleme bekliyorsa taslağı beklet. Sebebini günlük rapora yaz; yayın ve birleştirme adımlarına geçme.
+1. Önce bir önceki günün çekme isteğine sonradan gelmiş Codex yorumlarına bak. Geçerli düzeltmeleri bugünkü taslağa ekle.
+2. Denetlenmiş `js/data.js` dosyasını günün dalına commit edip gönder. `main` hedefli, "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği aç (varsa açık olanı kullan): `gh api repos/Gumrukdoktoru/mevzuathabercisi/pulls -f title=... -f head=gunluk/YYYY-AA-GG -f base=main -f body=...`. Açıklamada eklenen ve değişen haberlerin kimliklerini, başlıklarını ve kaynak bağlantılarını ver.
+3. Çekme isteğine `@codex review` yorumu yaz. Codex'ten her yeni haberi kaynağıyla karşılaştırmasını ve günün Resmî Gazete sayısını doğrulamasını iste.
+4. En çok 15 dakika boyunca iki dakikada bir incelemeleri ve yorumları kontrol et (`.../pulls/N/reviews`, `.../pulls/N/comments`, `.../issues/N/comments`; yazar adında codex ya da chatgpt geçenler). Gelen her bulguyu kaynağından kendin doğrula, haklı olanları düzelt, sonucu çekme isteğine Türkçe yorum olarak yaz.
+5. İnceleme gelmezse yayını bekletme: kendi kaynak denetimini tamamla, çekme isteğine "Codex incelemesi süresinde gelmedi; haberler kaynaklarıyla tek tek karşılaştırıldı" notunu yaz ve devam et. Ortamda yetkilendirilmiş Codex CLI varsa `node araclar/ortak-kontrol.js is/onceki-data.js js/data.js` ile ek bir bağımsız denetim de çalıştırabilirsin.
+6. Bir haberin kaynağı doğrulanamıyorsa o haberi taslaktan çıkar; günün geri kalanını yayımla.
 
 ## 6. Videoyu üret
 
 ```
-cd is/video
-node make_vdata.js ../site/js/data.js vdata.json
-python3 render.py all vdata.json ../site/media      # intro.mp4 + poster.jpg
-python3 render.py stills vdata.json 5.6 9.8          # still_05.60.png ve still_09.80.png
+cd araclar
+node make_vdata.js ../js/data.js /tmp/vdata.json
+python3 render.py all /tmp/vdata.json ../media      # media/intro.mp4 + media/poster.jpg
+python3 render.py stills /tmp/vdata.json 5.6 9.8     # still_05.60.png ve still_09.80.png (araclar/ altına)
 ```
 
-Kareleri Read ile aç ve bak: sayı, gün çubukları ve dört kart taşmadan görünmeli. Gerekiyorsa TILES metinlerini kısaltıp yeniden üret. Chrome (/usr/bin/google-chrome), python playwright ve ffmpeg ortamda hazırdır.
+Kareleri Read ile aç ve bak: sayı, gün çubukları ve dört kart taşmadan görünmeli. Gerekiyorsa TILES metinlerini kısaltıp yeniden üret. Ara dosyaları (still_*.png, out/) commit etme.
 
 ## 7. Yayınla ve birleştir
 
-1. `publish_files` ile slug ve 1. bölümde alınan base_version'ı vererek yalnızca şu üç dosyayı yayınla (varsayılan patch kipi):
-   - `js/data.js` ← ChatGPT kontrolünden geçmiş son veri dosyası
-   - `media/intro.mp4` ve `media/poster.jpg` ← ürettiğin video
-   Sürüm çakışırsa yeni canlı veriyi al ve taslakla karşılaştır. Veri değişmişse yeni canlı kopyayı temel alarak taslağı uzlaştır, kaynak denetimini tekrarla ve videoyu doğrulanan dosyadan üret. Yalnızca tasarım değişmişse yeni sürümü temel alarak doğrulanan üç dosyayı yeniden gönder.
-2. GitHub kullanılabildiyse `media/intro.mp4` ve `media/poster.jpg` dosyalarını da günün dalına commit edip gönder, ardından çekme isteğini birleştir: `gh api -X PUT repos/Gumrukdoktoru/mevzuathabercisi/pulls/<numara>/merge -f merge_method=squash`. Birleştirme başarısız olursa çekme isteğini açık bırak ve raporda belirt.
+1. `media/intro.mp4` ve `media/poster.jpg` dosyalarını günün dalına commit edip gönder.
+2. Çekme isteğini birleştir: `gh api -X PUT repos/Gumrukdoktoru/mevzuathabercisi/pulls/<numara>/merge -f merge_method=squash`. `main` ilerlediği için birleşmezse dalı `git rebase origin/main` ile güncelle, `git push --force-with-lease` yap ve yeniden dene (en çok 3 kez). Yine olmazsa çekme isteğini açık bırak ve raporda belirt.
+3. Birleşen değişiklik GitHub Pages'te birkaç dakika içinde yayına girer.
+4. İsteğe bağlı önizleme kopyası: `mcp__claude-artifacts__publish_files` aracı varsa artifact'a yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını yayınla (önce `list_files` ile base_version al). Araç yoksa ya da hata verirse bu adımı atla; canlı site GitHub Pages'tir.
 
-**Kesin kural:** Bu görev yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını yayınlar. `index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/` ve `src/` dosyalarını hiçbir koşulda `publish_files` listesine koyma. `read_file` bir HTML dosyasının başına okuma sarmalayıcısı (`<!doctype html><html><head>…<body>`) ekler; böyle bir kopya yayınlanırsa site bozulur. Tasarım değişiklikleri GitHub'da ayrı çekme istekleriyle gelir ve Claude ile yapılan sohbette yayına alınır.
+**Kesin kural:** Günlük çekme isteği yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını değiştirir. `index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/`, `araclar/` ve diğer dosyalara dokunma. Artifact'a da yalnızca bu üç dosyayı yayınla; `read_file` ile okunan bir HTML kopyasını asla yayınlama. Tasarım değişiklikleri ayrı çekme istekleriyle gelir ve Claude ile yapılan sohbette yayına alınır.
 
 ## 8. Raporla
 
-SendUserMessage ile kullanıcıya Türkçe, kısa bir özet gönder: bugünün Resmî Gazete sayısı, eklenen haberler (başlık ve alan), ChatGPT incelemesinin sonucu (kaç bulgu, kaçı düzeltildi) ve çekme isteğinin bağlantısı, son 7 günün toplam mevzuat değişikliği sayısı ve sitenin bağlantısı. Kullanılan inceleme yolunu (GitHub veya CLI), açık konuları ve bültenin yayına alınıp alınmadığını belirt.
+SendUserMessage ile kullanıcıya Türkçe, kısa bir özet gönder: bugünün Resmî Gazete sayısı, eklenen haberler (başlık ve alan), ChatGPT incelemesinin sonucu (geldi mi, kaç bulgu, kaçı düzeltildi), çekme isteğinin bağlantısı, son 7 günün toplam mevzuat değişikliği sayısı ve site bağlantısı (https://gumrukdoktoru.github.io/mevzuathabercisi/). Doldurulan eksik günleri, yapılamayan adımları ve açık konuları açıkça yaz.
