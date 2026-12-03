@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /araclar/
+
+Sitemap: https://mevzuathabercin.com/sitemap.xml

@@ -591,7 +591,9 @@ function wire(R) {
     heading.scrollIntoView({ block: "start" });
   });
   const cp = $("#copy");
-  if (cp) cp.addEventListener("click", () => copyLink(location.href));
+  /* Paylaşılan bağlantı, arama motorlarının da okuduğu kalıcı haber sayfasıdır (araclar/seo.js üretir;
+     sayfası henüz üretilmemiş bir haberde 404.html etkileşimli görünüme yönlendirir). */
+  if (cp) cp.addEventListener("click", () => { const R = route(); copyLink(R.r === "haber" ? "https://mevzuathabercin.com/haber/" + R.id + "/" : location.href); });
   const td = $("#todo");
   if (td) td.addEventListener("change", () => {
     const all = $$("input", td), n = all.filter(i => i.checked).length;

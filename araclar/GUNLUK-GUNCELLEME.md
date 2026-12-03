@@ -2,13 +2,13 @@
 
 Bu dosya, her sabah çalışan zamanlanmış görevin izleyeceği adımları anlatır. Görev kendi başına çalışır; kullanıcıya soru sormaz, makul olanı yapar ve sonunda Türkçe bir özet gönderir.
 
-- Canlı site: https://gumrukdoktoru.github.io/mevzuathabercisi/ (GitHub Pages, `main` dalından yayımlanır; alan adı bağlanınca o adres de kullanılır)
+- Canlı site: https://mevzuathabercin.com (GitHub Pages, `main` dalından yayımlanır; eski https://gumrukdoktoru.github.io/mevzuathabercisi/ adresi buraya yönlenir). Depodaki `CNAME` dosyasına dokunma.
 - Depo: https://github.com/Gumrukdoktoru/mevzuathabercisi
 - Önizleme kopyası (isteğe bağlı): Claude artifact `e5fcacbf-119f-4f76-a72b-1d94b0a99639`
 - Marka: Mevzuat Habercisi, bağımsız haber markası. Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.
 - Dil: kullanıcıya ve siteye yazılan her şey Türkçe. İngilizce yazma.
 
-Site `main` dalına giren her değişiklikle birkaç dakika içinde kendiliğinden güncellenir. Bu yüzden günün işi, `js/data.js` ve giriş videosunu depoda güncelleyip günün çekme isteğini `main` dalına almaktır.
+Site `main` dalına giren her değişiklikle birkaç dakika içinde kendiliğinden güncellenir. Bu yüzden günün işi, `js/data.js` ve giriş videosunu depoda güncelleyip arama motoru sayfalarını yeniden ürettikten sonra günün çekme isteğini `main` dalına almaktır.
 
 ## 1. Depoyu al
 
@@ -108,13 +108,14 @@ Kareleri Read ile aç ve bak: sayı, gün çubukları ve dört kart taşmadan g�
 
 ## 7. Yayınla ve birleştir
 
-1. `media/intro.mp4` ve `media/poster.jpg` dosyalarını günün dalına commit edip gönder.
-2. Çekme isteğini birleştir: `gh api -X PUT repos/Gumrukdoktoru/mevzuathabercisi/pulls/<numara>/merge -f merge_method=squash`. `main` ilerlediği için birleşmezse dalı `git rebase origin/main` ile güncelle, `git push --force-with-lease` yap ve yeniden dene (en çok 3 kez). Yine olmazsa çekme isteğini açık bırak ve raporda belirt.
-3. Birleşen değişiklik GitHub Pages'te birkaç dakika içinde yayına girer.
-4. İsteğe bağlı önizleme kopyası: `mcp__claude-artifacts__publish_files` aracı varsa artifact'a yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını yayınla (önce `list_files` ile base_version al). Araç yoksa ya da hata verirse bu adımı atla; canlı site GitHub Pages'tir.
+1. `js/data.js` son hâlini aldıktan sonra (Codex düzeltmeleri dâhil) arama motoru sayfalarını üret: `node araclar/seo.js`. Bu komut `haber/<id>/index.html` (her haber için kalıcı sayfa), `alan/<alan>/index.html`, `haberler/index.html` ve `sitemap.xml` dosyalarını baştan yazar. Google haberleri bu sayfalardan dizine ekler; bu adım atlanırsa yeni haberler aramada görünmez. Üretilen dosyaları elle düzenleme.
+2. `media/intro.mp4`, `media/poster.jpg` ve üretilen `haber/`, `alan/`, `haberler/`, `sitemap.xml` değişikliklerini günün dalına commit edip gönder (`git add js/data.js media/intro.mp4 media/poster.jpg haber alan haberler sitemap.xml`).
+3. Çekme isteğini birleştir: `gh api -X PUT repos/Gumrukdoktoru/mevzuathabercisi/pulls/<numara>/merge -f merge_method=squash`. `main` ilerlediği için birleşmezse dalı `git rebase origin/main` ile güncelle, `git push --force-with-lease` yap ve yeniden dene (en çok 3 kez). Yine olmazsa çekme isteğini açık bırak ve raporda belirt.
+4. Birleşen değişiklik GitHub Pages'te birkaç dakika içinde yayına girer.
+5. İsteğe bağlı önizleme kopyası: `mcp__claude-artifacts__publish_files` aracı varsa artifact'a yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını yayınla (önce `list_files` ile base_version al). Araç yoksa ya da hata verirse bu adımı atla; canlı site GitHub Pages'tir.
 
-**Kesin kural:** Günlük çekme isteği yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını değiştirir. `index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/`, `araclar/` ve diğer dosyalara dokunma. Artifact'a da yalnızca bu üç dosyayı yayınla; `read_file` ile okunan bir HTML kopyasını asla yayınlama. Tasarım değişiklikleri ayrı çekme istekleriyle gelir ve Claude ile yapılan sohbette yayına alınır.
+**Kesin kural:** Günlük çekme isteği yalnızca `js/data.js`, `media/intro.mp4`, `media/poster.jpg` dosyalarını ve `node araclar/seo.js` komutunun ürettiği `haber/`, `alan/`, `haberler/`, `sitemap.xml` dosyalarını değiştirir. `index.html`, `js/app.js`, `js/art.js`, `css/`, `fonts/`, `media/haber/`, `media/paylas/`, `araclar/`, `robots.txt`, `404.html`, `CNAME` ve diğer dosyalara dokunma. Artifact'a da yalnızca bu üç dosyayı yayınla; `read_file` ile okunan bir HTML kopyasını asla yayınlama. Tasarım değişiklikleri ayrı çekme istekleriyle gelir ve Claude ile yapılan sohbette yayına alınır.
 
 ## 8. Raporla
 
-SendUserMessage ile kullanıcıya Türkçe, kısa bir özet gönder: bugünün Resmî Gazete sayısı, eklenen haberler (başlık ve alan), ChatGPT incelemesinin sonucu (geldi mi, kaç bulgu, kaçı düzeltildi), çekme isteğinin bağlantısı, son 7 günün toplam mevzuat değişikliği sayısı ve site bağlantısı (https://gumrukdoktoru.github.io/mevzuathabercisi/). Doldurulan eksik günleri, yapılamayan adımları ve açık konuları açıkça yaz.
+SendUserMessage ile kullanıcıya Türkçe, kısa bir özet gönder: bugünün Resmî Gazete sayısı, eklenen haberler (başlık ve alan), ChatGPT incelemesinin sonucu (geldi mi, kaç bulgu, kaçı düzeltildi), çekme isteğinin bağlantısı, son 7 günün toplam mevzuat değişikliği sayısı ve site bağlantısı (https://mevzuathabercin.com). Doldurulan eksik günleri, yapılamayan adımları ve açık konuları açıkça yaz.
