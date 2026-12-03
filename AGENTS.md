@@ -51,7 +51,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 3. Çekme isteği açın; açıklamada neyi neden değiştirdiğinizi ve mümkünse önce/sonra ekran görüntüsünü Türkçe yazın.
 4. `main` dalına doğrudan yazmayın.
 
-Her sabahki otomatik güncelleme `gunluk/YYYY-AA-GG` dalında "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği açar; yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını değiştirir, ChatGPT incelemesinden sonra kendisi birleştirir.
+Her sabahki otomatik güncelleme `gunluk/YYYY-AA-GG` dalında "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği açar; yalnızca `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarını değiştirir. ChatGPT incelemesini en çok 15 dakika bekler; inceleme gelirse bulguları kaynağından doğrulayıp düzeltir, gelmezse kendi kaynak denetimiyle devam eder ve isteği kendisi birleştirir. Canlı site GitHub Pages'tir (`main` dalı): https://gumrukdoktoru.github.io/mevzuathabercisi/
 
 Yayına alma: tasarım değişiklikleri (`index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/`) ayrı bir çekme isteğiyle gelir; Claude dener, `main` dalına alır ve canlı siteye taşır.
 
