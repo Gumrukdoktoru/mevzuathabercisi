@@ -44,9 +44,9 @@ img{display:block;max-width:100%;height:auto}
 .crumbs a{color:var(--ink-2)}
 
 .page{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;padding:8px 0 64px}
-@media (max-width:900px){.page{grid-template-columns:1fr;gap:32px}}
+@media (max-width:900px){.page{grid-template-columns:minmax(0,1fr);gap:32px}}
 
-article{max-width:720px}
+article{max-width:720px;min-width:0}
 .kick{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 10px;font-size:13px;font-weight:600}
 .kick a{text-decoration:none;color:var(--c);border-top:3px solid var(--c);padding-top:4px}
 h1{font:600 clamp(30px,4.4vw,46px)/1.1 var(--serif);letter-spacing:-.015em;margin:0 0 16px;color:var(--ink)}
