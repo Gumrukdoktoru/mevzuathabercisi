@@ -3,7 +3,7 @@ window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
 const WEEK = { from: "2026-11-27", to: "2026-12-03", label: "27 Kasım – 3 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 38,
-  updated: "3 Aralık 2026, 15:40", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gecikme zammı ve tecil faizinde indirim, AB ile YYS karşılıklı tanımanın onayı ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
+  updated: "3 Aralık 2026, 16:46", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gecikme zammı ve tecil faizinde indirim, AB ile YYS karşılıklı tanımanın onayı ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -842,19 +842,21 @@ const ITEMS = [
   src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"]] },
 
 /* ───────── 2 ARALIK ───────── */
-{ id: "gurbulak-tir-on-beyan", d: "2026-12-02", kind: "d", cat: ["gumruk", "lojistik"], imp: "usul",
-  kurum: "Ticaret Bakanlığı ve UND", tur: "Duyuru", rg: null, yur: "2 Aralık 2026",
-  title: "Gürbulak'a gelen TIR araçlarında ön beyan sahaya varmadan verilecek",
-  spot: "Uluslararası Nakliyeciler Derneği, araçlar Gürbulak gümrük sahasına gelmeden önce LRN'nin oluşturulması ve TIR ön beyan verilerinin iletilmesine ilişkin duyuruyu paylaştı. Kapıda ithalat yönündeki günlük araç girişi 180'den 400'e çıktı.",
-  key: { kv: "400 araç/gün", ks: "Gürbulak'ta ithalat yönünde günlük araç girişi" },
+{ id: "gurbulak-tir-on-beyan", d: "2026-12-02", kind: "m", cat: ["gumruk", "lojistik"], imp: "yuk",
+  kurum: "Gümrükler Genel Müdürlüğü", tur: "Bilgilendirme (UND duyurusu)", rg: null, yur: "1 Ocak 2027",
+  title: "Gürbulak'a 1 Ocak'tan itibaren ön beyansız gelen araçlar sahaya alınmayacak",
+  spot: "İran yönünden Gürbulak'a gelen ticari taşıtlarda transit beyannamesi ve TIR ön beyan verileri araç kapıya ulaşmadan gönderilecek. 1 Ocak 2027'den itibaren bu şartı yerine getirmeyen araçlar Gürbulak gümrük sahasına hiçbir şekilde alınmayacak.",
+  key: { kv: "1 Ocak 2027", ks: "Uygulamanın başlangıç tarihi" },
   body: [
-    "UND'nin 2 Aralık tarihli duyurusu, Gürbulak'a gelen araçlar için yerel referans numarasının (LRN) ve TIR ön beyan verilerinin araç sahaya ulaşmadan hazırlanmasını konu alıyor. TIR karnesi himayesindeki taşımalarda ön beyan, taşıtın giriş gümrük idaresine varışından önce TIRCUS programıyla elektronik ortamda veriliyor.",
-    "UND'ye göre ithalat yönündeki günlük giriş, Ticaret Bakanlığı öncülüğünde Türk ve İran gümrük idareleri ile iki ülkenin taşımacılık dernekleri arasındaki iş birliğiyle 180'den 400 araca yükseldi."
+    "Gümrükler Genel Müdürlüğünün bilgilendirmesini UND 2 Aralık'ta üyelerine duyurdu. Buna göre CMR belgesiyle gelip Gürbulak'ta NCTS kapsamında transit işlemi başlatılacak taşımalarda transit beyannamesi araç sınır kapısına ulaşmadan sisteme gönderilerek Yerel Referans Numarası (LRN) oluşturulacak. TIR karnesiyle yapılan taşımalarda yük ve taşıma bilgileri TIRCUS veya TIR-EPD üzerinden araç sahaya gelmeden iletilecek.",
+    "Uygulamanın amacı, Türkiye-İran karayolu taşımalarının ana geçiş noktası olan Gürbulak'taki yoğunluğu azaltmak ve risk analizi ile X-ray ya da fiziki muayene sevk kararlarını eşya kapıya ulaşmadan alınan verilerle vermek. Yazıda dayanak olarak Gümrük Kanunu'nun 35/A maddesindeki özet beyan yükümlülüğü ile Gümrük Yönetmeliği'nin 64. ve 67. maddeleri gösteriliyor.",
+    "UND'ye göre kapıda ithalat yönündeki günlük araç girişi, Türk ve İran gümrük idareleri ile iki ülkenin taşımacılık dernekleri arasındaki iş birliğiyle 180'den 400'e yükseldi."
   ],
   who: ["Uluslararası taşımacılar", "İran'dan ithalat yapan firmalar", "Gümrük müşavirleri"],
-  todo: ["TIR ön beyanını araç Gürbulak'a varmadan TIRCUS üzerinden gönderin", "Sürücülere LRN bilgisini sefer öncesinde iletin"],
-  dates: [["2026-12-02", "UND duyurusu"]],
-  src: [["UND duyuruları", "https://www.und.org.tr/"], ["Ekonomi Politikası, 1.12.2026", "https://ekonomipolitikasi.com.tr/gurbulakta-gunluk-arac-girisi-180den-400e-yukseldi/"], ["TIR Ön Beyan Programı kılavuzu", "https://uygulama.gtb.gov.tr/TIRCUS/Content/Manuals/UserManual_TR.pdf"]] },
+  todo: ["NCTS transitinde beyannameyi araç kapıya varmadan gönderip LRN'yi oluşturun", "TIR karnesi taşımalarında yük ve taşıma bilgilerini TIRCUS veya TIR-EPD ile önceden iletin", "Sürücülerinizi 1 Ocak 2027'den itibaren ön beyansız sahaya alınmayacakları konusunda bilgilendirin"],
+  warn: "1 Ocak 2027'den itibaren LRN oluşturulmadığı ya da TIR ön beyan verisi iletilmediği anlaşılan araçlar Gürbulak gümrük sahasına alınmayacak.",
+  dates: [["2026-12-02", "UND duyurusu"], ["2027-01-01", "Uygulamanın başlangıcı"]],
+  src: [["UND duyurusu, 2.12.2026", "https://www.und.org.tr/medya-detay/duyurular/on-beyan-uygulamasi-araclar-gurbulak-gumruk-sahasina-gelmeden-once-lrn-nin-olusturulmasi-ve-tir-on-beyan-verilerinin-iletilmesi-hakkinda"], ["Ekonomi Politikası, 1.12.2026", "https://ekonomipolitikasi.com.tr/gurbulakta-gunluk-arac-girisi-180den-400e-yukseldi/"], ["TIR Ön Beyan Programı kılavuzu", "https://uygulama.gtb.gov.tr/TIRCUS/Content/Manuals/UserManual_TR.pdf"]] },
 
 /* ───────── 3 ARALIK ───────── */
 { id: "tahsilat-b21-72-taksit", d: "2026-12-03", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
@@ -873,7 +875,7 @@ const ITEMS = [
     ["Likidite oranı 0,30 ile 0,50 arasında", "60"],
     ["Likidite oranı 0,30 ve altı", "72"],
     ["Bu kapsama girmeyen diğer borçlular", "60"],
-    ["KDV'ye ilişkin ceza, faiz, gecikme zammı ve damga vergisi", "36"],
+    ["KDV aslı ile buna ilişkin ceza, faiz, gecikme zammı ve beyanname damga vergisi", "36"],
     ["Belediyeler, il özel idareleri, YİKOB'lar ve bağlı şirketler", "72"]] },
   who: ["Vergi borcu bulunan mükellefler", "Mali müşavirler", "Belediye şirketleri"],
   todo: ["Başvuruyu 5 Şubat 2027'ye kadar tebliğ ekindeki EK:1 veya EK:2 dilekçesiyle yapın", "Likidite oranınızı hesaplayarak yararlanabileceğiniz taksit sayısını belirleyin", "İlk taksiti Şubat 2027'de ödemeyi nakit planınıza ekleyin"],
@@ -1150,6 +1152,7 @@ const DATES = [
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
+  { d: "2027-01-01", t: "Gürbulak'ta ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "gurbulak-tir-on-beyan" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
