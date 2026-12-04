@@ -15,10 +15,12 @@ M.ITEMS.forEach(x => {
   if (!M.IMP[x.imp]) err.push(x.id + ": imp geçersiz (" + x.imp + ")");
   (x.cat || []).forEach(c => { if (!CAT.has(c)) err.push(x.id + ": kategori geçersiz " + c); });
   if (!Array.isArray(x.src) || !x.src.length || x.src.some(s => !/^https?:\/\//.test(s[1]))) err.push(x.id + ": en az bir kaynak bağlantısı gerekli");
+  if ((x.src || []).some(s => /mevzuat\.net/i.test(s.join(" ")))) err.push(x.id + ": mevzuat.net kaynak olarak gösterilmez; asıl kurum duyurusunu ya da metni bağlayın");
   if (x.key && !x.key.ks) warn.push(x.id + ": key.ks boş");
   if (x.tbl && x.tbl.r.some(r => r.length !== x.tbl.h.length)) err.push(x.id + ": tablo satırı sütun sayısıyla uyuşmuyor");
   (x.dates || []).forEach(dd => { if (!isD(dd[0])) err.push(x.id + ": dates biçimi hatalı"); });
 });
+(M.SOURCES || []).forEach(g => g.items.forEach(i => { if (/mevzuat\.net/i.test(i.join(" "))) err.push("SOURCES: mevzuat.net kaynaklar listesinde yer almaz"); }));
 const W = M.WEEK;
 if (M.DAYS.length !== 7) err.push("DAYS tam 7 gün olmalı (şu an " + M.DAYS.length + ")");
 if (M.DAYS[0].d !== W.from) err.push("DAYS ilk günü WEEK.from ile aynı olmalı");

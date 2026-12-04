@@ -26,7 +26,7 @@ Bugün = görevin çalıştığı gün (Europe/Istanbul). Resmî Gazete gece yar
 Bakılacak yerler (WebSearch ve WebFetch ile):
 
 - Resmî Gazete içindekiler: "Resmi Gazete'de bugün GG.AA.YYYY" araması (Bloomberg HT, NTV, Lexpera, alomaliye sayfaları). resmigazete.gov.tr doğrudan okunamıyor; arama özetlerini ve aynalarını kullan.
-- https://www.mevzuat.net/Guncellik.aspx ve https://www.mevzuat.net/ (gümrük ve dış ticaret için en verimli kaynak: GGM yazıları, genelgeler, ithalatta haksız rekabet tebliğleri, AB önlemleri, BTB).
+- https://www.mevzuat.net/Guncellik.aspx ve https://www.mevzuat.net/ yalnızca haber bulmak için taranabilir (GGM yazıları, genelgeler, ithalatta haksız rekabet tebliğleri, AB önlemleri, BTB). mevzuat.net haberde kaynak olarak gösterilmez ve Kaynaklar listesine eklenmez; bilgiyi asıl kurumun duyurusundan, yazısından ya da Resmî Gazete metninden doğrulayıp onu bağla. Asıl kaynağı bulunamayan haber eklenmez.
 - Ticaret Bakanlığı ve Gümrükler Genel Müdürlüğü duyuruları; İhracatçı birlikleri (https://oaib.org.tr/duyurular-ve-bilgilendirme, https://immib.org.tr).
 - Vergi ve muhasebe: GİB duyuru ve sirkülerleri (alomaliye.com aynaları), SGK, KGK, TÜRMOB.
 - Finansman: TCMB, BDDK, SPK bülteni, SEDDK genelgeleri.

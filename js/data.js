@@ -46,7 +46,7 @@ const ITEMS = [
   todo: ["Kilogram bazlı önlemde beyannamedeki brüt ağırlığı esas alın", "Üretici unvanını fatura ve menşe belgesinden doğrulayın", "Fiyat tekliflerini %25 genel oran ihtimaliyle yeniden hesaplayın"],
   warn: "Brüt ağırlık ambalajı da içerdiğinden, kilogram bazlı önlemde ödenecek tutar net ağırlığa göre hesaplanandan yüksek çıkar.",
   dates: [["2026-11-11", "Yayım ve yürürlük"]],
-  src: [["Resmî Gazete, 11.11.2026", "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"], ["mevzuat.net özeti", "https://www.mevzuat.net/Guncellik.aspx"], ["orgtr.org, tebliğ metni", "https://orgtr.org/?p=34788"]] },
+  src: [["Resmî Gazete, 11.11.2026", "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"], ["orgtr.org, tebliğ metni", "https://orgtr.org/?p=34788"]] },
 
 { id: "tcmb-e-para-iptal", d: "2026-11-11", kind: "m", cat: ["finans"], imp: "usul",
   kurum: "TCMB", tur: "Karar", rg: "33427", yur: "Yayım günü",
@@ -269,7 +269,7 @@ const ITEMS = [
   todo: ["AB'ye kesilen faturanın tüzükteki ticari fatura şartlarını karşıladığını kontrol edin", "Fiyat tekliflerinizi yeni vergi oranına göre güncelleyin"],
   warn: "Firmaya özel oran, AB gümrüğüne geçerli bir ticari fatura sunulduğunda uygulanır; aksi hâlde 'diğer tüm ithalat' oranı devreye girer.",
   dates: [["2025-09-18", "Soruşturma başladı"], ["2026-11-16", "Tüzük yayımlandı"], ["2026-11-17", "Vergi uygulanmaya başladı"]],
-  src: [["mevzuat.net, AB mevzuatı özeti", "https://www.mevzuat.net/"], ["Eurometal", "https://eurometal.net/?p=44083"], ["GMK Center", "https://gmk.center/?p=130784"], ["KPMG, soruşturma duyurusu", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/ab-tarafindan-soguk-haddelenmis-sac-cinsi-esyalara-yonelik-anti-damping-sorusturmasi-duyurusu-yayimlanmistir/3244"]] },
+  src: [["Eurometal", "https://eurometal.net/?p=44083"], ["GMK Center", "https://gmk.center/?p=130784"], ["KPMG, soruşturma duyurusu", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/ab-tarafindan-soguk-haddelenmis-sac-cinsi-esyalara-yonelik-anti-damping-sorusturmasi-duyurusu-yayimlanmistir/3244"]] },
 
 { id: "gm-sinavi-cevap-anahtari", d: "2026-11-16", kind: "d", cat: ["gumruk"], imp: "bilgi",
   kurum: "Ticaret Bakanlığı / Hacettepe Üniversitesi", tur: "Sınav duyurusu", rg: null, yur: "15 Kasım 2026 (sınav)",
@@ -284,21 +284,7 @@ const ITEMS = [
   who: ["Gümrük müşavirliği adayları", "Gümrük müşavir yardımcılığı adayları", "Hazırlık kursları"],
   todo: ["Cevap anahtarıyla doğru ve yanlışlarınızı sayıp tahmini puanınızı hesaplayın", "Sonuç ve itiraz takvimi için Hacettepe sınav sayfasını takip edin"],
   dates: [["2026-10-05", "Uygulama kılavuzu"], ["2026-11-15", "Yazılı sınav"], ["2026-11-16", "Cevap anahtarları"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["Ticaret Bakanlığı, sınav duyurusu", "https://ticaret.gov.tr/duyurular/2026-yili-gumruk-musavirligi-ve-gumruk-musavir-yardimciligi-sinavi-duyurusu"], ["Gümrükler GM ön kayıt yazısı", "https://orgtr.org/?p=33818"], ["Ticaret Bakanlığı, 2025 sözlü sınav duyurusu", "https://ticaret.gov.tr/duyurular/2025-yili-gumruk-musavirligi-sozlu-sinavina-katilmaya-hak-kazanan-adaylara-iliskin-duyuruguncelleme"]] },
-
-{ id: "ykts-police-zorunlu-alan", d: "2026-11-16", kind: "m", cat: ["gumruk"], imp: "yuk",
-  kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128561799", rg: null, yur: "Duyuru tarihi",
-  title: "YKTS'de poliçe kayıtlarında gönderici, alıcı ve brüt ağırlık zorunlu oldu",
-  spot: "Yükümlü Kayıt ve Takip Sistemi'nde abonman sözleşmelerine bağlı sigorta poliçelerinin kaydında üç alan zorunlu hâle getirildi.",
-  key: { kv: "3 alan", ks: "Gönderici, alıcı ve brüt ağırlık veya miktar" },
-  body: [
-    "YKTS üzerinden abonman sözleşmelerine bağlı poliçeler kaydedilirken gönderici ve alıcının adı veya unvanı ile eşyanın brüt ağırlığı ya da miktarı artık zorunlu alan.",
-    "Değişiklik 16 Kasım'da duyuruldu. 6 Kasım'da yayımlanan ayrı bir yazıyla da yükümlülerin onaylanmamış vekâlet kayıtlarını iptal edebilmesine imkân tanınmıştı."
-  ],
-  who: ["Gümrük müşavirleri", "Sigorta acenteleri", "İthalatçı ve ihracatçılar"],
-  todo: ["Poliçe kayıt şablonlarınıza üç zorunlu alanı ekleyin", "Onaylanmamış vekâlet kayıtlarınızı gözden geçirip gerekirse iptal edin"],
-  dates: [["2026-11-06", "Vekâlet kaydı iptali yazısı"], ["2026-11-16", "Zorunlu alanlar duyuruldu"]],
-  src: [["mevzuat.net, güncellik listesi", "https://www.mevzuat.net/Guncellik.aspx"]] },
+  src: [["Ticaret Bakanlığı, sınav duyurusu", "https://ticaret.gov.tr/duyurular/2026-yili-gumruk-musavirligi-ve-gumruk-musavir-yardimciligi-sinavi-duyurusu"], ["Gümrükler GM ön kayıt yazısı", "https://orgtr.org/?p=33818"], ["Ticaret Bakanlığı, 2025 sözlü sınav duyurusu", "https://ticaret.gov.tr/duyurular/2025-yili-gumruk-musavirligi-sozlu-sinavina-katilmaya-hak-kazanan-adaylara-iliskin-duyuruguncelleme"]] },
 
 { id: "dir-kumas-kirpinti-gozetim", d: "2026-11-17", kind: "d", cat: ["gumruk", "distic"], imp: "bilgi",
   kurum: "Ticaret Bakanlığı", tur: "Yazı 128536369", rg: null, yur: "Yazı tarihi: 13 Kasım 2026",
@@ -312,7 +298,7 @@ const ITEMS = [
   who: ["Tekstil ve konfeksiyon üreticileri", "DİR kullanan firmalar", "Gümrük müşavirleri"],
   todo: ["Kırpıntı ithalatlarında kayıt belgesi sürecini olağan şekilde planlayın"],
   dates: [["2026-11-13", "Yazı"], ["2026-11-17", "Duyuru"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["Ticaret Bakanlığı, 2020/9 sayılı Tebliğ", "https://ticaret.gov.tr/haberler/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no2020-9de-degisiklik-yapilmasina-dair-teblig-yayimlandi"]] },
+  src: [["Ticaret Bakanlığı, 2020/9 sayılı Tebliğ", "https://ticaret.gov.tr/haberler/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no2020-9de-degisiklik-yapilmasina-dair-teblig-yayimlandi"]] },
 
 { id: "ihracatci-birlikleri-ticaret-savunma", d: "2026-11-17", kind: "d", cat: ["distic", "gumruk"], imp: "bilgi",
   kurum: "Orta Anadolu İhracatçı Birlikleri", tur: "Sirküler özeti", rg: null, yur: "Son bir hafta",
@@ -344,7 +330,7 @@ const ITEMS = [
   who: ["Rüzgâr kulesi üreticileri ve ihracatçıları", "Çelik ithalatçıları", "DİR kullanan firmalar ve müşavirleri"],
   todo: ["Yeni DİİB başvurularında 12 aylık süre talebini değerlendirin", "Ek-2 kapsamındaki filmaşin ithalatlarınızı yeni GTP sınırına göre kontrol edin"],
   dates: [["2026-11-10", "Makam onayı"], ["2026-11-12", "Birliklerin duyurusu"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["LinkedIn, Murat Yıldız paylaşımı", "https://www.linkedin.com/in/murat-yildiz-1509158a/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
+  src: [["LinkedIn, Murat Yıldız paylaşımı", "https://www.linkedin.com/in/murat-yildiz-1509158a/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
 
 { id: "kdv-beyannamesi-511", d: "2026-11-11", kind: "m", cat: ["vergi"], imp: "usul",
   kurum: "GİB", tur: "Duyuru", rg: null, yur: "Ekim 2026 dönemi",
@@ -374,7 +360,7 @@ const ITEMS = [
   who: ["Bakliyat ihracatçıları", "Gümrük müşavirleri"],
   todo: ["Kayıt taleplerinizi OAİB Genel Sekreterliği'ne yönlendirin: 0312 447 27 40 (dahili 1402–1408)"],
   dates: [["2026-10-30", "OAİB yazısı"], ["2026-11-11", "Birlik duyurusu"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
+  src: [["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
 
 { id: "bugday-karantina-tilletia", d: "2026-11-11", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
   kurum: "Tarım ve Orman Bakanlığı / Ticaret Bakanlığı", tur: "Yönetmelik eki değişikliği", rg: null, yur: "Duyuru tarihi",
@@ -389,7 +375,7 @@ const ITEMS = [
   who: ["Buğday ithalatçıları", "Un ve makarna sanayicileri", "Gümrük müşavirleri"],
   todo: ["Tedarikçi ülkenin bitki sağlık sertifikasında bu etmenlere ilişkin beyanı kontrol edin", "Alım sözleşmelerinize ret durumunda sorumluluk hükmü ekleyin"],
   dates: [["2026-05-06", "Yönetmelik"], ["2026-11-11", "Duyuru"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
+  src: [["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
 
 { id: "cin-ihracat-kontrolleri", d: "2026-11-11", kind: "d", cat: ["distic"], imp: "bilgi",
   kurum: "Ticaret Bakanlığı / OAİB", tur: "Duyuru", rg: null, yur: "Ekim 2026 (Çin)",
@@ -405,7 +391,7 @@ const ITEMS = [
   who: ["Çin'den teknoloji ve makine tedarik eden ithalatçılar", "Güneş enerjisi yatırımcıları", "İnşaat ve madencilik firmaları"],
   todo: ["Çin'den tedarik ettiğiniz ürünlerin bu listelerde olup olmadığını tedarikçinizle teyit edin"],
   dates: [["2026-10-16", "MOFCOM duyuruları"], ["2026-10-19", "MOFCOM duyuruları"], ["2026-11-11", "Türkiye'de duyuru"]],
-  src: [["mevzuat.net duyurusu", "https://www.mevzuat.net/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
+  src: [["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
 
 { id: "ab-e-imza-karsilikli-tanima", d: "2026-11-11", kind: "d", cat: ["distic"], imp: "bilgi",
   kurum: "Ticaret Bakanlığı", tur: "Niyet Beyanı", rg: null, yur: "Henüz yürürlükte değil",
@@ -481,7 +467,7 @@ const ITEMS = [
   todo: ["Tedarikçinin tabloda adı geçen üretici olup olmadığını fatura ve menşe belgesiyle doğrulayın", "Maliyeti kilogram bazlı önlemlerde miktar, yüzde bazlı önlemlerde CIF bedel üzerinden yeniden hesaplayın", "Uzun vadeli alım sözleşmelerinde önlemin Kasım 2031'e kadar sürebileceğini hesaba katın"],
   warn: "Tabloda adı geçmeyen üreticiler için en yüksek oranlar uygulanır: Vietnam'da %26,25, Tayland'da %20,24, Çin'de 0,80 $/kg.",
   dates: [["2026-11-18", "Yayım ve yürürlük"], ["2031-11-18", "5 yıllık sürenin sonu"]],
-  src: [["Anadolu Ajansı, 18.11.2026", "https://www.aa.com.tr/tr/ekonomi/kesik-elyaf-ipligi-ithalatina-yonelik-dampinge-karsi-onlemin-devam-etmesi-kararlastirildi/4128545"], ["CNBC-e, oranlar tablosu", "https://www.cnbce.com/haberler/7-ulkeden-iplik-ithalatina-5-yil-daha-damping-vergisi-oranlar-belli-oldu-h42055"], ["SON TV, kapsam pozisyonları", "https://www.son.tv/thalatta-yeni-karar-ticaret-bakanligi-8-ulkeden-ithal-edilen-ipliklere-yonelik-damping-onlemlerini-surdurecek/"], ["mevzuat.net güncellik", "https://www.mevzuat.net/Guncellik.aspx"]] },
+  src: [["Anadolu Ajansı, 18.11.2026", "https://www.aa.com.tr/tr/ekonomi/kesik-elyaf-ipligi-ithalatina-yonelik-dampinge-karsi-onlemin-devam-etmesi-kararlastirildi/4128545"], ["CNBC-e, oranlar tablosu", "https://www.cnbce.com/haberler/7-ulkeden-iplik-ithalatina-5-yil-daha-damping-vergisi-oranlar-belli-oldu-h42055"], ["SON TV, kapsam pozisyonları", "https://www.son.tv/thalatta-yeni-karar-ticaret-bakanligi-8-ulkeden-ithal-edilen-ipliklere-yonelik-damping-onlemlerini-surdurecek/"]] },
 
 { id: "yabanci-yatirimci-ikamet", d: "2026-11-18", kind: "m", cat: ["finans"], imp: "kolay",
   kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 11994", rg: "33434", yur: "Yayım günü",
@@ -498,7 +484,7 @@ const ITEMS = [
   todo: ["Yabancı müşterinin yatırım aracını kararın saydığı türlerle eşleştirin", "Yatırımın korunma süresini (18 veya 30 ay) takvime işleyin", "Başvuru adımları için İçişleri Bakanlığının usul ve esaslarını takip edin"],
   warn: "Bu yolla alınan ikamet izni, Türk Vatandaşlığı Kanunu'nun 12. maddesindeki istisnai vatandaşlık kapsamında değerlendirilmez.",
   dates: [["2026-11-18", "Yayım ve yürürlük"]],
-  src: [["Habere Güven, 18.11.2026", "https://www.habereguven.com/yabanci-yatirimcilara-150-bin-dolara-3-yil-200-bin-dolara-5-yil-ikamet-izni"], ["Gazete Kamu", "https://gazetekamu.com/yabanci-yatirimcilara-ikamet-izni-mujdesi/"], ["Gün Haber", "https://www.gunhaber.com.tr/haber/erdogan-imzaladi-yabancilara-yeni-ikamet-izni/578148"], ["mevzuat.net güncellik", "https://www.mevzuat.net/Guncellik.aspx"]] },
+  src: [["Habere Güven, 18.11.2026", "https://www.habereguven.com/yabanci-yatirimcilara-150-bin-dolara-3-yil-200-bin-dolara-5-yil-ikamet-izni"], ["Gazete Kamu", "https://gazetekamu.com/yabanci-yatirimcilara-ikamet-izni-mujdesi/"], ["Gün Haber", "https://www.gunhaber.com.tr/haber/erdogan-imzaladi-yabancilara-yeni-ikamet-izni/578148"]] },
 
 { id: "adil-katilim-tmsf", d: "2026-11-18", kind: "m", cat: ["finans"], imp: "bilgi",
   kurum: "BDDK", tur: "Kurul Kararı 11601", rg: "33434", yur: "Yayım günü",
@@ -625,7 +611,7 @@ const ITEMS = [
   todo: ["Vergi numaranızın BİLGE'de doğru muafiyet koduyla tanımlandığını kontrol edin", "Beyannamede eşyaya uygun muafiyet kodunu seçin; 97DNZ ile DENTV kodunu birlikte kullanmayın", "İthalatı izin yazısındaki süre ve GTİP listesi içinde yapın", "Muaf eşyayı devretmeden, satmadan veya kiralamadan önce gümrük idaresine yazılı başvurun"],
   warn: "Muafiyetle ithal edilen eşyanın muafiyet hakkı olmayanlara devri, satışı veya kiralanması gümrük idaresinin iznine bağlı; bu durumda doğması gereken gümrük vergileri tahsil ediliyor.",
   dates: [["2026-11-19", "Bakanlık açıklaması"]],
-  src: [["Takvim, 19.11.2026", "https://www.takvim.com.tr/ekonomi/2026/11/19/ticaret-bakanligi-deniz-ve-hava-ulasiminda-gumruk-muafiyetini-yeniden-duzenledi"], ["Ticaret Bakanlığı, genelge metni (PDF)", "https://ticaret.gov.tr/data/695e56a213b8762ee8546909/2026-12%20Say%C4%B1l%C4%B1%20Genelge-Deniz%20ve%20Hava%20Ula%C5%9Ft%C4%B1rmac%C4%B1l%C4%B1%C4%9F%C4%B1nda%20Kullan%C4%B1lan%20E%C5%9Fya.pdf"], ["Aeroportist", "https://www.aeroportist.com/deniz-ve-hava-ulastirmasinda-gumruk-muafiyeti-yeniden-duzenlendi-2026-12-sayili-genelge/"], ["ANKA, 19.11.2026", "https://ankahaber.net/haber/ticaret-bakanligi-deniz-ve-hava-ulastirmasinda-gumruk-muafiyeti-uygulamalarini-yeniden-duzenledi-bcb81774"], ["mevzuat.net güncellik", "https://www.mevzuat.net/Guncellik.aspx"]] },
+  src: [["Takvim, 19.11.2026", "https://www.takvim.com.tr/ekonomi/2026/11/19/ticaret-bakanligi-deniz-ve-hava-ulasiminda-gumruk-muafiyetini-yeniden-duzenledi"], ["Ticaret Bakanlığı, genelge metni (PDF)", "https://ticaret.gov.tr/data/695e56a213b8762ee8546909/2026-12%20Say%C4%B1l%C4%B1%20Genelge-Deniz%20ve%20Hava%20Ula%C5%9Ft%C4%B1rmac%C4%B1l%C4%B1%C4%9F%C4%B1nda%20Kullan%C4%B1lan%20E%C5%9Fya.pdf"], ["Aeroportist", "https://www.aeroportist.com/deniz-ve-hava-ulastirmasinda-gumruk-muafiyeti-yeniden-duzenlendi-2026-12-sayili-genelge/"], ["ANKA, 19.11.2026", "https://ankahaber.net/haber/ticaret-bakanligi-deniz-ve-hava-ulastirmasinda-gumruk-muafiyeti-uygulamalarini-yeniden-duzenledi-bcb81774"]] },
 
 /* ───────── 20 KASIM ───────── */
 { id: "ykts-abonman-police-onay", d: "2026-11-20", kind: "m", cat: ["gumruk"], imp: "kolay",
@@ -641,26 +627,7 @@ const ITEMS = [
   todo: ["Abonman sözleşmesi kayıtlarının hâlâ memur onayına tabi olduğunu iş planınızda dikkate alın", "Poliçe kayıtlarında gönderici, alıcı ve brüt ağırlık veya miktar alanlarını eksiksiz doldurun"],
   warn: "Onay beklemeden geçiş yalnızca abonmana bağlı poliçe kayıtları için geçerli; nakliyat abonman sözleşmesinin kendisi memur onayına tabi olmaya devam ediyor.",
   dates: [["2026-11-20", "Yazı tarihi"]],
-  src: [["mevzuat.net, GGM yazısı", "https://www.mevzuat.net/gumruk/tyazilar/2026/ty128777556.aspx"], ["mevzuat.net güncellik", "https://www.mevzuat.net/Guncellik.aspx"], ["İGMD duyurusu, 20.11.2026", "https://www.igmd.org.tr/ykts-nakliyat-abonman-police-kayit-islemleri-hakkinda_haberi"]] },
-
-{ id: "btb-guncelleme-20-kasim", d: "2026-11-20", kind: "d", cat: ["gumruk"], imp: "bilgi",
-  kurum: "Gümrükler Genel Müdürlüğü", tur: "BTB listesi", rg: null, yur: "20 Kasım 2026",
-  title: "BTB listesine bir yeni karar eklendi, süresi dolan üç karar çıkarıldı",
-  spot: "Bağlayıcı Tarife Bilgisi listesine ağır vasıtalarda kullanılan hidrodinamik retarder ünitesi için yeni bir karar eklendi. Zırhlı personel taşıyıcılara ve bir enjektör filtresine ait üç BTB, altı yıllık sürenin dolmasıyla geçerliliğini yitirdi.",
-  key: { kv: "8479.89.97.90.19", ks: "Hidrodinamik retarder ünitesi için verilen yeni BTB'nin GTİP'i" },
-  body: [
-    "20 Kasım'da güncellenen listeye göre TR350000260071 numaralı yeni BTB, ağır vasıtalarda şanzımana monte edilerek frenleme torku üreten VOITH VR115CT modelli hidrodinamik retarder ünitesini 8479.89.97.90.19 GTİP'inde sınıflandırıyor. Karar 19 Kasım 2026'dan itibaren geçerli.",
-    "Pick-up ve SUV görünümlü TULGA 4x4 zırhlı personel taşıyıcılara ait iki BTB (8710.00.00.00.11) ile benzinli araç motorlarında enjektör parçası olarak kullanılan, yakıttaki partikülleri filtreleyen eşyaya ait BTB (8421.23.00.00.00), verilişlerinden itibaren altı yıl dolduğu için listeden çıkarıldı."
-  ],
-  tbl: { cap: "Değişen BTB'ler", h: ["BTB no", "Eşya", "GTİP", "Durum"], r: [
-    ["TR350000260071", "Hidrodinamik retarder ünitesi (VOITH VR115CT)", "8479.89.97.90.19", "Yeni; 19.11.2026'dan itibaren"],
-    ["TR350000200071", "TULGA 4x4 zırhlı personel taşıyıcı, pick-up görünümlü", "8710.00.00.00.11", "Süresi doldu (18.11.2026)"],
-    ["TR350000200072", "TULGA 4x4 zırhlı personel taşıyıcı, SUV görünümlü", "8710.00.00.00.11", "Süresi doldu (18.11.2026)"],
-    ["TR160000200048", "Enjektörde kullanılan yakıt partikül filtresi", "8421.23.00.00.00", "Süresi doldu (17.11.2026)"]] },
-  who: ["Gümrük müşavirleri", "Otomotiv ve yedek parça ithalatçıları", "Tarife ve sınıflandırma birimleri"],
-  todo: ["Benzer eşyanın sınıflandırmasında yeni BTB'yi referans olarak inceleyin"],
-  dates: [["2026-11-19", "Yeni BTB'nin başlangıcı"], ["2026-11-20", "Liste güncellemesi"]],
-  src: [["mevzuat.net, BTB listesi", "https://www.mevzuat.net/BTB.aspx"]] },
+  src: [["İGMD duyurusu, 20.11.2026", "https://www.igmd.org.tr/ykts-nakliyat-abonman-police-kayit-islemleri-hakkinda_haberi"]] },
 
 /* ───────── 22–26 KASIM (ARŞİV İÇİN) ───────── */
 { id: "vuk-599-yeniden-degerleme", d: "2026-11-24", kind: "m", cat: ["vergi", "muhasebe"], imp: "bilgi",
@@ -794,7 +761,7 @@ const ITEMS = [
   who: ["Dahilde işleme rejimini kullanan ihracatçılar", "Gümrük müşavirleri"],
   todo: ["Belgenizin listede doğru unvan ve numarayla yer aldığını kontrol edin"],
   dates: [["2026-11-30", "Yayım"]],
-  src: [["mevzuat.net güncellik", "https://www.mevzuat.net/"], ["Politikam, 30.11.2026 Resmî Gazete", "https://www.politikam.com/30-kasim-2026-resmi-gazete-kararlari-yayimlandi-tam-liste"]] },
+  src: [["Politikam, 30.11.2026 Resmî Gazete", "https://www.politikam.com/30-kasim-2026-resmi-gazete-kararlari-yayimlandi-tam-liste"]] },
 
 /* ───────── 1 ARALIK ───────── */
 { id: "ab-hibrit-otomobil-kotasi", d: "2026-12-01", kind: "m", cat: ["distic"], imp: "yuk",
@@ -816,30 +783,30 @@ const ITEMS = [
 { id: "gurcistan-tekstil-hizmet-bedeli", d: "2026-12-01", kind: "m", cat: ["distic"], imp: "yuk",
   kurum: "Gürcistan Gelir İdaresi", tur: "Hizmet tarifesi değişikliği", rg: null, yur: "25 Kasım 2026",
   title: "Gürcistan, giyim ve ayakkabı ithalatına kilogram başına 3 lari bedel getirdi",
-  spot: "Gürcistan'da 61–65. fasıllardaki giyim, ayakkabı ve tekstil ürünlerinin serbest dolaşıma girişinde kilogram başına 3 lari işlem bedeli alınmaya başlandı. AKİB'in duyurusuna göre Türkiye-Gürcistan STA kapsamındaki işlemler muafiyetten yararlanamıyor.",
-  key: { kv: "3 GEL/kg", ks: "61–65. fasıl ürünlerde işlem bedeli" },
+  spot: "Gürcistan'da giyim, ayakkabı ve tekstil ürünlerinin ithalatında kilogram başına 3 lari gümrük işlem bedeli alınmaya başlandı. AB, EFTA ve Birleşik Krallık menşeli eşya menşe belgesiyle muaf tutulurken Türkiye menşeli eşya için muafiyet yok.",
+  key: { kv: "3 GEL/kg", ks: "Giyim, ayakkabı ve tekstil ithalatında işlem bedeli" },
   body: [
-    "Düzenleme 25 Kasım 2026'da yürürlüğe girdi. Daha önce sevkiyat başına en fazla 500 lari olan sabit bedelin yerine artık ağırlık esas alınıyor; bir ton ürün için bedel 3.000 lariye ulaşıyor.",
-    "6309 ve 6310 pozisyonları kapsam dışında. AKİB'in 1 Aralık duyurusuna göre EUR.1 ve Form-4 beyanıyla gelen AB, EFTA ve Birleşik Krallık menşeli eşya muaf tutuluyor; Türkiye-Gürcistan STA kapsamındaki işlemler ise bu muafiyetin dışında."
+    "Düzenleme 25 Kasım 2026'da yürürlüğe girdi. Daha önce ağırlıktan bağımsız olarak en fazla 500 lari olan sabit bedelin yerine artık ağırlık esas alınıyor; bir ton ürün için bedel 3.000 lariye ulaşıyor. Yeni yöntemle hesaplanan tutar eski bedelden düşük kalırsa eski yöntem uygulanıyor.",
+    "İkinci el giyim kapsam dışında. EUR.1 sertifikası ya da menşe beyanıyla gelen AB, EFTA ve Birleşik Krallık menşeli eşya muaf tutuluyor; Türkiye menşeli eşya için ayrı bir muafiyet bulunmuyor."
   ],
   who: ["Gürcistan'a hazır giyim ve ayakkabı ihraç eden firmalar", "Taşımacılar"],
   todo: ["Yeni bedelin hangi tarafça üstleneceğini Gürcistan'daki alıcınızla netleştirin", "Fiyat tekliflerinizi kilogram başına 3 lari maliyeti ekleyerek yeniden hesaplayın"],
-  dates: [["2026-11-25", "Yürürlük"], ["2026-12-01", "AKİB duyurusu"]],
-  src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"], ["Gruziya Online", "https://www.apsny.ge/economics/1796111610/"], ["JNews", "https://jnews.ge/165962/"]] },
+  dates: [["2026-11-25", "Yürürlük"]],
+  src: [["JAMnews", "https://jam-news.net/georgia-raises-customs-duties-on-clothing-and-textiles-how-will-this-affect-consumers/"], ["Gruziya Online", "https://www.apsny.ge/economics/1796111610/"], ["JNews", "https://jnews.ge/165962/"]] },
 
 { id: "rusya-meyve-sebze-analiz-sikligi", d: "2026-12-01", kind: "d", cat: ["distic"], imp: "kolay",
-  kurum: "AKİB", tur: "Duyuru", rg: null, yur: "27 Ekim 2026'dan itibaren",
+  kurum: "DAİB", tur: "Sirküler", rg: null, yur: "27 Ekim 2026'dan itibaren",
   title: "Rusya'ya taze meyve sebze ihracatında kalıntı analizi sıklığı azaltıldı",
   spot: "Türkiye-Rusya tarım görüşmelerinin ardından Rusya'ya ihraç edilen taze meyve ve sebzede pestisit kalıntı analizlerinin sıklığı ürün ve risk durumuna göre düşürüldü.",
   key: { kv: "Sıklık tablosu", ks: "Analizler ürün ve riske göre belirlenen sıklıkla yapılıyor" },
   body: [
-    "AKİB'in 1 Aralık duyurusuna göre karar, 4 Ağustos 2026'daki 4. Türkiye-Rusya Tarım Karma Komitesi toplantısı ile 27 Ağustos 2026'da Rosselkhoznadzor ile yapılan görüşmeye dayanıyor. 27 Ekim 2026'dan itibaren analizler yazı ekindeki sıklık tablosuna göre yapılıyor.",
-    "Rusya'da azami kalıntı limiti belirlenmemiş maddelerde Codex değerleri esas alınıyor."
+    "DAİB'in 1 Aralık sirkülerine göre karar, 4 Ağustos 2026 tarihli 4. Türkiye-Rusya Tarım Karma Komitesi tutanağı ile 27 Ağustos 2026'da Rosselkhoznadzor ile yapılan görüşmeye dayanıyor. 27 Ekim 2026'dan itibaren analizler sirküler ekindeki sıklık tablosuna göre yapılıyor.",
+    "Rusya'da azami kalıntı limiti belirlenmemiş maddelerde Codex değerleri esas alınıyor. Rusya'dan bir ürün için bildirim alan üretici ya da ihracatçının o ürünü, bildirim tarihinden itibaren bir yıl boyunca %100 kalıntı analizine tabi tutuluyor."
   ],
   who: ["Yaş meyve sebze ihracatçıları", "Laboratuvarlar"],
-  todo: ["Ürününüze uygulanacak analiz sıklığını AKİB yazısının ekindeki tablodan kontrol edin"],
-  dates: [["2026-10-27", "Yeni sıklık tablosunun başlangıcı"], ["2026-12-01", "AKİB duyurusu"]],
-  src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"]] },
+  todo: ["Ürününüze uygulanacak analiz sıklığını DAİB sirkülerinin ekindeki tablodan kontrol edin"],
+  dates: [["2026-10-27", "Yeni sıklık tablosunun başlangıcı"], ["2026-12-01", "DAİB sirküleri"]],
+  src: [["DAİB sirküleri 2026-635, 1.12.2026", "https://daib.org.tr/rf-taze-meyve-ve-sebze-ihracati-yeni-uygulama/"]] },
 
 { id: "bulgaristan-yeni-sinir-kapisi", d: "2026-12-01", kind: "d", cat: ["lojistik", "gumruk"], imp: "bilgi",
   kurum: "İçişleri Bakanlığı", tur: "Mutabakat zaptı", rg: null, yur: "Belirlenmedi",
@@ -1005,7 +972,7 @@ const ITEMS = [
   who: ["İhracatçılar", "Gümrük müşavirleri", "Kara yolu taşımacıları"],
   todo: ["Transit beyannamelerindeki çekici plakasını yükleme öncesi kontrol edin", "Kapanmamış ihracat beyannamelerinizi listeleyip yeni uygulamayla eşleştirin"],
   dates: [["2026-11-10", "Yazı"]],
-  src: [["mevzuat.net, güncellik listesi", "https://www.mevzuat.net/Guncellik.aspx"], ["LinkedIn, Fırat Yalçın paylaşımı", "https://www.linkedin.com/in/f%C4%B1rat-yal%C3%A7in-b6777b2b0/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
+  src: [["LinkedIn, Fırat Yalçın paylaşımı", "https://www.linkedin.com/in/f%C4%B1rat-yal%C3%A7in-b6777b2b0/"], ["OAİB sirkülerleri", "https://oaib.org.tr/duyurular-ve-bilgilendirme"]] },
 
 
 { id: "yesil-mutabakat-2026-2030", d: "2026-11-10", kind: "m", cat: ["distic", "gumruk"], imp: "bilgi",
@@ -1259,7 +1226,6 @@ const SOURCES = [
     ["OR", "ORGTR", "orgtr.org", "https://orgtr.org", ["gumruk", "distic"]]
   ]},
   { g: "Gümrük ve dış ticaret kaynakları", items: [
-    ["MN", "mevzuat.net", "mevzuat.net", "https://www.mevzuat.net", ["gumruk", "distic", "vergi"]],
     ["OAİB", "Orta Anadolu İhracatçı Birlikleri", "oaib.org.tr", "https://oaib.org.tr/duyurular-ve-bilgilendirme", ["distic", "gumruk"]],
     ["İMMİB", "İstanbul Maden ve Metal İhracatçı Birlikleri", "immib.org.tr", "https://immib.org.tr", ["distic", "gumruk"]],
     ["GGM", "Gümrükler Genel Müdürlüğü (LinkedIn)", "linkedin.com", "https://www.linkedin.com/in/ticaret-bakanl%C4%B1%C4%9F%C4%B1-g%C3%BCmr%C3%BCkler-genel-m%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC-92a976270/", ["gumruk"]],
