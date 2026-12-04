@@ -93,7 +93,7 @@ function visual(x, k, priority = false) {
    gümrük masasının başında ve alan bölümlerinin başında sessiz video olarak oynar. Haberin kendi
    fotoğrafı yoksa aynı alandaki videolardan biri seçilir. Hareket azaltma ya da veri tasarrufu açıksa
    yalnızca görsel gösterilir. Yeni video eklerken adını bu listeye yazın. */
-const VIDS = ["alan/distic-1", "alan/distic-2", "alan/lojistik-1", "alan/depolama-2", "alan/finans-3", "alan/gumruk-2"];
+const VIDS = ["alan/distic-1", "alan/distic-2", "alan/lojistik-1", "alan/depolama-2", "alan/finans-3"];
 const SAVE = !!(navigator.connection && navigator.connection.saveData);
 const vidSrc = p => "media/haber/video/" + p.replace("/", "-") + ".mp4";
 function vidFor(x, k) {
