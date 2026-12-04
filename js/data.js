@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (27 Kasım – 3 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (28 Kasım – 4 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-11-27", to: "2026-12-03", label: "27 Kasım – 3 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 38,
-  updated: "3 Aralık 2026, 16:46", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gecikme zammı ve tecil faizinde indirim, AB ile YYS karşılıklı tanımanın onayı ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
+const WEEK = { from: "2026-11-28", to: "2026-12-04", label: "28 Kasım – 4 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 40,
+  updated: "4 Aralık 2026, 07:10", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği, 2017 öncesi GSS prim borçlarının silinmesini öngören teklif ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-11-27", rg: "33443" },
   { d: "2026-11-28", rg: "33444" },
   { d: "2026-11-29", rg: "33445", note: "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-11-30", rg: "33446" },
   { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-03", rg: "33449" }
+  { d: "2026-12-03", rg: "33449" },
+  { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -841,6 +841,21 @@ const ITEMS = [
   dates: [["2026-10-27", "Yeni sıklık tablosunun başlangıcı"], ["2026-12-01", "AKİB duyurusu"]],
   src: [["mevzuat.net, AKİB duyurusu özeti", "https://www.mevzuat.net/"]] },
 
+{ id: "bulgaristan-yeni-sinir-kapisi", d: "2026-12-01", kind: "d", cat: ["lojistik", "gumruk"], imp: "bilgi",
+  kurum: "İçişleri Bakanlığı", tur: "Mutabakat zaptı", rg: null, yur: "Belirlenmedi",
+  title: "Kapıkule'nin kuzeyine yalnızca yük taşımacılığına hizmet verecek yeni sınır kapısı açılacak",
+  spot: "Türkiye ile Bulgaristan, Kapıkule-Kapitan Andreevo'nun kuzeyinde yalnızca yük taşımacılığına hizmet verecek yeni bir sınır kapısı açılması için mutabakat zaptı imzaladı. Kapının ne zaman hizmete gireceği henüz belli değil.",
+  key: { kv: "Yalnızca yük", ks: "Kapıkule-Kapitan Andreevo-Kuzey kapısının hizmet vereceği trafik" },
+  body: [
+    "Mutabakat zaptı 1 Aralık'ta İstanbul'daki Türkiye-Bulgaristan-Yunanistan Üçlü Mekanizma toplantısında İçişleri Bakanı Mustafa Çiftçi ile Bulgaristan İçişleri Bakanı Ivan Demerdzhiev tarafından imzalandı. Kapının Türkiye tarafı Edirne'de, Bulgaristan tarafı Svilengrad Belediyesi sınırlarında yer alacak.",
+    "Yol bağlantıları, güzergâh, çalışma saatleri, şerit sayısı, teknik özellikler ve yatırım takvimini iki ülkenin kurumlarından oluşan ortak komisyon belirleyecek. Komisyonun ilk toplantısı mutabakat zaptı yürürlüğe girdikten sonra en geç iki ay içinde yapılacak. Her ülke altyapıyı kendi topraklarında ve kendi imkânlarıyla inşa edecek.",
+    "Bakan Çiftçi, Kapıkule ve Hamzabeyli kapılarında her gün binlerce tırın işlem gördüğünü, mutabakatın mevcut kapılardaki yoğunluğu azaltmaya katkı sağlayacağını söyledi."
+  ],
+  who: ["Uluslararası karayolu taşımacıları", "Avrupa'ya ihracat yapan firmalar", "Gümrük müşavirleri"],
+  todo: [],
+  dates: [["2026-12-01", "Mutabakat zaptının imzalanması"]],
+  src: [["Euronews, 1.12.2026", "https://tr.euronews.com/2026/12/01/turkiye-ve-bulgaristan-kapikule-yakinlarinda-yeni-sinir-kapisi-acilmasi-icin-anlasti"], ["CNBC-e, 1.12.2026", "https://www.cnbce.com/haberler/kapikuleye-alternatif-geliyor-yeni-sinir-kapisi-icin-imzalar-atildi-h43042"], ["UND duyurusu, 1.12.2026", "https://www.und.org.tr/medya-detay/duyurular/turkiye-bulgaristan-arasinda-yeni-sinir-kapisi-icin-mutabakat-zapti-imzalandi"]] },
+
 /* ───────── 2 ARALIK ───────── */
 { id: "gurbulak-tir-on-beyan", d: "2026-12-02", kind: "m", cat: ["gumruk", "lojistik"], imp: "yuk",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Bilgilendirme (UND duyurusu)", rg: null, yur: "1 Ocak 2027",
@@ -926,6 +941,55 @@ const ITEMS = [
   todo: [],
   dates: [["2026-12-03", "Veri açıklaması"]],
   src: [["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/ekonomi/bolat-ihracat-rakamlarini-acikladi-cumhuriyet-tarihinin-en-yuksek-seviyesi-93690"], ["Manisa Manşet", "https://www.manisamansetgazetesi.com/ekonomi/turkiyeden-kasim-ayinda-ihracat-rekoru/624505"], ["Haberler.com", "https://www.haberler.com/politika/ticaret-bakani-bolat-kasim-ihracat-rekorunun-24-6-20487708-haberi/"]] },
+
+{ id: "gss-prim-borcu-silinmesi", d: "2026-12-03", kind: "g", cat: ["muhasebe"], imp: "kolay",
+  kurum: "TBMM", tur: "Kanun teklifi, Genel Kurulda kabul edildi", rg: null, yur: "Resmî Gazete'de yayımlanınca",
+  title: "2017 öncesi GSS prim borçlarının silinmesini öngören teklif Meclis'ten geçti",
+  spot: "TBMM Genel Kurulu, 1 Ocak 2017'den önceki dönemlere ait ödenmemiş genel sağlık sigortası primlerinin gecikme cezası ve gecikme zammıyla birlikte silinmesini öngören teklifi kabul etti. Düzenleme Resmî Gazete'de yayımlanınca uygulanmaya başlayacak.",
+  key: { kv: "2,2 milyon", ks: "Borcu silinecek kişi sayısı; toplam tutar 5,63 milyar TL" },
+  body: [
+    "Düzenleme, Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi içinde yer alıyor ve 3 Aralık'ta TBMM Genel Kurulunda kabul edildi.",
+    "Kapsamda, herhangi bir sosyal güvencesi bulunmadığı için adına GSS primi tahakkuk ettirilen ve 31 Aralık 2016 ve öncesine ait borcunu ödemeyen kişiler var. Borç aslıyla birlikte gecikme cezası ve gecikme zammı da silinecek. AK Parti Grup Başkanı Abdullah Güler'in açıkladığı verilere göre düzenlemeden 2 milyon 199 bin 869 kişi yararlanacak; silinecek tutar 5 milyar 627 milyon 666 bin TL.",
+    "1 Ocak 2017 ve sonrasına ait GSS borçları ile Bağ-Kur prim borçları kapsam dışında. Daha önce ödenen tutarlar iade edilmeyecek ve sonraki yılların borçlarından düşülmeyecek. Teklifte ayrıca başvuru yapılmasını gerektiren bir hüküm yok."
+  ],
+  who: ["2017 öncesi GSS prim borcu bulunanlar", "Mali müşavirler"],
+  todo: ["GSS borcunuzu e-Devlet'teki Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama hizmetinden kontrol edin"],
+  warn: "Düzenleme henüz Resmî Gazete'de yayımlanmadı; borçların SGK kayıtlarından hangi tarihte düşüleceği netleşmedi.",
+  dates: [["2026-12-03", "TBMM Genel Kurulunda kabul"]],
+  src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"]] },
+
+/* ───────── 4 ARALIK ───────── */
+{ id: "sonradan-kontrol-veri-analitigi", d: "2026-12-04", kind: "m", cat: ["gumruk", "denetim"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Yönetmelik", rg: "33450", yur: "Yayım günü",
+  title: "Gümrükte sonradan kontrol için riskli işlemler ileri veri analitiğiyle seçilecek",
+  spot: "Ticaret Bakanlığı, sonradan kontrol edilecek riskli kişi ve işlemlerin yapay zekâ ve makine öğrenmesini de kapsayan ileri veri analitiğiyle belirlenmesini düzenledi. Bu yolla seçilen işlemlerde denetim süresi gümrük idaresince tespit sayılacak.",
+  key: { kv: "10 gün", ks: "Müfettişin yazıyla bildirdiği tespitlere görüş bildirme süresi; yazılı talepte 10 güne kadar ek süre" },
+  body: [
+    "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliği'nde yapılan değişiklik 4 Aralık'ta yayımlandı ve aynı gün yürürlüğe girdi. İleri veri analitiği, veri madenciliği, yapay zekâ, makine öğrenmesi, büyük veri analizi ve karar destek sistemleri gibi bilgisayar tabanlı teknikler olarak tanımlandı. Ticaret Araştırmaları ve Risk Değerlendirme Genel Müdürlüğü, yıllık kontrol planını Rehberlik ve Teftiş Başkanlığının görüşünü alarak belirleyecek ve riskli kişi ya da işlemleri bu tekniklerle saptayacak.",
+    "Eşyanın tesliminden sonra gümrük beyannamesi ve ilgili belgelerin Genel Müdürlük ya da bölge kontrol şubelerince incelenmesi ikincil kontrol olarak tanımlandı; Bakanlığa bu konuda düzenleme yapma yetkisi verildi. Kontrol programları, Bakan Yardımcısı başkanlığında yılda en az bir kez toplanacak sonradan kontrol komisyonunun olumlu görüşü ve Bakan onayıyla yürürlüğe girecek.",
+    "İleri veri analitiğiyle seçilen kişi veya işlemlerde, denetimin ilgiliye yazıyla bildirildiği tarihten nihai bilgilendirme yazısının tebliğine kadar geçen süre, Gümrük Kanunu'nun 234. ve 235. maddeleri bakımından gümrük idaresince tespit sayılacak. Memurlar.net'in değerlendirmesine göre bu firmalar kontrol süresince kendiliğinden bildirime bağlı ceza indiriminden yararlanamayacak.",
+    "Müfettiş, vergilendirme için önemli tespitleri ve muhtemel vergi tutarı değişikliklerini görüş alınmak üzere yazıyla bildirecek; kişiler görüşlerini 10 gün içinde iletecek, yazılı talep hâlinde 10 güne kadar ek süre verilebilecek. Önemli bir tespit yoksa görüş isteme yazısı gönderilmeyebilecek. Birimler rapora ilişkin görüşlerini en geç bir ayda Genel Müdürlüğe bildirecek, bölge müdürlükleri rapordaki işlemleri en geç üç ayda tamamlayacak. Zamanaşımına dört aydan az kalan tespitler için cevaplı rapor düzenlenebilecek."
+  ],
+  who: ["İthalatçılar ve ihracatçılar", "Gümrük müşavirleri"],
+  todo: ["Müfettişin tespitlere ilişkin görüş isteme yazısını aldığınızda görüşlerinizi 10 gün içinde iletin; daha fazla süre gerekiyorsa yazılı olarak isteyin"],
+  warn: "İleri veri analitiğiyle seçilen işlemlerde, denetim bildiriminden nihai bilgilendirme yazısına kadar kendiliğinden bildirime bağlı ceza indirimi kullanılamayacak.",
+  dates: [["2026-12-04", "Yayım ve yürürlük"]],
+  src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/sonradan-kontrol-ve-riskli-islemlerin-kontrolu-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-CiigE"], ["Hukuki Haber, yönetmelik metni", "https://www.hukukihaber.net/sonradan-kontrol-ve-riskli-islemlerin-kontrolu-yonetmeliginde-degisiklik"], ["Memurlar.net, 4.12.2026", "https://www.memurlar.net/haber/1186076/gumrukte-yapay-zeka-donemi-pismanlik-indirimi-daraldi.html"], ["Gerçek Haberci, 4.12.2026", "https://www.gercekhaberci.com/gundem/gumruklerde-yapay-zek-donemi-riskli-islemler-tek-tek-tespit-edilecek/272019"]] },
+
+{ id: "hayvan-nakli-gps-2028", d: "2026-12-04", kind: "m", cat: ["lojistik"], imp: "kolay",
+  kurum: "Tarım ve Orman Bakanlığı", tur: "Yönetmelik", rg: "33450", yur: "Yayım günü",
+  title: "Hayvan nakil araçlarında GPS şartı ve uzun yolculuk kuralları 2028 sonuna ertelendi",
+  spot: "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği'ndeki 31 Aralık 2026 tarihli iki geçiş süresi 31 Aralık 2028'e uzatıldı. Nakil araçlarının GPS ile donatılması ve uzun yolculuklara ilişkin kurallar bu tarihe ertelendi.",
+  key: { old: "31.12.2026", neu: "31.12.2028", ks: "Ertelenen hükümlerin tarihi" },
+  body: [
+    "Değişiklikle 24 Aralık 2011 tarihli yönetmeliğin geçici 1. maddesindeki ve 62. maddesindeki '31/12/2026' ibaresi '31/12/2028' olarak değiştirildi. Yönetmelik yayımı günü yürürlüğe girdi.",
+    "Gerçek Haberci'nin aktardığına göre ertelenen hükümler arasında mevcut ve ilk kez trafiğe çıkacak nakil araçlarının yolculuk bilgilerini kaydeden ve yükleme kapağının açılıp kapanmasını izleyen GPS sistemiyle donatılması, uzun yol nakliyecilerinin yetkilendirilmesi, yolculuk kayıtları, araç onay belgeleri ve belirli türler için 8 saatlik azami yolculuk süresi bulunuyor.",
+    "Bu hükümler 2024'te de 31 Aralık 2024'ten 31 Aralık 2026'ya ertelenmişti."
+  ],
+  who: ["Canlı hayvan taşıyan nakliyeciler", "Hayvancılık işletmeleri"],
+  todo: ["Nakil araçlarınızın GPS donanımını 31 Aralık 2028'e kadar tamamlamayı planlayın"],
+  dates: [["2026-12-04", "Yayım ve yürürlük"], ["2028-12-31", "Ertelenen hükümlerin yeni tarihi"]],
+  src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/hayvanlarin-nakilleri-sirasinda-refahi-ve-korunmasi-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-sFGAx"], ["Gerçek Haberci, 4.12.2026", "https://www.gercekhaberci.com/gundem/hayvan-nakil-araclarinda-gps-zorunlulugu-2028e-ertelendi/272018"], ["Yeni Şafak, 2024 ertelemesi", "https://www.yenisafak.com/ekonomi/resmi-gazetede-yayimlandi-hayvan-nakillerine-iliskin-duzenleme-2-yil-daha-ertelendi-4642487"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -1130,15 +1194,15 @@ const ITEMS = [
 ];
 
 const LEAD = "tahsilat-b21-72-taksit";
-const TOP = ["gecikme-zammi-tecil-faizi", "ab-yys-karsilikli-tanima", "kasim-2026-enflasyon", "bina-yangin-yonetmeligi"];
-const GUMRUK_LEAD = "ab-hibrit-otomobil-kotasi";
-const ARCHIVE_PICKS = ["vuk-599-yeniden-degerleme", "ihale-borc-siniri", "ab-soguk-celik-antidamping", "e-ihracat-genelge-guncelleme"];
+const TOP = ["ab-hibrit-otomobil-kotasi", "gss-prim-borcu-silinmesi", "kasim-2026-enflasyon", "gurbulak-tir-on-beyan"];
+const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
+const ARCHIVE_PICKS = ["gecikme-zammi-tecil-faizi", "ab-yys-karsilikli-tanima", "bina-yangin-yonetmeligi", "ab-dosek-damping-sorusturmasi"];
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
-  { id: "gecikme-zammi-tecil-faizi", c: "vergi", old: "%3,7", v: "%3,2", l: "Kamu alacaklarında aylık gecikme zammı" },
   { id: "ab-hibrit-otomobil-kotasi", c: "distic", v: "126.320 araç", l: "AB'nin Türkiye menşeli hibrit otomobillere 200 günlük kotası" },
-  { id: "kasim-2026-ihracat", c: "distic", v: "24,6 mlr $", l: "Kasım ihracatı; geçen yılın aynı ayına göre %9,1 artış" }
+  { id: "kasim-2026-ihracat", c: "distic", v: "24,6 mlr $", l: "Kasım ihracatı; geçen yılın aynı ayına göre %9,1 artış" },
+  { id: "gss-prim-borcu-silinmesi", c: "muhasebe", v: "2,2 mn kişi", l: "2017 öncesi GSS prim borcu silinecek kişi sayısı" }
 ];
 
 const DATES = [
@@ -1163,12 +1227,13 @@ const DATES = [
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavirliği online eğitimi başlıyor", s: "Ramazan Bayramı sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
-  { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" }
+  { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
+  { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" }
 ];
 
 const MARKET = {
-  asof: "2 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "50,86"], ["EUR/TRY", "55,26"], ["Gram altın", "5.972 TL", "Kapalıçarşı"], ["BIST 100", "11.107,58", "2 Aralık kapanışı"]]
+  asof: "3 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "50,89"], ["EUR/TRY", "55,20"], ["Gram altın", "6.166 TL", "Kapalıçarşı"], ["BIST 100", "10.888,20", "3 Aralık kapanışı"]]
 };
 
 const SOURCES = [
