@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (28 Kasım – 4 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (29 Kasım – 5 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-11-28", to: "2026-12-04", label: "28 Kasım – 4 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 40,
-  updated: "4 Aralık 2026, 07:10", note: "Vergi borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği, 2017 öncesi GSS prim borçlarının silinmesini öngören teklif ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
+const WEEK = { from: "2026-11-29", to: "2026-12-05", label: "29 Kasım – 5 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 46,
+  updated: "5 Aralık 2026, 06:06", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği, tek kullanımlık plastiklerde 2028 ve 2029'da başlayacak yasaklar ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-11-28", rg: "33444" },
   { d: "2026-11-29", rg: "33445", note: "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-11-30", rg: "33446" },
   { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-03", rg: "33449" },
-  { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -763,6 +763,22 @@ const ITEMS = [
   dates: [["2026-11-30", "Yayım"]],
   src: [["Politikam, 30.11.2026 Resmî Gazete", "https://www.politikam.com/30-kasim-2026-resmi-gazete-kararlari-yayimlandi-tam-liste"]] },
 
+{ id: "gurcistan-transit-hizmet-bedeli", d: "2026-11-30", kind: "m", cat: ["distic", "lojistik"], imp: "yuk",
+  kurum: "Gürcistan Hükümeti", tur: "Hükümet kararları 508 ve 530", rg: null, yur: "Kasım 2026",
+  title: "Gürcistan, karayoluyla transit ve reeksportta otomobil, LPG ve kömüre hizmet bedeli getirdi",
+  spot: "Gürcistan, karayoluyla transit geçen ya da reeksport edilen binek otomobillerden araç başına 450 lari, sıvılaştırılmış gazdan ton başına 90 lari, kömürden ton başına 40 lari hizmet bedeli alıyor. Bedel, eşya Gürcistan gümrük bölgesinden çıkmadan ödenmek zorunda.",
+  key: { kv: "450 GEL", ks: "Transit ve reeksportta binek otomobil başına hizmet bedeli" },
+  body: [
+    "DAİB'in 30 Kasım tarihli sirkülerine göre bedeller, Gürcistan Hükümeti'nin 26 Ekim 2026 tarihli 508 sayılı kararnamesi ile 10 Kasım 2026 tarihli 530 sayılı kararına dayanıyor. 508 sayılı kararname sıvılaştırılmış gaz ve kömür için ton başına bedel getirdi; 530 sayılı karar, Gelirler İdaresi'nin hizmet ücretlerini belirleyen 2010 tarihli kararı değiştirerek kapsamı binek otomobiller ile sigara ve tütün ürünlerine genişletti.",
+    "Bedel GTİP 2711'deki sıvılaştırılmış gazda ton başına 90 lari, 27. fasıldaki kömür ürünlerinde ton başına 40 lari, GTİP 8703'teki binek otomobillerde araç başına 450 lari. Sigara ve tütün ürünleri için kilogram başına bedel öngörülüyor; tutarı sirkülerde yer almıyor.",
+    "Boru hattıyla taşınan eşya, yalnızca demiryolu ya da denizyoluyla taşınan eşya ve beyanda EUR.1 dolaşım belgesi ya da menşe beyanı sunulan eşya bedelin dışında. Gürcistan haber sitesi JNews'e göre otomobil bedeli 16 Kasım'da uygulanmaya başladı; geçici ithalattan sonra yapılan reeksport bu bedele tabi değil."
+  ],
+  tbl: { cap: "Hizmet bedelleri", h: ["Eşya", "GTİP", "Bedel"], r: [["Sıvılaştırılmış gaz", "2711", "90 GEL/ton"], ["Kömür ürünleri", "27. fasıl", "40 GEL/ton"], ["Binek otomobil", "8703", "450 GEL/araç"], ["Sigara ve tütün ürünleri", "Belirtilmedi", "Kilogram başına, tutar açıklanmadı"]] },
+  who: ["Gürcistan üzerinden karayoluyla transit taşıma yapan nakliyeciler", "Otomobil, LPG ve kömür ticareti yapan firmalar"],
+  todo: ["Gürcistan üzerinden karayoluyla taşınan otomobil, LPG ve kömür sevkiyatlarında bedelin eşya Gürcistan gümrük bölgesinden çıkmadan ödenmesini planlayın"],
+  dates: [["2026-10-26", "508 sayılı kararname"], ["2026-11-10", "530 sayılı karar"], ["2026-11-30", "DAİB sirküleri"]],
+  src: [["DAİB sirküleri 2026-626, 30.11.2026", "https://daib.org.tr/gurcistan-transit-gecislerinde-yeni-hizmet-bedeli-uygulamasi/"], ["DenizHaber, 1.12.2026", "https://www.denizhaber.com/gurcistandan-transit-gecislere-yeni-hizmet-bedeli/127976"], ["JNews, 16.11.2026", "https://jnews.ge/165470/"]] },
+
 /* ───────── 1 ARALIK ───────── */
 { id: "ab-hibrit-otomobil-kotasi", d: "2026-12-01", kind: "m", cat: ["distic"], imp: "yuk",
   kurum: "Avrupa Komisyonu", tur: "Uygulama Tüzüğü 2026/2614", rg: null, yur: "1 Aralık 2026",
@@ -957,6 +973,48 @@ const ITEMS = [
   todo: ["Nakil araçlarınızın GPS donanımını 31 Aralık 2028'e kadar tamamlamayı planlayın"],
   dates: [["2026-12-04", "Yayım ve yürürlük"], ["2028-12-31", "Ertelenen hükümlerin yeni tarihi"]],
   src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/hayvanlarin-nakilleri-sirasinda-refahi-ve-korunmasi-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-sFGAx"], ["Gerçek Haberci, 4.12.2026", "https://www.gercekhaberci.com/gundem/hayvan-nakil-araclarinda-gps-zorunlulugu-2028e-ertelendi/272018"], ["Yeni Şafak, 2024 ertelemesi", "https://www.yenisafak.com/ekonomi/resmi-gazetede-yayimlandi-hayvan-nakillerine-iliskin-duzenleme-2-yil-daha-ertelendi-4642487"]] },
+
+{ id: "sgk-tecil-72-ay-genelge", d: "2026-12-04", kind: "m", cat: ["muhasebe"], imp: "kolay",
+  kurum: "Sosyal Güvenlik Kurumu", tur: "Genelge 2026/24", rg: null, yur: "3 Aralık 2026",
+  title: "SGK prim borçlarına %18 faizle 72 aya kadar taksit: başvuru 1 Şubat 2027'ye kadar",
+  spot: "SGK, Kasım 2026 dahil önceki dönemlere ait prim borçlarının yıllık %18 tecil faiziyle 72 aya kadar taksitlendirilmesine ilişkin genelgeyi yayımladı. Başvuru ve ilk taksit için son gün 1 Şubat 2027.",
+  key: { old: "%29", neu: "%18", ks: "SGK borçlarında yıllık tecil faizi" },
+  body: [
+    "2026/24 sayılı genelge, 3 Aralık'ta Resmî Gazete'de yayımlanan Tahsilat Genel Tebliği (Seri: B Sıra No: 21) üzerine hazırlandı. Kapsamda işverenler ile Bağ-Kur'lu sigortalıların Kasım 2026 dahil önceki dönemlere ait prim ve işsizlik sigortası primi borçları, 31 Ocak 2027'ye (tatil nedeniyle 1 Şubat 2027) kadar tebliğ edilip kesinleşmiş idari para cezaları ve bunlara bağlı gecikme cezası ve gecikme zammı var. Özel kanunla yapılandırması süren borçlar kapsam dışında.",
+    "Likidite oranı 0,50'nin üzerinde olanlar en fazla 48 ay, 0,50 ve altında olanlar 72 aya kadar taksit kullanabilecek. 48 aydan uzun taksit isteyenler Çok Zor Durum Raporu ya da Mali Durum Bildirim Formu sunacak; belge sunulmazsa en fazla 48 eşit taksit uygulanacak. 48 aydan uzun planlarda kademeli tecil yapılmayacak.",
+    "Başvurular Tecil Talep Formu ile icra takibini yürüten SGK ünitesine yapılacak. İlk taksitin tamamı en geç 1 Şubat 2027'de ödenmeli; ödenmezse %18 oranından yararlanılamıyor. İlk taksit ödenince icra takibi, haciz ve satış işlemleri duruyor, araçlardaki yakalama şerhleri kalkıyor; mevcut hacizler ise devam ediyor.",
+    "Devam eden tecillerde 3 Aralık'tan sonraki dönem için başvuru aranmadan %18 uygulanacak; daha önce %29 üzerinden ödenen faiz iade edilmeyecek. Likidite oranı 0,50'nin üzerinde olanlar ile çok zor durum raporu olmadan 36 aya kadar tecil yaptıranlar, 1 Şubat 2027'ye kadar başvurarak kalan taksitlerine en fazla 12 taksit ekleyebilecek."
+  ],
+  tbl: { cap: "Azami taksit süreleri", h: ["Durum", "Azami süre"], r: [["Likidite oranı 0,50'nin üzerinde", "48 ay"], ["Likidite oranı 0,50 ve altında", "72 ay"], ["Çok zor durum belgesi sunulmazsa", "48 eşit taksit"]] },
+  who: ["SGK prim borcu bulunan işverenler", "Bağ-Kur'lu sigortalılar", "Mali müşavirler"],
+  todo: ["Tecil Talep Formu ile en geç 1 Şubat 2027'de icra takibini yürüten SGK ünitesine başvurun", "48 aydan uzun taksit istiyorsanız Çok Zor Durum Raporu ya da Mali Durum Bildirim Formunu da sunun", "İlk taksitin tamamını 1 Şubat 2027'ye kadar ödeyin"],
+  warn: "İlk taksit 1 Şubat 2027'ye kadar tamamen ödenmezse %18 tecil faizinden yararlanılamıyor. Aralık 2026 ve sonrasına ait prim borçları bu kapsama girmiyor.",
+  dates: [["2026-12-03", "%18 faizin uygulanmaya başlaması"], ["2027-02-01", "Başvuru ve ilk taksit son günü"]],
+  src: [["MuhasebeTR, SGK Genelgesi 2026/24", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7273"], ["Alomaliye, SGK Genelgesi 2026/24", "https://www.alomaliye.com/2026/12/04/sgk-genelgesi-2026-24-taksitlendirme/"], ["Cumhuriyet, 4.12.2026", "https://www.cumhuriyet.com.tr/ekonomi/sgk-prim-borclarina-72-ay-taksit-imkani-basvurular-icin-son-tarih-aciklandi-2561919"]] },
+
+/* ───────── 5 ARALIK ───────── */
+{ id: "tek-kullanimlik-plastik-yasagi", d: "2026-12-05", kind: "m", cat: ["denetim", "distic", "lojistik"], imp: "yuk",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Yönetmelik", rg: "33451", yur: "Kademeli: 2028 ve 2029",
+  title: "Plastik çatal, kaşık, pipet ve tabakların piyasaya arzı 1 Temmuz 2029'da yasaklanıyor",
+  spot: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik yayımlandı. Okso-bozunur plastik, karıştırıcı ve pamuklu çubukta yasak 1 Temmuz 2028'de, çatal-bıçak-kaşık, pipet, tabak ve EPS kaplarda 1 Temmuz 2029'da başlıyor; ithal edenler de üretici sayılıyor.",
+  key: { kv: "1 Temmuz 2028", ks: "İlk piyasaya arz yasaklarının ve takılı kapak şartının başlangıcı" },
+  body: [
+    "Yönetmelik 2019/904/AB sayılı Direktif dikkate alınarak hazırlandı. Yurt içinde üreten, dolduran, satan veya ithal edenler ile Türkiye'deki hanelere doğrudan satış yapan yurt dışı yerleşik satıcılar üretici sayılıyor. Biyobozunur plastikler ile pişirme, kaynatma veya ısıtma gerektiren gıdaların kap ve ambalajları kapsam dışında.",
+    "Okso-bozunur plastik ürünler ile içecek karıştırıcısı, pamuklu çubuk, yemek çubuğu ve balon çubuğunun piyasaya arzı 1 Temmuz 2028'de; çatal-bıçak-kaşık, pipet, tabak ve genleştirilmiş polistiren (EPS) gıda ve içecek kaplarının piyasaya arzı 1 Temmuz 2029'da yasaklanıyor. Tıbbi Cihaz Yönetmeliği kapsamındaki pipet ve pamuklu çubuklar ile tüketiciye dağıtılmayan endüstriyel ya da profesyonel balonlar yasağın dışında.",
+    "1 Temmuz 2028'den itibaren 3 litreye kadar plastik kapaklı içecek şişeleri ve kompozit içecek ambalajları, kapak kullanım süresince ambalaja takılı kalıyorsa piyasaya sunulabilecek. 1 Ocak 2028'den itibaren ıslak mendil, hijyenik ped, tampon, filtreli tütün mamulü ve içecek bardaklarında atık yönetimi seçeneklerini ve plastiğin çevreye zararını anlatan işaretleme zorunlu olacak.",
+    "Otel, kafe ve restoranların çok kullanımlık seçenekleri öncelikli sunması, müşterinin kendi termosuyla içecek alabilmesi ve ıslak mendilin yalnızca talep edilince verilmesi öngörülüyor. Kargo şirketlerinden gereğinden büyük ve ağır poşet kullanmamaları isteniyor. Piyasa gözetimini Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Ticaret Bakanlığı, tütün ürünlerinde Tarım ve Orman Bakanlığı yapacak; aykırılıklarda Çevre Kanunu ile Ürün Güvenliği ve Teknik Düzenlemeler Kanunu'ndaki idari yaptırımlar uygulanacak."
+  ],
+  tbl: { cap: "Yürürlük takvimi", h: ["Hüküm", "Tarih"], r: [
+    ["Otel, kafe, restoran ve kargo şirketleri için tüketimi azaltma hükümleri", "5 Aralık 2026"],
+    ["Islak mendil, ped, tampon, tütün filtresi ve bardakta işaretleme", "1 Ocak 2028"],
+    ["Okso-bozunur plastik, karıştırıcı, pamuklu çubuk, yemek ve balon çubuğu yasağı", "1 Temmuz 2028"],
+    ["3 litreye kadar şişelerde takılı kapak şartı", "1 Temmuz 2028"],
+    ["Çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", "1 Temmuz 2029"]] },
+  who: ["Plastik ürün üreticileri ve ithalatçıları", "İçecek ve ambalaj üreticileri", "Otel, kafe ve restoranlar", "Kargo şirketleri"],
+  todo: ["Ürettiğiniz ya da ithal ettiğiniz ürünlerin yasak listesinde olup olmadığını ve hangi tarihte yasaklandığını kontrol edin", "3 litreye kadar içecek şişelerinde kapağın 1 Temmuz 2028'den itibaren takılı kalmasını sağlayın", "Islak mendil, ped, tampon ve bardaklarda işaretlemeyi 1 Ocak 2028'e kadar tamamlayın"],
+  warn: "Otel, kafe, restoran ve kargo şirketlerine yönelik tüketimi azaltma hükümleri yayım günü yürürlüğe girdi; yasaklar ise 2028 ve 2029'da başlıyor.",
+  dates: [["2026-12-05", "Yayım; tüketimi azaltma hükümlerinin yürürlüğü"], ["2028-01-01", "İşaretleme zorunluluğu"], ["2028-07-01", "İlk yasaklar ve takılı kapak şartı"], ["2029-07-01", "Çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı"]],
+  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/05/tek-kullanimlik-plastiklere-iliskin-yonetmelik/"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/tek-kullanimlik-plastiklere-iliskin-yonetmelik-N91lr"], ["Memurlar.net, 5.12.2026", "https://www.memurlar.net/haber/1186196/yonetmelik-cikti-plastik-catal-kasik-pipet-ve-tabaklar-yasaklaniyor.html"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -1161,15 +1219,15 @@ const ITEMS = [
 ];
 
 const LEAD = "tahsilat-b21-72-taksit";
-const TOP = ["ab-hibrit-otomobil-kotasi", "gss-prim-borcu-silinmesi", "kasim-2026-enflasyon", "gurbulak-tir-on-beyan"];
+const TOP = ["sgk-tecil-72-ay-genelge", "tek-kullanimlik-plastik-yasagi", "ab-hibrit-otomobil-kotasi", "gurbulak-tir-on-beyan"];
 const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
-const ARCHIVE_PICKS = ["gecikme-zammi-tecil-faizi", "ab-yys-karsilikli-tanima", "bina-yangin-yonetmeligi", "ab-dosek-damping-sorusturmasi"];
+const ARCHIVE_PICKS = ["konaklama-vergisi-2027", "gecikme-zammi-tecil-faizi", "bina-yangin-yonetmeligi", "ab-dosek-damping-sorusturmasi"];
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
   { id: "ab-hibrit-otomobil-kotasi", c: "distic", v: "126.320 araç", l: "AB'nin Türkiye menşeli hibrit otomobillere 200 günlük kotası" },
-  { id: "kasim-2026-ihracat", c: "distic", v: "24,6 mlr $", l: "Kasım ihracatı; geçen yılın aynı ayına göre %9,1 artış" },
-  { id: "gss-prim-borcu-silinmesi", c: "muhasebe", v: "2,2 mn kişi", l: "2017 öncesi GSS prim borcu silinecek kişi sayısı" }
+  { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
+  { id: "tek-kullanimlik-plastik-yasagi", c: "denetim", v: "1 Tem 2029", l: "Plastik çatal, kaşık, pipet ve tabakta piyasaya arz yasağı" }
 ];
 
 const DATES = [
@@ -1187,6 +1245,7 @@ const DATES = [
   { d: "2027-01-01", t: "Gürbulak'ta ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "gurbulak-tir-on-beyan" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
+  { d: "2027-02-01", t: "SGK borçlarında %18 faizli tecil için başvuru ve ilk taksit son günü", s: "SGK Genelgesi 2026/24, 72 aya kadar taksit", c: "muhasebe", id: "sgk-tecil-72-ay-genelge" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 fiziki gümrük müşavirliği (GM) kursu başlıyor", s: "Tek dönem, Baset Temiz liderliğinde; başlangıç Mart 2027, kesin gün duyurulacak. Erken kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
@@ -1195,12 +1254,14 @@ const DATES = [
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
   { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
-  { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" }
+  { d: "2028-07-01", t: "İlk tek kullanımlık plastik yasakları ve takılı kapak şartı", s: "Okso-bozunur plastik, karıştırıcı, pamuklu çubuk, yemek ve balon çubuğu", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" },
+  { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" },
+  { d: "2029-07-01", t: "Plastik çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", s: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" }
 ];
 
 const MARKET = {
-  asof: "3 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "50,89"], ["EUR/TRY", "55,20"], ["Gram altın", "6.166 TL", "Kapalıçarşı"], ["BIST 100", "10.888,20", "3 Aralık kapanışı"]]
+  asof: "4 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "50,99"], ["EUR/TRY", "55,28"], ["Gram altın", "6.104,80 TL"], ["BIST 100", "10.922,46", "4 Aralık kapanışı, %0,31 artış"]]
 };
 
 const SOURCES = [
