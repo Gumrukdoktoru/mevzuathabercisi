@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (29 Kasım – 5 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (30 Kasım – 6 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-11-29", to: "2026-12-05", label: "29 Kasım – 5 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 46,
-  updated: "5 Aralık 2026, 06:06", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği, tek kullanımlık plastiklerde 2028 ve 2029'da başlayacak yasaklar ve AB'nin hibrit otomobil kotası haftanın öne çıkanları." };
+const WEEK = { from: "2026-11-30", to: "2026-12-06", label: "30 Kasım – 6 Aralık 2026", rgCount: 7, kurumCount: 15, srcCount: 55,
+  updated: "6 Aralık 2026, 06:15", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, tek kullanımlık plastik yasakları ve Birleşik Krallık ile Suudi Arabistan'ın Türk çeliğine damping soruşturmaları haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-11-29", rg: "33445", note: "Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-11-30", rg: "33446" },
   { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-03", rg: "33449" },
   { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -941,6 +941,21 @@ const ITEMS = [
   dates: [["2026-12-03", "TBMM Genel Kurulunda kabul"]],
   src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"]] },
 
+{ id: "ab-skdm-beyan-taslak-istisare", d: "2026-12-03", kind: "d", cat: ["distic", "denetim"], imp: "bilgi",
+  kurum: "Avrupa Komisyonu", tur: "Taslak uygulama tüzüğü, kamu istişaresi", rg: null, yur: "Taslak; henüz kabul edilmedi",
+  title: "AB, SKDM beyanının biçimini ve sertifika teslimini düzenleyen taslağı görüşe açtı",
+  spot: "Avrupa Komisyonu, SKDM beyanının standart formatını, SKDM Kayıt Sistemi üzerinden sunulmasını ve sertifika teslimini düzenleyen taslak uygulama tüzüğünü istişareye açtı. Görüşler 17 Aralık 2026'ya kadar verilebilecek.",
+  key: { kv: "17 Aralık", ks: "Taslak uygulama tüzüğüne görüş bildirme için son gün" },
+  body: [
+    "Çimento, Cam, Seramik ve Toprak Ürünleri İhracatçıları Birliği'nin 3 Aralık tarihli yazısına göre taslak; SKDM beyanının ayrıntılı bilgileri de içeren standart formatını, beyanın SKDM Kayıt Sistemi üzerinden sunulma usulünü, teslim edilecek toplam SKDM sertifikası miktarının hesaplanmasında kullanılacak bilgileri ve sertifikaların teslimini düzenliyor.",
+    "Customs Manager'ın aktardığına göre Komisyon taslağı 19 Kasım 2026'da yayımladı; taslak henüz kabul edilmediği için içerdiği usuller kesinleşmiş değil. 2026 ithalatını kapsayan ilk yıllık SKDM beyanı için son tarih 30 Eylül 2027.",
+    "Görüşler Avrupa Komisyonu'nun internet sitesindeki istişare sayfasından iletilebiliyor. Beyanı AB'deki yetkili SKDM beyan sahipleri verecek; gömülü emisyon verisini sağlayan AB dışındaki üreticiler de süreçten etkileniyor."
+  ],
+  who: ["SKDM kapsamındaki ürünleri AB'ye ihraç eden üreticiler", "AB'deki yetkili SKDM beyan sahipleri"],
+  todo: ["Taslakla ilgili görüşünüz varsa Avrupa Komisyonu'nun istişare sayfasından 17 Aralık 2026'ya kadar iletin"],
+  dates: [["2026-11-19", "Taslağın yayımı"], ["2026-12-17", "Görüş bildirme için son gün"], ["2027-09-30", "2026 ithalatı için ilk yıllık SKDM beyanı"]],
+  src: [["OAİB, Çimento, Cam, Seramik ve Toprak Ürünleri İhracatçıları Birliği yazısı, 3.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/2026333-11845.pdf"], ["Customs Manager, taslak SKDM beyan kuralları", "https://www.customsmanager.info/post/eu-cbam-declaration-rules-new-proposal"]] },
+
 /* ───────── 4 ARALIK ───────── */
 { id: "sonradan-kontrol-veri-analitigi", d: "2026-12-04", kind: "m", cat: ["gumruk", "denetim"], imp: "usul",
   kurum: "Ticaret Bakanlığı", tur: "Yönetmelik", rg: "33450", yur: "Yayım günü",
@@ -993,6 +1008,37 @@ const ITEMS = [
   dates: [["2026-12-03", "%18 faizin uygulanmaya başlaması"], ["2027-02-01", "Başvuru ve ilk taksit son günü"]],
   src: [["MuhasebeTR, SGK Genelgesi 2026/24", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7273"], ["Alomaliye, SGK Genelgesi 2026/24", "https://www.alomaliye.com/2026/12/04/sgk-genelgesi-2026-24-taksitlendirme/"], ["Cumhuriyet, 4.12.2026", "https://www.cumhuriyet.com.tr/ekonomi/sgk-prim-borclarina-72-ay-taksit-imkani-basvurular-icin-son-tarih-aciklandi-2561919"]] },
 
+{ id: "uk-kaplamali-celik-damping", d: "2026-12-04", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Birleşik Krallık Ticari Çareler Kurumu (TRA)", tur: "Anti-damping soruşturması", rg: null, yur: "2 Aralık 2026",
+  title: "Birleşik Krallık, Türkiye menşeli kaplamalı çeliğe damping soruşturması açtı",
+  spot: "Birleşik Krallık Ticari Çareler Kurumu (TRA), Türkiye, Hindistan, Tayvan ve Vietnam menşeli çinko ve alüminyum kaplı yassı çelik ürünlerine anti-damping soruşturması başlattı. İhracatçıların soruşturmaya kaydı için son gün 17 Aralık 2026.",
+  key: { kv: "17 Aralık", ks: "Soruşturmaya kayıt (işbirliği bildirimi) için son gün" },
+  body: [
+    "Soruşturma 2 Aralık 2026'da yerli üretici Tata Steel UK'nin başvurusu üzerine açıldı. Kapsamda çinko ve/veya alüminyumla kaplanmış alaşımlı ve alaşımsız yassı haddelenmiş çelik ürünler var. Ankara Demir ve Demir Dışı Metaller İhracatçıları Birliği'nin 4 Aralık tarihli yazısında 7210.41, 7210.49, 7210.61, 7210.69, 7210.70, 7210.90, 7212.30, 7212.40, 7212.50, 7225.92, 7225.99 ve 7226.99 pozisyonları sayılıyor.",
+    "Damping inceleme dönemi 1 Ekim 2025 – 30 Eylül 2026, zarar inceleme dönemi 1 Ekim 2022 – 30 Eylül 2026. Kayıt olan ihracatçı sayısı fazla olursa TRA soruşturmaya dahil edilecek firmaları seçebilecek ve seçilen firmalara soru formu gönderecek.",
+    "SteelOrbis'in aktardığına göre Birleşik Krallık gelir ve gümrük idaresi (HMRC) bu ürünlerin ithalatını 4 Aralık 2026'dan itibaren kayıt altına alıyor; kesin vergi konulursa geçici önlemlerden önceki 90 güne kadar geriye dönük uygulanabilecek. Elektrolitik galvanizli çelik, paslanmaz çelik ve bazı sandviç paneller kapsam dışında."
+  ],
+  who: ["Kaplamalı yassı çelik ihracatçıları", "Demir-çelik üreticileri"],
+  todo: ["Birleşik Krallık'a bu ürünleri ihraç ediyorsanız TRA bildirimindeki bağlantıdan 17 Aralık 2026'ya kadar soruşturmaya kaydolun"],
+  dates: [["2026-12-02", "Soruşturmanın açılışı"], ["2026-12-04", "İthalatın kayıt altına alınmaya başlaması"], ["2026-12-17", "Soruşturmaya kayıt için son gün"]],
+  src: [["OAİB, Ankara Demir ve Demir Dışı Metaller İhracatçıları Birliği yazısı, 4.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/2026227-11883.pdf"], ["GOV.UK, TRA duyurusu, 3.12.2026", "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"], ["SteelOrbis, 3.12.2026", "https://www.steelorbis.com/steel-news/latest-news/uk-launches-ad-probe-on-coated-steel-imports-from-four-countries-1495361.htm"]] },
+
+{ id: "suudi-celik-profil-damping", d: "2026-12-04", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Suudi Arabistan Dış Ticaret Genel İdaresi (GAFT)", tur: "Anti-damping soruşturması, duyuru 15", rg: null, yur: "9 Kasım 2026",
+  title: "Suudi Arabistan, Türkiye menşeli çelik profillere damping soruşturması açtı",
+  spot: "Suudi Arabistan, Türkiye ve Çin menşeli sıcak haddelenmiş hafif ve orta sınıf demir ya da çelik profil, köşebent ve yapısal şekilli ürünlere anti-damping soruşturması başlattı. İhracatçı birliği soruşturmayı 4 Aralık'ta üyelerine duyurdu.",
+  key: { kv: "7216", ks: "Soruşturma kapsamındaki tarife pozisyonu; GAFT tarifesinde 10 alt kod" },
+  body: [
+    "Ankara Demir ve Demir Dışı Metaller İhracatçıları Birliği'nin 4 Aralık tarihli yazısına ekli Suudi Arabistan Dış Ticaret Genel İdaresi (GAFT) notasına göre 15 sayılı soruşturma duyurusu 9 Kasım 2026'da Ümmü'l-Kura Gazetesi'nde yayımlandı.",
+    "Kapsamda GAFT tarifesinin 7216.21.00, 7216.31.10, 7216.32.10, 7216.33.10 ve 7216.40.10 pozisyonlarına bağlı 10 alt kod var. Şikâyetin gizli olmayan nüshası, açılış duyurusu, örnekleme soru formu ve yabancı üretici-ihracatçılara yönelik soru formu GAFT'ın sitesinde yayımlandı.",
+    "Notaya göre firmalar bildirim tarihinden itibaren 15 gün içinde GAFT'ın TRES sistemi üzerinden kayıt olacak ve taahhüt ile yetkilendirme formlarını eksiksiz dolduracak. Soru formlarının cevap süreleri soruşturma duyurusunda yer alıyor."
+  ],
+  who: ["Çelik profil ve köşebent ihracatçıları", "Demir-çelik üreticileri"],
+  todo: ["Suudi Arabistan'a bu ürünleri ihraç ediyorsanız TRES sistemindeki kaydınızı ve soruşturma duyurusundaki cevap sürelerini kontrol edin"],
+  warn: "Birlik yazısında 15 günlük kayıt süresinin başladığı bildirim tarihi yer almıyor. Kayıt ya da belge sunumunda sorun yaşayanlar için GAFT'ın verdiği adres ad-26-iss@gaft.gov.sa.",
+  dates: [["2026-11-09", "Soruşturma duyurusunun yayımı"], ["2026-12-04", "İhracatçı birliğinin duyurusu"]],
+  src: [["OAİB, Ankara Demir ve Demir Dışı Metaller İhracatçıları Birliği yazısı, 4.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/2026228-11895.pdf"]] },
+
 /* ───────── 5 ARALIK ───────── */
 { id: "tek-kullanimlik-plastik-yasagi", d: "2026-12-05", kind: "m", cat: ["denetim", "distic", "lojistik"], imp: "yuk",
   kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Yönetmelik", rg: "33451", yur: "Kademeli: 2028 ve 2029",
@@ -1016,6 +1062,24 @@ const ITEMS = [
   warn: "Otel, kafe, restoran ve kargo şirketlerine yönelik tüketimi azaltma hükümleri yayım günü yürürlüğe girdi; yasaklar ise 2028 ve 2029'da başlıyor.",
   dates: [["2026-12-05", "Yayım; tüketimi azaltma hükümlerinin yürürlüğü"], ["2028-01-01", "İşaretleme zorunluluğu"], ["2028-07-01", "İlk yasaklar ve takılı kapak şartı"], ["2029-07-01", "Çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı"]],
   src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/05/tek-kullanimlik-plastiklere-iliskin-yonetmelik/"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/tek-kullanimlik-plastiklere-iliskin-yonetmelik-N91lr"], ["Memurlar.net, 5.12.2026", "https://www.memurlar.net/haber/1186196/yonetmelik-cikti-plastik-catal-kasik-pipet-ve-tabaklar-yasaklaniyor.html"]] },
+
+{ id: "dis-ticaret-denetim-11-ay-2026", d: "2026-12-05", kind: "g", cat: ["gumruk", "denetim"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Bakanlık açıklaması", rg: null, yur: "5 Aralık 2026",
+  title: "Gümrükte sonradan ve ikincil kontrollerde 11 ayda 18,6 milyar TL ek tahakkuk ve ceza",
+  spot: "Ticaret Bakanlığı, 2026'nın ilk 11 ayında sonradan ve ikincil kontrol denetimleri sonucunda iptaller hariç 18,6 milyar TL ek tahakkuk ve ceza kararı düzenlendiğini açıkladı. Tutar geçen yılın aynı dönemine göre %71 arttı.",
+  key: { kv: "18,6 milyar TL", ks: "2026'nın ilk 11 ayında ek tahakkuk ve ceza, iptaller hariç" },
+  body: [
+    "Bakanlığın 5 Aralık'taki açıklamasına göre 18 bölge müdürlüğünün kontrol şubelerince yürütülen ikincil kontrolde 183.887 gümrük beyannamesi denetlendi. İhlal saptanan firma sayısı 4.452, bu firmaların tescil ettirdiği beyanname sayısı 34.626 oldu; 972 ikincil kontrol raporu düzenlendi ve 16,9 milyar TL ek tahakkuk ve ceza kararı alındı.",
+    "Bakanlık müfettişlerinin yaptığı sonradan kontrol firma denetimlerinde ise ihlal belirlenen 206 firmaya toplam 1,7 milyar TL ek tahakkuk ve ceza uygulandı. Çalışmaları Ticaret Araştırmaları ve Risk Değerlendirme Genel Müdürlüğü koordine ediyor.",
+    "Açıklamada 4 Aralık'ta yayımlanan Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliği değişikliğine de yer verildi. Bakanlık; yapay zekâ ve makine öğrenmesi gibi ileri veri analitiği tekniklerinin ilk kez mevzuatta anıldığını, ikincil kontrolün ilk kez yönetmelikle tanımlandığını ve her yıl toplanan Sonradan Kontrol Komisyonu'nun katılımcı sayısının artırılacağını bildirdi."
+  ],
+  tbl: { cap: "2026'nın ilk 11 ayında denetim sonuçları", h: ["Denetim", "Kapsam", "Ek tahakkuk ve ceza"], r: [
+    ["İkincil kontrol (bölge müdürlükleri)", "183.887 beyanname denetlendi; 4.452 firmada ihlal", "16,9 milyar TL"],
+    ["Sonradan kontrol (müfettişler)", "206 firmada ihlal", "1,7 milyar TL"],
+    ["Toplam, iptaller hariç", "Geçen yılın aynı dönemine göre %71 artış", "18,6 milyar TL"]] },
+  who: ["İthalatçılar ve ihracatçılar", "Gümrük müşavirleri"],
+  dates: [["2026-12-05", "Bakanlık açıklaması"]],
+  src: [["Anadolu Ajansı, 5.12.2026", "https://www.aa.com.tr/tr/ekonomi/dis-ticaret-mevzuatina-aykiri-davranan-firmalara-11-ayda-18-6-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi/4148587"], ["Manşet Haber, 5.12.2026", "https://mansethaber.com/haber/ticaret-bakanligi-2026-yili-dis-ticaret-denetim-sonuclarini-acikladi"], ["Habermeydan, 5.12.2026", "https://www.habermeydan.com/ekonomi/gumruk-denetiminde-yapay-zeka-donemi-11-ayda-186-milyar-tllik-ceza-ve-ek-tahakkuk-karari-h232238/"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -1228,7 +1292,7 @@ const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
   { id: "ab-hibrit-otomobil-kotasi", c: "distic", v: "126.320 araç", l: "AB'nin Türkiye menşeli hibrit otomobillere 200 günlük kotası" },
   { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
-  { id: "tek-kullanimlik-plastik-yasagi", c: "denetim", v: "1 Tem 2029", l: "Plastik çatal, kaşık, pipet ve tabakta piyasaya arz yasağı" }
+  { id: "dis-ticaret-denetim-11-ay-2026", c: "gumruk", v: "18,6 mlr TL", l: "11 ayda sonradan ve ikincil kontrolde ek tahakkuk ve ceza" }
 ];
 
 const DATES = [
@@ -1240,6 +1304,8 @@ const DATES = [
   { d: "2026-12-01", t: "Borçlu listeleri vergi dairelerinde", s: "1–15 Aralık; GİB sitesinde 16–30 Aralık", c: "vergi", id: "vuk-597-borclu-listesi" },
   { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
+  { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
+  { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
