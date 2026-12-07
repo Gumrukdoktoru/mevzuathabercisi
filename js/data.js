@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (30 Kasım – 6 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (1–7 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-11-30", to: "2026-12-06", label: "30 Kasım – 6 Aralık 2026", rgCount: 7, kurumCount: 15, srcCount: 55,
-  updated: "6 Aralık 2026, 06:15", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, tek kullanımlık plastik yasakları ve Birleşik Krallık ile Suudi Arabistan'ın Türk çeliğine damping soruşturmaları haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-01", to: "2026-12-07", label: "1–7 Aralık 2026", rgCount: 7, kurumCount: 15, srcCount: 53,
+  updated: "7 Aralık 2026, 06:15", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, tek kullanımlık plastik yasakları, AB'nin hibrit otomobil kotası ve ABD'nin Türk krom trioksitine %40,88'lik damping vergisi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-11-30", rg: "33446" },
   { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-03", rg: "33449" },
   { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1039,6 +1039,28 @@ const ITEMS = [
   dates: [["2026-11-09", "Soruşturma duyurusunun yayımı"], ["2026-12-04", "İhracatçı birliğinin duyurusu"]],
   src: [["OAİB, Ankara Demir ve Demir Dışı Metaller İhracatçıları Birliği yazısı, 4.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/2026228-11895.pdf"]] },
 
+{ id: "abd-krom-trioksit-damping", d: "2026-12-04", kind: "m", cat: ["distic"], imp: "yuk",
+  kurum: "ABD Ticaret Bakanlığı", tur: "Anti-damping vergisi kararı", rg: null, yur: "4 Aralık 2026",
+  title: "ABD, Türkiye menşeli krom trioksite %40,88 anti-damping vergisi uyguluyor",
+  spot: "ABD Ticaret Bakanlığı, Türkiye ve Hindistan menşeli krom trioksite anti-damping vergisi kararını 4 Aralık'ta Federal Register'da yayımladı. Şişecam dahil bütün Türk üretici ve ihracatçılar için oran %40,88.",
+  key: { kv: "%40,88", ks: "Türkiye menşeli krom trioksitte Şişecam ve diğer tüm üreticiler için damping marjı" },
+  body: [
+    "Karar, American Chrome & Chemicals'ın başvurusuyla 30 Aralık 2025'te açılan soruşturmanın son adımı. ABD Ticaret Bakanlığı nihai damping kararlarını 8 Ekim'de yayımlamıştı; ABD Uluslararası Ticaret Komisyonu (ITC) da Türkiye ve Hindistan'dan yapılan ithalatın ABD sanayisine maddi zarar verdiği yönündeki nihai kararını 23 Kasım'da Bakanlığa bildirdi.",
+    "Türkiye Şişe ve Cam Fabrikaları A.Ş. ile kararda adı geçmeyen diğer Türk üreticiler için oran %40,88; oran olumsuz çıkarımlı mevcut veriler kullanılarak belirlendi. Hindistan'da Vishnu Chemicals ve diğer üreticiler için damping marjı %14,44, sübvansiyon düzeltmesiyle nakit teminat oranı %11,82.",
+    "Kapsamda kuru ya da çözelti hâldeki krom trioksit ile ağırlıkça en az %90 krom trioksit içeren karışımlar var; ürün ABD tarifesinde 2819.10.0000 alt pozisyonunda yer alıyor. Üçüncü ülkede karıştırma, pul hâline getirme, suyla karıştırma ya da ambalajlama ürünü kapsam dışına çıkarmıyor.",
+    "Ön kararlar 22 Mayıs 2026'da yayımlanmış, geçici önlemlerin süresi ihracatçıların talebiyle altı aya uzatılmıştı. Geçici önlemlerin sona erdiği 18 Kasım ile ITC kararının Federal Register'da yayımlanmasından önceki gün arasında yapılan girişlere damping vergisi uygulanmayacak. Endeks24'e göre nakit teminat tahsilatı 27 Kasım'da yeniden başladı."
+  ],
+  tbl: { cap: "Damping marjları", h: ["Ülke", "Üretici", "Damping marjı"], r: [
+    ["Türkiye", "Türkiye Şişe ve Cam Fabrikaları A.Ş.", "%40,88"],
+    ["Türkiye", "Diğer tüm üreticiler", "%40,88"],
+    ["Hindistan", "Vishnu Chemicals Limited", "%14,44"],
+    ["Hindistan", "Diğer tüm üreticiler", "%14,44"]] },
+  who: ["Krom kimyasalları üreticileri ve ihracatçıları", "ABD'ye kimyasal ihraç eden firmalar"],
+  todo: ["ABD'ye sattığınız ürünün 2819.10.0000 alt pozisyonunda ve kararın kapsam tanımında olup olmadığını kontrol edin", "Üçüncü ülkede karıştırılan ya da ambalajlanan sevkiyatların da kapsamda kalabileceğini hesaba katın"],
+  warn: "Muafiyet yalnızca 18 Kasım ile ITC kararının yayımından önceki gün arasındaki girişleri kapsıyor; 22 Mayıs 2026'dan bu yana yapılan ve henüz tasfiye edilmemiş diğer girişler vergi hesabına tabi.",
+  dates: [["2026-05-22", "Ön karar ve geçici önlem"], ["2026-11-18", "Geçici önlemlerin sona ermesi"], ["2026-12-04", "Anti-damping vergisi kararının yayımı ve yürürlüğü"]],
+  src: [["Federal Register, 4.12.2026 (91 FR 79655)", "https://www.federalregister.gov/documents/2026/12/04/2026-24568/chromium-trioxide-from-india-and-the-republic-of-trkiye-antidumping-duty-orders"], ["Endeks24, 5.12.2026", "https://www.endeks24.com/abd-turk-krom-trioksitine-yuzde-40-88-anti-damping-vergisi-getirdi"]] },
+
 /* ───────── 5 ARALIK ───────── */
 { id: "tek-kullanimlik-plastik-yasagi", d: "2026-12-05", kind: "m", cat: ["denetim", "distic", "lojistik"], imp: "yuk",
   kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Yönetmelik", rg: "33451", yur: "Kademeli: 2028 ve 2029",
@@ -1286,7 +1308,7 @@ const ITEMS = [
 const LEAD = "tahsilat-b21-72-taksit";
 const TOP = ["sgk-tecil-72-ay-genelge", "tek-kullanimlik-plastik-yasagi", "ab-hibrit-otomobil-kotasi", "gurbulak-tir-on-beyan"];
 const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
-const ARCHIVE_PICKS = ["konaklama-vergisi-2027", "gecikme-zammi-tecil-faizi", "bina-yangin-yonetmeligi", "ab-dosek-damping-sorusturmasi"];
+const ARCHIVE_PICKS = ["gurcistan-transit-hizmet-bedeli", "konaklama-vergisi-2027", "gecikme-zammi-tecil-faizi", "bina-yangin-yonetmeligi"];
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
@@ -1304,8 +1326,10 @@ const DATES = [
   { d: "2026-12-01", t: "Borçlu listeleri vergi dairelerinde", s: "1–15 Aralık; GİB sitesinde 16–30 Aralık", c: "vergi", id: "vuk-597-borclu-listesi" },
   { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
+  { d: "2026-12-09", t: "Asgari Ücret Tespit Komisyonu ilk toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı duyurusu; asgari ücretin 31 Aralık'a kadar belirlenmesi gerekiyor", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582" },
   { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
   { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
+  { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
