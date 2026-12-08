@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (1–7 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (2–8 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-01", to: "2026-12-07", label: "1–7 Aralık 2026", rgCount: 7, kurumCount: 15, srcCount: 53,
-  updated: "7 Aralık 2026, 06:15", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, tek kullanımlık plastik yasakları, AB'nin hibrit otomobil kotası ve ABD'nin Türk krom trioksitine %40,88'lik damping vergisi haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-02", to: "2026-12-08", label: "2–8 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 49,
+  updated: "8 Aralık 2026, 07:00", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, döviz dönüşüm desteğinde 100 milyon TL'lik üst sınır, tek kullanımlık plastik yasakları ve 1 Ocak'ta yürürlüğe girecek araç kiralama kuralları haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-01", rg: "33447", note: "Bir üniversite yönetmeliği, kamu kurumlarının genel amaçlı mali raporlamasının kavramsal çerçevesine ilişkin kurul kararı ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-03", rg: "33449" },
   { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -856,6 +856,27 @@ const ITEMS = [
   dates: [["2026-12-02", "UND duyurusu"], ["2027-01-01", "Uygulamanın başlangıcı"]],
   src: [["UND duyurusu, 2.12.2026", "https://www.und.org.tr/medya-detay/duyurular/on-beyan-uygulamasi-araclar-gurbulak-gumruk-sahasina-gelmeden-once-lrn-nin-olusturulmasi-ve-tir-on-beyan-verilerinin-iletilmesi-hakkinda"], ["Ekonomi Politikası, 1.12.2026", "https://ekonomipolitikasi.com.tr/gurbulakta-gunluk-arac-girisi-180den-400e-yukseldi/"], ["TIR Ön Beyan Programı kılavuzu", "https://uygulama.gtb.gov.tr/TIRCUS/Content/Manuals/UserManual_TR.pdf"]] },
 
+{ id: "doviz-donusum-destegi-100-milyon", d: "2026-12-02", kind: "m", cat: ["finans", "distic"], imp: "kolay",
+  kurum: "TCMB", tur: "Uygulama talimatı değişikliği", rg: null, yur: "30 Kasım 2026",
+  title: "Döviz dönüşüm desteğinde son çeyrek üst sınırı 25 milyon TL'den 100 milyon TL'ye çıktı",
+  spot: "Merkez Bankası, ihracatçıların yurt dışı kaynaklı dövizlerini Türk lirasına çevirmesine verilen desteğin uygulama talimatını 30 Kasım'da değiştirdi. 1 Ekim–31 Aralık 2026 döneminde firma başına azami destek 25 milyon TL'den 100 milyon TL'ye yükseldi.",
+  key: { old: "25 milyon TL", neu: "100 milyon TL", ks: "1 Ekim–31 Aralık 2026 döneminde firma başına azami destek" },
+  body: [
+    "Değişiklik, Firmaların Yurt Dışı Kaynaklı Dövizlerinin Türk Lirasına Dönüşümünün Desteklenmesi Hakkında Tebliğ'e ilişkin uygulama talimatında yapıldı; Doğu Anadolu İhracatçılar Birliği 2 Aralık'ta üyelerine duyurdu. Talimata göre bir firmanın limit kullanım döneminde yararlanabileceği destek en çok 100 milyon TL. Son çeyreğe uygulanan kıst dönem sınırlaması kaldırıldığından bu tutar 1 Ekim–31 Aralık 2026 dönemi için de geçerli oldu.",
+    "Katma değer esaslı firma satış limitinde firma kârlılığı ve iş gücü maliyeti kalemleri 30 Kasım'dan itibaren 1,5 katsayısıyla çarpılacak. Hesaplanan satış limitine 1 Ekim–31 Aralık 2026 dönemi için 0,25 katsayısı uygulanmaya devam ediyor.",
+    "Tedarikçi ya da imalatçı hesabına gelen peşin ihracat bedellerinde, belgelerin süresi içinde aracı bankaya sunulması şartıyla destekten yararlanılabilecek. Aracı ihracatçı dış ticaret sermaye şirketi ya da sektörel dış ticaret şirketiyse ya da tedarikçi ürünü üretebildiğini kapasite raporuyla belgelerse ihraç kayıtlı fatura şartı aranmayacak; destek aracı bankaca doğrudan tedarikçi ya da imalatçının hesabına aktarılacak.",
+    "Birliğin hatırlattığı önceki değişikliklere göre döviz pozisyonu bildirim formu belge tarihinden itibaren üç ay geçerli ve destekten yararlanmak için firmanın döviz pozisyonu oranı %10'u aşmamalı. Form ve belgeler e-imzalı ya da mevzuata uygun dijital onaylı olarak kabul edilebiliyor."
+  ],
+  tbl: { cap: "Değişen başlıca hükümler", h: ["Hüküm", "Yeni durum"], r: [
+    ["Firma başına azami destek, 1 Ekim–31 Aralık 2026", "25 milyon TL'den 100 milyon TL'ye çıktı"],
+    ["Satış limitinde kârlılık ve iş gücü maliyeti", "30 Kasım'dan itibaren 1,5 katsayısıyla çarpılıyor"],
+    ["Hesaplanan satış limiti, 1 Ekim–31 Aralık 2026", "0,25 katsayısı sürüyor"],
+    ["DTSŞ ya da SDŞ aracılığıyla ihracatta tedarikçi faturası", "İhraç kayıtlı olma şartı aranmıyor"]] },
+  who: ["İhracatçılar", "Dış ticaret sermaye şirketleri ve sektörel dış ticaret şirketleri", "İhracatçıya mal veren tedarikçi ve imalatçılar", "Bankaların dış ticaret birimleri"],
+  todo: ["Son çeyrekte yararlanabileceğiniz destek tutarını 100 milyon TL'lik üst sınıra göre yeniden hesaplayın", "Tedarikçi ya da imalatçı olarak destek alacaksanız belgeleri öngörülen süre içinde aracı bankaya sunun", "Döviz pozisyonu bildirim formunun üç aylık geçerlilik süresini ve %10'luk döviz pozisyonu oranı şartını kontrol edin"],
+  dates: [["2026-11-30", "Uygulama talimatı değişikliği"], ["2026-12-02", "İhracatçı birliğinin duyurusu"], ["2026-12-31", "1 Ekim–31 Aralık 2026 döneminin sonu"]],
+  src: [["DAİB duyurusu, 2.12.2026", "https://daib.org.tr/doviz-donusum-destegi-uygulama-talimatinda-yapilan-degisiklik/"], ["TCMB uygulama talimatı, 30.11.2026 (DAİB eki)", "https://daib.org.tr/wp-content/uploads/2026/12/TCMB-30.11.2026-TARIHLI-TEBLIGE-ILISKIN-UYGULAMA-TALIMATI.pdf"], ["Rayhaber, 5.12.2026", "https://rayhaber.com/2026/12/merkez-bankasindan-ihracatcilara-100-milyon-tllik-doviz-donusum-destegi/"]] },
+
 /* ───────── 3 ARALIK ───────── */
 { id: "tahsilat-b21-72-taksit", d: "2026-12-03", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
   kurum: "Gelir İdaresi Başkanlığı", tur: "Tahsilat Genel Tebliği B-21", rg: "33449", yur: "Yayım günü",
@@ -1103,6 +1124,28 @@ const ITEMS = [
   dates: [["2026-12-05", "Bakanlık açıklaması"]],
   src: [["Anadolu Ajansı, 5.12.2026", "https://www.aa.com.tr/tr/ekonomi/dis-ticaret-mevzuatina-aykiri-davranan-firmalara-11-ayda-18-6-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi/4148587"], ["Manşet Haber, 5.12.2026", "https://mansethaber.com/haber/ticaret-bakanligi-2026-yili-dis-ticaret-denetim-sonuclarini-acikladi"], ["Habermeydan, 5.12.2026", "https://www.habermeydan.com/ekonomi/gumruk-denetiminde-yapay-zeka-donemi-11-ayda-186-milyar-tllik-ceza-ve-ek-tahakkuk-karari-h232238/"]] },
 
+/* ───────── 7 ARALIK ───────── */
+{ id: "arac-kiralama-yonetmeligi-yururluk", d: "2026-12-07", kind: "d", cat: ["lojistik", "denetim"], imp: "yuk",
+  kurum: "Ticaret Bakanlığı", tur: "Bakanlık açıklaması", rg: null, yur: "1 Ocak 2027",
+  title: "Araç kiralama yönetmeliği 1 Ocak'ta yürürlüğe giriyor; yetki belgesi için süre 1 Temmuz",
+  spot: "Ticaret Bakanlığı, 15 Ağustos'ta yayımlanan Motorlu Kara Taşıtlarının Kiralanması Hakkında Yönetmelik'in 1 Ocak 2027'de yürürlüğe gireceğini duyurdu. Faaliyetteki işletmeler yetki belgesini 1 Temmuz 2027'ye kadar almalı; yaş, kilometre ve asgari filo şartlarına uyum için 1 Ocak 2028'e kadar süre var.",
+  key: { kv: "1 Ocak 2027", ks: "Tüketiciyi koruyan hükümlerin ve Kiralama Bilgi Sistemi'nin başlangıcı" },
+  body: [
+    "Yönetmelik 15 Ağustos 2026 tarihli ve 33341 sayılı Resmî Gazete'de yayımlandı. Bakanlık 7 Aralık'taki açıklamasında tüketiciyi koruyan hükümlerin ve Motorlu Kara Taşıtı Kiralama Bilgi Sistemi'nin 1 Ocak 2027'de devreye gireceğini bildirdi; işletmelerden uyum süreçlerini bu takvime göre planlamalarını istedi.",
+    "Tüketiciye yapılan kiralamalarda depozito süreyle sınırlanıyor: 6 gün ve daha kısa kiralamalarda en çok 3 günlük, 7 ile 29 gün arasındaki kiralamalarda en çok 7 günlük kira bedeli alınabilecek ve depozito araç tesliminden sonra en geç 7 gün içinde iade edilecek. Ön ödemeli rezervasyonda teslimden önceki son 24 saat dışında yapılan iptallerden kesinti yapılamayacak. Zorunlu mali sorumluluk sigortası ile kasko ya da işletme güvencesi kira bedeline dahil olacak.",
+    "Hasar bedeli istenebilmesi için hasarın bağımsız bir ekspertiz raporuyla belgelenmesi gerekecek; işletme personelinin hazırladığı rapor kabul edilmeyecek. Olağan kullanımdan doğan yıpranma ile tahkim ya da yargı kararına dayanmayan değer kaybı tüketiciye yansıtılamayacak.",
+    "Model yılına göre 6 yaşını aşan araçlar ile benzinli ve dizel araçlarda 180 bin, elektrikli araçlarda 300 bin kilometreyi aşanlar kiraya verilemeyecek. Büyükşehirlerin nüfusu 30 bini geçen ilçelerinde filoda en az 10 araç ve biri yerli üretim olmak üzere en az 2 hibrit ya da elektrikli araç aranacak; diğer yerlerde asgari filo 5 araç. Elektronik platformlar da kapsama alındı."
+  ],
+  tbl: { cap: "Geçiş takvimi", h: ["Hüküm", "Tarih"], r: [
+    ["Tüketiciyi koruyan hükümler ve Kiralama Bilgi Sistemi", "1 Ocak 2027"],
+    ["Faaliyetteki işletmelerin yetki belgesi alması ve platform sözleşmelerinin uyumu", "1 Temmuz 2027"],
+    ["Faaliyetteki işletmeler için yaş, kilometre ve asgari filo şartları", "1 Ocak 2028"]] },
+  who: ["Araç kiralama işletmeleri", "Araç ilan ve aracı platformları", "Kısa süreli araç kiralayan tüketiciler"],
+  todo: ["Depozito, iptal, hasar ve sigorta koşullarınızı 1 Ocak 2027'ye kadar yönetmeliğe göre güncelleyin", "Faaliyetteki bir işletmeyseniz yetki belgesini 1 Temmuz 2027'ye kadar alın", "Filonuzu yaş, kilometre ve asgari araç şartlarına 1 Ocak 2028'e kadar uyumlu hâle getirin"],
+  warn: "Yetki belgesi olmayan işletmeler araç ilan ve aracı platformlarında yer alamayacak; mevcut platform sözleşmelerinin de 1 Temmuz 2027'ye kadar uyumlu hâle getirilmesi gerekiyor.",
+  dates: [["2026-08-15", "Yönetmeliğin yayımı"], ["2026-12-07", "Bakanlık açıklaması"], ["2027-01-01", "Yürürlük"], ["2027-07-01", "Yetki belgesi için son gün"], ["2028-01-01", "Yaş, kilometre ve filo şartlarına uyum süresinin sonu"]],
+  src: [["Ekonomist, 7.12.2026", "https://www.ekonomist.com.tr/gundem/arac-kiralamada-yeni-donem-basliyor-1-ocak-2027-den-itibaren-neler-degisecek--81672"], ["Son Dakika, 7.12.2026", "https://www.sondakika.com/guncel/haber-ticaret-bakanligi-arac-kiralama-yonetmeligi-1-ocak-20498448/"], ["Anka Haber, 7.12.2026", "https://ankahaber.net/haber/arac-kiralanmasina-iliskin-yeni-yonetmelik-1-ocak-2027-de-yururluge-giriyor-55d3d410"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1306,13 +1349,13 @@ const ITEMS = [
 ];
 
 const LEAD = "tahsilat-b21-72-taksit";
-const TOP = ["sgk-tecil-72-ay-genelge", "tek-kullanimlik-plastik-yasagi", "ab-hibrit-otomobil-kotasi", "gurbulak-tir-on-beyan"];
+const TOP = ["sgk-tecil-72-ay-genelge", "doviz-donusum-destegi-100-milyon", "tek-kullanimlik-plastik-yasagi", "gurbulak-tir-on-beyan"];
 const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
-const ARCHIVE_PICKS = ["gurcistan-transit-hizmet-bedeli", "konaklama-vergisi-2027", "gecikme-zammi-tecil-faizi", "bina-yangin-yonetmeligi"];
+const ARCHIVE_PICKS = ["ab-hibrit-otomobil-kotasi", "bulgaristan-yeni-sinir-kapisi", "gurcistan-transit-hizmet-bedeli", "konaklama-vergisi-2027"];
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
-  { id: "ab-hibrit-otomobil-kotasi", c: "distic", v: "126.320 araç", l: "AB'nin Türkiye menşeli hibrit otomobillere 200 günlük kotası" },
+  { id: "doviz-donusum-destegi-100-milyon", c: "finans", v: "100 mn TL", old: "25 mn TL", l: "Döviz dönüşüm desteğinde son çeyrek firma üst sınırı" },
   { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
   { id: "dis-ticaret-denetim-11-ay-2026", c: "gumruk", v: "18,6 mlr TL", l: "11 ayda sonradan ve ikincil kontrolde ek tahakkuk ve ceza" }
 ];
@@ -1327,10 +1370,13 @@ const DATES = [
   { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
   { d: "2026-12-09", t: "Asgari Ücret Tespit Komisyonu ilk toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı duyurusu; asgari ücretin 31 Aralık'a kadar belirlenmesi gerekiyor", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582" },
+  { d: "2026-12-10", t: "TCMB faiz kararı", s: "Para Politikası Kurulu kararı saat 14.00'te açıklanacak; politika faizi %36", c: "finans", u: "https://www.endeks24.com/bist-100-haftaya-10-895-puanla-basladi-fed-ve-tcmb-kararlari-bu-hafta" },
   { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
   { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
+  { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
+  { d: "2027-01-01", t: "Araç kiralama yönetmeliği yürürlüğe giriyor", s: "Depozito, iptal ve hasar kuralları; Kiralama Bilgi Sistemi devreye giriyor", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
   { d: "2027-01-01", t: "Gürbulak'ta ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "gurbulak-tir-on-beyan" },
@@ -1343,16 +1389,18 @@ const DATES = [
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı fiziki kursu başlıyor", s: "1. dönem, Ramazan Bayramı sonrası; Gayrettepe, Altınbaş Üniversitesi, 09.00–14.00; eğitmen Erkan Yavuz; ders kitabı, soru bankası ve genel kültür videoları dahil. Bilgi: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavirliği online eğitimi başlıyor", s: "Ramazan Bayramı sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
+  { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
   { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
+  { d: "2028-01-01", t: "Araç kiralamada yaş, kilometre ve filo şartlarına uyum süresi doluyor", s: "Faaliyetteki işletmeler için geçiş süresinin sonu", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2028-07-01", t: "İlk tek kullanımlık plastik yasakları ve takılı kapak şartı", s: "Okso-bozunur plastik, karıştırıcı, pamuklu çubuk, yemek ve balon çubuğu", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" },
   { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" },
   { d: "2029-07-01", t: "Plastik çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", s: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" }
 ];
 
 const MARKET = {
-  asof: "4 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "50,99"], ["EUR/TRY", "55,28"], ["Gram altın", "6.104,80 TL"], ["BIST 100", "10.922,46", "4 Aralık kapanışı, %0,31 artış"]]
+  asof: "7 Aralık kapanışı, kaynak Aposto ve CNBC-e",
+  items: [["USD/TRY", "50,99"], ["EUR/TRY", "55,48"], ["Gram altın", "6.233 TL"], ["BIST 100", "10.692,37", "7 Aralık kapanışı, %2,11 düşüş"]]
 };
 
 const SOURCES = [
