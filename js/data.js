@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (2–8 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (3–9 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-02", to: "2026-12-08", label: "2–8 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 49,
-  updated: "8 Aralık 2026, 07:00", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, döviz dönüşüm desteğinde 100 milyon TL'lik üst sınır, tek kullanımlık plastik yasakları ve 1 Ocak'ta yürürlüğe girecek araç kiralama kuralları haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-03", to: "2026-12-09", label: "3–9 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 50,
+  updated: "9 Aralık 2026, 06:08", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, Irak'ın tüm ithal mallara %5'lik tek gümrük oranına geçmesi, tek kullanımlık plastik yasakları ve SPK'nın Yatırımcı Tazmin Merkezi aidatlarını %50 artırması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-02", rg: "33448", note: "Bir üniversite yönetmeliği ve 7 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-03", rg: "33449" },
   { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1146,6 +1146,38 @@ const ITEMS = [
   dates: [["2026-08-15", "Yönetmeliğin yayımı"], ["2026-12-07", "Bakanlık açıklaması"], ["2027-01-01", "Yürürlük"], ["2027-07-01", "Yetki belgesi için son gün"], ["2028-01-01", "Yaş, kilometre ve filo şartlarına uyum süresinin sonu"]],
   src: [["Ekonomist, 7.12.2026", "https://www.ekonomist.com.tr/gundem/arac-kiralamada-yeni-donem-basliyor-1-ocak-2027-den-itibaren-neler-degisecek--81672"], ["Son Dakika, 7.12.2026", "https://www.sondakika.com/guncel/haber-ticaret-bakanligi-arac-kiralama-yonetmeligi-1-ocak-20498448/"], ["Anka Haber, 7.12.2026", "https://ankahaber.net/haber/arac-kiralanmasina-iliskin-yeni-yonetmelik-1-ocak-2027-de-yururluge-giriyor-55d3d410"]] },
 
+/* ───────── 8 ARALIK ───────── */
+{ id: "irak-tek-oranli-gumruk-tarifesi", d: "2026-12-08", kind: "m", cat: ["distic", "gumruk"], imp: "bilgi",
+  kurum: "Irak Hükümeti", tur: "Bakanlar Kurulu kararı", rg: null, yur: "1 Aralık 2026",
+  title: "Irak, 1 Aralık'tan itibaren tüm ithal mallara tek oranlı %5 gümrük vergisi uyguluyor",
+  spot: "Ticaret Bakanlığı'nın ihracatçı birliklerine ilettiği yazıya göre Irak, ithal edilen tüm mallara 1 Aralık 2026'dan itibaren tek oran olarak %5 gümrük vergisi uyguluyor. Yıl başında yürürlüğe giren kademeli tarifede oranlar %30'a kadar çıkıyordu; %5'in altındaki ürünlerin durumu henüz netleşmedi.",
+  key: { old: "%0,5 – %30", neu: "%5", ks: "Irak'ta ithal mallara uygulanan gümrük vergisi; tek oran 1 Aralık'tan beri" },
+  body: [
+    "Doğu Anadolu İhracatçılar Birliği'nin 8 Aralık'ta duyurduğu Ticaret Bakanlığı İhracat Genel Müdürlüğü yazısına göre Irak Başbakanlık Basın Ofisi 27 Kasım'da, 1 Aralık 2026'dan itibaren ithal edilen tüm mallara tek oran olarak %5 gümrük vergisi uygulanacağını açıkladı. Irak 2026 başında ürün grubuna göre %0,5 ile %30 arasında değişen kademeli bir tarifeye geçmişti.",
+    "Irak Gümrükler Genel Kurumu Genel Müdürü Thamer Qasim Dawood, 2026 yılı 677 sayılı Bakanlar Kurulu kararına dayanan oranın 1 Aralık'tan itibaren ASYCUDA sistemi üzerinden bütün gümrük kapılarında aynı anda uygulandığını ve %10 ile %30'luk oranların kalmadığını söyledi.",
+    "Yerli sanayinin hammaddeleri ile yerli üretim projelerinin üretim hatları yeni oranın dışında tutuldu; hammaddelerde %1'lik oran değişmedi. Yumurta, tavuk ve et 31 Aralık'a kadar gümrük vergisinden muaf.",
+    "Bakanlık yazısına göre mevcut oranı %5'in altında olan ürünlerde nasıl bir uygulama yapılacağı ve Irak Kürt Bölgesel Yönetimi'ndeki gümrük idarelerinin talimatı ne zaman alacağı henüz belli değil. Irak Gümrükler Genel Kurumu ise %5'lik tarifenin tüm sınır kapılarında uygulanacağını bildirdi."
+  ],
+  who: ["Irak'a ihracat yapan firmalar", "Irak pazarına fiyat teklifi veren üreticiler"],
+  warn: "Mevcut oranı %5'in altında olan ürünlerde uygulama, Irak Kürt Bölgesel Yönetimi gümrüklerinde başlangıç zamanı ve otomobillerin yeni orana dahil olup olmadığı henüz netleşmedi.",
+  dates: [["2026-11-27", "Irak Başbakanlığının açıklaması"], ["2026-12-01", "Tek oranlı tarifenin uygulanmaya başlaması"], ["2026-12-08", "İhracatçı birliklerinin duyurusu"], ["2026-12-31", "Yumurta, tavuk ve ette muafiyetin sonu"]],
+  src: [["DAİB, Sirküler 2026-646, 8.12.2026", "https://daib.org.tr/irak-yeni-gumruk-tarifesi/"], ["964media, 1.12.2026", "https://en.964media.com/56652/"], ["Rudaw, 27.11.2026", "https://www.rudaw.net/english/categories/iraq/1080353"]] },
+
+{ id: "spk-ytm-aidat-artisi", d: "2026-12-08", kind: "m", cat: ["finans", "denetim"], imp: "yuk",
+  kurum: "SPK", tur: "Kurul Kararı 93/2182", rg: null, yur: "2027 aidatları",
+  title: "SPK, Yatırımcı Tazmin Merkezi aidatlarını 2027'den itibaren %50 artırdı",
+  spot: "SPK'nın 8 Aralık tarihli 2026/89 sayılı bülteninde yer alan kararla yatırım kuruluşlarının Yatırımcı Tazmin Merkezi'ne ödediği yıllık aidatın hesabındaki katsayı ve tutarlar 2027'den itibaren %50 artırıldı. Aynı bültende TFG İstanbul Menkul Değerler'in faaliyetleri geçici olarak durduruldu.",
+  key: { kv: "%50", ks: "Yatırımcı Tazmin Merkezi yıllık aidat katsayı ve tutarlarındaki artış, 2027'den itibaren" },
+  body: [
+    "Kurulun 8 Aralık 2026 tarihli ve 93/2182 sayılı kararıyla Yatırımcı Tazmin Merkezi Yönetmeliği'nde yıllık aidat yükümlülüğünü düzenleyen hükümlerdeki katsayı ve tutarlar %50 artırıldı. Artış, aracı kurum ve bankaların 2027'den itibaren hesaplanacak aidatlarına yansıyacak.",
+    "Aynı bültenle TFG İstanbul Menkul Değerler AŞ'nin sermaye piyasası faaliyetleri 8 Aralık itibarıyla geçici olarak durduruldu. Karar Sermaye Piyasası Kanunu ile yatırım kuruluşlarının faaliyet esaslarına ve aracı kurumların sermaye yeterliliğine ilişkin tebliğ hükümlerine dayandırıldı; haberlerde kararın gerekçesine yer verilmedi.",
+    "Bültende Anel Elektrik, Onur Yüksek Teknoloji, Kervansaray Yatırım Holding ve Hun Yenilenebilir Enerji ortaklarının pay satış başvuruları reddedildi. Ak Yatırım (22 milyar TL), Ziraat Yatırım (20 milyar TL), Gedik Yatırım (8 milyar TL) ve Fasdat Gıda (1 milyar TL) için borçlanma aracı ihraç tavanı ile üç varlık kiralama şirketinin toplam 4,5 milyar TL'lik kira sertifikası ihracı onaylandı."
+  ],
+  who: ["Aracı kurumlar", "Yatırım kuruluşu faaliyeti yürüten bankalar", "TFG İstanbul Menkul Değerler müşterileri"],
+  todo: ["2027'den itibaren ödenecek Yatırımcı Tazmin Merkezi aidatını %50 artırılmış katsayı ve tutarlarla hesaplayın"],
+  dates: [["2026-12-08", "SPK bülteni 2026/89; TFG İstanbul Menkul Değerler'in faaliyetlerinin durdurulması"]],
+  src: [["Endeks24, 8.12.2026", "https://www.endeks24.com/spk-dort-sirketin-pay-satisini-reddetti-55-65-milyar-tl-ihraci-onayladi"], ["Ekotürk, 8.12.2026", "https://www.ekoturk.com/sektorler/spk-yatirim-kuruluslarinin-ytm-aidat-hesabinda-artisa-gitti"], ["Foreks, 8.12.2026", "https://www.foreks.com/haber/detay/6b1850255623134edb2d8a61/PICNEWS/tr/spk-yatirim-kuruluslarinin-ytm-aidatlarini-yuzde-50-artirdi-08-12-26/"], ["CNN Türk, 8.12.2026", "https://www.cnnturk.com/ekonomi/spkdan-pes-pese-kararlar-4-sirketin-ortaklarina-ret-bir-araci-kurumun-faaliyetleri-durduruldu-3504104"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1349,13 +1381,13 @@ const ITEMS = [
 ];
 
 const LEAD = "tahsilat-b21-72-taksit";
-const TOP = ["sgk-tecil-72-ay-genelge", "doviz-donusum-destegi-100-milyon", "tek-kullanimlik-plastik-yasagi", "gurbulak-tir-on-beyan"];
+const TOP = ["sgk-tecil-72-ay-genelge", "irak-tek-oranli-gumruk-tarifesi", "tek-kullanimlik-plastik-yasagi", "arac-kiralama-yonetmeligi-yururluk"];
 const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
-const ARCHIVE_PICKS = ["ab-hibrit-otomobil-kotasi", "bulgaristan-yeni-sinir-kapisi", "gurcistan-transit-hizmet-bedeli", "konaklama-vergisi-2027"];
+const ARCHIVE_PICKS = ["doviz-donusum-destegi-100-milyon", "gurbulak-tir-on-beyan", "ab-hibrit-otomobil-kotasi", "bulgaristan-yeni-sinir-kapisi"];
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
-  { id: "doviz-donusum-destegi-100-milyon", c: "finans", v: "100 mn TL", old: "25 mn TL", l: "Döviz dönüşüm desteğinde son çeyrek firma üst sınırı" },
+  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta 1 Aralık'tan beri tüm ithal mallara tek gümrük oranı" },
   { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
   { id: "dis-ticaret-denetim-11-ay-2026", c: "gumruk", v: "18,6 mlr TL", l: "11 ayda sonradan ve ikincil kontrolde ek tahakkuk ve ceza" }
 ];
@@ -1399,8 +1431,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "7 Aralık kapanışı, kaynak Aposto ve CNBC-e",
-  items: [["USD/TRY", "50,99"], ["EUR/TRY", "55,48"], ["Gram altın", "6.233 TL"], ["BIST 100", "10.692,37", "7 Aralık kapanışı, %2,11 düşüş"]]
+  asof: "8 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,05"], ["EUR/TRY", "55,42"], ["Gram altın", "6.201 TL"], ["BIST 100", "10.665,30", "8 Aralık kapanışı, %0,25 düşüş"]]
 };
 
 const SOURCES = [
