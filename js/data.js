@@ -3,7 +3,7 @@ window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
 const WEEK = { from: "2026-12-03", to: "2026-12-09", label: "3–9 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 50,
-  updated: "9 Aralık 2026, 06:08", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, Irak'ın tüm ithal mallara %5'lik tek gümrük oranına geçmesi, tek kullanımlık plastik yasakları ve SPK'nın Yatırımcı Tazmin Merkezi aidatlarını %50 artırması haftanın öne çıkanları." };
+  updated: "9 Aralık 2026, 06:08", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, Irak'ın ithalatta %5'lik tek gümrük oranına geçmesi, tek kullanımlık plastik yasakları ve SPK'nın Yatırımcı Tazmin Merkezi aidatlarını %50 artırması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -1149,17 +1149,17 @@ const ITEMS = [
 /* ───────── 8 ARALIK ───────── */
 { id: "irak-tek-oranli-gumruk-tarifesi", d: "2026-12-08", kind: "m", cat: ["distic", "gumruk"], imp: "bilgi",
   kurum: "Irak Hükümeti", tur: "Bakanlar Kurulu kararı", rg: null, yur: "1 Aralık 2026",
-  title: "Irak, 1 Aralık'tan itibaren tüm ithal mallara tek oranlı %5 gümrük vergisi uyguluyor",
-  spot: "Ticaret Bakanlığı'nın ihracatçı birliklerine ilettiği yazıya göre Irak, ithal edilen tüm mallara 1 Aralık 2026'dan itibaren tek oran olarak %5 gümrük vergisi uyguluyor. Yıl başında yürürlüğe giren kademeli tarifede oranlar %30'a kadar çıkıyordu; %5'in altındaki ürünlerin durumu henüz netleşmedi.",
-  key: { old: "%0,5 – %30", neu: "%5", ks: "Irak'ta ithal mallara uygulanan gümrük vergisi; tek oran 1 Aralık'tan beri" },
+  title: "Irak, ithalatta %30'a kadar çıkan gümrük oranlarını 1 Aralık'ta %5'te birleştirdi",
+  spot: "Ticaret Bakanlığı'nın ihracatçı birliklerine ilettiği yazıya göre Irak, 1 Aralık 2026'dan itibaren ithalatta tek oran olarak %5 gümrük vergisi uyguluyor; %5'in üzerindeki oranlar otomobiller dahil bu orana indirildi. Yerli sanayi hammaddeleri, üretim hatları ile yumurta, tavuk ve et yeni oranın dışında; %5'in altındaki ürünlerin durumu netleşmedi.",
+  key: { old: "%0,5 – %30", neu: "%5", ks: "Irak'ta %5'in üzerindeki gümrük oranları 1 Aralık'tan beri tek oranda; hammadde ve bazı gıdalar hariç" },
   body: [
-    "Doğu Anadolu İhracatçılar Birliği'nin 8 Aralık'ta duyurduğu Ticaret Bakanlığı İhracat Genel Müdürlüğü yazısına göre Irak Başbakanlık Basın Ofisi 27 Kasım'da, 1 Aralık 2026'dan itibaren ithal edilen tüm mallara tek oran olarak %5 gümrük vergisi uygulanacağını açıkladı. Irak 2026 başında ürün grubuna göre %0,5 ile %30 arasında değişen kademeli bir tarifeye geçmişti.",
-    "Irak Gümrükler Genel Kurumu Genel Müdürü Thamer Qasim Dawood, 2026 yılı 677 sayılı Bakanlar Kurulu kararına dayanan oranın 1 Aralık'tan itibaren ASYCUDA sistemi üzerinden bütün gümrük kapılarında aynı anda uygulandığını ve %10 ile %30'luk oranların kalmadığını söyledi.",
-    "Yerli sanayinin hammaddeleri ile yerli üretim projelerinin üretim hatları yeni oranın dışında tutuldu; hammaddelerde %1'lik oran değişmedi. Yumurta, tavuk ve et 31 Aralık'a kadar gümrük vergisinden muaf.",
-    "Bakanlık yazısına göre mevcut oranı %5'in altında olan ürünlerde nasıl bir uygulama yapılacağı ve Irak Kürt Bölgesel Yönetimi'ndeki gümrük idarelerinin talimatı ne zaman alacağı henüz belli değil. Irak Gümrükler Genel Kurumu ise %5'lik tarifenin tüm sınır kapılarında uygulanacağını bildirdi."
+    "Doğu Anadolu İhracatçılar Birliği'nin 8 Aralık'ta duyurduğu Ticaret Bakanlığı İhracat Genel Müdürlüğü yazısına göre Irak Başbakanlık Basın Ofisi 27 Kasım'da, 1 Aralık 2026'dan itibaren ithal edilen mallara tek oran olarak %5 gümrük vergisi uygulanacağını açıkladı; istisnalar aşağıda. Irak 2026 başında ürün grubuna göre %0,5 ile %30 arasında değişen kademeli bir tarifeye geçmişti.",
+    "Irak Gümrükler Genel Kurumu Genel Müdürü Thamer Qasim Dawood, 2026 yılı 677 sayılı Bakanlar Kurulu kararına dayanan oranın 1 Aralık'tan itibaren ASYCUDA sistemi üzerinden bütün gümrük kapılarında aynı anda uygulandığını, %5'in üzerindeki bütün oranların otomobiller dahil yeni orana indirildiğini ve %10 ile %30'luk oranların kalmadığını söyledi.",
+    "Yerli sanayinin hammaddeleri ile yerli üretim projelerinin üretim hatları yeni oranın dışında tutuldu; hammaddelerde %1'lik oran değişmedi. Yumurta, tavuk ve et 31 Aralık'a kadar gümrük vergisinden muaf; bazı kümes hayvanları, canlı hayvanlar ve ilaçlar da tek oranın dışında kaldı.",
+    "Bakanlık yazısına göre mevcut oranı %5'in altında olan ürünlerde nasıl bir uygulama yapılacağı ve Irak Kürt Bölgesel Yönetimi'ndeki gümrük idarelerinin talimatı ne zaman alacağı henüz belli değil. Irak Gümrükler Genel Kurumu ise %5'lik tarifenin tüm sınır kapılarında uygulanacağını bildirdi. Bölgesel yönetim otomobillerde gümrüğü daha önce %15 olarak belirlemişti; bölgede hangi oranın uygulanacağı belirsiz."
   ],
   who: ["Irak'a ihracat yapan firmalar", "Irak pazarına fiyat teklifi veren üreticiler"],
-  warn: "Mevcut oranı %5'in altında olan ürünlerde uygulama, Irak Kürt Bölgesel Yönetimi gümrüklerinde başlangıç zamanı ve otomobillerin yeni orana dahil olup olmadığı henüz netleşmedi.",
+  warn: "Mevcut oranı %5'in altında olan ürünlerde uygulama ile Irak Kürt Bölgesel Yönetimi gümrüklerinde başlangıç zamanı ve otomobillerde bölgenin belirlediği %15 yerine hangi oranın uygulanacağı henüz netleşmedi.",
   dates: [["2026-11-27", "Irak Başbakanlığının açıklaması"], ["2026-12-01", "Tek oranlı tarifenin uygulanmaya başlaması"], ["2026-12-08", "İhracatçı birliklerinin duyurusu"], ["2026-12-31", "Yumurta, tavuk ve ette muafiyetin sonu"]],
   src: [["DAİB, Sirküler 2026-646, 8.12.2026", "https://daib.org.tr/irak-yeni-gumruk-tarifesi/"], ["964media, 1.12.2026", "https://en.964media.com/56652/"], ["Rudaw, 27.11.2026", "https://www.rudaw.net/english/categories/iraq/1080353"]] },
 
@@ -1387,7 +1387,7 @@ const ARCHIVE_PICKS = ["doviz-donusum-destegi-100-milyon", "gurbulak-tir-on-beya
 
 const TILES = [
   { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
-  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta 1 Aralık'tan beri tüm ithal mallara tek gümrük oranı" },
+  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta tek gümrük oranı; hammadde ve bazı gıdalar hariç" },
   { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
   { id: "dis-ticaret-denetim-11-ay-2026", c: "gumruk", v: "18,6 mlr TL", l: "11 ayda sonradan ve ikincil kontrolde ek tahakkuk ve ceza" }
 ];
