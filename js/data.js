@@ -960,7 +960,7 @@ const ITEMS = [
   todo: ["GSS borcunuzu e-Devlet'teki Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama hizmetinden kontrol edin"],
   warn: "Düzenleme 10 Aralık 2026 tarihli Resmî Gazete'de 7599 sayılı Kanun olarak yayımlanıp yürürlüğe girdi.",
   dates: [["2026-12-03", "TBMM Genel Kurulunda kabul"], ["2026-12-10", "Resmî Gazete'de yayım ve yürürlük"]],
-  src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"]] },
+  src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"], ["Endeks24, yayım ve yürürlük, 10.12.2026", "https://www.endeks24.com/2017-oncesi-gss-prim-borclarinin-tahsilinden-vazgecen-kanun-yururluge-girdi"]] },
 
 { id: "ab-skdm-beyan-taslak-istisare", d: "2026-12-03", kind: "d", cat: ["distic", "denetim"], imp: "bilgi",
   kurum: "Avrupa Komisyonu", tur: "Taslak uygulama tüzüğü, kamu istişaresi", rg: null, yur: "Taslak; henüz kabul edilmedi",
@@ -1233,7 +1233,7 @@ const ITEMS = [
     ["Diğer bütün ödemeler", "%30"],
     ["Yurt dışı finans kuruluşlarından borçlanmalar ile sigorta ve reasürans ödemeleri", "Kesinti dışında"]] },
   who: ["Bahamalar ve Curaçao'daki kişi ve kurumlara ödeme yapan şirketler", "Bu ülkelerde işyeri bulunan Türk şirketleri", "Mali müşavirler"],
-  todo: ["Bahamalar ve Curaçao'daki kişi ve kurumlara 1 Ocak 2027'den itibaren yapacağınız ödemelerde %30 kesinti uygulayın"],
+  todo: ["Bahamalar ve Curaçao'daki kişi ve kurumlara 1 Ocak 2027'den itibaren yapacağınız ödemelerde, emsaline uygun mal ve iştirak hissesi alımları (%0) ile kesinti dışındaki finansman, sigorta ve reasürans ödemeleri hariç %30 kesinti uygulayın"],
   dates: [["2026-12-09", "Karar tarihi"], ["2026-12-10", "Yayım"], ["2027-01-01", "Yürürlük"]],
   src: [["Memurlar.net, 10.12.2026", "https://www.memurlar.net/haber/1186721/20-yil-sonra-ilk-bahamalar-ve-curacao-ya-odemelerde-yuzde-30-vergi-kesintisi.html"], ["Ekonomim, 10.12.2026", "https://www.ekonomim.com/ekonomi/iki-ulkeye-yapilan-belirli-odemelere-yuzde-30-vergi-kesintisi-uygulanacak-haberi-936525"], ["Ekotürk, 10.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-enerji-vergi-ve-tarim-sigortasina-iliskin-yeni-duzenlemeler"]] },
 
@@ -1245,7 +1245,7 @@ const ITEMS = [
   body: [
     "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219, 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımlandı. Tebliğ, 24 Kasım'da yayımlanan 599 Sıra No.lu VUK Genel Tebliği ile 2026 için %27,83 olarak belirlenen yeniden değerleme oranına dayanıyor; 4458 sayılı Gümrük Kanunu, bu kanunun bazı maddelerinin uygulanmasına ilişkin karar ve Gümrük Yönetmeliği'ndeki parasal tutarları güncelliyor.",
     "Gümrük Kanunu ve Gümrük Yönetmeliği'ndeki usulsüzlük cezası 1.909 TL oldu. Saat başına fazla çalışma ücreti ihracat işlemlerinde 176 TL, diğer işlemlerde 415 TL olarak uygulanacak. Türk plakalı kamyonlarda kamyon başına ücret ihracat işlemlerinde 415 TL, diğer işlemlerde 651 TL'ye yükseldi.",
-    "Gümrük Yönetmeliği'nde geri verme ve kaldırma işlemlerine ilişkin yetki sınırları da güncellendi: 2026'da 4.730.000 TL olan gümrük müdürlerinin yetki sınırı 6.046.000 TL'ye çıktı, diğer iki sınır 60.587.000 TL olarak belirlendi. 2026 tutarları 17 Aralık 2025'te yayımlanan Seri No: 217 Tebliğ ile belirlenmişti."
+    "Gümrük Yönetmeliği'nde geri verme ve kaldırma işlemlerine ilişkin yetki sınırları da güncellendi: gümrük müdürlerinin yetki sınırı 4.730.000 TL'den 6.046.000 TL'ye, diğer iki sınır 47.397.000 TL'den 60.587.000 TL'ye çıktı. 2026 tutarları 17 Aralık 2025'te yayımlanan Seri No: 217 Tebliğ ile belirlenmişti."
   ],
   tbl: { cap: "Usulsüzlük cezası ve fazla çalışma ücretleri", h: ["Kalem", "2026", "2027"], r: [
     ["Usulsüzlük cezası", "1.494 TL", "1.909 TL"],
