@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (3–9 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (4–10 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-03", to: "2026-12-09", label: "3–9 Aralık 2026", rgCount: 7, kurumCount: 13, srcCount: 50,
-  updated: "9 Aralık 2026, 06:08", note: "Vergi ve SGK borçlarına %18 faizle 72 aya kadar taksit, gümrükte sonradan kontrol için ileri veri analitiği ve 11 ayda 18,6 milyar TL ek tahakkuk ile ceza, Irak'ın ithalatta %5'lik tek gümrük oranına geçmesi, tek kullanımlık plastik yasakları ve SPK'nın Yatırımcı Tazmin Merkezi aidatlarını %50 artırması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-04", to: "2026-12-10", label: "4–10 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 49,
+  updated: "10 Aralık 2026, 06:10", note: "2017 öncesi GSS borçlarını silen ve kadın ve genç istihdamı teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri, Türk Ticaret Kanunu cezalarında %27,83 artış, SGK borçlarına 72 aya kadar tecil ve Irak'ın %5'lik tek gümrük oranı haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-03", rg: "33449" },
   { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -958,9 +958,9 @@ const ITEMS = [
   ],
   who: ["2017 öncesi GSS prim borcu bulunanlar", "Mali müşavirler"],
   todo: ["GSS borcunuzu e-Devlet'teki Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama hizmetinden kontrol edin"],
-  warn: "Düzenleme henüz Resmî Gazete'de yayımlanmadı; borçların SGK kayıtlarından hangi tarihte düşüleceği netleşmedi.",
-  dates: [["2026-12-03", "TBMM Genel Kurulunda kabul"]],
-  src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"]] },
+  warn: "Düzenleme 10 Aralık 2026 tarihli Resmî Gazete'de 7599 sayılı Kanun olarak yayımlanıp yürürlüğe girdi.",
+  dates: [["2026-12-03", "TBMM Genel Kurulunda kabul"], ["2026-12-10", "Resmî Gazete'de yayım ve yürürlük"]],
+  src: [["Habertürk, 3.12.2026", "https://www.haberturk.com/gundem/enerji-duzenlemelerini-ve-gss-prim-borclarinin-silinmesini-iceren-teklif-kabul-edildi-3932193"], ["CNBC-e, 3.12.2026", "https://www.cnbce.com/haberler/milyonlari-ilgilendiren-karar-gss-prim-borclari-siliniyor-teklif-tbmmden-gecti-h43256"], ["Milli Gazete, kapsam", "https://www.milligazete.com.tr/2017-sonrasi-gss-borclari-silinecek-mi-meclisten-gecen-prim-affinin-kapsami"], ["Avrupa Gazete", "https://www.avrupagazete.co.uk/tbmmde-gss-prim-borclarinin-silinmesini-ongoren-duzenleme-kabul-edildi-22-milyon-kisi-yararlanacak"], ["Endeks24, yayım ve yürürlük, 10.12.2026", "https://www.endeks24.com/2017-oncesi-gss-prim-borclarinin-tahsilinden-vazgecen-kanun-yururluge-girdi"]] },
 
 { id: "ab-skdm-beyan-taslak-istisare", d: "2026-12-03", kind: "d", cat: ["distic", "denetim"], imp: "bilgi",
   kurum: "Avrupa Komisyonu", tur: "Taslak uygulama tüzüğü, kamu istişaresi", rg: null, yur: "Taslak; henüz kabul edilmedi",
@@ -1178,6 +1178,107 @@ const ITEMS = [
   dates: [["2026-12-08", "SPK bülteni 2026/89; TFG İstanbul Menkul Değerler'in faaliyetlerinin durdurulması"]],
   src: [["Endeks24, 8.12.2026", "https://www.endeks24.com/spk-dort-sirketin-pay-satisini-reddetti-55-65-milyar-tl-ihraci-onayladi"], ["Ekotürk, 8.12.2026", "https://www.ekoturk.com/sektorler/spk-yatirim-kuruluslarinin-ytm-aidat-hesabinda-artisa-gitti"], ["Foreks, 8.12.2026", "https://www.foreks.com/haber/detay/6b1850255623134edb2d8a61/PICNEWS/tr/spk-yatirim-kuruluslarinin-ytm-aidatlarini-yuzde-50-artirdi-08-12-26/"], ["CNN Türk, 8.12.2026", "https://www.cnnturk.com/ekonomi/spkdan-pes-pese-kararlar-4-sirketin-ortaklarina-ret-bir-araci-kurumun-faaliyetleri-durduruldu-3504104"]] },
 
+/* ───────── 10 ARALIK ───────── */
+{ id: "kanun-7599-gss-istihdam-tesviki", d: "2026-12-10", kind: "m", cat: ["muhasebe"], imp: "kolay",
+  kurum: "TBMM", tur: "Kanun 7599", rg: "33456", yur: "Yayım günü",
+  title: "Torba kanun yürürlükte: 2017 öncesi GSS borçları silindi, istihdam teşviki 2028'e uzadı",
+  spot: "7599 sayılı Kanun 10 Aralık'ta yayımlanarak yürürlüğe girdi. 1 Ocak 2017'den önceki ödenmemiş genel sağlık sigortası primlerinin gecikme cezası ve zammıyla birlikte tahsilinden vazgeçildi; kadın, genç ve mesleki yeterlilik belgeli işsizlerin istihdamına verilen teşvikin süresi 31 Aralık 2028'e uzatıldı.",
+  key: { old: "31 Aralık 2025", neu: "31 Aralık 2028", ks: "İşsizlik Sigortası Kanunu'ndaki istihdam teşvikinin kanuni süresi; Cumhurbaşkanı 2029 sonuna kadar uzatabilecek" },
+  body: [
+    "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 7599 sayılı Kanun, TBMM'de 3 Aralık'ta kabul edildi ve 10 Aralık 2026 tarihli, 33456 sayılı Resmî Gazete'de yayımlandı. Kanunun hükümlerinin çoğu yayım günü yürürlüğe girdi.",
+    "Kanuna eklenen geçici maddeyle, herhangi bir sosyal güvencesi bulunmadığı için adına genel sağlık sigortası primi tahakkuk ettirilen kişilerin 1 Ocak 2017'den önceki dönemlere ait ödenmemiş primleri ile gecikme cezası ve gecikme zammının tahsilinden vazgeçildi. Daha önce ödenen primler iade edilmeyecek ve başka borçlara mahsup edilmeyecek.",
+    "İşsizlik Sigortası Kanunu'nun geçici 10. maddesindeki istihdam teşvikinin kanuni süresi 31 Aralık 2025'ten 31 Aralık 2028'e, Cumhurbaşkanının süreyi uzatma yetkisinin sınırı 31 Aralık 2026'dan 31 Aralık 2029'a çekildi. Teşvik, özel sektör işverenlerinin mevcut çalışan sayısına ek olarak işe aldığı 18 yaşından büyük kadınlar, 18–29 yaş arası gençler ve mesleki yeterlilik belgesi sahibi işsizler için işveren payı primlerin İşsizlik Sigortası Fonu'ndan karşılanmasını öngörüyor.",
+    "Mesleki Eğitim Kanunu'ndaki devlet katkısının uzatılabileceği azami süre 10 yıldan 15 yıla çıkarıldı; her uzatma bir eğitim öğretim yılı için yapılabilecek ve uzatma yetkisi Cumhurbaşkanına geçti. Bu değişiklik 14 Eylül 2026'dan geçerli. Kanun ayrıca BOTAŞ'ın 31 Aralık 2026 ile 31 Aralık 2027 arasında ödemesi gereken vergi, fon ve payların Hazine'den olan görevlendirme alacaklarıyla mahsup edilmesini ve yenilenebilir enerji alanlarının yarışmayla tahsisini düzenliyor."
+  ],
+  tbl: { cap: "İşletmeleri ve çalışanları ilgilendiren hükümler", h: ["Hüküm", "Değişiklik"], r: [
+    ["1 Ocak 2017 öncesi GSS primleri", "Gecikme cezası ve zammıyla birlikte tahsilinden vazgeçildi"],
+    ["İşsizlik Sigortası Kanunu'ndaki istihdam teşviki", "Süre 31 Aralık 2028'e, Cumhurbaşkanının uzatma yetkisi 31 Aralık 2029'a uzadı"],
+    ["Mesleki eğitimde devlet katkısı", "Azami uzatma süresi 10 yıldan 15 yıla çıktı"]] },
+  who: ["2017 öncesi GSS prim borcu bulunanlar", "Kadın, genç ve mesleki belgeli işsiz istihdam eden işverenler", "Mesleki eğitim öğrencisi çalıştıran işletmeler", "Mali müşavirler"],
+  todo: ["GSS borcunuzu e-Devlet'teki Genel Sağlık Sigortası Tescil ve Prim Borcu Sorgulama hizmetinden kontrol edin"],
+  dates: [["2026-12-03", "TBMM'de kabul"], ["2026-12-10", "Yayım ve yürürlük"], ["2028-12-31", "İstihdam teşvikinin yeni kanuni süresi"], ["2029-12-31", "Cumhurbaşkanının uzatabileceği son tarih"]],
+  src: [["Endeks24, 10.12.2026", "https://www.endeks24.com/2017-oncesi-gss-prim-borclarinin-tahsilinden-vazgecen-kanun-yururluge-girdi"], ["12punto, 10.12.2026", "https://12punto.com.tr/kamu-gundemi/torba-kanun-yururlukte-2017-oncesi-gss-borclari-silindi-istihdam-tesvikleri-uzatildi-161761"], ["Sözcü, 10.12.2026", "https://www.sozcu.com.tr/istihdam-tesviki-uc-yil-uzatildi-p388288"], ["Habertürk, 10.12.2026", "https://www.haberturk.com/gundem/bircok-degisiklik-resmi-gazete-de-yayimlandi-3933758"], ["Gazete Memur, teşvikin kapsamı", "https://gazetememur.com/ekonomi/genc-ve-kadin-istihdaminda-220-5-milyar-liralik-tesvik-uzuyor,6MSpY71DOkWujd0yF-wWvQ"]] },
+
+{ id: "uretim-kurumlar-vergisi-indirimi-kapsam", d: "2026-12-10", kind: "m", cat: ["vergi"], imp: "yuk",
+  kurum: "TBMM", tur: "Kanun 7599", rg: "33456", yur: "2027 kazançları",
+  title: "Rafineriler, tütün ve alkollü içki üreticileri %12,5'lik üretim indiriminden çıkarıldı",
+  spot: "7599 sayılı Kanun'la üretim kazançlarına 2027'den itibaren uygulanacak indirimli kurumlar vergisinin kapsamı değişti. Kıymetli maden ve petrol rafinerileri ile tütün mamulü ve alkollü içki üreticileri indirimden yararlanamayacak; elektrik enerjisi üreticileri kapsama alındı.",
+  key: { kv: "%12,5", ks: "Sanayi sicil belgeli üreticilerin 2027'den itibaren üretim kazancına uygulanacak oran; dört sektör kapsam dışı" },
+  body: [
+    "4 Haziran 2026'da yayımlanan 7582 sayılı Kanun, sanayi sicil belgesine sahip ve fiilen üretim yapan kurumların üretim faaliyetinden elde ettiği kazançlara 2027'den itibaren %25 yerine %12,5 kurumlar vergisi uygulanmasını öngörmüştü. 10 Aralık'ta yayımlanan 7599 sayılı Kanun, Kurumlar Vergisi Kanunu'ndaki bu hükme kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki üreticilerini kapsam dışında bırakan bir ibare ekledi.",
+    "Daha önce indirimli uygulamanın dışında tutulan elektrik enerjisi üreticileri ise kapsama alındı. Değişiklik 2027 ve sonraki vergilendirme dönemlerinde elde edilen kazançlara, özel hesap dönemine tabi kurumlarda 2027'de başlayan özel hesap döneminden itibaren uygulanacak; 2026 kazançlarına geriye dönük uygulanmayacak.",
+    "Kocaeli Barış Gazetesi'nin hesabına göre diğer indirim ve istisnalar dikkate alınmadığında 1 milyar TL üretim kaynaklı matrahı olan bir şirket indirimden yararlanırsa 125 milyon TL, kapsam dışında kalırsa 250 milyon TL kurumlar vergisi ödeyecek."
+  ],
+  tbl: { cap: "2027'den itibaren üretim kazancında indirimli oran", h: ["Sektör", "Durum"], r: [
+    ["Kıymetli maden ve petrol rafinerileri", "Kapsam dışı"],
+    ["Tütün mamulü ve alkollü içki üreticileri", "Kapsam dışı"],
+    ["Elektrik enerjisi üreticileri", "Kapsama alındı"],
+    ["Diğer sanayi sicil belgeli üreticiler", "%12,5"]] },
+  who: ["Petrol ve kıymetli maden rafinerileri", "Tütün mamulü ve alkollü içki üreticileri", "Elektrik enerjisi üreticileri", "Mali müşavirler"],
+  dates: [["2026-12-03", "TBMM'de kabul"], ["2026-12-10", "Yayım"], ["2027-01-01", "2027 kazançlarına uygulanmanın başlangıcı"]],
+  src: [["Kocaeli Barış Gazetesi, 10.12.2026", "https://www.kocaelibarisgazetesi.com/gundem/tuprasi-da-ilgilendiren-vergi-duzenlemesi-resmi-gazetede-2027de-baslayacak-h164700"], ["Endeks24, 10.12.2026", "https://www.endeks24.com/2017-oncesi-gss-prim-borclarinin-tahsilinden-vazgecen-kanun-yururluge-girdi"], ["Gazete Memur, 10.12.2026", "https://gazetememur.com/ekonomi/vergi-yasasi-degisti-elektrik-uretimine-indirim-4-sektore-iptal,h3LJ-Xxo5Em07U44bxLkGg"], ["Ekotürk, 10.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-enerji-vergi-ve-tarim-sigortasina-iliskin-yeni-duzenlemeler"]] },
+
+{ id: "bahamalar-curacao-vergi-kesintisi", d: "2026-12-10", kind: "m", cat: ["vergi"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12107", rg: "33456", yur: "1 Ocak 2027",
+  title: "Bahamalar ve Curaçao'ya yapılan ödemelerde 1 Ocak'tan itibaren %30 vergi kesintisi",
+  spot: "Zararlı vergi rekabetine yol açan ülkelere yapılan ödemeler için kanunda 2006'dan beri bulunan %30'luk kesinti ilk kez uygulanacak. Bahamalar ve Curaçao'daki kişi ve kurumlara yapılan ödemelerde 1 Ocak 2027'den itibaren %30 vergi kesilecek; emsaline uygun mal alımlarında ve iştirak hisselerinde oran %0.",
+  key: { kv: "%30", ks: "Bahamalar ve Curaçao'ya yapılan ödemelerde vergi kesintisi, 1 Ocak 2027'den itibaren" },
+  body: [
+    "9 Aralık 2026 tarihli ve 12107 sayılı Cumhurbaşkanı Kararı, Kurumlar Vergisi Kanunu'nun 30. maddesi ile Gelir Vergisi Kanunu'nun 94. maddesindeki yetkiye dayanıyor. Bu hükümler zararlı vergi rekabetine yol açan ülkelere yapılan ödemelerden %30 kesinti yapılmasını öngörüyor; ülkeleri belirleme yetkisi Cumhurbaşkanında. Kurumlar Vergisi Kanunu'nun yürürlüğe girdiği 2006'dan bu yana ilk kez bir liste belirlendi.",
+    "Kararda iki ülkenin vergi sistemi ve bilgi değişimi kriterleri dikkate alınarak belirlendiği belirtiliyor. Bu ülkelerde yerleşik olan veya faaliyette bulunan kişi ve kuruluşlara nakden veya hesaben yapılan ya da tahakkuk ettirilen her türlü ödeme kesintiye tabi. Türkiye'de yerleşik kişilerin ve tam mükellef kurumların bu ülkelerdeki işyerlerine yapılan ödemeler de kapsamda.",
+    "Emsaline uygun fiyatlarla satın alınan mallar ile iştirak hisseleri için yapılan ödemelerde oran %0. Yurt dışındaki finans kuruluşlarından sağlanan borçlanmalara ilişkin ana para, faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemeleri kesinti dışında tutuldu. Kararı Hazine ve Maliye Bakanı yürütecek."
+  ],
+  tbl: { cap: "Kesinti oranları", h: ["Ödeme", "Oran"], r: [
+    ["Emsaline uygun fiyatla mal ve iştirak hissesi alımı", "%0"],
+    ["Diğer bütün ödemeler", "%30"],
+    ["Yurt dışı finans kuruluşlarından borçlanmalar ile sigorta ve reasürans ödemeleri", "Kesinti dışında"]] },
+  who: ["Bahamalar ve Curaçao'daki kişi ve kurumlara ödeme yapan şirketler", "Bu ülkelerde işyeri bulunan Türk şirketleri", "Mali müşavirler"],
+  todo: ["Bahamalar ve Curaçao'daki kişi ve kurumlara 1 Ocak 2027'den itibaren yapacağınız ödemelerde, emsaline uygun mal ve iştirak hissesi alımları (%0) ile kesinti dışındaki finansman, sigorta ve reasürans ödemeleri hariç %30 kesinti uygulayın"],
+  dates: [["2026-12-09", "Karar tarihi"], ["2026-12-10", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Memurlar.net, 10.12.2026", "https://www.memurlar.net/haber/1186721/20-yil-sonra-ilk-bahamalar-ve-curacao-ya-odemelerde-yuzde-30-vergi-kesintisi.html"], ["Ekonomim, 10.12.2026", "https://www.ekonomim.com/ekonomi/iki-ulkeye-yapilan-belirli-odemelere-yuzde-30-vergi-kesintisi-uygulanacak-haberi-936525"], ["Ekotürk, 10.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-enerji-vergi-ve-tarim-sigortasina-iliskin-yeni-duzenlemeler"]] },
+
+{ id: "gumruk-2027-usulsuzluk-fazla-calisma", d: "2026-12-10", kind: "m", cat: ["gumruk"], imp: "yuk",
+  kurum: "Ticaret Bakanlığı", tur: "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219", rg: "33456", yur: "1 Ocak 2027",
+  title: "Gümrükte 2027 usulsüzlük cezası 1.909 TL oldu; fazla çalışma ücretleri %27,83 arttı",
+  spot: "Ticaret Bakanlığı, gümrük usulsüzlük cezası ile fazla çalışma ücretlerini 2026 yeniden değerleme oranı olan %27,83 oranında artırdı. Usulsüzlük cezası 1.494 TL'den 1.909 TL'ye, ihracat işlemlerinde saat başına fazla çalışma ücreti 138 TL'den 176 TL'ye çıkıyor; yeni tutarlar 1 Ocak 2027'de yürürlüğe girecek.",
+  key: { old: "1.494 TL", neu: "1.909 TL", ks: "Gümrük usulsüzlük cezası, 1 Ocak 2027'den itibaren" },
+  body: [
+    "Gümrük Genel Tebliği (Gümrük İşlemleri) Seri No: 219, 10 Aralık 2026 tarihli ve 33456 sayılı Resmî Gazete'de yayımlandı. Tebliğ, 24 Kasım'da yayımlanan 599 Sıra No.lu VUK Genel Tebliği ile 2026 için %27,83 olarak belirlenen yeniden değerleme oranına dayanıyor; 4458 sayılı Gümrük Kanunu, bu kanunun bazı maddelerinin uygulanmasına ilişkin karar ve Gümrük Yönetmeliği'ndeki parasal tutarları güncelliyor.",
+    "Gümrük Kanunu ve Gümrük Yönetmeliği'ndeki usulsüzlük cezası 1.909 TL oldu. Saat başına fazla çalışma ücreti ihracat işlemlerinde 176 TL, diğer işlemlerde 415 TL olarak uygulanacak. Türk plakalı kamyonlarda kamyon başına ücret ihracat işlemlerinde 415 TL, diğer işlemlerde 651 TL'ye yükseldi.",
+    "Gümrük Yönetmeliği'nde geri verme ve kaldırma işlemlerine ilişkin yetki sınırları da güncellendi: gümrük müdürlerinin yetki sınırı 4.730.000 TL'den 6.046.000 TL'ye, diğer iki sınır 47.397.000 TL'den 60.587.000 TL'ye çıktı. 2026 tutarları 17 Aralık 2025'te yayımlanan Seri No: 217 Tebliğ ile belirlenmişti."
+  ],
+  tbl: { cap: "Usulsüzlük cezası ve fazla çalışma ücretleri", h: ["Kalem", "2026", "2027"], r: [
+    ["Usulsüzlük cezası", "1.494 TL", "1.909 TL"],
+    ["Fazla çalışma, ihracat işlemleri (saat başına)", "138 TL", "176 TL"],
+    ["Fazla çalışma, diğer işlemler (saat başına)", "325 TL", "415 TL"],
+    ["Türk plakalı kamyon, ihracat işlemleri (kamyon başına)", "325 TL", "415 TL"],
+    ["Türk plakalı kamyon, diğer işlemler (kamyon başına)", "510 TL", "651 TL"]] },
+  who: ["İthalatçılar ve ihracatçılar", "Gümrük müşavirleri", "Türk plakalı kamyonla taşıma yapan nakliyeciler"],
+  todo: ["Mesai dışında yaptıracağınız gümrük işlemlerinin maliyetini 1 Ocak 2027'den itibaren yeni ücretlerle hesaplayın"],
+  dates: [["2026-12-10", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/10/gumruk-genel-tebligi-gumruk-islemleri-seri-no-219/"], ["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/gumruk-genel-tebligi-gumruk-islemleri-seri-no-219-kfx89"], ["İlkses, 10.12.2026", "https://ilkses.com.tr/ekonomi/2027-yili-gumruk-cezalari-ve-fazla-calisma-ucretleri-belli-oldu-iste-yeni-tutarlar-470579"], ["KPMG, 2026 tutarları (Seri No: 217)", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/2026-yili-icin-gumruk-islemlerine-iliskin-bazi-tutarlarin-guncellendigi-bildirilmistir/3320"]] },
+
+{ id: "ttk-idari-para-cezalari-2027", d: "2026-12-10", kind: "m", cat: ["muhasebe", "denetim"], imp: "yuk",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ", rg: "33456", yur: "1 Ocak 2027",
+  title: "Türk Ticaret Kanunu cezaları 2027'de %27,83 artıyor; en yüksek tutar 222.169 TL",
+  spot: "Ticaret Bakanlığı, Türk Ticaret Kanunu'ndaki idari para cezalarını 2027 için %27,83 artırdı. Ticaret siciline geç başvurudan defter tutma ihlallerine kadar uygulanan cezalar 28.370 TL ile 222.169 TL arasında olacak.",
+  key: { old: "173.801 TL", neu: "222.169 TL", ks: "Hamiline yazılı paylarda MKK'ya bildirim yükümlülüğüne uymama cezası, 2027" },
+  body: [
+    "6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ 10 Aralık'ta yayımlandı. Tutarlar 2026 için %27,83 olarak belirlenen yeniden değerleme oranıyla artırıldı; yeni cezalar 1 Ocak ile 31 Aralık 2027 arasında uygulanacak.",
+    "Sicil müdürünün verdiği süre içinde gerekçe göstermeden tescil başvurusu yapmayanlara 28.370 TL; tescil ve kayıt işlemlerinde gerçeğe aykırı beyanda bulunanlar ile ticaret unvanını kullanmayan, işyerinde göstermeyen ya da iş belgelerinde zorunlu bilgilere yer vermeyenlere 56.811 TL ceza verilecek.",
+    "Mali durumu göstermeyen defter tutmak, belge suretlerini saklamamak, defterlerin açılış ve kapanış onaylarını yaptırmamak ve finansal tabloları KGK standartlarına aykırı hazırlamak gibi ihlallerde ceza 113.764 TL'ye çıktı. Anonim şirketlerde hamiline yazılı paylara ilişkin Merkezi Kayıt Kuruluşu'na bildirim yükümlülüğüne uymamanın cezası 222.169 TL oldu."
+  ],
+  tbl: { cap: "Türk Ticaret Kanunu idari para cezaları", h: ["İhlal", "2026", "2027"], r: [
+    ["Süresinde tescil başvurusu yapmama", "22.194 TL", "28.370 TL"],
+    ["Tescil ve kayıtta gerçeğe aykırı beyan", "44.443 TL", "56.811 TL"],
+    ["Ticaret unvanı ve iş belgesi yükümlülükleri", "44.443 TL", "56.811 TL"],
+    ["Defter tutma, saklama ve finansal tablo yükümlülükleri", "88.997 TL", "113.764 TL"],
+    ["Hamiline yazılı paylarda MKK'ya bildirim", "173.801 TL", "222.169 TL"]] },
+  who: ["Şirketler ve tacirler", "Mali müşavirler", "Anonim şirket yönetim kurulları"],
+  todo: ["Defterlerinizin açılış ve kapanış onaylarını süresinde yaptırın", "Hamiline yazılı paylara ilişkin bildirimleri Merkezi Kayıt Kuruluşu'na eksiksiz yapın"],
+  dates: [["2026-12-10", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Foreks, 10.12.2026", "https://www.foreks.com/haber/detay/6b19c3c902cc4f6e734a0059/PICNEWS/tr/turk-ticaret-kanunu-kapsamindaki-para-cezalarina-27-83-zam-10-12-26/"], ["Endeks24, 10.12.2026", "https://www.endeks24.com/ticaret-kanunu-cezalari-yuzde-27-83-artiyor-en-yuksek-222-169-lira"], ["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/10/turk-ticaret-kanunu-2027-yili-idari-para-cezalari/"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1380,16 +1481,16 @@ const ITEMS = [
   src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] }
 ];
 
-const LEAD = "tahsilat-b21-72-taksit";
-const TOP = ["sgk-tecil-72-ay-genelge", "irak-tek-oranli-gumruk-tarifesi", "tek-kullanimlik-plastik-yasagi", "arac-kiralama-yonetmeligi-yururluk"];
-const GUMRUK_LEAD = "sonradan-kontrol-veri-analitigi";
-const ARCHIVE_PICKS = ["doviz-donusum-destegi-100-milyon", "gurbulak-tir-on-beyan", "ab-hibrit-otomobil-kotasi", "bulgaristan-yeni-sinir-kapisi"];
+const LEAD = "kanun-7599-gss-istihdam-tesviki";
+const TOP = ["bahamalar-curacao-vergi-kesintisi", "uretim-kurumlar-vergisi-indirimi-kapsam", "ttk-idari-para-cezalari-2027", "sgk-tecil-72-ay-genelge"];
+const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
+const ARCHIVE_PICKS = ["tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare", "kasim-2026-enflasyon", "gurbulak-tir-on-beyan"];
 
 const TILES = [
-  { id: "tahsilat-b21-72-taksit", c: "vergi", v: "72 taksit", l: "Vadesi geçmiş vergi borçlarında %18 faizle azami taksit" },
-  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta tek gümrük oranı; hammadde ve bazı gıdalar hariç" },
-  { id: "sgk-tecil-72-ay-genelge", c: "muhasebe", v: "%18", old: "%29", l: "SGK prim borçlarında yıllık tecil faizi; 72 aya kadar taksit" },
-  { id: "dis-ticaret-denetim-11-ay-2026", c: "gumruk", v: "18,6 mlr TL", l: "11 ayda sonradan ve ikincil kontrolde ek tahakkuk ve ceza" }
+  { id: "bahamalar-curacao-vergi-kesintisi", c: "vergi", v: "%30", l: "Bahamalar ve Curaçao'ya ödemelerde 2027'den itibaren kesinti" },
+  { id: "gumruk-2027-usulsuzluk-fazla-calisma", c: "gumruk", v: "1.909 TL", old: "1.494", l: "2027'de gümrük usulsüzlük cezası; fazla çalışma da arttı" },
+  { id: "ttk-idari-para-cezalari-2027", c: "muhasebe", v: "222.169 TL", old: "173.801", l: "TTK'daki en yüksek idari para cezası, 2027'den itibaren" },
+  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta tek gümrük oranı; hammadde ve bazı gıdalar hariç" }
 ];
 
 const DATES = [
@@ -1408,6 +1509,10 @@ const DATES = [
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
+  { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
+  { d: "2027-01-01", t: "Türk Ticaret Kanunu idari para cezaları %27,83 artıyor", s: "28.370 TL ile 222.169 TL arası", c: "muhasebe", id: "ttk-idari-para-cezalari-2027" },
+  { d: "2027-01-01", t: "Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi başlıyor", s: "12107 sayılı Cumhurbaşkanı Kararı", c: "vergi", id: "bahamalar-curacao-vergi-kesintisi" },
+  { d: "2027-01-01", t: "Üretim kazancında %12,5 oran; rafineriler, tütün ve alkollü içki kapsam dışı", s: "7599 sayılı Kanun; 2027 kazançlarına uygulanacak", c: "vergi", id: "uretim-kurumlar-vergisi-indirimi-kapsam" },
   { d: "2027-01-01", t: "Araç kiralama yönetmeliği yürürlüğe giriyor", s: "Depozito, iptal ve hasar kuralları; Kiralama Bilgi Sistemi devreye giriyor", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
@@ -1426,13 +1531,14 @@ const DATES = [
   { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
   { d: "2028-01-01", t: "Araç kiralamada yaş, kilometre ve filo şartlarına uyum süresi doluyor", s: "Faaliyetteki işletmeler için geçiş süresinin sonu", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2028-07-01", t: "İlk tek kullanımlık plastik yasakları ve takılı kapak şartı", s: "Okso-bozunur plastik, karıştırıcı, pamuklu çubuk, yemek ve balon çubuğu", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" },
+  { d: "2028-12-31", t: "Kadın, genç ve mesleki belgeli işsiz istihdamı teşvikinin kanuni süresi doluyor", s: "7599 sayılı Kanun; Cumhurbaşkanı 2029 sonuna kadar uzatabilir", c: "muhasebe", id: "kanun-7599-gss-istihdam-tesviki" },
   { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" },
   { d: "2029-07-01", t: "Plastik çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", s: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" }
 ];
 
 const MARKET = {
-  asof: "8 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,05"], ["EUR/TRY", "55,42"], ["Gram altın", "6.201 TL"], ["BIST 100", "10.665,30", "8 Aralık kapanışı, %0,25 düşüş"]]
+  asof: "9 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,07"], ["EUR/TRY", "55,65"], ["Gram altın", "6.255 TL"], ["BIST 100", "10.812,17", "9 Aralık kapanışı, %1,38 yükseliş"]]
 };
 
 const SOURCES = [
