@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (4–10 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (5–11 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-04", to: "2026-12-10", label: "4–10 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 49,
-  updated: "10 Aralık 2026, 06:10", note: "2017 öncesi GSS borçlarını silen ve kadın ve genç istihdamı teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri, Türk Ticaret Kanunu cezalarında %27,83 artış, SGK borçlarına 72 aya kadar tecil ve Irak'ın %5'lik tek gümrük oranı haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-05", to: "2026-12-11", label: "5–11 Aralık 2026", rgCount: 7, kurumCount: 9, srcCount: 52,
+  updated: "11 Aralık 2026, 06:08", note: "2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-04", rg: "33450", note: "HSK atama kararları, TOKİ sosyal konut ve Orman Kanunu uygulama yönetmelikleri, 5 EPDK kararı ve 26 Anayasa Mahkemesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1279,6 +1279,110 @@ const ITEMS = [
   dates: [["2026-12-10", "Yayım"], ["2027-01-01", "Yürürlük"]],
   src: [["Foreks, 10.12.2026", "https://www.foreks.com/haber/detay/6b19c3c902cc4f6e734a0059/PICNEWS/tr/turk-ticaret-kanunu-kapsamindaki-para-cezalarina-27-83-zam-10-12-26/"], ["Endeks24, 10.12.2026", "https://www.endeks24.com/ticaret-kanunu-cezalari-yuzde-27-83-artiyor-en-yuksek-222-169-lira"], ["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/10/turk-ticaret-kanunu-2027-yili-idari-para-cezalari/"]] },
 
+{ id: "tcmb-aralik-2026-faiz-sabit", d: "2026-12-10", kind: "g", cat: ["finans"], imp: "bilgi",
+  kurum: "TCMB", tur: "Para Politikası Kurulu kararı", rg: null, yur: "10 Aralık 2026",
+  title: "Merkez Bankası yılın son toplantısında politika faizini %36'da sabit tuttu",
+  spot: "TCMB Para Politikası Kurulu, bir hafta vadeli repo ihale faizini %36'da bıraktı; gecelik borç verme faizi %39, gecelik borçlanma faizi %34,5 olarak korundu. Kurul, fiyat istikrarı sağlanana kadar sıkı para politikasının süreceğini bildirdi.",
+  key: { kv: "%36", ks: "Politika faizi; Ekim'de %37'den indirilmişti" },
+  body: [
+    "Kurul 10 Aralık'taki yılın son toplantısında politika faizini değiştirmedi. Faiz, Ekim toplantısında 100 baz puan indirilerek %37'den %36'ya çekilmişti. AA Finans'ın anketine katılan 20 ekonomistten 19'u faizin sabit kalmasını bekliyordu.",
+    "Karar metninde son verilerin enflasyonun ana eğilimindeki gerilemeyi doğruladığı ve iç talepteki zayıflığın belirginleştiği belirtildi. Enerji fiyatlarındaki kısmi düşüşe karşın süren jeopolitik gerilimlerin enflasyon üzerindeki yukarı yönlü riskleri koruduğu, küresel finans piyasalarında belirsizliğin arttığı ve risk iştahının zayıfladığı vurgulandı.",
+    "Kurul, enflasyon görünümünde belirgin ve kalıcı bir bozulma olması hâlinde para politikasının sıkılaştırılacağını, kredi ve mevduat piyasalarında öngörülmeyen gelişmeler olursa ek makroihtiyati tedbirler alınacağını bildirdi. Bloomberg HT'nin anketine katılan 16 kurumdan 15'i bir sonraki indirimi Mart 2027'de bekliyor."
+  ],
+  tbl: { cap: "TCMB faiz oranları, 10 Aralık 2026", h: ["Oran", "Düzey"], r: [
+    ["Politika faizi (bir hafta vadeli repo)", "%36"],
+    ["Gecelik borç verme faizi", "%39"],
+    ["Gecelik borçlanma faizi", "%34,5"]] },
+  who: ["Kredi kullanan işletmeler", "Finans ve hazine birimleri"],
+  dates: [["2026-12-10", "PPK kararı"]],
+  src: [["Forbes Türkiye, 10.12.2026", "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"], ["GZT, 10.12.2026", "https://www.gzt.com/ekonomi/tcmb-aralik-2026-faiz-karari-aciklandi-politika-faizi-yuzde-36da-4288108"]] },
+
+/* ───────── 11 ARALIK ───────── */
+{ id: "pet-cips-korunma-onlemi-uzatma", d: "2026-12-11", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
+  kurum: "Ticaret Bakanlığı", tur: "Cumhurbaşkanı Kararı 12117 ve Tebliğ 2026/7", rg: "33457", yur: "13 Aralık 2026",
+  title: "PET cips ithalatında korunma önlemi 3 yıl uzatıldı; ilk yıl kilogram başına 0,048 dolar",
+  spot: "PET cips ithalatına uygulanan korunma önlemi, ikinci uzatma soruşturmasının ardından üç yıl daha sürdürülecek. 13 Aralık 2026'dan itibaren kilogram başına 0,048 dolar ek mali yükümlülük alınacak; tutar sonraki iki dönemde 0,046 ve 0,044 dolara inecek.",
+  key: { kv: "0,048 $/kg", ks: "13 Aralık 2026 – 12 Aralık 2027 döneminde ek mali yükümlülük" },
+  body: [
+    "İthalatta Korunma Önlemlerine İlişkin Tebliğ (No: 2026/7), 11 Temmuz 2026'da 2026/5 sayılı Tebliğ ile açılan ikinci uzatma soruşturmasının sonucunu içeriyor. İthalatta Korunma Önlemlerini Değerlendirme Kurulu, GTİP 3907.69.00.00.00 altında sınıflandırılan PET cips ithalatındaki önlemin üç yıl süreyle uzatılmasına oy birliğiyle karar verdi. Önlem, aynı gün yayımlanan 12117 sayılı Cumhurbaşkanı Kararı ile 13 Aralık 2026'da uygulanmaya başlıyor.",
+    "Ek mali yükümlülük gümrük vergileri ve diğer mali yükümlülüklerden ayrı tahsil edilecek ve genel bütçeye gelir kaydedilecek. Tescil, tahakkuk, tahsil, geri verme, takip ve teminatta gümrük vergilerine ilişkin usuller uygulanacak.",
+    "Kararla, aralarında Rusya, Brezilya, Mısır, İran, Pakistan, Vietnam, Tayland, Kazakistan ve Güney Afrika'nın da bulunduğu yaklaşık 140 ülke ve gümrük bölgesi menşeli ürünler için her uygulama döneminde toplam 10.926 ton tarife kontenjanı açıldı; tek bir ülke ya da gümrük bölgesine bir dönemde en çok 3.642 ton verilebilecek. Kurul, DTÖ Korunma Önlemleri Anlaşması uyarınca gelişmekte olan ülkelere muafiyet tanınmasını da kararlaştırdı. Kontenjanın kullanım usul ve esasları Ticaret Bakanlığı tebliğiyle belirlenecek.",
+    "Ekotürk'ün aktardığına göre soruşturma SASA Polyester'in başvurusu üzerine yürütüldü; Koza Polyester başvuruya destek verdi."
+  ],
+  tbl: { cap: "Ek mali yükümlülük (ABD doları/kg)", h: ["Dönem", "Tutar"], r: [
+    ["13 Aralık 2026 – 12 Aralık 2027", "0,048"],
+    ["13 Aralık 2027 – 12 Aralık 2028", "0,046"],
+    ["13 Aralık 2028 – 12 Aralık 2029", "0,044"]] },
+  who: ["PET cips ithalatçıları", "PET cipsi girdi olarak kullanan üreticiler", "Gümrük müşavirleri"],
+  todo: ["GTİP 3907.69.00.00.00 kapsamındaki PET cips ithalatında 13 Aralık 2026'dan itibaren kilogram başına 0,048 dolar ek mali yükümlülüğü maliyet hesabına katın", "Kontenjan listesindeki bir ülke menşeli ithalat yapacaksanız Ticaret Bakanlığı'nın yayımlayacağı kullanım usul ve esaslarını takip edin"],
+  dates: [["2026-07-11", "Uzatma soruşturmasının açılması"], ["2026-12-11", "Yayım"], ["2026-12-13", "Önlemin uygulanmaya başlaması"], ["2029-12-12", "Üçüncü dönemin sonu"]],
+  src: [["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-korunma-onlemlerine-iliskin-teblig-no-20267-nviyY"], ["Bloomberg HT, 11.12.2026 Resmî Gazete içindekiler", "https://www.bloomberght.com/resmi-gazete-de-bugun-11122026-3797387"], ["Ekonomim, 11.12.2026", "https://www.ekonomim.com/ekonomi/pet-cips-ithalatina-uc-yil-sureyle-ek-vergi-getirildi-haberi-936826"], ["CNBC-e, 11.12.2026", "https://www.cnbce.com/haberler/pet-cips-ithalatina-3-yil-daha-koruma-onlemi-ton-basina-ek-maliyet-uygulanacak-h43780"], ["Gazete Memur, 11.12.2026", "https://gazetememur.com/ekonomi/resmi-gazetede-yayimlandi-pet-cips-ithalatina-3-yil-ek-vergi,baiEyV331E-Xfoa0u-pH9g"], ["Ekotürk, 11.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-ithalat-idari-para-cezalari-ve-atama-kararlari"]] },
+
+{ id: "motorlu-arac-sigortasi-hasar-tazminat", d: "2026-12-11", kind: "m", cat: ["finans", "lojistik"], imp: "usul",
+  kurum: "SEDDK", tur: "Yönetmelik", rg: "33457", yur: "Yayım günü; bazı hükümler 6 ay sonra",
+  title: "Trafik sigortası ve kaskoda hasar dosyası ihbarı izleyen ilk iş günü açılacak",
+  spot: "SEDDK'nın Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmeliği yayımlandı. Belgeler ilk başvuruda topluca istenecek, nakit tazminat KDV dahil ve kural olarak tek seferde ödenecek; tam hasarlı aracın tazminatı satış ya da ihaleye bağlanamayacak.",
+  key: { kv: "1 iş günü", ks: "Hasar ihbarından sonra dosyanın açılması gereken süre" },
+  body: [
+    "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu'nun hazırladığı yönetmelik zorunlu trafik sigortası, ihtiyari mali sorumluluk sigortası ve kaskoyu, ayrıca Güvence Hesabı'nın trafik işlemleri ile Türkiye Motorlu Taşıt Bürosu'nun Yeşil Kart işlemlerini kapsıyor. Sigorta şirketleri hasar dosyasını ihbarı izleyen ilk iş günü içinde, Sigorta Bilgi ve Gözetim Merkezi'nden alınan referans numarasıyla açacak; acenteye yapılan ihbarlar aynı gün şirkete iletilecek ve şirketler 7 gün 24 saat ulaşılabilen bir çağrı merkezi kuracak.",
+    "Gerekli belgeler ilk başvuruda ve topluca istenecek; sonradan istenen belgenin gerekçesi kayda geçirilecek, hasar ve tazminatla ilgisi olmayan belge istenemeyecek. Belge taleplerini zamana yayarak ödemeyi geciktirmek iyi niyet kurallarına aykırı sayılacak. Reasürörün incelemesi ya da görüşü, ödemeyi mevzuattaki sürelerin ötesine taşımak için gerekçe olamayacak.",
+    "Nakit tazminat KDV dahil tutar üzerinden ve kural olarak tek seferde ödenecek; tazminatta indirim yapılırsa gerekçesi ve hukuki dayanağı hak sahibine yazılı bildirilecek. Onarılamayan araçta hasar tarihindeki rayiç değer ödenecek. Hak sahibi aracı kendisinde bırakmaya ya da satış, ihale veya sovtaj işlemlerini yürütmeye zorlanamayacak; tazminat aracın satılmasına veya ihalenin tamamlanmasına bağlanamayacak ve ihaleyi yürüten kuruluşlar hak sahibinden hizmet bedeli ya da komisyon isteyemeyecek.",
+    "Hükümlerin çoğu yayım günü yürürlüğe girdi. Kayıt sistemi, bilgi işlem altyapısı ve çağrı merkezi ile bazı belge ve raporlama hükümleri yayımdan 6 ay sonra uygulanacak. Hasar ve tazminat belgeleri en az 10 yıl saklanacak."
+  ],
+  who: ["Araç sahipleri ve filo işletmeleri", "Nakliye ve lojistik şirketleri", "Sigorta şirketleri ve acenteler", "Eksperler"],
+  todo: ["Hasar ihbarından sonra size bildirilen dosya numarasını saklayın ve dosyanın durumunu sigorta şirketinin internet sitesinden ya da mobil uygulamasından izleyin", "Tazminattan indirim yapılırsa gerekçesinin ve hukuki dayanağının yazılı bildirildiğini kontrol edin"],
+  dates: [["2026-12-11", "Yayım ve hükümlerin çoğunun yürürlüğü"], ["2027-06-11", "Kayıt sistemi, çağrı merkezi ve bazı raporlama hükümlerinin yürürlüğü"]],
+  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/11/motorlu-arac-sigortalarinda-hasar-ve-tazminat-islemlerine-iliskin-yonetmelik/"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/motorlu-arac-sigortalarinda-hasar-ve-tazminat-islemlerine-iliskin-yonetmelik-mXRp7"], ["CNBC-e, 11.12.2026", "https://www.cnbce.com/otomotiv/arac-sahipleri-dikkat-trafik-sigortasi-ve-kaskoda-yeni-donem-hasar-odemelerinde-kurallar-degisti-g43777"], ["Ekotürk, 11.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-ithalat-idari-para-cezalari-ve-atama-kararlari"]] },
+
+{ id: "lisansli-depoculuk-cezalari-2027", d: "2026-12-11", kind: "m", cat: ["depolama", "denetim"], imp: "yuk",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ", rg: "33457", yur: "1 Ocak 2027",
+  title: "Lisanslı depoculuk cezaları 2027'de %27,83 artıyor; üst sınır 2.308.836 TL",
+  spot: "Ticaret Bakanlığı, Tarım Ürünleri Lisanslı Depoculuk Kanunu'ndaki idari para cezalarını 2027 için %27,83 artırdı. Kayıt ve defter ihlallerinde ceza 113.764 TL, diğer ihlallerde 461.766 TL ile 2.308.836 TL arasında olacak.",
+  key: { kv: "2.308.836 TL", ks: "Lisanslı depoculuk ihlallerinde 2027'deki en yüksek ceza" },
+  body: [
+    "5300 sayılı Tarım Ürünleri Lisanslı Depoculuk Kanunu'nun 34. maddesine göre 2027 yılında uygulanacak idari para cezalarına ilişkin tebliğ 11 Aralık'ta yayımlandı. Tutarlar, 599 Sıra No.lu VUK Genel Tebliği ile 2026 için belirlenen %27,83 yeniden değerleme oranıyla artırıldı ve 1 Ocak ile 31 Aralık 2027 arasında uygulanacak.",
+    "Zorunlu kayıt ve defterlerin tutulması, noter tasdiki ve belgelerin saklanmasına ilişkin ihlallerde ceza 113.764 TL. Tarife dışı ya da tarifeyi aşan ücret alınması, mevzuata aykırı kesinti, ürün senedi ve teslim yükümlülüklerinin ihlali, müşteriler arasında ayrım yapılması ile depolama, tartım, analiz, sınıflandırma, numune ve ekipman kontrollerine ilişkin ihlallerde ceza 461.766 TL ile 2.308.836 TL arasında belirlenecek."
+  ],
+  tbl: { cap: "2027 idari para cezaları", h: ["İhlal", "Ceza"], r: [
+    ["Kayıt ve defter tutma, noter tasdiki ve belge saklama", "113.764 TL"],
+    ["Ücret tarifesi, kesinti, ürün senedi, teslim ve müşteriler arasında ayrım", "461.766 – 2.308.836 TL"],
+    ["Depolama, tartım, analiz, sınıflandırma, numune ve ekipman kontrolleri", "461.766 – 2.308.836 TL"]] },
+  who: ["Lisanslı depo işletmeleri", "Lisanslı depolarda ürün saklayan üreticiler ve tüccarlar"],
+  todo: ["Zorunlu kayıt ve defterleri tutun, noter tasdiklerini yaptırın ve belgeleri saklayın", "Depolama ücretlerini onaylı tarifenin üzerine çıkarmayın"],
+  dates: [["2026-12-11", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Bloomberg HT, 11.12.2026", "https://www.bloomberght.com/tarim-urunleri-lisansli-depoculugunda-para-cezalari-artirildi-3797383"], ["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/11/lisansli-depoculuk-kanununun-34-uncu-maddesi-2027-yili-idari-para-cezalari/"], ["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/5300-sayili-tarim-urunleri-lisansli-depoculuk-kanununun-34-uncu-maddesine-gore-2027-yilinda-uygulanacak-olan-idari-para-cezalarina-iliskin-teblig-p9Y7C"]] },
+
+{ id: "rekabet-ceza-alt-siniri-2027", d: "2026-12-11", kind: "m", cat: ["denetim"], imp: "yuk",
+  kurum: "Rekabet Kurumu", tur: "Tebliğ 2027/1", rg: "33457", yur: "1 Ocak 2027",
+  title: "Rekabet Kanunu'ndaki idari para cezasının alt sınırı 2027'de 386.666,40 TL oldu",
+  spot: "Rekabet Kurumu, 4054 sayılı Kanun'un 16. maddesinde öngörülen idari para cezasının alt sınırını yeniden değerleme oranı olan %27,83 oranında artırdı. Yeni alt sınır 1 Ocak – 31 Aralık 2027 döneminde uygulanacak.",
+  key: { kv: "386.666,40 TL", ks: "Rekabet Kanunu'ndaki idari para cezası alt sınırı, 2027" },
+  body: [
+    "4054 sayılı Rekabetin Korunması Hakkında Kanun'un 16. maddesinde öngörülen idari para cezası alt sınırının 31 Aralık 2027'ye kadar geçerli olmak üzere artırılmasına ilişkin 2027/1 sayılı Tebliğ 11 Aralık'ta yayımlandı. Alt sınır, 599 Sıra No.lu VUK Genel Tebliği ile 2026 için belirlenen %27,83 yeniden değerleme oranıyla artırılarak 386.666,40 TL'ye çıkarıldı.",
+    "Yeni tutar 1 Ocak 2027'de yürürlüğe girecek ve yıl sonuna kadar uygulanacak. Tebliği Rekabet Kurumu Başkanı yürütecek."
+  ],
+  who: ["Şirketler ve teşebbüs birlikleri", "Hukuk ve uyum birimleri"],
+  dates: [["2026-12-11", "Yayım"], ["2027-01-01", "Yürürlük"], ["2027-12-31", "Geçerlilik süresinin sonu"]],
+  src: [["Bloomberg HT, 11.12.2026", "https://www.bloomberght.com/rekabet-cezalarinin-alt-siniri-artirildi-3797381"], ["CNBC-e, 11.12.2026", "https://www.cnbce.com/haberler/rekabet-cezalarinda-alt-sinir-386-bin-tlyi-asti-2027-yili-tarifesi-belli-oldu-h43779"], ["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/11/rekabetin-korunmasi-hakkinda-kanunun-16-nci-maddesi-birinci-fikrasi-2027-ipc/"]] },
+
+{ id: "gemi-atik-alim-ucretleri", d: "2026-12-11", kind: "m", cat: ["lojistik"], imp: "usul",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Tebliğ", rg: "33457", yur: "Yayım günü",
+  title: "Limanlarda gemilerden atık alım ücretleri yenilendi; sabit ücret 120 ile 1.080 avro",
+  spot: "Gemilerden atık alımında uygulanacak ücret ve esasları belirleyen yeni tebliğ 2009 tarihli tebliğin yerini aldı. Gemi büyüklüğüne göre sabit ücret üst sınırı 120 ile 1.080 avro arasında; açıkta alımda %40, mesai saatleri dışında %25 artış uygulanacak.",
+  key: { kv: "120 – 1.080 €", ks: "Gemi büyüklüğüne (GRT) göre sabit atık alım ücreti üst sınırı" },
+  body: [
+    "Gemilerden Atık Alınması ve Atıkların Kontrolü Yönetmeliği uyarınca atık alım hizmetlerinde uygulanacak ücretler ve esaslar hakkındaki tebliğ 11 Aralık'ta yayımlanarak yürürlüğe girdi ve 2009/3 sayılı tebliği yürürlükten kaldırdı. Tebliğdeki ücretler üst sınır; tarifede olmayan atıkların ücreti taraflarca belirlenecek, anlaşmazlıkta valiliğin belirlediği ücret uygulanacak.",
+    "Sabit ücret, gemi büyüklüğüne göre 1.000 GRT'ye kadar 120 avro, 60.001 GRT ve üzerinde 1.080 avro. Sabit ücretle teslim edilebilen miktar aşıldığında metreküp başına slopta 10, kirli balastta 3, sintine suyu, slaç ve atık yağda 70, evsel atık suda 30, MARPOL Ek-V kapsamındaki atıklarda 35 avro alınacak. Mavi Kart kapsamındaki deniz araçlarında metreküp başına ücret evsel atık suda 9,75, katı atıkta 16,25, sintine suyu, slaç ve atık yağda 22,75 avro.",
+    "Açıkta yapılan alımda ücretler %40, mesai saatleri dışında, hafta sonu ve resmî tatillerde sabit ücret dışındaki tarifeler %25 artırılacak. Ücret, gemi limandan ayrılmadan banka aracılığıyla ödenecek; TL ile ödemede ödeme günündeki TCMB efektif döviz satış kuru esas alınacak. Devlete ait ve ticari amaçla kullanılmayan gemilerden atık alım ücreti alınmayacak."
+  ],
+  tbl: { cap: "Sabit ücret üst sınırları (avro)", h: ["Gemi büyüklüğü (GRT)", "Sabit ücret"], r: [
+    ["1.000'e kadar", "120"], ["1.001 – 5.000", "210"], ["5.001 – 10.000", "315"], ["10.001 – 15.000", "375"], ["15.001 – 20.000", "450"],
+    ["20.001 – 25.000", "560"], ["25.001 – 35.000", "600"], ["35.001 – 60.000", "810"], ["60.001 ve üzeri", "1.080"]] },
+  who: ["Armatörler ve gemi işletmecileri", "Gemi acenteleri", "Atık alım tesisi işletmecileri"],
+  todo: ["Atık alım ücretini gemi limandan ayrılmadan önce banka aracılığıyla ödeyin"],
+  dates: [["2026-12-11", "Yayım ve yürürlük"]],
+  src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/11/gemilerden-atik-alim-hizmetlerinde-ucretler-ve-uygulama-esaslari-tebligi/"], ["7deniz Haber, ücret tarifesi", "https://www.7deniz.net/gemilerde-atik-yonetimi-icin-yeni-donem-basladi"], ["Yeşil Haber, ücret tarifesi", "https://yesilhaber.net/gemi-atik-alim-tarifesi-mavi-kart/"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1482,15 +1586,15 @@ const ITEMS = [
 ];
 
 const LEAD = "kanun-7599-gss-istihdam-tesviki";
-const TOP = ["bahamalar-curacao-vergi-kesintisi", "uretim-kurumlar-vergisi-indirimi-kapsam", "ttk-idari-para-cezalari-2027", "sgk-tecil-72-ay-genelge"];
+const TOP = ["motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "bahamalar-curacao-vergi-kesintisi", "ttk-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
-const ARCHIVE_PICKS = ["tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare", "kasim-2026-enflasyon", "gurbulak-tir-on-beyan"];
+const ARCHIVE_PICKS = ["sgk-tecil-72-ay-genelge", "tahsilat-b21-72-taksit", "sonradan-kontrol-veri-analitigi", "ab-skdm-beyan-taslak-istisare"];
 
 const TILES = [
   { id: "bahamalar-curacao-vergi-kesintisi", c: "vergi", v: "%30", l: "Bahamalar ve Curaçao'ya ödemelerde 2027'den itibaren kesinti" },
   { id: "gumruk-2027-usulsuzluk-fazla-calisma", c: "gumruk", v: "1.909 TL", old: "1.494", l: "2027'de gümrük usulsüzlük cezası; fazla çalışma da arttı" },
   { id: "ttk-idari-para-cezalari-2027", c: "muhasebe", v: "222.169 TL", old: "173.801", l: "TTK'daki en yüksek idari para cezası, 2027'den itibaren" },
-  { id: "irak-tek-oranli-gumruk-tarifesi", c: "distic", v: "%5", l: "Irak'ta tek gümrük oranı; hammadde ve bazı gıdalar hariç" }
+  { id: "pet-cips-korunma-onlemi-uzatma", c: "distic", v: "0,048 $/kg", l: "PET cips ithalatında ilk yıl ek mali yükümlülük; önlem 3 yıl" }
 ];
 
 const DATES = [
@@ -1503,7 +1607,8 @@ const DATES = [
   { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
   { d: "2026-12-09", t: "Asgari Ücret Tespit Komisyonu ilk toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı duyurusu; asgari ücretin 31 Aralık'a kadar belirlenmesi gerekiyor", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582" },
-  { d: "2026-12-10", t: "TCMB faiz kararı", s: "Para Politikası Kurulu kararı saat 14.00'te açıklanacak; politika faizi %36", c: "finans", u: "https://www.endeks24.com/bist-100-haftaya-10-895-puanla-basladi-fed-ve-tcmb-kararlari-bu-hafta" },
+  { d: "2026-12-10", t: "TCMB faiz kararı", s: "Politika faizi %36'da sabit tutuldu; gecelik borç verme faizi %39", c: "finans", id: "tcmb-aralik-2026-faiz-sabit" },
+  { d: "2026-12-13", t: "PET cips ithalatında korunma önlemi uygulanmaya başlıyor", s: "İlk dönem kilogram başına 0,048 dolar; önlem 3 yıl", c: "distic", id: "pet-cips-korunma-onlemi-uzatma" },
   { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
   { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
@@ -1511,6 +1616,8 @@ const DATES = [
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Türk Ticaret Kanunu idari para cezaları %27,83 artıyor", s: "28.370 TL ile 222.169 TL arası", c: "muhasebe", id: "ttk-idari-para-cezalari-2027" },
+  { d: "2027-01-01", t: "Lisanslı depoculuk cezaları %27,83 artıyor", s: "113.764 TL ile 2.308.836 TL arası", c: "depolama", id: "lisansli-depoculuk-cezalari-2027" },
+  { d: "2027-01-01", t: "Rekabet Kanunu'nda idari para cezası alt sınırı 386.666,40 TL", s: "Tebliğ 2027/1; 31 Aralık 2027'ye kadar geçerli", c: "denetim", id: "rekabet-ceza-alt-siniri-2027" },
   { d: "2027-01-01", t: "Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi başlıyor", s: "12107 sayılı Cumhurbaşkanı Kararı", c: "vergi", id: "bahamalar-curacao-vergi-kesintisi" },
   { d: "2027-01-01", t: "Üretim kazancında %12,5 oran; rafineriler, tütün ve alkollü içki kapsam dışı", s: "7599 sayılı Kanun; 2027 kazançlarına uygulanacak", c: "vergi", id: "uretim-kurumlar-vergisi-indirimi-kapsam" },
   { d: "2027-01-01", t: "Araç kiralama yönetmeliği yürürlüğe giriyor", s: "Depozito, iptal ve hasar kuralları; Kiralama Bilgi Sistemi devreye giriyor", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
@@ -1526,6 +1633,7 @@ const DATES = [
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı fiziki kursu başlıyor", s: "1. dönem, Ramazan Bayramı sonrası; Gayrettepe, Altınbaş Üniversitesi, 09.00–14.00; eğitmen Erkan Yavuz; ders kitabı, soru bankası ve genel kültür videoları dahil. Bilgi: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavirliği online eğitimi başlıyor", s: "Ramazan Bayramı sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
+  { d: "2027-06-11", t: "Araç sigortalarında çağrı merkezi ve kayıt sistemi hükümleri yürürlüğe giriyor", s: "SEDDK hasar ve tazminat yönetmeliği; yayımdan 6 ay sonra", c: "finans", id: "motorlu-arac-sigortasi-hasar-tazminat" },
   { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
   { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
@@ -1537,8 +1645,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "9 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,07"], ["EUR/TRY", "55,65"], ["Gram altın", "6.255 TL"], ["BIST 100", "10.812,17", "9 Aralık kapanışı, %1,38 yükseliş"]]
+  asof: "10 Aralık kapanışı, kaynak Bloomberg HT ve Endeks24",
+  items: [["USD/TRY", "51,10"], ["EUR/TRY", "55,33"], ["Gram altın", "6.171 TL"], ["BIST 100", "10.839,46", "10 Aralık kapanışı, %0,25 yükseliş"]]
 };
 
 const SOURCES = [
