@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (5–11 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (6–12 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-05", to: "2026-12-11", label: "5–11 Aralık 2026", rgCount: 7, kurumCount: 9, srcCount: 52,
-  updated: "11 Aralık 2026, 06:08", note: "2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-06", to: "2026-12-12", label: "6–12 Aralık 2026", rgCount: 7, kurumCount: 10, srcCount: 54,
+  updated: "12 Aralık 2026, 06:00", note: "2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-05", rg: "33451", note: "Üçü acele kamulaştırma olmak üzere 6 Cumhurbaşkanı kararı, emniyet kıyafet, elektrik piyasası dengeleme ve raportörlük yönetmeliklerinde değişiklik, 12 işkolu tespit kararı ve 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1383,6 +1383,41 @@ const ITEMS = [
   dates: [["2026-12-11", "Yayım ve yürürlük"]],
   src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/11/gemilerden-atik-alim-hizmetlerinde-ucretler-ve-uygulama-esaslari-tebligi/"], ["7deniz Haber, ücret tarifesi", "https://www.7deniz.net/gemilerde-atik-yonetimi-icin-yeni-donem-basladi"], ["Yeşil Haber, ücret tarifesi", "https://yesilhaber.net/gemi-atik-alim-tarifesi-mavi-kart/"]] },
 
+{ id: "ekim-2026-cari-denge", d: "2026-12-11", kind: "g", cat: ["finans", "distic"], imp: "bilgi",
+  kurum: "TCMB", tur: "Ödemeler dengesi verisi", rg: null, yur: "11 Aralık 2026",
+  title: "Cari denge ekimde 1 milyar 43 milyon dolar fazla verdi; yıllık açık 38,4 milyar dolar",
+  spot: "Merkez Bankası'nın ekim ayı ödemeler dengesi verilerine göre cari işlemler hesabı 1 milyar 43 milyon dolar fazla verdi. Altın ve enerji hariç fazla 8 milyar 151 milyon dolar oldu; son 12 aylık cari açık 38,4 milyar dolar.",
+  key: { kv: "1,04 mlr $", ks: "Ekim 2026 cari işlemler fazlası" },
+  body: [
+    "Ödemeler dengesi tanımlı dış ticaret açığı ekimde 5 milyar 220 milyon dolar, son 12 ayda 76,1 milyar dolar oldu. Hizmetler kaleminden net giriş 8 milyar 545 milyon dolar; seyahatten 5 milyar 948 milyon, taşımacılıktan 3 milyar 104 milyon dolar net gelir elde edildi. Son 12 aylık hizmetler fazlası 66,8 milyar dolar.",
+    "Doğrudan yatırımlarda ekimde 135 milyon dolar net giriş, portföy yatırımlarında 2 milyar 242 milyon dolar net çıkış görüldü. Resmî rezervler ekimde 2 milyar 636 milyon dolar azaldı."
+  ],
+  tbl: { cap: "Ekim 2026 ödemeler dengesi", h: ["Kalem", "Ekim 2026", "Son 12 ay"], r: [
+    ["Cari denge", "1,043 milyar $ fazla", "38,4 milyar $ açık"],
+    ["Altın ve enerji hariç cari denge", "8,151 milyar $ fazla", "–"],
+    ["Dış ticaret dengesi", "5,220 milyar $ açık", "76,1 milyar $ açık"],
+    ["Hizmetler", "8,545 milyar $ net giriş", "66,8 milyar $ fazla"]] },
+  who: ["İhracatçılar ve ithalatçılar", "Şirketlerin finans birimleri"],
+  todo: [],
+  dates: [["2026-12-11", "Veri açıklaması"]],
+  src: [["Forbes Türkiye, 11.12.2026", "https://www.forbes.com.tr/ekonomi/tcmb-acikladi-ekimde-cari-fazla-1-milyar-43-milyon-dolar-oldu"], ["CNBC-e, 11.12.2026", "https://www.cnbce.com/veriler/cari-dengede-ust-uste-4-fazla-merkez-bankasi-ekim-verisini-duyurdu-h43801"], ["Alomaliye, 11.12.2026", "https://www.alomaliye.com/2026/12/11/ekimde-cari-fazla-1-milyar-dolari-asti/"]] },
+
+/* ───────── 12 ARALIK ───────── */
+{ id: "danistay-ortak-sorumlulugu-kanun-yararina-bozma", d: "2026-12-12", kind: "d", cat: ["vergi", "muhasebe"], imp: "bilgi",
+  kurum: "Danıştay", tur: "Kanun yararına bozma kararı", rg: "33458", yur: "Yayım günü",
+  title: "Danıştay: Ortağa gidilmeden önce şirket borcu usulüne uygun kesinleşmeli",
+  spot: "Danıştay Yedinci Dairesi, limited şirketten tahsil edilemeyen vergi için ortağa gönderilen ödeme emirlerini hukuka uygun bulan vergi mahkemesi kararını kanun yararına bozdu. Ortağın sorumlu tutulabilmesi için borcun önce şirket adına kesinleşmesi ve şirketten tahsil edilemediğinin somut olarak ortaya konması gerekiyor.",
+  key: { kv: "2 şart", ks: "Borç şirket adına usulüne uygun kesinleşmeli ve şirketten tahsil edilemediği somut olarak gösterilmeli" },
+  body: [
+    "Danıştay Başsavcısının istemi üzerine verilen karar 30 Eylül 2026'da oy birliğiyle alındı (E. 2026/2648, K. 2026/3181) ve 12 Aralık 2026 tarihli, 33458 sayılı Resmî Gazete'de yayımlandı. Bozulan karar İzmir 3. Vergi Mahkemesinin 15 Ocak 2026 tarihli kararı; İzmir Bölge İdare Mahkemesi 3. Vergi Dava Dairesi istinaf başvurusunu incelemeksizin reddetmişti.",
+    "Olayda İzmir'deki bir limited şirketin dört aracına ait 2020–2024 yılları motorlu taşıtlar vergisi ile 2023 yılı ek motorlu taşıtlar vergisi şirketten tahsil edilemeyince, şirketin yüzde 50 hissesine sahip ortağı adına ödeme emirleri düzenlendi. Vergi mahkemesi ortağın açtığı davayı reddetmişti.",
+    "Daire, şirkete düzenlenen 11 ödeme emrinden 8'inin şirketin 31 Aralık 2010'da resen terk edildiği gerekçesiyle tebliğe çıkarılmadığını, kalan 3'ünün tebliğ alındılarının ise dosyaya sunulmadığını belirledi ve tebligat araştırması yapılmadan ortak hakkındaki takibin hukuka uygun sayılmasını yerinde bulmadı. Kanun yararına bozma, kesinleşmiş mahkeme hükmünün hukuki sonuçlarını ortadan kaldırmıyor."
+  ],
+  who: ["Limited şirket ortakları", "Mali müşavirler ve vergi avukatları", "Vergi daireleri"],
+  todo: ["Şirket borcu nedeniyle ortak sıfatıyla ödeme emri alırsanız borcun önce şirket adına usulüne uygun tebliğ edilip kesinleştiğini ve şirketten tahsil edilemediğinin ortaya konduğunu kontrol edin"],
+  dates: [["2026-01-15", "İzmir 3. Vergi Mahkemesi kararı"], ["2026-09-30", "Danıştay kararı"], ["2026-12-12", "Resmî Gazete'de yayım"]],
+  src: [["ABC Hukuk, karar ayrıntıları", "https://www.abchukuk.com/index.php/2026/12/11/vergide-emsal-karar-danistaydan-limited-sirket-ortaklarini-ilgilendiren-onemli-karar/"], ["Ekotürk, 12.12.2026 Resmî Gazete özeti", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-enerji-saglik-ve-egitimde-yeni-duzenlemeler"], ["Gazeteniz Olsun, 12.12.2026", "https://www.gazetenizolsun.com/12-aralik-resm-gazete-kararlari-okul-guvenligi-sgk-enerji-sehit-aileleri-ve-gazileri-ilgilendiren-duzenleme/703747"], ["Bloomberg HT, 12.12.2026 Resmî Gazete içindekiler", "https://www.bloomberght.com/resmi-gazete-de-bugun-12122026-3797525"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1588,7 +1623,7 @@ const ITEMS = [
 const LEAD = "kanun-7599-gss-istihdam-tesviki";
 const TOP = ["motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "bahamalar-curacao-vergi-kesintisi", "ttk-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
-const ARCHIVE_PICKS = ["sgk-tecil-72-ay-genelge", "tahsilat-b21-72-taksit", "sonradan-kontrol-veri-analitigi", "ab-skdm-beyan-taslak-istisare"];
+const ARCHIVE_PICKS = ["tek-kullanimlik-plastik-yasagi", "tahsilat-b21-72-taksit", "sonradan-kontrol-veri-analitigi", "ab-skdm-beyan-taslak-istisare"];
 
 const TILES = [
   { id: "bahamalar-curacao-vergi-kesintisi", c: "vergi", v: "%30", l: "Bahamalar ve Curaçao'ya ödemelerde 2027'den itibaren kesinti" },
@@ -1609,6 +1644,7 @@ const DATES = [
   { d: "2026-12-09", t: "Asgari Ücret Tespit Komisyonu ilk toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı duyurusu; asgari ücretin 31 Aralık'a kadar belirlenmesi gerekiyor", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582" },
   { d: "2026-12-10", t: "TCMB faiz kararı", s: "Politika faizi %36'da sabit tutuldu; gecelik borç verme faizi %39", c: "finans", id: "tcmb-aralik-2026-faiz-sabit" },
   { d: "2026-12-13", t: "PET cips ithalatında korunma önlemi uygulanmaya başlıyor", s: "İlk dönem kilogram başına 0,048 dolar; önlem 3 yıl", c: "distic", id: "pet-cips-korunma-onlemi-uzatma" },
+  { d: "2026-12-15", t: "Asgari Ücret Tespit Komisyonu ikinci toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı'nda; ilk toplantı 9 Aralık'ta yapıldı", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonunun-2-toplantisi-15-aralikta-94134" },
   { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
   { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
@@ -1645,8 +1681,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "10 Aralık kapanışı, kaynak Bloomberg HT ve Endeks24",
-  items: [["USD/TRY", "51,10"], ["EUR/TRY", "55,33"], ["Gram altın", "6.171 TL"], ["BIST 100", "10.839,46", "10 Aralık kapanışı, %0,25 yükseliş"]]
+  asof: "11 Aralık kapanışı, kaynak Bloomberg HT ve Aposto",
+  items: [["USD/TRY", "51,21"], ["EUR/TRY", "55,31"], ["Gram altın", "6.077 TL"], ["BIST 100", "10.775,95", "11 Aralık kapanışı, %0,59 düşüş"]]
 };
 
 const SOURCES = [
