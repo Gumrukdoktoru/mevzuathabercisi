@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (6–12 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (7–13 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-06", to: "2026-12-12", label: "6–12 Aralık 2026", rgCount: 7, kurumCount: 10, srcCount: 54,
-  updated: "12 Aralık 2026, 06:00", note: "2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, Bahamalar ve Curaçao'ya ödemelerde %30 vergi kesintisi, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-07", to: "2026-12-13", label: "7–13 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 64,
+  updated: "13 Aralık 2026, 06:30", note: "Birada asgari maktu ÖTV'nin %23 artışla 17,8270 TL'ye çıkması, 2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-06", rg: "33452", note: "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığının çalışma usul ve esaslarına ilişkin yönetmelik ve bir üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1418,6 +1418,51 @@ const ITEMS = [
   dates: [["2026-01-15", "İzmir 3. Vergi Mahkemesi kararı"], ["2026-09-30", "Danıştay kararı"], ["2026-12-12", "Resmî Gazete'de yayım"]],
   src: [["ABC Hukuk, karar ayrıntıları", "https://www.abchukuk.com/index.php/2026/12/11/vergide-emsal-karar-danistaydan-limited-sirket-ortaklarini-ilgilendiren-onemli-karar/"], ["Ekotürk, 12.12.2026 Resmî Gazete özeti", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-enerji-saglik-ve-egitimde-yeni-duzenlemeler"], ["Gazeteniz Olsun, 12.12.2026", "https://www.gazetenizolsun.com/12-aralik-resm-gazete-kararlari-okul-guvenligi-sgk-enerji-sehit-aileleri-ve-gazileri-ilgilendiren-duzenleme/703747"], ["Bloomberg HT, 12.12.2026 Resmî Gazete içindekiler", "https://www.bloomberght.com/resmi-gazete-de-bugun-12122026-3797525"]] },
 
+{ id: "simsek-vergi-harc-artisi-enflasyon-hedefi", d: "2026-12-12", kind: "g", cat: ["vergi"], imp: "bilgi",
+  kurum: "Hazine ve Maliye Bakanlığı", tur: "TBMM bütçe görüşmelerinde açıklama", rg: null, yur: "12 Aralık 2026",
+  title: "Şimşek: 2027'de vergi ve harç artışlarında enflasyon hedefleri esas alınabilir",
+  spot: "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027'de vergi ve harç güncellemesinin %27,83'lük yeniden değerleme oranı yerine enflasyon hedefleri dikkate alınarak yapılmasını bütçe imkânları çerçevesinde değerlendireceklerini söyledi. Henüz bir karar, oran ya da tarih açıklanmadı.",
+  key: { kv: "%27,83", ks: "Yeniden değerleme oranı; yerine enflasyon hedeflerinin esas alınması değerlendiriliyor" },
+  body: [
+    "Şimşek açıklamayı 12 Aralık akşamı TBMM Genel Kurulu'nda Hazine ve Maliye Bakanlığı'nın 2027 bütçesi görüşülürken yaptı. Bakan, vergi ve harç artışının yeniden değerleme oranı yerine enflasyon hedefleri dikkate alınarak yapılmasının değerlendirildiğini söyledi; bir oran ya da tarih vermedi.",
+    "Harçlar Kanunu'na göre maktu harçlar her yıl başında yeniden değerleme oranında artıyor; Cumhurbaşkanı maktu harçlarda ve motorlu taşıtlar vergisinde farklı bir oran belirleyebiliyor. 2027 artışlarında esas alınacak oran, 599 Sıra No.lu VUK Genel Tebliği ile %27,83 olarak ilan edildi. Endeks24'e göre 2026'da bu yetkiyle artış, 10783 sayılı Cumhurbaşkanı Kararı ile %18,95 olarak uygulanmıştı.",
+    "Şimşek aynı konuşmada 2026 sonunda enflasyonun %29,5 olmasını, 2027'de %21'e gerilemesini beklediklerini söyledi."
+  ],
+  who: ["Mükellefler", "Mali müşavirler", "Araç sahipleri", "Pasaport ve ehliyet harcı ödeyenler"],
+  todo: [],
+  dates: [["2026-12-12", "Açıklama"]],
+  src: [["Endeks24, 12.12.2026", "https://www.endeks24.com/vergi-ve-harc-zamminda-yuzde-27-83-yerine-enflasyon-hedefi-degerlendiriliyor"], ["Milli Gazete, 12.12.2026", "https://www.milligazete.com.tr/vergii-ve-harclara-zam-yolda-bakan-simsek-yeni-artis-yontemini-duyurdu"], ["Haberler.com, 12.12.2026", "https://www.haberler.com/haberler/vergi-ve-harclara-zamda-koklu-degisim-yolda-bakan-20519929-haberi/"]] },
+
+/* ───────── 13 ARALIK ───────── */
+{ id: "bira-otv-asgari-maktu-aralik-2026", d: "2026-12-13", kind: "m", cat: ["vergi"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12129", rg: "33459", yur: "Yayım günü",
+  title: "Birada asgari maktu ÖTV %23 artışla 17,8270 TL oldu; %63 oran değişmedi",
+  spot: "Malttan üretilen biralarda asgari maktu ÖTV tutarı 14,4937 TL'den 17,8270 TL'ye çıkarıldı. 12129 sayılı Cumhurbaşkanı Kararı 13 Aralık'ta yayımlanarak yürürlüğe girdi; %63'lük vergi oranı aynı kaldı.",
+  key: { old: "14,4937 TL", neu: "17,8270 TL", ks: "Malttan üretilen biralarda asgari maktu ÖTV tutarı" },
+  body: [
+    "12 Aralık 2026 tarihli 12129 sayılı Cumhurbaşkanı Kararı, 4760 sayılı Özel Tüketim Vergisi Kanunu'nun 12. maddesine dayanılarak (III) sayılı listenin (A) cetvelinde GTİP 2203.00 altında yer alan malttan üretilen biraların asgari maktu vergi tutarını yeniden belirledi. Karar 13 Aralık 2026 tarihli, 33459 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi.",
+    "Asgari maktu tutar, 3 Temmuz 2026'dan beri uygulanan 14,4937 TL'den 17,8270 TL'ye çıktı; artış yaklaşık %23. Vergi oranı %63'te kaldı. Şarap, rakı, viski ve alkolsüz bira için bir değişiklik yapılmadı.",
+    "Üretici ve ithalatçı, %63 oranla hesaplanan vergi ile asgari maktu tutara göre hesaplanan vergiden yüksek olanı öder. Endeks24'ün hesabına göre %5 alkollü 50 cl'lik bir birada asgari ÖTV 36,23 TL'den 44,57 TL'ye çıkıyor (KDV hariç)."
+  ],
+  who: ["Bira üreticileri ve ithalatçıları", "Alkollü içki dağıtıcıları ve satıcıları"],
+  todo: ["13 Aralık 2026'dan itibaren bira teslim ve ithalatında ÖTV'yi %63 oranla hesaplanan vergi ile 17,8270 TL'lik yeni asgari maktu tutara göre hesaplanan vergiden yüksek olanı esas alarak hesaplayın"],
+  dates: [["2026-07-03", "Önceki tutarın (14,4937 TL) uygulanmaya başlaması"], ["2026-12-13", "Yayım ve yürürlük"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/13/bazi-mallarda-asgari-maktu-otv-tutari-yeniden-belirlendi-karar-sayisi-12129/"], ["NTV Para (AA), 13.12.2026", "https://www.ntv.com.tr/ntvpara/biraya-otv-artirildi-1755241"], ["Endeks24, 13.12.2026", "https://www.endeks24.com/birada-asgari-maktu-otv-yuzde-23-artisla-17-8270-liraya-cikti"], ["Ekonomim, 13.12.2026", "https://www.ekonomim.com/ekonomi/biraya-zam-yolda-asgari-maktu-otv-tutari-artirildi-haberi-937193"]] },
+
+{ id: "bm-malvarligi-listesi-12128", d: "2026-12-13", kind: "m", cat: ["denetim", "finans"], imp: "usul",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12128", rg: "33459", yur: "Yayım günü",
+  title: "BM yaptırım listesinde DEAŞ ve El Kaide bağlantılı 10 kişinin bilgileri güncellendi",
+  spot: "BM Güvenlik Konseyi kararlarına dayanan malvarlığı dondurma listesinde 10 kişinin ad, doğum, adres, uyruk ve belge bilgileri değiştirildi. Değişiklik mevcut kayıtların güncellenmesiyle sınırlı.",
+  key: { kv: "10 kişi", ks: "Listede bilgileri güncellenen gerçek kişi sayısı" },
+  body: [
+    "12 Aralık 2026 tarihli 12128 sayılı Cumhurbaşkanı Kararı ile BM Güvenlik Konseyi'nin 1267, 1988, 1989 ve 2253 sayılı kararları kapsamındaki kişi ve kuruluşların malvarlıklarının dondurulmasına ilişkin 2013/5428 sayılı Bakanlar Kurulu Kararı'nın eki (1) sayılı listede değişiklik yapıldı. Karar 13 Aralık 2026 tarihli, 33459 sayılı Resmî Gazete'de yayımlandı.",
+    "Değişiklik, listenin DEAŞ ve El Kaide ile bağlantılı gerçek kişiler bölümündeki 10 kaydı kapsıyor; ad yazımı, bilinen diğer adlar, doğum yeri ve tarihi, adres, uyruk, pasaport ve seyahat belgesi bilgileri güncellendi. Karar 6415 sayılı Terörizmin Finansmanının Önlenmesi Hakkında Kanun'a dayanıyor ve yayım günü yürürlüğe girdi; karara karşı yayımı izleyen 60 gün içinde Danıştay'da dava açılabiliyor."
+  ],
+  who: ["Bankalar ve ödeme kuruluşları", "MASAK yükümlüleri", "Dış ticaret şirketleri"],
+  todo: [],
+  dates: [["2026-12-13", "Yayım ve yürürlük"]],
+  src: [["Gündem Atlas, 13.12.2026", "https://www.gundematlas.com/turkiye/bm-yaptirim-listesindeki-10-kisinin-bilgileri-guncellendi/21400"], ["Türkgün, 13.12.2026 Resmî Gazete", "https://www.turkgun.com/gundem/resmi-gazete-bugun-13-aralik-2026-kararlari-yayimlandi/425542"], ["Ekotürk, 13.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1621,12 +1666,12 @@ const ITEMS = [
 ];
 
 const LEAD = "kanun-7599-gss-istihdam-tesviki";
-const TOP = ["motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "bahamalar-curacao-vergi-kesintisi", "ttk-idari-para-cezalari-2027"];
+const TOP = ["bira-otv-asgari-maktu-aralik-2026", "motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "ttk-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
 const ARCHIVE_PICKS = ["tek-kullanimlik-plastik-yasagi", "tahsilat-b21-72-taksit", "sonradan-kontrol-veri-analitigi", "ab-skdm-beyan-taslak-istisare"];
 
 const TILES = [
-  { id: "bahamalar-curacao-vergi-kesintisi", c: "vergi", v: "%30", l: "Bahamalar ve Curaçao'ya ödemelerde 2027'den itibaren kesinti" },
+  { id: "bira-otv-asgari-maktu-aralik-2026", c: "vergi", v: "17,8270 TL", old: "14,4937", l: "Malttan biralarda asgari maktu ÖTV; %63 oran değişmedi" },
   { id: "gumruk-2027-usulsuzluk-fazla-calisma", c: "gumruk", v: "1.909 TL", old: "1.494", l: "2027'de gümrük usulsüzlük cezası; fazla çalışma da arttı" },
   { id: "ttk-idari-para-cezalari-2027", c: "muhasebe", v: "222.169 TL", old: "173.801", l: "TTK'daki en yüksek idari para cezası, 2027'den itibaren" },
   { id: "pet-cips-korunma-onlemi-uzatma", c: "distic", v: "0,048 $/kg", l: "PET cips ithalatında ilk yıl ek mali yükümlülük; önlem 3 yıl" }
