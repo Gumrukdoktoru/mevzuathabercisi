@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (7–13 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (8–14 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-07", to: "2026-12-13", label: "7–13 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 64,
-  updated: "13 Aralık 2026, 06:30", note: "Birada asgari maktu ÖTV'nin %23 artışla 17,8270 TL'ye çıkması, 2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-08", to: "2026-12-14", label: "8–14 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 65,
+  updated: "14 Aralık 2026, 06:05", note: "Birada asgari maktu ÖTV'nin %23 artışla 17,8270 TL'ye çıkması, 2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları, Merkez Bankası'nın faizi %36'da sabit tutması ve kasımda 604 dahilde işleme izin belgesi düzenlenmesi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-07", rg: "33453", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1463,6 +1463,22 @@ const ITEMS = [
   dates: [["2026-12-13", "Yayım ve yürürlük"]],
   src: [["Gündem Atlas, 13.12.2026", "https://www.gundematlas.com/turkiye/bm-yaptirim-listesindeki-10-kisinin-bilgileri-guncellendi/21400"], ["Türkgün, 13.12.2026 Resmî Gazete", "https://www.turkgun.com/gundem/resmi-gazete-bugun-13-aralik-2026-kararlari-yayimlandi/425542"], ["Ekotürk, 13.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun"]] },
 
+/* ───────── 14 ARALIK ───────── */
+{ id: "diib-kasim-2026-listeleri", d: "2026-12-14", kind: "d", cat: ["distic", "gumruk"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ (listeler)", rg: "33460", yur: "Yayım günü",
+  title: "Kasımda 604 dahilde işleme izin belgesi düzenlendi; listeler Resmî Gazete'de",
+  spot: "Ticaret Bakanlığı'nın Kasım 2026'da düzenlediği 604 dahilde işleme izin belgesi (D1), 20 yurt içi satış ve teslim belgesi (D3) ve 2 hariçte işleme izin belgesi (H1) ile iptal edilen belgelerin listeleri yayımlandı.",
+  key: { kv: "604", ks: "Kasım 2026'da düzenlenen dahilde işleme izin belgesi (D1)" },
+  body: [
+    "Listeler 14 Aralık 2026 tarihli, 33460 sayılı Resmî Gazete'nin tebliğler bölümünde beş ayrı tebliğ olarak yer aldı: D1, D3 ve H1 belgeleri ile firma talebiyle ve resen iptal edilen dahilde işleme izin belgeleri. Listelerde firma unvanları, belge numaraları ve tarihleri, sektörler ile öngörülen ihracat ve ithalat tutarları bulunuyor.",
+    "İptal listelerine göre Bakanlık 3 belgeyi resen iptal etti; diğer iptaller firmaların talebine dayanıyor. Ekim ayına ait listeler 30 Kasım'da yayımlanmıştı.",
+    "Endeks24 ve Ekonomim'in hesabına göre Borsa İstanbul'da işlem gören 21 şirket adına 32 belge düzenlendi. Bu belgelerde öngörülen ihracat 891,4 milyon dolar, ithalat 410,9 milyon dolar; en yüksek ihracat taahhüdü 387,4 milyon dolarla Otokar'a ait."
+  ],
+  who: ["Dahilde işleme rejimini kullanan ihracatçılar", "Hariçte işleme rejimini kullanan firmalar", "Gümrük müşavirleri"],
+  todo: [],
+  dates: [["2026-12-14", "Yayım"]],
+  src: [["Ekotürk, 14.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-dis-ticarete-iliskin-kasim-ayi-izin-belgeleri-yayimlandi"], ["Endeks24, 14.12.2026", "https://www.endeks24.com/borsa-sirketleri-kasimda-891-milyon-dolarlik-ihracat-taahhudu-ustlendi"], ["Ekonomim, 14.12.2026", "https://www.ekonomim.com/finans/haberler/borsa/borsada-18-sirkete-dahilde-isleme-izni-otokar-borusan-boru-ve-lila-kagit-ilk-ucte-haberi-937318"], ["Bloomberg HT, 14.12.2026 Resmî Gazete içindekiler", "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1668,7 +1684,7 @@ const ITEMS = [
 const LEAD = "kanun-7599-gss-istihdam-tesviki";
 const TOP = ["bira-otv-asgari-maktu-aralik-2026", "motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "ttk-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
-const ARCHIVE_PICKS = ["tek-kullanimlik-plastik-yasagi", "tahsilat-b21-72-taksit", "sonradan-kontrol-veri-analitigi", "ab-skdm-beyan-taslak-istisare"];
+const ARCHIVE_PICKS = ["arac-kiralama-yonetmeligi-yururluk", "tek-kullanimlik-plastik-yasagi", "tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare"];
 
 const TILES = [
   { id: "bira-otv-asgari-maktu-aralik-2026", c: "vergi", v: "17,8270 TL", old: "14,4937", l: "Malttan biralarda asgari maktu ÖTV; %63 oran değişmedi" },
