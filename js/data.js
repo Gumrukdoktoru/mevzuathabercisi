@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (8–14 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (9–15 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-08", to: "2026-12-14", label: "8–14 Aralık 2026", rgCount: 7, kurumCount: 11, srcCount: 65,
-  updated: "14 Aralık 2026, 06:05", note: "Birada asgari maktu ÖTV'nin %23 artışla 17,8270 TL'ye çıkması, 2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, trafik sigortası ve kaskoda yeni hasar ve tazminat kuralları, Merkez Bankası'nın faizi %36'da sabit tutması ve kasımda 604 dahilde işleme izin belgesi düzenlenmesi haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-09", to: "2026-12-15", label: "9–15 Aralık 2026", rgCount: 7, kurumCount: 9, srcCount: 79,
+  updated: "15 Aralık 2026, 05:59", note: "Trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye çıkması ve motorlu bisikletlerin kapsama girmesi, 2017 öncesi GSS borçlarını silen ve istihdam teşvikini 2028 sonuna uzatan 7599 sayılı Kanun, birada asgari maktu ÖTV'nin %23 artması, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi, sigorta şirketlerinin yatırımlarına getirilen sınırlar ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-08", rg: "33454", note: "İki üniversite yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-09", rg: "33455", note: "Türkiye Üniversite Hastaneleri Dayanıklılık Projesi için Uluslararası İmar ve Kalkınma Bankası ile imzalanan hibe anlaşması, bir üniversite yönetmeliği ve Danıştay Dördüncü Dairesinin bir kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1479,6 +1479,119 @@ const ITEMS = [
   dates: [["2026-12-14", "Yayım"]],
   src: [["Ekotürk, 14.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-dis-ticarete-iliskin-kasim-ayi-izin-belgeleri-yayimlandi"], ["Endeks24, 14.12.2026", "https://www.endeks24.com/borsa-sirketleri-kasimda-891-milyon-dolarlik-ihracat-taahhudu-ustlendi"], ["Ekonomim, 14.12.2026", "https://www.ekonomim.com/finans/haberler/borsa/borsada-18-sirkete-dahilde-isleme-izni-otokar-borusan-boru-ve-lila-kagit-ilk-ucte-haberi-937318"], ["Bloomberg HT, 14.12.2026 Resmî Gazete içindekiler", "https://www.bloomberght.com/resmi-gazete-de-bugun-14122026-3797561"]] },
 
+{ id: "serbest-bolgeler-11-ay-2026", d: "2026-12-14", kind: "g", cat: ["distic", "gumruk"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Veri", rg: null, yur: "14 Aralık 2026",
+  title: "Serbest bölgelerin ihracatı 11 ayda %6,8 artışla 12,08 milyar dolar oldu",
+  spot: "Türkiye'deki 19 serbest bölgeden ocak-kasım döneminde yapılan ihracat 12 milyar 80 milyon dolara ulaştı. Bu, 11 aylık dönemler içindeki en yüksek tutar; bölgelerin toplam ticaret hacmi 26,9 milyar dolar.",
+  key: { kv: "12,08 milyar $", ks: "Serbest bölgelerden ihracat, Ocak–Kasım 2026" },
+  body: [
+    "Ticaret Bakanlığı verilerine göre ihracat, geçen yılın aynı dönemindeki 11 milyar 306 milyon dolara göre %6,8 arttı. İhracat, bölgelerin toplam ticaretinin yaklaşık %45'ini oluşturdu.",
+    "Aynı dönemde yurt dışından bölgelere 7 milyar 593 milyon dolarlık, Türkiye'den bölgelere 3 milyar 494 milyon dolarlık mal girdi. Bölgelerden Türkiye'ye satış 3 milyar 751 milyon dolar oldu.",
+    "Kasım sonu itibarıyla serbest bölgelerde 88 bin 274 kişi çalışıyor."
+  ],
+  tbl: { cap: "Serbest bölgeler, Ocak–Kasım 2026", h: ["Kalem", "Tutar"], r: [["Yurt dışına satış (ihracat)", "12.080 milyon $"], ["Yurt dışından alım", "7.593 milyon $"], ["Türkiye'ye satış", "3.751 milyon $"], ["Türkiye'den alım", "3.494 milyon $"], ["Toplam ticaret hacmi", "26.918 milyon $"]] },
+  who: ["Serbest bölge kullanıcıları", "İhracatçılar", "Gümrük müşavirleri"],
+  todo: [],
+  dates: [["2026-12-14", "Açıklandı"]],
+  src: [["Anadolu Ajansı, 14.12.2026", "https://www.aa.com.tr/tr/ekonomi/serbest-bolgelerden-11-ayda-12-milyar-dolari-asan-rekor-ihracat/4157953"], ["Endeks24, 14.12.2026", "https://www.endeks24.com/serbest-bolgelerden-ihracat-11-ayda-12-08-milyar-dolarla-zirveye-cikti"]] },
+
+/* ───────── 15 ARALIK ───────── */
+{ id: "trafik-sigortasi-2027-teminatlari", d: "2026-12-15", kind: "m", cat: ["finans", "lojistik"], imp: "usul",
+  kurum: "SEDDK", tur: "Yönetmelik değişikliği", rg: "33461", yur: "1 Ocak 2027; bazı hükümler yayım günü",
+  title: "Trafik sigortasında 2027 teminatı kişi başına 5 milyon TL'ye çıktı",
+  spot: "SEDDK, zorunlu trafik sigortasında 1 Ocak 2027'den itibaren geçerli teminatları belirledi. Maddi teminat araç başına 550 bin TL oldu; tam elektrikli araçlara %10 indirim tanımlandı, sürücü takip sistemi bulunan araçlara %20'ye kadar ek indirimin yolu açıldı.",
+  key: { old: "3,6 milyon TL", neu: "5 milyon TL", ks: "Kişi başına sağlık gideri ile sakatlanma ve ölüm teminatı" },
+  body: [
+    "Trafik sigortasında tarife uygulama esaslarını düzenleyen yönetmelikte yapılan değişiklikle kişi başına sağlık gideri ile sakatlanma ve ölüm teminatı 3,6 milyon TL'den 5 milyon TL'ye, araç başına maddi teminat 400 bin TL'den 550 bin TL'ye yükseldi. Kaza başına maddi teminat 1,1 milyon TL olacak.",
+    "Kaza başına bedeni teminat yük taşıyan araçlar, römorklar ve iş makinelerinde 50 milyon TL, insan taşıyan araçlarda 25 milyon TL. 10 ve üzeri koltuklu araçlarda bu tutara koltuk sayısına göre ek teminat ekleniyor: minibüste 11,2 milyon TL, 31 ve üzeri koltuklu otobüste 58,4 milyon TL.",
+    "Yeni tarifede tam elektrikli motorlu bisikletlere %20, diğer tam elektrikli araçlara %10 indirim öngörülüyor. En az üç sigorta dönemi boyunca 8. basamakta bulunan işletenin primi, ilk maddi tazminat ödemesi nedeniyle bir sonraki sözleşmede artırılmayacak.",
+    "SEDDK'nın sürücü takip ve analiz sistemi bulunan araçlara mevcut oranlara ek olarak en çok %20 indirim uygulayabilmesine ve acente komisyonuna üst sınır getirilmesine ilişkin hükümler yayım günü yürürlüğe girdi."
+  ],
+  tbl: { cap: "2027'de kaza başına bedeni teminat (sağlık gideri ile sakatlanma ve ölüm için ayrı ayrı)", h: ["Araç grubu", "Teminat"], r: [["İnsan taşıyan araçlar", "25 milyon TL"], ["Yük taşıyan araçlar, römorklar, iş makineleri", "50 milyon TL"], ["Tarım ve özel amaçlı araçlar", "25 milyon TL"], ["Motosiklet, yük motosikleti, motorlu bisiklet", "15 milyon TL"], ["Ek: 10–17 koltuklu minibüs", "11.222.000 TL"], ["Ek: 18–30 koltuklu otobüs", "29.176.000 TL"], ["Ek: 31 ve üzeri koltuklu otobüs", "58.351.000 TL"]] },
+  who: ["Araç sahipleri ve filo işletmeleri", "Nakliye ve yolcu taşıma şirketleri", "Sigorta şirketleri ve acenteler"],
+  todo: ["1 Ocak'tan sonra düzenlenecek poliçelerde yeni teminat tutarlarının yer aldığını kontrol edin", "Tam elektrikli araçlarınız için aldığınız tekliflerde %10 indirimin uygulandığına bakın"],
+  warn: "Sürücü takip sistemi indirimi kendiliğinden uygulanmaz; kapsamı ve esasları SEDDK belirleyecek.",
+  dates: [["2026-12-15", "Yayım; sürücü takip indirimi ve acente komisyonu hükümlerinin yürürlüğü"], ["2027-01-01", "Teminatlar, tarife tabloları ve elektrikli araç indirimlerinin yürürlüğü"]],
+  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/15/zorunlu-trafik-sigortasi-tarife-yonetmeliginde-degisiklik/"], ["Patronlar Dünyası, 15.12.2026", "https://www.patronlardunyasi.com/trafik-sigortasinda-2027-teminatlari-belli-oldu-kisi-basi-teminat-5-milyon-liraya-cikti-surucu-takip-sistemli-araclara-yuzde-20ye-kadar-ek-indirim"], ["Gazete Merhaba, 15.12.2026", "https://gazetemerhaba.com/gundem/15-aralik-resmi-gazete-zorunlu-trafik-sigortasinda-yuzde-40a-varan-indirim-ve-yeni-teminatlar-127662"], ["Haberler.com, 15.12.2026", "https://www.haberler.com/haberler/zorunlu-trafik-sigortasinda-yeni-donem-yuzde-20ye-20525863-haberi/"], ["Alomaliye, 2026 teminatları", "https://www.alomaliye.com/2025/12/30/trafik-sigortasinda-2026-yilinda-uygulanacak-teminat-tutarlari-belirlendi/"]] },
+
+{ id: "motorlu-bisiklet-trafik-sigortasi-2027", d: "2026-12-15", kind: "m", cat: ["lojistik", "finans"], imp: "yuk",
+  kurum: "SEDDK", tur: "Genel şart değişikliği", rg: "33461", yur: "1 Ocak 2027",
+  title: "Motorlu bisikletler 1 Ocak'ta zorunlu trafik sigortası kapsamına giriyor",
+  spot: "SEDDK, motorlu bisiklet kullanımından doğan zararları trafik sigortasının dışında bırakan hükmü kaldırdı. Motorlu bisikletler için azami prim, motosiklet grubunun azami priminin %40 altında olacak.",
+  key: { kv: "%40 indirim", ks: "Motosiklet grubunun azami primi üzerinden" },
+  body: [
+    "27 Şubat 2026'da yayımlanan 7574 sayılı Kanun, Karayolları Trafik Kanunu'nun 103. maddesindeki motorlu bisiklet istisnasını 1 Ocak 2027'den itibaren kaldırıyor. Böylece hızı saatte 45 kilometreyi, içten yanmalı motoru 50 cc'yi ya da elektrikli motorunun gücü 4 kW'ı geçmeyen araçlar için de trafik sigortası zorunlu hâle geliyor.",
+    "Sigorta tarafındaki uyum 15 Aralık'ta yayımlandı: genel şartlarda motorlu bisiklet zararlarını teminat dışında sayan bent kaldırıldı, tarife yönetmeliğine %40 indirimli azami prim kuralı eklendi. Tam elektrikli motorlu bisikletler için ayrıca %20 indirim öngörülüyor.",
+    "Genel şartlara yeni bir rücu nedeni de eklendi. Motorlu araç, mevzuata göre kullanılmasına izin verilmeyen bir karayolunda kullanılırken kaza olursa sigorta şirketi ödediği tazminatı sigortalıdan isteyebilecek. Bu kural bütün motorlu araçlar için geçerli."
+  ],
+  who: ["Moto kurye çalıştıran işletmeler", "Motorlu bisiklet sahipleri", "Sigorta şirketleri ve acenteler"],
+  todo: ["İşletmenizdeki motorlu bisikletleri (elektrikli olanlar dahil) listeleyip 1 Ocak 2027'den itibaren geçerli trafik sigortası yaptırın", "Sürücülerinizi, aracın girmesine izin verilmeyen yollarda olacak kazalarda tazminatın sigortalıdan istenebileceği konusunda bilgilendirin"],
+  dates: [["2026-12-15", "Yayım"], ["2027-01-01", "Yürürlük; motorlu bisikletlerde sigorta zorunluluğu başlıyor"]],
+  src: [["Alomaliye, genel şart değişikliği metni", "https://www.alomaliye.com/2026/12/15/zorunlu-trafik-sigortasi-genel-sartlarinda-degisiklik/"], ["Alomaliye, tarife yönetmeliği değişikliği", "https://www.alomaliye.com/2026/12/15/zorunlu-trafik-sigortasi-tarife-yonetmeliginde-degisiklik/"], ["Son Mühür, 15.12.2026", "https://www.sonmuhur.com/trafik-sigortasinda-2027-ayari-yasak-kara-yollarinda-arac-kullanan-tazminattan-sorumlu-olacak"], ["Milli Gazete, 7574 sayılı Kanun", "https://www.milligazete.com.tr/50-cc-motosikletlere-zorunlu-sigorta-geliyor-mu-2027-duzenlemesi-hangi-araclari-kapsiyor"]] },
+
+{ id: "sigorta-sirketleri-yatirim-sinirlari", d: "2026-12-15", kind: "m", cat: ["finans", "denetim"], imp: "yuk",
+  kurum: "SEDDK", tur: "Yönetmelik değişiklikleri (3)", rg: "33461", yur: "Yayım günü; iki yönetmelik 1 Ocak 2027",
+  title: "Sigorta şirketlerinin grup içi işlemlerine %20, fon yatırımlarına %2–%40 sınır",
+  spot: "SEDDK, sigorta, reasürans ve emeklilik şirketlerinin mali bünye, sermaye yeterliliği ve teknik karşılık yönetmeliklerini değiştirdi. Şirketler grup ortaklıklarının BIST 100 dışındaki hisselerini alamayacak; teknik karşılıklarda gösterilebilecek fonlara türüne göre tavan geliyor.",
+  key: { kv: "%20", ks: "Sigortacılık dışı grup içi işlemlerde SEDDK izni için özsermaye eşiği" },
+  body: [
+    "Mali bünye yönetmeliğindeki değişiklik yayım günü yürürlüğe girdi. Aynı gruptaki ortaklıkların BIST 100'de işlem gören hisselerine yapılan yatırım, özsermayenin %20'sini ve hissenin ait olduğu şirketin piyasa değerinin %20'sini aşamayacak. Sigortacılık dışındaki grup içi işlemler bir yılda özsermayenin %20'sini aşarsa SEDDK izni gerekecek; Kurum 7 iş günü içinde yanıt vermezse izin verilmiş sayılacak.",
+    "Tek bir gayrimenkulün net defter değeri özsermayenin %15'ini, gayrimenkullerin toplamı %30'unu geçemeyecek. Sınırları aşan mevcut varlıklar korunacak, ancak bu tutarları artıran yeni alım yapılamayacak.",
+    "1 Ocak 2027'den itibaren teknik karşılıklarda gösterilebilecek yatırım fonlarına türüne göre %2 ile %40 arasında sınır uygulanacak. Portföy dağılım raporuna erişilemeyen fonlar alınamayacak, eldekiler 6 ay içinde çıkarılacak.",
+    "Kredi ve kefalet branşlarının her biri için en az 200 milyon TL, prim üretimi eşiği aşan şirketlerde 300 milyon TL teminat tesis edilecek. Altın hesapları da toplamın en çok %30'u kadar teminat olarak gösterilebilecek."
+  ],
+  tbl: { cap: "Teknik karşılıklarda fon sınırları (brüt teknik karşılığa oranı), 1 Ocak 2027", h: ["Fon türü", "Sınır"], r: [["Kamu borçlanma araçları ve kamu kira sertifikası fonları", "%40"], ["Altın fonları", "%30"], ["BIST 30 hisse senedi fonları ve garantili fonlar", "%20"], ["Para piyasası ve kısa vadeli borçlanma araçları fonları", "%15"], ["Diğer borçlanma, hisse, kıymetli maden, karma ve değişken fonlar", "%5"], ["Serbest fonlar", "%2"]] },
+  who: ["Sigorta, reasürans ve emeklilik şirketleri", "Portföy yönetim şirketleri", "Sigorta şirketi bulunan şirketler topluluğu"],
+  todo: ["Grup içi işlemlerin yıllık brüt toplamını özsermayenin %20'sine göre izleyin", "Portföy dağılım raporuna erişilemeyen fonları belirleyip 6 ay içinde çıkarın", "Türev ürün politikanızı ve değişikliklerini 15 gün içinde SEDDK'ya bildirin"],
+  dates: [["2026-12-15", "Yayım; mali bünye yönetmeliği değişikliğinin yürürlüğü"], ["2027-01-01", "Teknik karşılık ve sermaye yeterliliği değişikliklerinin yürürlüğü"]],
+  src: [["Ekonomim, 15.12.2026", "https://www.ekonomim.com/sektorler/sigortacilik/sigorta-sirketlerine-yeni-yatirim-sinirlamalari-altin-hisse-senedi-ve-fonlarda-kurallar-degisti-haberi-937545"], ["CNBC-e, 15.12.2026", "https://www.cnbce.com/altin/sigorta-sirketlerinin-yatirimlarina-yeni-sinirlar-altin-hisse-ve-fonlarda-kurallar-degisti-h44029"], ["Patronlar Dünyası, 15.12.2026", "https://www.patronlardunyasi.com/seddk-sigorta-sirketlerinin-grup-sirketlerine-yatirimini-sinirladi-fon-yatirimlarina-turune-gore-yuzde-2-ile-40-arasinda-tavan-getirildi"]] },
+
+{ id: "pil-aku-ithalati-otomotiv-gumrukleri", d: "2026-12-15", kind: "m", cat: ["gumruk", "distic"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı", tur: "Gümrük Genel Tebliği (Gümrük İşlemleri) 220", rg: "33461", yur: "Yayım günü",
+  title: "Otomotivde pil ve akü ithalatına Tekirdağ ve Marmaraereğlisi gümrükleri de eklendi",
+  spot: "Otomotiv sanayiinde faaliyet gösteren firmalar, imalat ve montajda kullanacakları pil ve akümülatörlerin serbest dolaşıma giriş işlemlerini artık Tekirdağ ve Marmaraereğlisi gümrük müdürlüklerinde de yapabilecek.",
+  key: { old: "4", neu: "6", ks: "Otomotiv firmalarına ek olarak açık gümrük müdürlüğü sayısı" },
+  body: [
+    "Değişiklik, pil ve akümülatörlerin serbest dolaşıma giriş işlemlerini yapmaya yetkili gümrük müdürlüklerini belirleyen 102 seri numaralı Gümrük Genel Tebliği'nde yapıldı. Tebliğin 3. maddesindeki ikinci tabloya Tekirdağ ve Marmaraereğlisi eklendi.",
+    "Bu tablo yalnızca otomotiv sanayiinde faaliyet gösteren firmaların imalat ve montajda kullanmak üzere getirdiği eşya için geçerli. Tabloda daha önce Aksaray, Halkalı Gar (yalnızca demiryoluyla gelen eşya), İzmit ve Yalova vardı.",
+    "Diğer ithalatçılar pil ve akümülatör işlemlerini tebliğdeki genel listede yer alan gümrük müdürlüklerinde yapmayı sürdürecek."
+  ],
+  who: ["Otomotiv ana ve yan sanayii", "Pil ve akümülatör ithalatçıları", "Gümrük müşavirleri"],
+  todo: ["Otomotiv imalatında kullanılacak pil ve akümülatörler için Tekirdağ ya da Marmaraereğlisi üzerinden işlem yapma seçeneğini müşavirinizle değerlendirin"],
+  warn: "İki müdürlük yalnızca otomotiv imalat ve montajında kullanılacak eşya için eklendi; genel listede yer almıyorlar.",
+  dates: [["2026-12-15", "Yayım ve yürürlük"]],
+  src: [["Alomaliye, 220 seri numaralı tebliğ", "https://www.alomaliye.com/2026/12/15/gumruk-genel-tebliginde-degisiklik-gumruk-islemleri-seri-no-220/"], ["Alomaliye, 102 seri numaralı tebliğin güncel metni", "https://www.alomaliye.com/2013/01/28/gumruk-genel-tebligi-gumruk-islemleri-seri-no-102/"], ["Ekotürk, 15.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-hazine-tasinmazlari-sebze-ve-meyve-ticareti-ile-gumruk-islemlerine-yeni-duzenleme"]] },
+
+{ id: "hazine-tasinmazi-on-izin-dort-yil", d: "2026-12-15", kind: "m", cat: ["finans"], imp: "kolay",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Milli Emlak Genel Tebliği 427", rg: "33461", yur: "Yayım günü",
+  title: "Yatırımcıya Hazine taşınmazı satışında ön izin toplam 4 yıla kadar uzatılabilecek",
+  spot: "Hazine taşınmazlarının yatırımcılara satışında bir yıllık ön izin, işlemler kamudan kaynaklanan ya da idarenin kabul ettiği nedenlerle tamamlanamazsa her defasında en çok bir yıl uzatılabilecek. Toplam süre dört yılı geçemeyecek.",
+  key: { kv: "4 yıl", ks: "Verilen ve uzatılan ön izin sürelerinin toplam üst sınırı" },
+  body: [
+    "Değişiklik 334 sıra numaralı Milli Emlak Genel Tebliği'nde yapıldı. Uzatma en çok üç yıl olabilecek; bir yıllık ilk süreyle birlikte toplam dört yılı aşamayacak.",
+    "Kural eski ön izinleri de kapsıyor. Yürürlükten önce verilmiş ve dört yılını doldurmamış ön izinler, yatırımcının talebi ve geçerli bir neden bulunması hâlinde başlangıç tarihi esas alınarak toplam dört yıla kadar uzatılabilecek.",
+    "Başvurular Çevre, Şehircilik ve İklim Değişikliği il müdürlüklerine, millî emlak müdürlüğü ya da şefliklerine veya Milli Emlak Genel Müdürlüğüne yapılacak. Yatırım teşvik mevzuatına yapılan atıflar da 9903 sayılı Cumhurbaşkanı Kararı'na göre güncellendi."
+  ],
+  who: ["Teşvik belgeli yatırımcılar", "Hazine taşınmazı için ön izin almış şirketler", "Yatırım danışmanları"],
+  todo: ["Dört yılı dolmamış ön izniniz varsa uzatma talebinizi gecikmenin nedeniyle birlikte idareye iletin"],
+  warn: "Uzatma kendiliğinden gerçekleşmez; yatırımcının talebi ve kamudan kaynaklanan ya da idarenin kabul ettiği bir neden gerekir.",
+  dates: [["2026-12-15", "Yayım ve yürürlük"]],
+  src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/15/milli-emlak-genel-tebliginde-degisiklik-sira-no-427/"], ["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/milli-emlak-genel-tebligi-sira-no-334nde-degisiklik-yapilmasina-dair-teblig-sira-no-427-AqMWE"], ["Ekotürk, 15.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-hazine-tasinmazlari-sebze-ve-meyve-ticareti-ile-gumruk-islemlerine-yeni-duzenleme"]] },
+
+{ id: "hal-hakem-heyeti-siniri-2027", d: "2026-12-15", kind: "m", cat: ["denetim"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ", rg: "33461", yur: "1 Ocak 2027",
+  title: "Hal hakem heyetine zorunlu başvuru sınırı 2027'de 1.422.886,56 TL olacak",
+  spot: "Sebze ve meyve ticaretinde hal hakem heyetine başvurunun zorunlu olduğu uyuşmazlık sınırı %27,83 artırıldı. Bu tutarın altındaki uyuşmazlıklarda heyet kararı ilam hükmünde sayılıyor.",
+  key: { old: "1.113.108,48 TL", neu: "1.422.886,56 TL", ks: "Zorunlu başvuru sınırı" },
+  body: [
+    "Ticaret Bakanlığı'nın tebliği, 5957 sayılı Kanun'un 10. maddesindeki parasal sınırı 2026 için belirlenen %27,83 yeniden değerleme oranıyla artırdı. Yeni tutar 1 Ocak 2027'de yürürlüğe girecek.",
+    "Değeri sınırın altında kalan uyuşmazlıklarda önce hal hakem heyetine başvurmak zorunlu; heyetin kararı, mahkeme kararları gibi İcra ve İflas Kanunu hükümlerine göre yerine getiriliyor. Sınıra eşit ya da üzerindeki uyuşmazlıklarda heyet kararı asliye ticaret mahkemesinde delil olarak sunulabiliyor."
+  ],
+  who: ["Sebze ve meyve tüccarları ile komisyoncular", "Üreticiler ve üretici örgütleri", "Market zincirleri"],
+  todo: ["1 Ocak 2027'den itibaren uyuşmazlık tutarınızı yeni sınırla karşılaştırıp başvuru yerini buna göre belirleyin"],
+  dates: [["2026-12-15", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"], ["Bloomberg HT, 15.12.2026", "https://www.bloomberght.com/hal-uyusmazliklarinda-parasal-sinir-artirildi-3797696"], ["Alomaliye, 2026 sınırı", "https://www.alomaliye.com/2025/12/17/sebze-ve-meyveler-ile-yeterli-arz-ve-talep-derinligi-bulunan-diger-mallar-2026-parasal-sinirlar/"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -1681,15 +1794,15 @@ const ITEMS = [
   src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] }
 ];
 
-const LEAD = "kanun-7599-gss-istihdam-tesviki";
-const TOP = ["bira-otv-asgari-maktu-aralik-2026", "motorlu-arac-sigortasi-hasar-tazminat", "pet-cips-korunma-onlemi-uzatma", "ttk-idari-para-cezalari-2027"];
+const LEAD = "trafik-sigortasi-2027-teminatlari";
+const TOP = ["kanun-7599-gss-istihdam-tesviki", "bira-otv-asgari-maktu-aralik-2026", "pet-cips-korunma-onlemi-uzatma", "ttk-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
-const ARCHIVE_PICKS = ["arac-kiralama-yonetmeligi-yururluk", "tek-kullanimlik-plastik-yasagi", "tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare"];
+const ARCHIVE_PICKS = ["irak-tek-oranli-gumruk-tarifesi", "arac-kiralama-yonetmeligi-yururluk", "tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare"];
 
 const TILES = [
+  { id: "trafik-sigortasi-2027-teminatlari", c: "finans", v: "5 milyon TL", old: "3,6 milyon", l: "Trafik sigortasında 2027 için kişi başına bedeni teminat" },
   { id: "bira-otv-asgari-maktu-aralik-2026", c: "vergi", v: "17,8270 TL", old: "14,4937", l: "Malttan biralarda asgari maktu ÖTV; %63 oran değişmedi" },
   { id: "gumruk-2027-usulsuzluk-fazla-calisma", c: "gumruk", v: "1.909 TL", old: "1.494", l: "2027'de gümrük usulsüzlük cezası; fazla çalışma da arttı" },
-  { id: "ttk-idari-para-cezalari-2027", c: "muhasebe", v: "222.169 TL", old: "173.801", l: "TTK'daki en yüksek idari para cezası, 2027'den itibaren" },
   { id: "pet-cips-korunma-onlemi-uzatma", c: "distic", v: "0,048 $/kg", l: "PET cips ithalatında ilk yıl ek mali yükümlülük; önlem 3 yıl" }
 ];
 
@@ -1712,6 +1825,10 @@ const DATES = [
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
+  { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
+  { d: "2027-01-01", t: "Motorlu bisikletlerde trafik sigortası zorunluluğu başlıyor", s: "Azami prim motosiklet grubunun %40 altında", c: "lojistik", id: "motorlu-bisiklet-trafik-sigortasi-2027" },
+  { d: "2027-01-01", t: "Sigorta şirketlerinde fon ve sermaye yeterliliği sınırları", s: "Teknik karşılıklarda fon türüne göre %2 ile %40 arası tavan", c: "finans", id: "sigorta-sirketleri-yatirim-sinirlari" },
+  { d: "2027-01-01", t: "Hal hakem heyetine zorunlu başvuru sınırı 1.422.886,56 TL", s: "5957 sayılı Kanun; %27,83 artış", c: "denetim", id: "hal-hakem-heyeti-siniri-2027" },
   { d: "2027-01-01", t: "Türk Ticaret Kanunu idari para cezaları %27,83 artıyor", s: "28.370 TL ile 222.169 TL arası", c: "muhasebe", id: "ttk-idari-para-cezalari-2027" },
   { d: "2027-01-01", t: "Lisanslı depoculuk cezaları %27,83 artıyor", s: "113.764 TL ile 2.308.836 TL arası", c: "depolama", id: "lisansli-depoculuk-cezalari-2027" },
   { d: "2027-01-01", t: "Rekabet Kanunu'nda idari para cezası alt sınırı 386.666,40 TL", s: "Tebliğ 2027/1; 31 Aralık 2027'ye kadar geçerli", c: "denetim", id: "rekabet-ceza-alt-siniri-2027" },
@@ -1742,8 +1859,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "11 Aralık kapanışı, kaynak Bloomberg HT ve Aposto",
-  items: [["USD/TRY", "51,21"], ["EUR/TRY", "55,31"], ["Gram altın", "6.077 TL"], ["BIST 100", "10.775,95", "11 Aralık kapanışı, %0,59 düşüş"]]
+  asof: "14 Aralık kapanışı, kaynak Aposto ve CNBC-e",
+  items: [["USD/TRY", "51,23"], ["EUR/TRY", "55,07"], ["Gram altın", "6.075 TL"], ["BIST 100", "10.888,30", "14 Aralık kapanışı, %1,04 yükseliş"]]
 };
 
 const SOURCES = [
