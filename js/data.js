@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (10–16 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (11–17 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-10", to: "2026-12-16", label: "10–16 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 112,
-  updated: "16 Aralık 2026, 06:12", note: "Motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, 2017 öncesi GSS borçlarını silen 7599 sayılı Kanun, yazar kasadan ödenen e-Belgede kâğıt çıktı zorunluluğu, fahiş fiyat ve stokçuluk cezalarının 2027 tutarları, gümrükte 2027 usulsüzlük cezası, PET cips ithalatında üç yıllık korunma önlemi ve Merkez Bankası'nın faizi %36'da sabit tutması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-11", to: "2026-12-17", label: "11–17 Aralık 2026", rgCount: 7, kurumCount: 18, srcCount: 114,
+  updated: "17 Aralık 2026, 06:26", note: "Motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ve Esendere'de 1 Ocak'ta başlayacak ön beyan şartı, yazar kasadan ödenen e-Belgede kâğıt çıktı zorunluluğu, fahiş fiyat ve stokçuluk cezalarının 2027 tutarları ve PET cips ithalatında üç yıllık korunma önlemi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-10", rg: "33456", note: "Tarım Sigortaları Havuzunun 2026 ve 2027 kapsam ve prim desteği kararları, Kamu Konutları, İşyeri Açma ve Çalışma Ruhsatları ile Basın İlan Kurumu yönetmeliklerinde değişiklik, genel yönetim mali istatistiklerine ilişkin Muhasebat Genel Müdürlüğü tebliği, bir AB finansman anlaşması değişikliği ve Anayasa Mahkemesi Başkanlığına seçim kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1151,18 +1151,18 @@ const ITEMS = [
 { id: "irak-tek-oranli-gumruk-tarifesi", d: "2026-12-08", kind: "m", cat: ["distic", "gumruk"], imp: "bilgi",
   kurum: "Irak Hükümeti", tur: "Bakanlar Kurulu kararı", rg: null, yur: "1 Aralık 2026",
   title: "Irak, ithalatta %30'a kadar çıkan gümrük oranlarını 1 Aralık'ta %5'te birleştirdi",
-  spot: "Ticaret Bakanlığı'nın ihracatçı birliklerine ilettiği yazıya göre Irak, 1 Aralık 2026'dan itibaren ithalatta tek oran olarak %5 gümrük vergisi uyguluyor; %5'in üzerindeki oranlar otomobiller dahil bu orana indirildi. Yerli sanayi hammaddeleri, üretim hatları ile yumurta, tavuk ve et yeni oranın dışında; %5'in altındaki ürünlerin durumu netleşmedi.",
+  spot: "Ticaret Bakanlığı'nın ihracatçı birliklerine ilettiği yazıya göre Irak, 1 Aralık 2026'dan itibaren ithalatta tek oran olarak %5 gümrük vergisi uyguluyor; %5'in üzerindeki oranlar otomobiller dahil bu orana indirildi. Sanayi yatırımlarının hammadde ve üretim hatlarında %1 oran sürüyor; sofralık yumurta, tavuk, canlı hayvan ve ilaçta oran yıl sonuna kadar %0.",
   key: { old: "%0,5 – %30", neu: "%5", ks: "Irak'ta %5'in üzerindeki gümrük oranları 1 Aralık'tan beri tek oranda; hammadde ve bazı gıdalar hariç" },
   body: [
     "Doğu Anadolu İhracatçılar Birliği'nin 8 Aralık'ta duyurduğu Ticaret Bakanlığı İhracat Genel Müdürlüğü yazısına göre Irak Başbakanlık Basın Ofisi 27 Kasım'da, 1 Aralık 2026'dan itibaren ithal edilen mallara tek oran olarak %5 gümrük vergisi uygulanacağını açıkladı; istisnalar aşağıda. Irak 2026 başında ürün grubuna göre %0,5 ile %30 arasında değişen kademeli bir tarifeye geçmişti.",
     "Irak Gümrükler Genel Kurumu Genel Müdürü Thamer Qasim Dawood, 2026 yılı 677 sayılı Bakanlar Kurulu kararına dayanan oranın 1 Aralık'tan itibaren ASYCUDA sistemi üzerinden bütün gümrük kapılarında aynı anda uygulandığını, %5'in üzerindeki bütün oranların otomobiller dahil yeni orana indirildiğini ve %10 ile %30'luk oranların kalmadığını söyledi.",
-    "Yerli sanayinin hammaddeleri ile yerli üretim projelerinin üretim hatları yeni oranın dışında tutuldu; hammaddelerde %1'lik oran değişmedi. Yumurta, tavuk ve et 31 Aralık'a kadar gümrük vergisinden muaf; bazı kümes hayvanları, canlı hayvanlar ve ilaçlar da tek oranın dışında kaldı.",
+    "Orta Anadolu İhracatçı Birlikleri'nin 15 Aralık sirkülerine göre kuruluş aşamasındaki sanayi projeleri ile mevcut tesislerin genişleme yatırımlarında kullanılan hammadde, üretim hattı ve girdilerde %1 oran uygulanmaya devam ediyor. Sofralık yumurta, taze ve soğutulmuş tavuk parçaları, sakatat, dondurulmuş tavuk eti, canlı sığır, dana ve koyun ile ilaçlarda oran 31 Aralık 2026'ya kadar %0.",
     "Bakanlık yazısına göre mevcut oranı %5'in altında olan ürünlerde nasıl bir uygulama yapılacağı ve Irak Kürt Bölgesel Yönetimi'ndeki gümrük idarelerinin talimatı ne zaman alacağı henüz belli değil. Irak Gümrükler Genel Kurumu ise %5'lik tarifenin tüm sınır kapılarında uygulanacağını bildirdi. Bölgesel yönetim otomobillerde gümrüğü daha önce %15 olarak belirlemişti; bölgede hangi oranın uygulanacağı belirsiz."
   ],
   who: ["Irak'a ihracat yapan firmalar", "Irak pazarına fiyat teklifi veren üreticiler"],
   warn: "Mevcut oranı %5'in altında olan ürünlerde uygulama ile Irak Kürt Bölgesel Yönetimi gümrüklerinde başlangıç zamanı ve otomobillerde bölgenin belirlediği %15 yerine hangi oranın uygulanacağı henüz netleşmedi.",
-  dates: [["2026-11-27", "Irak Başbakanlığının açıklaması"], ["2026-12-01", "Tek oranlı tarifenin uygulanmaya başlaması"], ["2026-12-08", "İhracatçı birliklerinin duyurusu"], ["2026-12-31", "Yumurta, tavuk ve ette muafiyetin sonu"]],
-  src: [["DAİB, Sirküler 2026-646, 8.12.2026", "https://daib.org.tr/irak-yeni-gumruk-tarifesi/"], ["964media, 1.12.2026", "https://en.964media.com/56652/"], ["Rudaw, 27.11.2026", "https://www.rudaw.net/english/categories/iraq/1080353"]] },
+  dates: [["2026-11-27", "Irak Başbakanlığının açıklaması"], ["2026-12-01", "Tek oranlı tarifenin uygulanmaya başlaması"], ["2026-12-08", "İhracatçı birliklerinin duyurusu"], ["2026-12-15", "OAİB'nin istisnalara ilişkin sirküleri"], ["2026-12-31", "Yumurta, tavuk, canlı hayvan ve ilaçta %0 oranının sonu"]],
+  src: [["DAİB, Sirküler 2026-646, 8.12.2026", "https://daib.org.tr/irak-yeni-gumruk-tarifesi/"], ["OAİB sirküleri 2026/2024, 15.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/20262024-12219.pdf"], ["964media, 1.12.2026", "https://en.964media.com/56652/"], ["Rudaw, 27.11.2026", "https://www.rudaw.net/english/categories/iraq/1080353"]] },
 
 { id: "spk-ytm-aidat-artisi", d: "2026-12-08", kind: "m", cat: ["finans", "denetim"], imp: "yuk",
   kurum: "SPK", tur: "Kurul Kararı 93/2182", rg: null, yur: "2027 aidatları",
@@ -1542,6 +1542,39 @@ const ITEMS = [
   dates: [["2026-12-14", "Açıklandı"]],
   src: [["Anadolu Ajansı, 14.12.2026", "https://www.aa.com.tr/tr/ekonomi/serbest-bolgelerden-11-ayda-12-milyar-dolari-asan-rekor-ihracat/4157953"], ["Endeks24, 14.12.2026", "https://www.endeks24.com/serbest-bolgelerden-ihracat-11-ayda-12-08-milyar-dolarla-zirveye-cikti"]] },
 
+{ id: "kapikoy-esendere-on-beyan", d: "2026-12-14", kind: "m", cat: ["gumruk", "lojistik"], imp: "yuk",
+  kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 129572008", rg: null, yur: "1 Ocak 2027",
+  title: "Kapıköy ve Esendere'ye de 1 Ocak'tan itibaren ön beyansız araç alınmayacak",
+  spot: "Gürbulak için duyurulan ön beyan şartı İran sınırındaki Kapıköy ve Esendere kapılarını da kapsıyor. Transit beyannamesi ya da TIR verisi önceden gönderilmemiş ticari araçlar 1 Ocak 2027'den itibaren bu iki kapının gümrük sahasına alınmayacak.",
+  key: { kv: "1 Ocak 2027", ks: "Kapıköy ve Esendere'de uygulamanın başlangıcı" },
+  body: [
+    "Gümrükler Genel Müdürlüğü'nün 14 Aralık 2026 tarihli yazısını Ankara Gümrük Müşavirleri Derneği aynı gün üyelerine duyurdu. Yazı, İran yönünden Kapıköy ve Esendere gümrük kapılarına gelecek ticari taşıtları kapsıyor.",
+    "CMR belgesiyle gelip NCTS kapsamında transit işlemi başlatılacak taşımalarda transit beyannamesi, araç sınır kapısına ulaşmadan sisteme gönderilerek Yerel Referans Numarası (LRN) oluşturulacak. TIR karnesiyle yapılan taşımalarda yük ve taşıma bilgileri araç sahaya gelmeden TIRCUS veya TIR-EPD üzerinden iletilecek.",
+    "Amaç kapılardaki yoğunluğu azaltmak ve risk analizi ile X-ray ya da fiziki muayene kararlarını önceden alınan verilerle vermek. Aynı şart Gürbulak için aralık başında duyurulmuştu."
+  ],
+  who: ["Uluslararası taşımacılar", "İran'dan ithalat yapan firmalar", "Gümrük müşavirleri"],
+  todo: ["NCTS transitinde beyannameyi araç kapıya varmadan gönderip LRN'yi oluşturun", "TIR karnesi taşımalarında yük ve taşıma bilgilerini TIRCUS veya TIR-EPD ile önceden iletin"],
+  warn: "LRN oluşturulmamış ya da TIR bilgileri önceden iletilmemiş araçlar 1 Ocak 2027'den itibaren Kapıköy ve Esendere gümrük sahasına hiçbir şekilde alınmayacak.",
+  dates: [["2026-12-14", "Gümrükler Genel Müdürlüğü yazısı"], ["2027-01-01", "Uygulamanın başlangıcı"]],
+  src: [["Ankara Gümrük Müşavirleri Derneği duyurusu, 14.12.2026", "https://www.agm.org.tr/dernek-duyurulari/on-beyan-uygulamasi-araclar-kapikoy-ve-esendere-gumruk-sahasina-gelmeden-once-lrn-nin-olusturulmasi-ve-tir-onbeyan-verilerinin-iletilmesi"], ["Gümrükler Genel Müdürlüğü yazısı (PDF)", "https://www.agm.org.tr/uploads/agm.org.tr/files/n-beyan-uygulamasi-araclar-kapikoy-ve-esendere-gumruk-sahasina-gelmeden-once-lrn-nin-olusturulmasi-ve-tir-onbeyan-verilerinin-iletilmesi_1.pdf"]] },
+
+{ id: "mersin-limani-2027-tarife", d: "2026-12-14", kind: "d", cat: ["lojistik", "depolama", "distic"], imp: "yuk",
+  kurum: "Mersin Uluslararası Liman İşletmeciliği (MIP)", tur: "Liman tarifesi", rg: null, yur: "1 Ocak 2027",
+  title: "Mersin Limanı'nın 2027 tarifesinde ithal konteyner ardiyesi %84'e varan oranda artıyor",
+  spot: "Mersin Limanı'nın 1 Ocak 2027'de yürürlüğe girecek tarifesinde dolar bazında artışlar terminal hizmetlerinde %19'a, transit konteyner ardiyesinde %67'ye, ithal konteyner ardiyesinde %84'e ulaşıyor. Kentteki oda ve borsalar artışların geri çekilmesini istedi.",
+  key: { kv: "%84", ks: "İthal konteyner ardiyesinde dolar bazında en yüksek artış" },
+  body: [
+    "Artış oranlarını, Mersin'deki dokuz oda ve borsanın ortak açıklaması duyurdu. Açıklamaya göre ihracat ve transit konteynerlerinde ücretsiz ardiye süreleri de kısalacak.",
+    "Mersin Ticaret Borsası Başkanı Münir Şen 14 Aralık'ta yeni tarifenin oda ve borsalarla görüşülerek yeniden değerlendirilmesini istedi. Yürürlükteki tarifede 20 fitlik dolu ithalat konteynerinde ilk 2 gün ücretsiz; sonrasında günlük ücret 12 dolardan başlıyor, 21. günden itibaren 32 dolara çıkıyor.",
+    "Oda ve borsalar, 2023'te geçici olarak başlatılan yanaşma penceresi ücretinin sürmesine de itiraz ediyor; Ulaştırma ve Altyapı Bakanlığı ile TCDD'den işletme hakkı sözleşmesinden doğan yetkilerini kullanmalarını istiyor."
+  ],
+  tbl: { cap: "2027 tarifesinde dolar bazında artış", h: ["Hizmet", "Artış (en çok)"], r: [["İthal konteyner ardiyesi", "%84"], ["Transit konteyner ardiyesi", "%67"], ["Soğutuculu konteyner elektrik ve ardiye", "%50"], ["Konteyner iç dolum ve boşaltım", "%28"], ["Konteyner terminal hizmetleri", "%19"]] },
+  who: ["Mersin Limanı'nı kullanan ithalatçı ve ihracatçılar", "Taşıma işleri organizatörleri", "Gümrük müşavirleri"],
+  todo: ["Mersin üzerinden 2027 sevkiyatlarınızın ardiye ve liman masraflarını yeni tarifeye göre yeniden hesaplayın"],
+  warn: "Haberlerde yalnızca artış oranları yer alıyor; 2027'nin dolar tutarlarını liman işletmecisinin tarifesinden kontrol edin.",
+  dates: [["2026-12-14", "Mersin Ticaret Borsası açıklaması"], ["2027-01-01", "Yeni tarifenin yürürlüğü"]],
+  src: [["Haber Denizde, 14.12.2026", "https://www.haberdenizde.com/denizde-gundem/mersin-limaninin-zamlari-belli-oldu/"], ["Mersin Portal, 14.12.2026", "https://www.mersinportal.com/mtb-baskani-senden-mersin-limaninin-yeni-tarifesine-itiraz"], ["Mersin Portal, 10.12.2026", "https://www.mersinportal.com/mersin-is-dunyasindan-liman-zamlarina-ortak-itiraz"], ["Tek Referans, 9.12.2026", "https://tekreferans.com/haber/ihracatciya-liman-darbesi-dolar-bazinda-yuzde-84-artis"]] },
+
 /* ───────── 15 ARALIK ───────── */
 { id: "trafik-sigortasi-2027-teminatlari", d: "2026-12-15", kind: "m", cat: ["finans", "lojistik"], imp: "usul",
   kurum: "SEDDK", tur: "Yönetmelik değişikliği", rg: "33461", yur: "1 Ocak 2027; bazı hükümler yayım günü",
@@ -1683,6 +1716,20 @@ const ITEMS = [
   warn: "Önceki ödemelerde vadesi gelmiş hak edişlere ilişkin harcama itirazları ödemeye dahil edilmemişti.",
   dates: [["2026-12-15", "TMSF açıklaması"], ["2026-12-17", "Ödeme günü"]],
   src: [["Alomaliye, 15.12.2026", "https://www.alomaliye.com/2026/12/15/parampos-alacaklari-icin-yeni-odeme-tarihi-aciklandi/"]] },
+
+{ id: "kimyasal-silahlar-tps-izni-serbest-dolasim", d: "2026-12-15", kind: "m", cat: ["gumruk", "depolama", "distic"], imp: "kolay",
+  kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 129366860", rg: null, yur: "Yazı tarihi",
+  title: "Kimyasal madde ithalatında TPS izni serbest dolaşım beyannamesinde de kullanılabilecek",
+  spot: "Kimyasal Silahlar Sözleşmesi ekindeki kimyasalların ithalinde alınan 0875 kodlu TPS izni bugüne kadar yalnızca antrepo beyannamesinin tescilinde kullanılabiliyordu. Yapılan teknik düzenlemeyle izin, serbest dolaşıma giriş beyannamesinde de beyan edilebiliyor.",
+  key: { kv: "0875", ks: "Antrepo ve serbest dolaşım beyannamelerinde kullanılacak TPS-KSS izin kodu" },
+  body: [
+    "Gümrükler Genel Müdürlüğü yazısı, Kimyasal Silahlar Sözleşmesi Ekinde Yer Alan Kimyasal Maddelerin İthaline İlişkin Tebliğ (İthalat: 2026/17) kapsamındaki izinlerle ilgili. Yazı Ankara, Bursa, İstanbul, İzmir ve Mersin gümrük müşavirleri derneklerine gönderildi.",
+    "Yazıya göre izin belgesi antrepo beyannamesinde kabul ediliyor, serbest dolaşım beyannamesinde ise kullanılamıyordu. 0875 kodlu iznin iki beyannamede de beyan edilebilmesi için sistemde düzenleme yapılarak uygulama devreye alındı."
+  ],
+  who: ["Sözleşme kapsamındaki kimyasalları ithal eden firmalar", "Gümrük müşavirleri", "Antrepo işleticileri"],
+  todo: ["Antrepodan serbest dolaşıma giriş beyannamesinde de TPS iznini 0875 koduyla beyan edin"],
+  dates: [["2026-12-15", "Gümrükler Genel Müdürlüğü yazısı"]],
+  src: [["Ankara Gümrük Müşavirleri Derneği duyurusu, 15.12.2026", "https://www.agm.org.tr/dernek-duyurulari/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithaline-iliskin-teblig-ithalat_2026_17de-tps-izni-kullanimi"], ["Gümrükler Genel Müdürlüğü yazısı (PDF)", "https://www.agm.org.tr/uploads/agm.org.tr/files/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithaline-iliskin-teblig-ithalat_2026_17de-tps-izni-kullanimi.pdf"], ["İstanbul Gümrük Müşavirleri Derneği, 15.12.2026", "https://www.igmd.org.tr/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithali-hakkinda_haberi"]] },
 
 /* ───────── 16 ARALIK ───────── */
 { id: "akaryakit-otv-aralik-2026", d: "2026-12-16", kind: "m", cat: ["vergi", "lojistik"], imp: "yuk",
@@ -1830,6 +1877,84 @@ const ITEMS = [
   todo: ["Yeni ekranları 1 Nisan'dan önce tanımak isterseniz beyannameyi e-Beyan Test ortamında deneyin"],
   dates: [["2026-12-16", "Duyuru"], ["2027-04-01", "Planlanan uygulamaya açılış"]],
   src: [["Alomaliye, GİB duyurusu, 16.12.2026", "https://www.alomaliye.com/2026/12/16/0010-vergi-kodlu-kurumlar-vergisi-beyannamesine-iliskin-onemli-duyuru/"]] },
+
+{ id: "vergi-borclulari-listesi-2026", d: "2026-12-16", kind: "d", cat: ["vergi"], imp: "bilgi",
+  kurum: "Gelir İdaresi Başkanlığı", tur: "Duyuru", rg: null, yur: "16–30 Aralık 2026",
+  title: "Vergi borçluları listesi açıklandı: 79.211 mükellefin borcu 2 trilyon 275 milyar TL",
+  spot: "Gelir İdaresi Başkanlığı, bir vergi dairesine 5 milyon TL'yi aşan vadesi geçmiş borcu bulunan mükelleflerin listesini internet sitesinde yayımladı. Liste 30 Aralık'a kadar açık kalacak.",
+  key: { old: "56.086", neu: "79.211", ks: "Listedeki mükellef sayısı, geçen yıl ve bu yıl" },
+  body: [
+    "Listede 17.870 gerçek kişi ile 61.341 tüzel kişi var. Toplam borç geçen yıl 1 trilyon 507 milyar TL idi.",
+    "Faaliyetini sürdüren 19.218 mükellefin borcu 451,3 milyar TL. Kalan 1 trilyon 823 milyar TL, mükellefiyeti sona ermiş 59.993 kişi ve kuruluşa ait.",
+    "1 Haziran 2025 ile 31 Mayıs 2026 arasında kesinleşen vergi ve cezası 5 milyon TL'yi aşan 6.798 mükellef ayrı bir listede yer alıyor; bu listenin toplamı 206,2 milyar TL."
+  ],
+  tbl: { cap: "Vadesi geçmiş borçlar listesi", h: ["Grup", "Mükellef", "Borç"], r: [["Faaliyetini sürdürenler", "19.218", "451,3 milyar TL"], ["Mükellefiyeti sona erenler", "59.993", "1 trilyon 823 milyar TL"], ["Toplam", "79.211", "2 trilyon 275 milyar TL"]] },
+  who: ["Mükellefler", "Mali müşavirler", "Kredi ve tedarikçi riski izleyen finans birimleri"],
+  todo: [],
+  dates: [["2026-11-20", "Borç durumuna esas tarih"], ["2026-12-16", "GİB sitesinde ilan"], ["2026-12-30", "İlanın son günü"]],
+  src: [["Ekonomi Gazetesi, 16.12.2026", "https://www.ekonomigazetesi.com/ekonomi/gib-vergi-borclularini-acikladi-94633"], ["Milli Nizam, 16.12.2026", "https://www.millinizam.com/ekonomi/vergi-borclulari-listesi-2026-79-bin-mukellef/49632/"], ["Kocatepe Gazetesi, 16.12.2026", "https://www.kocatepegazetesi.com/vergi-yuzsuzleri-listesi-aciklandi-tek-bir-sirketin-borcu-21-milyar-lirayi-asti/414666/"]] },
+
+{ id: "potansiyel-ihracatci-2-milyar-avro", d: "2026-12-16", kind: "g", cat: ["finans", "distic"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı", tur: "Finansman projesi", rg: null, yur: "Başvuru takvimi açıklanmadı",
+  title: "Henüz ihracat yapmayan imalatçılara 2 milyar avroya kadar uzun vadeli kaynak",
+  spot: "Dünya Bankası, ihracat potansiyeli yüksek ama henüz ihracat yapmayan imalat firmalarına VakıfBank aracılığıyla 2 milyar avroya kadar finansman sağlayacak projeyi onayladı. Firmalar kaynağı Türk lirası olarak kullanacak.",
+  key: { kv: "2 milyar €", ks: "VakıfBank aracılığıyla sağlanacak kaynağın üst sınırı" },
+  body: [
+    "İmalat ve İstihdam İçin Özel Sermaye Projesi'nde Hazine ve Maliye Bakanlığı karşı garanti, Dünya Bankası 1 milyar avroya kadar kısmi garanti veriyor. Uluslararası kaynağın vadesi 10 yıl ve üzeri; Dünya gazetesi vadeyi 12 yıl olarak aktarıyor.",
+    "Firmaları Ticaret Bakanlığı veri analitiği ve saha çalışmalarıyla belirleyecek, VakıfBank bu firmalara doğrudan ulaşarak finansman ihtiyacını değerlendirecek. Proje koşullarını ve bankacılık kriterlerini karşılamak gerekiyor.",
+    "Finansmana erişen firmalar İhracat Akademisi eğitimlerine, hedef pazar araştırmasına, pazara giriş, belgelendirme ve e-ihracat desteklerine de yönlendirilecek. Faiz oranı ve firma başına üst limit açıklanmadı."
+  ],
+  who: ["İhracata başlamak isteyen imalatçılar", "Finans birimleri"],
+  todo: [],
+  dates: [["2026-12-16", "Açıklandı"]],
+  src: [["Alomaliye, 16.12.2026", "https://www.alomaliye.com/2026/12/16/potansiyel-ihracatcilara-2-milyar-avroluk-finansman/"], ["Dünya, 16.12.2026", "https://www.dunya.com/ekonomi/turk-bankacilik-tarihinde-rekor-dev-finansmana-onay-cikti-haberi-851142"], ["Türkiye Ajansı, 16.12.2026", "https://www.turkiyeajansi.com/haber/imalat-firmalarina-10-yil-vadeli-ihracat-finansmani-962179"]] },
+
+/* ───────── 17 ARALIK ───────── */
+{ id: "reeskont-avans-faizi-aralik-2026", d: "2026-12-17", kind: "m", cat: ["finans", "muhasebe"], imp: "kolay",
+  kurum: "TCMB", tur: "Tebliğ", rg: "33463", yur: "Yayım günü",
+  title: "Merkez Bankası reeskont faizini %36,75'e, avans faizini %37,75'e indirdi",
+  spot: "Vadesine en çok üç ay kalan senetler karşılığında yapılan reeskont işlemlerinde iskonto oranı yıllık %38,75'ten %36,75'e, avans işlemlerinde faiz oranı %39,75'ten %37,75'e düştü. Oranlar ticari temerrüt faizini ve kanuni faizi de belirliyor.",
+  key: { old: "%38,75", neu: "%36,75", ks: "Reeskont işlemlerinde yıllık iskonto oranı" },
+  body: [
+    "Merkez Bankası'nın tebliği 17 Aralık 2026 tarihli, 33463 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. İki oran da 2'şer puan indi; önceki oranlar 20 Aralık 2025'te belirlenmişti.",
+    "Kanuni faiz, önceki yılın 31 Aralık günü geçerli reeskont oranının %80'i üzerinden hesaplanıyor; ticari temerrüt faizinde avans oranı esas alınıyor. Ekotürk'ün hesabına göre oranlar yıl sonuna kadar değişmezse 2027'de kanuni faiz %31'den %29,4'e, ticari temerrüt faizi %39,75'ten %37,75'e inecek."
+  ],
+  tbl: { h: ["İşlem", "Önceki", "Yeni"], r: [["Reeskont (iskonto oranı)", "%38,75", "%36,75"], ["Avans (faiz oranı)", "%39,75", "%37,75"]] },
+  who: ["Senet karşılığı finansman kullanan işletmeler", "Alacak takibi yapan şirketler", "Mali müşavirler ve avukatlar"],
+  todo: ["17 Aralık'tan itibaren reeskont ve avans hesaplarında yeni oranları kullanın", "2027 faiz hesaplarınız için 31 Aralık 2026'da geçerli oranları kontrol edin"],
+  dates: [["2026-12-17", "Yayım ve yürürlük"], ["2026-12-31", "2027 kanuni faizine esas gün"]],
+  src: [["CNBC-e, 17.12.2026", "https://www.cnbce.com/faiz/merkez-bankasindan-yeni-faiz-hamlesi-reeskont-ve-avans-oranlari-degisti-h44220"], ["Ekotürk, 17.12.2026", "https://www.ekoturk.com/ekonomi-verileri/tcmb-reeskont-ve-avans-faizlerini-dusurdu"], ["Demiray Din Hukuk, kanuni faiz hesabı", "https://www.demiraydinhukuk.com/post/yasal-faiz-orani"]] },
+
+{ id: "dogal-cicek-soganlari-2027-ihracat", d: "2026-12-17", kind: "m", cat: ["distic"], imp: "usul",
+  kurum: "Tarım ve Orman Bakanlığı", tur: "Tebliğ 2026/32", rg: "33463", yur: "1 Ocak 2027",
+  title: "Doğal çiçek soğanlarının 2027 ihracat listesi ve kotaları belli oldu",
+  spot: "Tarım ve Orman Bakanlığı, 2027'de ihracı yasak, kotaya bağlı ve yalnızca üretimden ihraç edilebilecek doğal çiçek soğanlarını belirledi. Kota kapsamındaki altı türden dördü doğadan toplanamayacak.",
+  key: { kv: "6 tür", ks: "2027'de ihracatı kotaya bağlı doğal çiçek soğanı" },
+  body: [
+    "Salepgillerin tamamı ile Allium, Crocus, Fritillaria, Lilium, Muscari, Tulipa ve Sternbergia'nın da aralarında olduğu cinsler doğadan toplanarak ihraç edilemeyecek. Salepgillerin yumruları ve drogları toz, tablet ya da başka bir biçimde de ihraç edilemiyor.",
+    "Kotalı türlerde firmaların payını Teknik Komite belirleyecek, paylar Bakanlık onayıyla kesinleşecek ve firmalar arasında devredilemeyecek. Akzambak, Adıyaman lalesi ve safranın da bulunduğu bir grup tür yalnızca üretimden ihraç edilebilecek.",
+    "Tebliğ, GTİP 0601.10.90.10.00'da yer alan doğal çiçek soğanlarını kapsıyor ve 2026 listesini belirleyen 2025/32 sayılı tebliğin yerini alıyor. İhracatta yanlış beyana Tohumculuk Kanunu ile Kaçakçılıkla Mücadele Kanunu, izinsiz doğadan toplamaya Çevre Kanunu uygulanacak."
+  ],
+  tbl: { cap: "2027 ihracat kotaları (adet)", h: ["Tür", "Doğadan", "Üretimden"], r: [["Galanthus elwesii", "Yok", "7.000.000"], ["Galanthus woronowii", "1.500.000", "6.500.000"], ["Cyclamen hederifolium", "Yok", "3.000.000"], ["Cyclamen coum", "150.000", "800.000"], ["Cyclamen cilicium", "Yok", "500.000"], ["Eranthis hyemalis", "Yok", "500.000"]] },
+  who: ["Çiçek soğanı ihracatçıları", "Çiçek soğanı üreticileri", "Gümrük müşavirleri"],
+  todo: ["Kotalı türlerde Teknik Komite'nin firma bazındaki tahsisini takip edin", "Yalnızca üretimden ihraç edilebilen türlerde Hasat Belgesi'ni, CITES kapsamındaki türlerde CITES iznini ihracattan önce alın"],
+  dates: [["2026-12-17", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Hukuki Haber, tebliğ metni", "https://www.hukukihaber.net/dogal-cicek-soganlarinin-2027-yili-ihracat-listesi-hakkinda-teblig-no-202632"], ["CNBC-e, 17.12.2026", "https://www.cnbce.com/tarim/salepgillerden-kardelene-2027de-ihracati-yasaklanan-cicek-soganlari-belli-oldu-h44221"], ["Endeks24, 17.12.2026", "https://www.endeks24.com/17-aralik-resmi-gazete-si-cicek-sogani-ihracati-imar-ve-kdv-kararlari"]] },
+
+{ id: "aym-karsi-vekalet-ucreti-kdv", d: "2026-12-17", kind: "d", cat: ["vergi", "muhasebe"], imp: "bilgi",
+  kurum: "Anayasa Mahkemesi", tur: "Bireysel başvuru kararı", rg: "33463", yur: "Yayım günü",
+  title: "AYM: Karşı vekâlet ücretinden KDV kesilmesi mülkiyet hakkını ihlal etmiyor",
+  spot: "Sigorta şirketinin karşı tarafın avukatına ödediği vekâlet ücretinden KDV kesmesini Anayasa Mahkemesi mülkiyet hakkına aykırı bulmadı. Mahkemeye göre kesintinin belirli ve öngörülebilir bir yasal temeli var.",
+  key: { kv: "1.078,67 TL", ks: "Başvuruya konu KDV kesintisi" },
+  body: [
+    "Başvurucu avukat, karşı vekâlet ücretinin yargılama gideri olduğunu ve hizmet almayan tarafın ödemesinin KDV'ye tabi tutulamayacağını savunuyordu. İstanbul 12. Vergi Mahkemesi, kesintinin iptali için açılan davayı 30 Eylül 2024'te kesin olarak reddetmişti.",
+    "Vergi mahkemesi, sigorta şirketlerinin karşı vekâlet ücretinden 5/10 oranında KDV tevkifatı yapması gerektiğini; ücretin, avukatın kazanan tarafa verdiği hizmetin karşılığı olduğunu belirtmişti. Anayasa Mahkemesi bu yorumun Danıştay içtihadıyla uyumlu olduğunu kaydetti.",
+    "17 Haziran 2026 tarihli karar (Başvuru No: 2024/59944) oy birliğiyle alındı ve 17 Aralık'ta Resmî Gazete'de yayımlandı."
+  ],
+  who: ["Avukatlar", "Sigorta şirketleri", "Mali müşavirler"],
+  todo: [],
+  dates: [["2026-06-17", "Anayasa Mahkemesi kararı"], ["2026-12-17", "Resmî Gazete'de yayım"]],
+  src: [["Medya Haber, 17.12.2026", "https://www.medyahaber.com/ekonomi/anayasa-mahkemesinden-karsi-veklet-ucretinde-kdv-kesintisi-karari/26771"], ["Endeks24, 17.12.2026", "https://www.endeks24.com/17-aralik-resmi-gazete-si-cicek-sogani-ihracati-imar-ve-kdv-kararlari"], ["Genç Gazete, 17.12.2026 Resmî Gazete içindekiler", "https://www.gencgazete.net/17-aralik-2026-resmi-gazete-yayimlandi-faiz-oranlari-hsk-ve-anayasa-mahkemesi-kararlari"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -2034,14 +2159,14 @@ const ITEMS = [
 ];
 
 const LEAD = "akaryakit-otv-aralik-2026";
-const TOP = ["trafik-sigortasi-2027-teminatlari", "kanun-7599-gss-istihdam-tesviki", "yazar-kasa-e-belge-kagit-cikti", "perakende-ticaret-cezalari-2027"];
-const GUMRUK_LEAD = "gumruk-2027-usulsuzluk-fazla-calisma";
-const ARCHIVE_PICKS = ["irak-tek-oranli-gumruk-tarifesi", "ab-dosek-damping-sorusturmasi", "tahsilat-b21-72-taksit", "ab-skdm-beyan-taslak-istisare"];
+const TOP = ["reeskont-avans-faizi-aralik-2026", "trafik-sigortasi-2027-teminatlari", "yazar-kasa-e-belge-kagit-cikti", "perakende-ticaret-cezalari-2027"];
+const GUMRUK_LEAD = "kapikoy-esendere-on-beyan";
+const ARCHIVE_PICKS = ["kanun-7599-gss-istihdam-tesviki", "gumruk-2027-usulsuzluk-fazla-calisma", "irak-tek-oranli-gumruk-tarifesi", "tahsilat-b21-72-taksit"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
-  { id: "trafik-sigortasi-2027-teminatlari", c: "finans", v: "5 milyon TL", old: "3,6 milyon", l: "Trafik sigortasında 2027 için kişi başına bedeni teminat" },
-  { id: "gumruk-2027-usulsuzluk-fazla-calisma", c: "gumruk", v: "1.909 TL", old: "1.494", l: "2027'de gümrük usulsüzlük cezası; fazla çalışma da arttı" },
+  { id: "reeskont-avans-faizi-aralik-2026", c: "finans", v: "%36,75", old: "%38,75", l: "TCMB reeskont faizi; avans faizi %39,75'ten %37,75'e indi" },
+  { id: "trafik-sigortasi-2027-teminatlari", c: "lojistik", v: "5 milyon TL", old: "3,6 milyon", l: "Trafik sigortasında 2027 için kişi başına bedeni teminat" },
   { id: "pet-cips-korunma-onlemi-uzatma", c: "distic", v: "0,048 $/kg", l: "PET cips ithalatında ilk yıl ek mali yükümlülük; önlem 3 yıl" }
 ];
 
@@ -2063,7 +2188,10 @@ const DATES = [
   { d: "2026-12-17", t: "ParamPOS üye iş yerlerine %8 ödeme", s: "TMSF duyurusu; doğmuş hak edişler için beşinci ödeme", c: "finans", id: "parampos-yuzde-8-odeme" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
+  { d: "2026-12-30", t: "Vergi borçluları listesinin ilanında son gün", s: "GİB internet sitesinde 16–30 Aralık; 79.211 mükellef", c: "vergi", id: "vergi-borclulari-listesi-2026" },
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
+  { d: "2026-12-31", t: "2027 kanuni faizine esas reeskont oranının belirleneceği gün", s: "Oran değişmezse kanuni faiz %29,4, ticari temerrüt faizi %37,75", c: "finans", id: "reeskont-avans-faizi-aralik-2026" },
+  { d: "2026-12-31", t: "Irak'ta yumurta, tavuk, canlı hayvan ve ilaçta %0 oranı sona eriyor", s: "Genel oran 1 Aralık'tan beri %5", c: "distic", id: "irak-tek-oranli-gumruk-tarifesi" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
   { d: "2027-01-01", t: "Yazar kasadan ödenen e-Belgede kâğıt çıktı zorunluluğu başlıyor", s: "VUK Genel Tebliği 600; ödeme türüne bakılmaksızın", c: "vergi", id: "yazar-kasa-e-belge-kagit-cikti" },
@@ -2082,6 +2210,9 @@ const DATES = [
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
   { d: "2027-01-01", t: "Gürbulak'ta ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "gurbulak-tir-on-beyan" },
+  { d: "2027-01-01", t: "Kapıköy ve Esendere'de ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "kapikoy-esendere-on-beyan" },
+  { d: "2027-01-01", t: "Mersin Limanı'nda 2027 tarifesi yürürlüğe giriyor", s: "İthal konteyner ardiyesinde artış %84'e varıyor", c: "lojistik", id: "mersin-limani-2027-tarife" },
+  { d: "2027-01-01", t: "Doğal çiçek soğanlarında 2027 ihracat kotaları başlıyor", s: "Tebliğ 2026/32; altı tür kotaya bağlı", c: "distic", id: "dogal-cicek-soganlari-2027-ihracat" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
@@ -2107,8 +2238,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "15 Aralık kapanışı, kaynak Aposto ve CNBC-e",
-  items: [["USD/TRY", "51,25"], ["EUR/TRY", "55,19"], ["Gram altın", "6.150 TL"], ["BIST 100", "10.896,56", "15 Aralık kapanışı, %0,08 yükseliş"]]
+  asof: "16 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,28"], ["EUR/TRY", "54,87"], ["Gram altın", "5.987 TL"], ["BIST 100", "10.707,79", "16 Aralık kapanışı, %1,73 düşüş"]]
 };
 
 const SOURCES = [
