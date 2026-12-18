@@ -1964,14 +1964,14 @@ const ITEMS = [
   body: [
     "17 Aralık 2026 tarihli ve 11619 sayılı karar, son ödeme tarihinde dönem borcu kısmen ya da tamamen ödenmemiş bireysel kredi kartlarını ve karar tarihi itibarıyla anapara veya faizi 30 günden fazla gecikmiş ihtiyaç kredilerini kapsıyor. Daha önce yapılandırılmış borçlar ve kredili mevduat hesapları da kapsamda.",
     "Yapılandırma borçlunun başvurusuna bağlı ve başvuru tarihindeki bakiye üzerinden yapılıyor. Yapılandırılan kart borcunun yarısı ödenene kadar kart limiti artırılamıyor; ihtiyaç kredisi yapılandırılırken ek kredi kullandırılmıyor.",
-    "Yapılandırılan kart borçlarında aylık akdi faiz, 18 Aralık'ta yayımlanan Merkez Bankası tebliğine göre Aralık 2026 referans oranı olan %2,94'ü aşamayacak. BDDK aynı kararla tüketici kredilerinde vade sınırlarını ve taksitli nakit avans kurallarını da değiştirdi."
+    "Yapılandırılan kart borçlarında aylık akdi faiz, 18 Aralık'ta yayımlanan Merkez Bankası tebliğine göre Aralık 2026 referans oranı olan %2,94'ü aşamayacak. BDDK aynı gün açıkladığı ayrı kararlarla tüketici kredilerinde vade sınırlarını ve taksitli nakit avans kurallarını da değiştirdi. 11620 sayılı kararla 36 ay vade uygulanabilen kredi tutarı 125 bin TL'den 250 bin TL'ye çıktı; bu tutarı aşan kredilerde azami vade 12 aydan 24 aya uzadı."
   ],
-  tbl: { cap: "Aynı gün açıklanan kurallar", h: ["Konu", "Kural"], r: [["Yapılandırmada azami vade", "48 ay"], ["Başvuru süresi", "17 Aralık 2026'dan itibaren 3 ay"], ["Yapılandırılan kart borcunda aylık akdi faiz", "En çok %2,94"], ["Tüketici kredisinde azami vade", "250 bin TL ve altı 36 ay, üzeri 24 ay"], ["Kredi kartıyla taksitli nakit avans", "En çok 3 ay; kart limitinin %25'i ve 40 bin TL ile sınırlı"]] },
+  tbl: { cap: "Aynı gün açıklanan kurallar", h: ["Konu", "Kural"], r: [["Yapılandırmada azami vade", "48 ay"], ["Başvuru süresi", "17 Aralık 2026'dan itibaren 3 ay"], ["Yapılandırılan kart borcunda aylık akdi faiz", "En çok %2,94"], ["Tüketici kredisinde azami vade (Karar 11620)", "250 bin TL ve altı 36 ay, üzeri 24 ay"], ["Kredi kartıyla taksitli nakit avans (ayrı karar)", "En çok 3 ay; kart limitinin %25'i ve 40 bin TL ile sınırlı"]] },
   who: ["Kredi kartı ve ihtiyaç kredisi borcu olanlar", "Bankalar ve finansman şirketleri"],
   todo: ["Yapılandırma için borcunuzun bulunduğu bankaya 17 Mart 2027'ye kadar başvurun", "Teklifi kabul etmeden önce taksit tutarını, faiz oranını ve toplam geri ödemeyi inceleyin"],
   warn: "Yapılandırma borç silme değildir; başvuru süresi kaçırılırsa yararlanılamayabilir.",
   dates: [["2026-12-17", "BDDK kararı"], ["2027-03-17", "Başvuru süresinin sonu"]],
-  src: [["Endeks24, 18.12.2026", "https://www.endeks24.com/bddk-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-getirdi"], ["Haberton, 18.12.2026", "https://haberton.com/kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-kimler-basvurabilir-sartlar-neler/"], ["Yeniçağ, 18.12.2026", "https://www.yenicaggazetesi.com/bddkdan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-aya-kadar-yapilandirma-imkani-1098917h.htm"]] },
+  src: [["Endeks24, 18.12.2026", "https://www.endeks24.com/bddk-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-getirdi"], ["Haberton, 18.12.2026", "https://haberton.com/kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-kimler-basvurabilir-sartlar-neler/"], ["Yeniçağ, 18.12.2026", "https://www.yenicaggazetesi.com/bddkdan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-aya-kadar-yapilandirma-imkani-1098917h.htm"], ["YatırımX, 11620 sayılı karar", "https://www.yatirimx.com.tr/ekonomi/bddk-ihtiyac-kredisi-vadelerini-uzatti-250-bin-tlye-36-ay-vade/29941"]] },
 
 { id: "indirimli-satis-reklam-cezalari-2026", d: "2026-12-17", kind: "d", cat: ["denetim"], imp: "bilgi",
   kurum: "Ticaret Bakanlığı", tur: "Reklam Kurulu duyurusu", rg: null, yur: "17 Aralık 2026",
@@ -1996,9 +1996,9 @@ const ITEMS = [
   body: [
     "Tebliğ 18 Aralık'ta 33464 sayılı Resmî Gazete'de yayımlandı. Dönem borcu sınırlarına ilişkin değişiklik 1 Ocak 2027'de, diğer hükümler yayım günü yürürlüğe girdi.",
     "BDDK kararıyla yapılandırılan kart borçlarında aylık akdi faiz, 1–31 Aralık 2026 için geçerli aylık referans oran olan %2,94'ü geçemeyecek; gecikme faizinde tebliğdeki en yüksek gecikme oranı esas alınacak.",
-    "1 Ocak 2027'den itibaren azami aylık akdi faiz dönem borcuna göre %3,08 ile %4,08 arasında olacak. Kurumsal kartlarda ve kredili mevduat hesabındaki nakit kullanımlarda oran %4,08, yabancı para cinsinden kart işlemlerinde %2,86."
+    "Tebliğ yeni eşikler için oran belirlemiyor; azami oranlar Merkez Bankası tarafından her ay ilan ediliyor. Aralık 2026'da eski eşiklere göre uygulanan azami aylık akdi faiz %3,08 ile %4,08 arasında; Ocak oranları ayrıca ilan edilecek."
   ],
-  tbl: { cap: "1 Ocak 2027'den itibaren azami aylık oranlar", h: ["Dönem borcu", "Akdi faiz", "Gecikme faizi"], r: [["40 bin TL'nin altı", "%3,08", "%3,38"], ["40 bin – 200 bin TL", "%3,58", "%3,88"], ["200 bin TL'nin üzeri", "%4,08", "%4,38"], ["Kurumsal kart ve KMH nakit kullanımı", "%4,08", "%4,38"], ["Yabancı para kart işlemleri", "%2,86", "%3,16"]] },
+  tbl: { cap: "Faiz dilimlerine esas dönem borcu sınırları", h: ["Dilim", "31 Aralık 2026'ya kadar", "1 Ocak 2027'den itibaren"], r: [["Birinci dilim", "30 bin TL'nin altı", "40 bin TL'nin altı"], ["İkinci dilim", "30 bin – 180 bin TL", "40 bin – 200 bin TL"], ["Üçüncü dilim", "180 bin TL'nin üzeri", "200 bin TL'nin üzeri"]] },
   who: ["Kredi kartı kullanan işletmeler ve kişiler", "Kurumsal kart kullanan şirketler", "Bankalar"],
   todo: ["Ocak ekstrelerinde dönem borcunuza uygulanan faiz dilimini yeni sınırlara göre kontrol edin"],
   dates: [["2026-12-18", "Yayım; yapılandırma faiz sınırının yürürlüğü"], ["2027-01-01", "Yeni dönem borcu sınırları"]],
@@ -2334,7 +2334,7 @@ const DATES = [
   { d: "2027-01-01", t: "Kapıköy ve Esendere'de ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "kapikoy-esendere-on-beyan" },
   { d: "2027-01-01", t: "Mersin Limanı'nda 2027 tarifesi yürürlüğe giriyor", s: "İthal konteyner ardiyesinde artış %84'e varıyor", c: "lojistik", id: "mersin-limani-2027-tarife" },
   { d: "2027-01-01", t: "Doğal çiçek soğanlarında 2027 ihracat kotaları başlıyor", s: "Tebliğ 2026/32; altı tür kotaya bağlı", c: "distic", id: "dogal-cicek-soganlari-2027-ihracat" },
-  { d: "2027-01-01", t: "Kredi kartında yeni faiz eşikleri: 40 bin ve 200 bin TL", s: "Azami aylık akdi faiz %3,08 ile %4,08 arası", c: "finans", id: "kredi-karti-faiz-esikleri-2027" },
+  { d: "2027-01-01", t: "Kredi kartında yeni faiz eşikleri: 40 bin ve 200 bin TL", s: "TCMB Tebliği 2026/14; oranlar her ay ayrıca ilan ediliyor", c: "finans", id: "kredi-karti-faiz-esikleri-2027" },
   { d: "2027-01-01", t: "EFT, FAST ve havalede 2027 azami ücretleri uygulanıyor", s: "Parasal sınırlar ve ücretler %21 arttı", c: "finans", id: "eft-havale-ucretleri-2027" },
   { d: "2027-01-01", t: "Mevduat sigorta limiti 1,6 milyon TL'ye çıkıyor", s: "TMSF Fon Kurulu Kararı 2026/880", c: "finans", id: "mevduat-sigorta-limiti-2027" },
   { d: "2027-01-01", t: "Geri kazanım katılım payları %27,83 artıyor", s: "Plastik poşette 1,30 TL; Tebliğ 2027/1", c: "vergi", id: "gekap-2027-tutarlari" },
