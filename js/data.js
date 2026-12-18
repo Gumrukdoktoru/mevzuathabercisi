@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (11–17 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (12–18 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-11", to: "2026-12-17", label: "11–17 Aralık 2026", rgCount: 7, kurumCount: 18, srcCount: 114,
-  updated: "17 Aralık 2026, 06:26", note: "Motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ve Esendere'de 1 Ocak'ta başlayacak ön beyan şartı, yazar kasadan ödenen e-Belgede kâğıt çıktı zorunluluğu, fahiş fiyat ve stokçuluk cezalarının 2027 tutarları ve PET cips ithalatında üç yıllık korunma önlemi haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-12", to: "2026-12-18", label: "12–18 Aralık 2026", rgCount: 7, kurumCount: 16, srcCount: 111,
+  updated: "18 Aralık 2026, 06:10", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi ve Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-11", rg: "33457", note: "Dördü acele kamulaştırma, biri arazi toplulaştırması olmak üzere 5 Cumhurbaşkanı kararı, resmî ilan fiyatlarını belirleyen 12118 sayılı karar, araç plakalarını yeniden düzenleyen Araçların Satış, Devir ve Tescil Hizmetleri Yönetmeliği değişikliği, Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik ve 13 atama kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1956,6 +1956,126 @@ const ITEMS = [
   dates: [["2026-06-17", "Anayasa Mahkemesi kararı"], ["2026-12-17", "Resmî Gazete'de yayım"]],
   src: [["Medya Haber, 17.12.2026", "https://www.medyahaber.com/ekonomi/anayasa-mahkemesinden-karsi-veklet-ucretinde-kdv-kesintisi-karari/26771"], ["Endeks24, 17.12.2026", "https://www.endeks24.com/17-aralik-resmi-gazete-si-cicek-sogani-ihracati-imar-ve-kdv-kararlari"], ["Genç Gazete, 17.12.2026 Resmî Gazete içindekiler", "https://www.gencgazete.net/17-aralik-2026-resmi-gazete-yayimlandi-faiz-oranlari-hsk-ve-anayasa-mahkemesi-kararlari"]] },
 
+{ id: "bddk-kredi-yapilandirma-48-ay", d: "2026-12-17", kind: "m", cat: ["finans"], imp: "kolay",
+  kurum: "BDDK", tur: "Kurul Kararı 11619", rg: null, yur: "17 Aralık 2026",
+  title: "Kredi kartı ve ihtiyaç kredisi borçları 48 aya kadar yapılandırılabilecek",
+  spot: "BDDK, ödenmemiş kredi kartı borçları ile 30 günden fazla gecikmiş ihtiyaç kredilerinin 48 aya kadar vadeyle yeniden yapılandırılmasına izin verdi. Başvuru için karar tarihinden itibaren üç ay süre var.",
+  key: { kv: "48 ay", ks: "Yapılandırmada azami vade" },
+  body: [
+    "17 Aralık 2026 tarihli ve 11619 sayılı karar, son ödeme tarihinde dönem borcu kısmen ya da tamamen ödenmemiş bireysel kredi kartlarını ve karar tarihi itibarıyla anapara veya faizi 30 günden fazla gecikmiş ihtiyaç kredilerini kapsıyor. Daha önce yapılandırılmış borçlar ve kredili mevduat hesapları da kapsamda.",
+    "Yapılandırma borçlunun başvurusuna bağlı ve başvuru tarihindeki bakiye üzerinden yapılıyor. Yapılandırılan kart borcunun yarısı ödenene kadar kart limiti artırılamıyor; ihtiyaç kredisi yapılandırılırken ek kredi kullandırılmıyor.",
+    "Yapılandırılan kart borçlarında aylık akdi faiz, 18 Aralık'ta yayımlanan Merkez Bankası tebliğine göre Aralık 2026 referans oranı olan %2,94'ü aşamayacak. BDDK aynı kararla tüketici kredilerinde vade sınırlarını ve taksitli nakit avans kurallarını da değiştirdi."
+  ],
+  tbl: { cap: "Aynı gün açıklanan kurallar", h: ["Konu", "Kural"], r: [["Yapılandırmada azami vade", "48 ay"], ["Başvuru süresi", "17 Aralık 2026'dan itibaren 3 ay"], ["Yapılandırılan kart borcunda aylık akdi faiz", "En çok %2,94"], ["Tüketici kredisinde azami vade", "250 bin TL ve altı 36 ay, üzeri 24 ay"], ["Kredi kartıyla taksitli nakit avans", "En çok 3 ay; kart limitinin %25'i ve 40 bin TL ile sınırlı"]] },
+  who: ["Kredi kartı ve ihtiyaç kredisi borcu olanlar", "Bankalar ve finansman şirketleri"],
+  todo: ["Yapılandırma için borcunuzun bulunduğu bankaya 17 Mart 2027'ye kadar başvurun", "Teklifi kabul etmeden önce taksit tutarını, faiz oranını ve toplam geri ödemeyi inceleyin"],
+  warn: "Yapılandırma borç silme değildir; başvuru süresi kaçırılırsa yararlanılamayabilir.",
+  dates: [["2026-12-17", "BDDK kararı"], ["2027-03-17", "Başvuru süresinin sonu"]],
+  src: [["Endeks24, 18.12.2026", "https://www.endeks24.com/bddk-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-getirdi"], ["Haberton, 18.12.2026", "https://haberton.com/kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-kimler-basvurabilir-sartlar-neler/"], ["Yeniçağ, 18.12.2026", "https://www.yenicaggazetesi.com/bddkdan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-aya-kadar-yapilandirma-imkani-1098917h.htm"]] },
+
+{ id: "indirimli-satis-reklam-cezalari-2026", d: "2026-12-17", kind: "d", cat: ["denetim"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Reklam Kurulu duyurusu", rg: null, yur: "17 Aralık 2026",
+  title: "Reklam Kurulu indirim reklamlarında 159 dosyada aykırılık buldu",
+  spot: "Reklam Kurulu 2026'da indirimli satış reklamlarına ilişkin 167 dosyayı karara bağladı. Aykırı bulunan 159 dosyada reklamlar durduruldu ve toplam 47 milyon TL'yi aşan idari para cezası verildi.",
+  key: { kv: "159 dosya", ks: "İndirim reklamlarında aykırılık bulunan dosya" },
+  body: [
+    "Ticaret Bakanlığı'nın 17 Aralık açıklamasına göre cezalar, reklamların yayımlandığı mecralara göre belirlendi. Kasım indirim kampanyalarına ilişkin Reklam Kurulu incelemeleri henüz tamamlanmadı.",
+    "1 Ağustos 2026'da yürürlüğe giren yönetmelik değişikliğiyle belirli şartlara bağlı indirimler ile sadakat programlarına ilişkin reklamlar da kapsama alınmıştı. Bakanlık, gerçek dışı indirim vaatlerine karşı denetimlerin süreceğini bildirdi."
+  ],
+  who: ["Perakende ve e-ticaret işletmeleri", "Reklam veren markalar ve ajanslar"],
+  todo: [],
+  dates: [["2026-08-01", "Koşullu indirim ve sadakat programı reklamlarını kapsayan değişikliğin yürürlüğü"], ["2026-12-17", "Bakanlık açıklaması"]],
+  src: [["Gazete26, 17.12.2026", "https://www.gzt26.com/aldatici-indirim-reklamlarina-rekor-miktarda-ceza"], ["Yeni Ankara, 17.12.2026", "https://www.yeniankara.com.tr/ekonomi/sahte-indirimin-faturasi-agir-oldu-159-reklam-durduruldu-194236"]] },
+
+/* ───────── 18 ARALIK ───────── */
+{ id: "kredi-karti-faiz-esikleri-2027", d: "2026-12-18", kind: "m", cat: ["finans"], imp: "usul",
+  kurum: "TCMB", tur: "Tebliğ 2026/14", rg: "33464", yur: "1 Ocak 2027; yapılandırma hükmü yayım günü",
+  title: "Kredi kartında faiz eşikleri 1 Ocak'ta 40 bin ve 200 bin TL'ye çıkıyor",
+  spot: "Merkez Bankası, kredi kartı azami faizinin belirlenmesinde esas alınan dönem borcu sınırlarını 30 bin ve 180 bin TL'den 40 bin ve 200 bin TL'ye yükseltti. Yapılandırılan kart borçlarında aylık akdi faiz %2,94'ü aşamayacak.",
+  key: { old: "30 bin TL", neu: "40 bin TL", ks: "En düşük faiz diliminin üst sınırı" },
+  body: [
+    "Tebliğ 18 Aralık'ta 33464 sayılı Resmî Gazete'de yayımlandı. Dönem borcu sınırlarına ilişkin değişiklik 1 Ocak 2027'de, diğer hükümler yayım günü yürürlüğe girdi.",
+    "BDDK kararıyla yapılandırılan kart borçlarında aylık akdi faiz, 1–31 Aralık 2026 için geçerli aylık referans oran olan %2,94'ü geçemeyecek; gecikme faizinde tebliğdeki en yüksek gecikme oranı esas alınacak.",
+    "1 Ocak 2027'den itibaren azami aylık akdi faiz dönem borcuna göre %3,08 ile %4,08 arasında olacak. Kurumsal kartlarda ve kredili mevduat hesabındaki nakit kullanımlarda oran %4,08, yabancı para cinsinden kart işlemlerinde %2,86."
+  ],
+  tbl: { cap: "1 Ocak 2027'den itibaren azami aylık oranlar", h: ["Dönem borcu", "Akdi faiz", "Gecikme faizi"], r: [["40 bin TL'nin altı", "%3,08", "%3,38"], ["40 bin – 200 bin TL", "%3,58", "%3,88"], ["200 bin TL'nin üzeri", "%4,08", "%4,38"], ["Kurumsal kart ve KMH nakit kullanımı", "%4,08", "%4,38"], ["Yabancı para kart işlemleri", "%2,86", "%3,16"]] },
+  who: ["Kredi kartı kullanan işletmeler ve kişiler", "Kurumsal kart kullanan şirketler", "Bankalar"],
+  todo: ["Ocak ekstrelerinde dönem borcunuza uygulanan faiz dilimini yeni sınırlara göre kontrol edin"],
+  dates: [["2026-12-18", "Yayım; yapılandırma faiz sınırının yürürlüğü"], ["2027-01-01", "Yeni dönem borcu sınırları"]],
+  src: [["Endeks24, 18.12.2026", "https://www.endeks24.com/tcmb-kredi-karti-faiz-esiklerini-40-bin-ve-200-bin-liraya-cikardi"], ["Habertürk, 18.12.2026", "https://www.haberturk.com/ekonomi/merkez-bankasi-ndan-kredi-karti-azami-faiz-oranlari-duzenlemesi-3935862"], ["Sputnik Türkiye, 18.12.2026", "https://anlatilaninotesi.com.tr/20261218/merkez-bankasindan-kredi-karti-faizleri-ile-eft-ve-havale-ucretlerinde-yeni-duzenleme-1111108763.html"], ["Türkgün, 18.12.2026 Resmî Gazete", "https://www.turkgun.com/gundem/18-aralik-2026-resmi-gazete-kararlari-kredi-karti-faizleri/427237"]] },
+
+{ id: "eft-havale-ucretleri-2027", d: "2026-12-18", kind: "m", cat: ["finans", "muhasebe"], imp: "yuk",
+  kurum: "TCMB", tur: "Tebliğ 2026/15 ve 2026/16", rg: "33464", yur: "Yayım günü; 2027 ücretleri 1 Ocak 2027",
+  title: "EFT, FAST ve havalede 2027 azami ücretleri %21 arttı",
+  spot: "Merkez Bankası, banka ücretlerinin her yıl Aralık'ta bir sonraki yılın enflasyon hedefi dikkate alınarak belirlenmesine karar verdi. Para transferlerinde parasal sınırlar ve azami ücretler 2027 için %21 artırıldı.",
+  key: { kv: "%21", ks: "2027'de para transferi ücret ve sınırlarındaki artış" },
+  body: [
+    "Finansal tüketicilerden ve ticari müşterilerden alınacak ücretlere ilişkin iki tebliğde yapılan değişiklikle, parasal sınırlar ve azami ücretlerin artışında TÜFE yerine Merkez Bankası'nın bir sonraki yıla ilişkin enflasyon hedefi esas alınacak. Tutarlar her yıl Aralık'ta belirlenip TCMB'nin internet sitesinde ilan edilecek ve izleyen yılın ilk gününden uygulanacak.",
+    "Ticari müşteri tebliği esnaf, KOBİ ve şirketler dahil bankaların ticari müşterilerini kapsıyor. 2027 için açıklanan tabloya göre mobil ve internet bankacılığında 10.100 TL'ye kadar EFT ve FAST ücreti en çok 9,64 TL, aynı dilimde havale ücreti en çok 4,82 TL olacak."
+  ],
+  tbl: { cap: "2027 EFT ve FAST azami ücretleri (TL)", h: ["Kanal", "10.100 TL'ye kadar", "10.100,01 – 482.800 TL", "482.800 TL üzeri"], r: [["Mobil, internet, düzenli ödeme", "9,64", "19,31", "241,29"], ["ATM ve kiosk", "33,69", "67,38", "482,58"], ["Diğer kanallar", "48,24", "96,51", "965,19"]] },
+  who: ["Bankalar", "Şirketlerin finans ve muhasebe birimleri", "Esnaf ve KOBİ'ler"],
+  todo: ["2027 banka masrafı bütçenizi yeni azami ücretlere göre güncelleyin"],
+  dates: [["2026-12-18", "Yayım ve yürürlük"], ["2027-01-01", "2027 ücret ve sınırlarının uygulanması"]],
+  src: [["TGRT Haber (AA), 18.12.2026", "https://www.tgrthaber.com/ekonomi/tcmbden-kredi-karti-faizleri-ve-eftfast-ucretlerinde-yeni-duzenleme-1-ocak-2027den-3377842"], ["Sputnik Türkiye, 18.12.2026", "https://anlatilaninotesi.com.tr/20261218/merkez-bankasindan-kredi-karti-faizleri-ile-eft-ve-havale-ucretlerinde-yeni-duzenleme-1111108763.html"], ["Gazete Merhaba, 18.12.2026", "https://gazetemerhaba.com/ekonomi/18-aralik-resmi-gazete-kredi-karti-faizleri-borc-yapilandirmasi-ve-banka-ucretlerinde-yeni-duzenleme-127830"]] },
+
+{ id: "mevduat-sigorta-limiti-2027", d: "2026-12-18", kind: "m", cat: ["finans"], imp: "bilgi",
+  kurum: "TMSF", tur: "Fon Kurulu Kararı 2026/880", rg: "33464", yur: "1 Ocak 2027",
+  title: "Mevduat ve katılım fonunda sigorta limiti 2027'de 1,6 milyon TL",
+  spot: "TMSF, sigortaya tabi mevduat ve katılım fonu tutarını 1 Ocak 2027'den itibaren 1,2 milyon TL'den 1,6 milyon TL'ye çıkardı.",
+  key: { old: "1,2 milyon TL", neu: "1,6 milyon TL", ks: "Sigorta kapsamındaki mevduat ve katılım fonu tutarı" },
+  body: [
+    "Fon Kurulu'nun 3 Aralık 2026 tarihli ve 2026/880 sayılı kararı 18 Aralık'ta Resmî Gazete'de yayımlandı. Yeni tutar, 24 Kasım 2026'da ilan edilen yeniden değerleme oranı dikkate alınarak belirlendi.",
+    "Karar 5411 sayılı Bankacılık Kanunu'na dayanıyor; sigorta kapsamındaki tutar 400 bin TL artıyor."
+  ],
+  who: ["Mevduat ve katılım fonu sahipleri", "Bankalar ve katılım bankaları"],
+  todo: [],
+  dates: [["2026-12-18", "Yayım"], ["2027-01-01", "Yeni limitin uygulanması"]],
+  src: [["Mynet Finans, 18.12.2026", "https://finans.mynet.com/haber/detay/ekonomi/resmi-gazete-de-yayimlandi-mevduatta-sigorta-limiti-2027-de-1-6-milyon-tl-ye-yukseldi/586931/"], ["Foreks, 18.12.2026", "https://www.foreks.com/haber/detay/6b2450e45623134edb2de6d8/PICNEWS/tr/tmsf-mevduat-sigortasi-limitini-yukseltti-18-12-26/"]] },
+
+{ id: "taksi-hasilat-esasli-kazanc", d: "2026-12-18", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
+  kurum: "Gelir İdaresi Başkanlığı", tur: "GVK Genel Tebliği 336", rg: "33464", yur: "Yayım günü",
+  title: "Taksiciler hasılatın %10'unu kazanç sayan usule geçebilecek",
+  spot: "Hasılatının tamamını taksi mali cihazla belgeleyen taksiciler, talep ederlerse gayrisafi hasılatın %10'u üzerinden vergilendirilebilecek. Usul en çok üç yıl uygulanıyor; 2027'de yararlanmak için son başvuru günü 31 Aralık.",
+  key: { kv: "%10", ks: "Vergiye tabi kazanç sayılan hasılat payı" },
+  body: [
+    "Tebliğ, şehir içi yolcu taşımacılığında uygulanan hasılat esaslı kazanç tespitini taksiyle yolcu taşıyanları da kapsayacak şekilde genişletti. Gelir ve kurumlar vergisi mükellefleri yararlanabiliyor; hasılatın bir kısmını cihaz dışında tahsil edenler kapsam dışında.",
+    "Bu kazançta akaryakıt ve bakım gibi giderler düşülmüyor, indirim ya da istisna uygulanmıyor. Usul, talep tarihini izleyen yılın başından itibaren en çok üç yıl sürüyor ve iki yıl dolmadan çıkılamıyor. Vergi Usul Kanunu'nun 353. maddesine göre bir takvim yılında iki kez ceza kesilenler o yıl ve izleyen iki yıl yararlanamıyor.",
+    "Yıllık hasılatı 1 milyon TL olan bir taksicinin vergiye tabi kazancı 100 bin TL kabul ediliyor. Başvuru bağlı olunan vergi dairesine yazılı olarak ya da Dijital Vergi Dairesi üzerinden yapılıyor."
+  ],
+  who: ["Taksi işletmecileri", "Mali müşavirler"],
+  todo: ["2027'den itibaren yararlanmak için 31 Aralık 2026'ya kadar bağlı olduğunuz vergi dairesine yazılı başvurun", "Hasılatın tamamının taksi mali cihazla belgelendiğinden emin olun"],
+  dates: [["2026-12-18", "Yayım ve yürürlük"], ["2026-12-25", "Taksi mali cihaza geçiş son günü"], ["2026-12-31", "2027'de yararlanmak için başvuru son günü"]],
+  src: [["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/18/gelir-vergisi-genel-tebligi-seri-no-336/"], ["Memurlar.net, 18.12.2026", "https://www.memurlar.net/haber/1187581/taksicinin-vergisinde-yeni-usul-hasilatin-yuzde-10-u-esas.html"], ["Ekotürk, 18.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-yeni-duzenlemeler-vergilendirme-geri-kazanim-paylari-ve-para-cezalari-degisti"], ["Haberton, 18.12.2026", "https://haberton.com/gelir-vergisinde-yeni-donem-taksiciler-icin-yuzde-10-duzenlemesi-31-aralika-kadar-basvuru-yapilabilecek/"]] },
+
+{ id: "gekap-2027-tutarlari", d: "2026-12-18", kind: "m", cat: ["vergi", "denetim"], imp: "yuk",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Tebliğ 2027/1", rg: "33464", yur: "1 Ocak 2027",
+  title: "Geri kazanım katılım payları 2027'de %27,83 artıyor; poşette pay 1,30 TL",
+  spot: "Lastik, akü, pil, yağ, elektrikli eşya, ilaç ve ambalajlar için alınan geri kazanım katılım payları 1 Ocak 2027'den itibaren 2026 yeniden değerleme oranı kadar artırıldı. Plastik alışveriş poşetinde pay 1 TL'den 1,30 TL'ye çıkıyor.",
+  key: { old: "1 TL", neu: "1,30 TL", ks: "Plastik alışveriş poşeti başına katılım payı" },
+  body: [
+    "Tutarlar, Çevre Kanunu gereği her yıl bir önceki yılın yeniden değerleme oranıyla artırılıyor; 2026 için bu oran %27,83. Yeni tutarlar 1 Ocak – 31 Aralık 2027 arasında uygulanacak.",
+    "Lityum içeren araç bataryalarında pay kilogram başına 310 TL, madeni yağda 10 TL, beyaz eşyada 5,40 TL. Plastik içecek ambalajlarında adet başına pay hacme göre 13 ile 53 kuruş arasında değişiyor."
+  ],
+  tbl: { cap: "Seçilmiş 2027 tutarları", h: ["Ürün", "Katılım payı"], r: [["Plastik alışveriş poşeti", "1,30 TL/adet"], ["Binek araç lastiği", "42 TL/adet"], ["Otobüs, kamyon ve kamyonet lastiği", "89 TL/adet"], ["İş makinesi lastiği", "210 TL/adet"], ["Kurşun asitli akü", "4,20 TL/kg"], ["Lityum içeren araç bataryası", "310 TL/kg"], ["Madeni yağ", "10 TL/kg"], ["Buzdolabı, soğutucu ve iklimlendirme cihazları", "6,70 TL/kg"], ["İlaç", "0,21 TL/kutu veya şişe"], ["Kâğıt-karton ambalaj", "4,20 TL/kg"]] },
+  who: ["Lastik, akü, elektrikli eşya ve ambalajlı ürün piyasaya süren işletmeler", "Market ve perakende işletmeleri", "Mali müşavirler"],
+  todo: ["1 Ocak 2027'den itibaren geri kazanım katılım payı hesaplarında yeni tutarları kullanın"],
+  dates: [["2026-12-18", "Yayım"], ["2027-01-01", "Yeni tutarların uygulanması"]],
+  src: [["Ekonomim, 18.12.2026", "https://www.ekonomim.com/ekonomi/lastikten-beyaz-esyaya-elektronikten-ilaca-2027-yili-geri-kazanim-katilim-paylari-belli-oldu-haberi-938308"], ["Ekotürk, 18.12.2026", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-yeni-duzenlemeler-vergilendirme-geri-kazanim-paylari-ve-para-cezalari-degisti"], ["Alomaliye, tebliğ metni", "https://www.alomaliye.com/2026/12/18/geri-kazanim-katilim-payi-tutarlari-tebligi-2027-1/"], ["Türkgün, 17.12.2026, poşet bedeli", "https://www.turkgun.com/ekonomi/2027de-plastik-poset-fiyati-1-lira-30-kurus-olacak/426848"]] },
+
+{ id: "afyon-urun-guvenligi-grup-baskanligi", d: "2026-12-18", kind: "m", cat: ["denetim", "distic"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33464", yur: "Yayım günü",
+  title: "Afyonkarahisar'a ürün güvenliği denetimleri grup başkanlığı eklendi",
+  spot: "Ticaret Bakanlığı Taşra Teşkilatı Yönetmeliği'nde yapılan değişiklikle Ege Gümrük ve Dış Ticaret Bölge Müdürlüğü'ne bağlı ürün güvenliği denetimi birimlerine Afyonkarahisar eklendi.",
+  key: { kv: "Afyonkarahisar", ks: "Ege'de yeni ürün güvenliği denetimleri grup başkanlığı" },
+  body: [
+    "Değişiklik, yönetmeliğin ekindeki teşkilat tablosunda İzmir'deki Ege Gümrük ve Dış Ticaret Bölge Müdürlüğü satırına, Denizli'den sonra Afyonkarahisar Ürün Güvenliği Denetimleri Grup Başkanlığı'nı ekliyor. Yönetmelik yayım günü yürürlüğe girdi."
+  ],
+  who: ["Afyonkarahisar ve çevresindeki üreticiler ve ithalatçılar", "Gümrük müşavirleri"],
+  todo: [],
+  dates: [["2026-12-18", "Yayım ve yürürlük"]],
+  src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/ticaret-bakanligi-tasra-teskilati-hakkinda-yonetmelikte-degisiklik-yapilmasina-dair-yonetmelik-eYbxx"], ["Kurtalan Gazetesi, 18.12.2026 Resmî Gazete içindekiler", "https://www.kurtalangazetesi.com/haber/bugunku-resmi-gazete-de-neler-var-18-aralik-2026-kararlari-aciklandi-107922.html"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -2159,15 +2279,15 @@ const ITEMS = [
 ];
 
 const LEAD = "akaryakit-otv-aralik-2026";
-const TOP = ["reeskont-avans-faizi-aralik-2026", "trafik-sigortasi-2027-teminatlari", "yazar-kasa-e-belge-kagit-cikti", "perakende-ticaret-cezalari-2027"];
+const TOP = ["kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026", "gekap-2027-tutarlari"];
 const GUMRUK_LEAD = "kapikoy-esendere-on-beyan";
-const ARCHIVE_PICKS = ["kanun-7599-gss-istihdam-tesviki", "gumruk-2027-usulsuzluk-fazla-calisma", "irak-tek-oranli-gumruk-tarifesi", "tahsilat-b21-72-taksit"];
+const ARCHIVE_PICKS = ["pet-cips-korunma-onlemi-uzatma", "gumruk-2027-usulsuzluk-fazla-calisma", "kanun-7599-gss-istihdam-tesviki", "lisansli-depoculuk-cezalari-2027"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
   { id: "reeskont-avans-faizi-aralik-2026", c: "finans", v: "%36,75", old: "%38,75", l: "TCMB reeskont faizi; avans faizi %39,75'ten %37,75'e indi" },
   { id: "trafik-sigortasi-2027-teminatlari", c: "lojistik", v: "5 milyon TL", old: "3,6 milyon", l: "Trafik sigortasında 2027 için kişi başına bedeni teminat" },
-  { id: "pet-cips-korunma-onlemi-uzatma", c: "distic", v: "0,048 $/kg", l: "PET cips ithalatında ilk yıl ek mali yükümlülük; önlem 3 yıl" }
+  { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" }
 ];
 
 const DATES = [
@@ -2192,6 +2312,7 @@ const DATES = [
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
   { d: "2026-12-31", t: "2027 kanuni faizine esas reeskont oranının belirleneceği gün", s: "Oran değişmezse kanuni faiz %29,4, ticari temerrüt faizi %37,75", c: "finans", id: "reeskont-avans-faizi-aralik-2026" },
   { d: "2026-12-31", t: "Irak'ta yumurta, tavuk, canlı hayvan ve ilaçta %0 oranı sona eriyor", s: "Genel oran 1 Aralık'tan beri %5", c: "distic", id: "irak-tek-oranli-gumruk-tarifesi" },
+  { d: "2026-12-31", t: "Taksicilerde hasılat esaslı kazanç için başvuru son günü", s: "2027'den itibaren yararlanmak için; GVK Genel Tebliği 336", c: "vergi", id: "taksi-hasilat-esasli-kazanc" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
   { d: "2027-01-01", t: "Yazar kasadan ödenen e-Belgede kâğıt çıktı zorunluluğu başlıyor", s: "VUK Genel Tebliği 600; ödeme türüne bakılmaksızın", c: "vergi", id: "yazar-kasa-e-belge-kagit-cikti" },
@@ -2213,12 +2334,17 @@ const DATES = [
   { d: "2027-01-01", t: "Kapıköy ve Esendere'de ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "kapikoy-esendere-on-beyan" },
   { d: "2027-01-01", t: "Mersin Limanı'nda 2027 tarifesi yürürlüğe giriyor", s: "İthal konteyner ardiyesinde artış %84'e varıyor", c: "lojistik", id: "mersin-limani-2027-tarife" },
   { d: "2027-01-01", t: "Doğal çiçek soğanlarında 2027 ihracat kotaları başlıyor", s: "Tebliğ 2026/32; altı tür kotaya bağlı", c: "distic", id: "dogal-cicek-soganlari-2027-ihracat" },
+  { d: "2027-01-01", t: "Kredi kartında yeni faiz eşikleri: 40 bin ve 200 bin TL", s: "Azami aylık akdi faiz %3,08 ile %4,08 arası", c: "finans", id: "kredi-karti-faiz-esikleri-2027" },
+  { d: "2027-01-01", t: "EFT, FAST ve havalede 2027 azami ücretleri uygulanıyor", s: "Parasal sınırlar ve ücretler %21 arttı", c: "finans", id: "eft-havale-ucretleri-2027" },
+  { d: "2027-01-01", t: "Mevduat sigorta limiti 1,6 milyon TL'ye çıkıyor", s: "TMSF Fon Kurulu Kararı 2026/880", c: "finans", id: "mevduat-sigorta-limiti-2027" },
+  { d: "2027-01-01", t: "Geri kazanım katılım payları %27,83 artıyor", s: "Plastik poşette 1,30 TL; Tebliğ 2027/1", c: "vergi", id: "gekap-2027-tutarlari" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-02-01", t: "SGK borçlarında %18 faizli tecil için başvuru ve ilk taksit son günü", s: "SGK Genelgesi 2026/24, 72 aya kadar taksit", c: "muhasebe", id: "sgk-tecil-72-ay-genelge" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
+  { d: "2027-03-17", t: "Kredi kartı ve ihtiyaç kredisi yapılandırmasında başvuru son günü", s: "BDDK Kararı 11619; 48 aya kadar vade", c: "finans", id: "bddk-kredi-yapilandirma-48-ay" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 fiziki gümrük müşavirliği (GM) kursu başlıyor", s: "Tek dönem, Baset Temiz liderliğinde; başlangıç Mart 2027, kesin gün duyurulacak. Erken kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı fiziki kursu başlıyor", s: "1. dönem, Ramazan Bayramı sonrası; Gayrettepe, Altınbaş Üniversitesi, 09.00–14.00; eğitmen Erkan Yavuz; ders kitabı, soru bankası ve genel kültür videoları dahil. Bilgi: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavirliği online eğitimi başlıyor", s: "Ramazan Bayramı sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
@@ -2238,8 +2364,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "16 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,28"], ["EUR/TRY", "54,87"], ["Gram altın", "5.987 TL"], ["BIST 100", "10.707,79", "16 Aralık kapanışı, %1,73 düşüş"]]
+  asof: "17 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,31"], ["EUR/TRY", "55,03"], ["Gram altın", "6.060 TL"], ["BIST 100", "10.891,46", "17 Aralık kapanışı, %1,72 artış"]]
 };
 
 const SOURCES = [
