@@ -2097,7 +2097,7 @@ const ITEMS = [
   spot: "KGK, elektronik ortamda yapılan bağımsız denetçilik sınavına iki yeni konu ekledi. Başvurular 18 Aralık'ta açıldı, bu konulardaki sınavlar 21 Aralık Pazartesi başlıyor.",
   key: { kv: "21 Aralık", ks: "Yeni konularda e-sınavların başlangıcı" },
   body: [
-    "E-sınav sistemine Sermaye Piyasası Mevzuatı ile Kurumsal Sürdürülebilirlik Raporlaması ve Sürdürülebilirlik Denetimi konularını kapsayan Sürdürülebilirlik modülü eklendi. KGK, bağımsız denetçilik sınavlarını 23 Kasım'dan bu yana SPL ile iş birliği içinde e-sınav olarak yapıyor ve konuları kademeli olarak ekliyor.",
+    "E-sınav sistemine Sermaye Piyasası Mevzuatı ile Kurumsal Sürdürülebilirlik Raporlaması ve Sürdürülebilirlik Denetimi konularını kapsayan Sürdürülebilirlik modülü eklendi. KGK, SPL ile iş birliği içinde 23 Kasım'da başlattığı e-sınav uygulamasına konuların kademeli olarak ekleneceğini duyurmuştu.",
     "Başvurular SPL Başvuru Sistemi'ndeki Bağımsız Denetçilik Sınavları bölümünden yapılıyor. Aday modülü seçtikten sonra kontenjanı uygun sınav merkezi ve seanslardan birini tercih ediyor."
   ],
   who: ["Bağımsız denetçi adayları", "Bağımsız denetim kuruluşları", "Mali müşavirler"],
@@ -2112,7 +2112,7 @@ const ITEMS = [
   spot: "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle araç takip ve kamera sistemi, görüntü kayıt cihazı ve acil durum butonu şartı, mevcut araçlarda model yılına göre 1 Ocak 2028 ile 1 Ocak 2032 arasındaki tarihlerden sonraki ilk muayenede aranacak. 1 Ocak 2028'den sonra ilk kez tescil edilecek araçlarda ise ilk tescilde aranacak.",
   key: { kv: "2028–2032", ks: "Mevcut araçlarda model yılına göre geçiş takvimi" },
   body: [
-    "Değişiklik 19 Aralık'ta 33465 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Yönetmeliğin 1 sayılı cetvelinde araçların hususiyetlerine göre bulundurulacak teçhizat arasında sayılan araç takip ve kamera sistemi, görüntü kayıt cihazı ve acil durum butonu için geçiş hükmünü yeniden düzenliyor.",
+    "Değişiklik 19 Aralık'ta 33465 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Yönetmeliğin 1 sayılı cetvelinde yer alan araç takip ve kamera sistemi, görüntü kayıt cihazı ve acil durum butonu için geçiş hükmünü yeniden düzenliyor.",
     "Şart; taksi, dolmuş, minibüs ve otobüs gibi ticari ve toplu taşıma araçlarını kapsıyor. Yeni araçlarda başlangıç da değişti: donanımlar, 1 Ocak 2028'den sonra ilk kez tescil edilecek araçlarda ilk tescil sırasında aranacak.",
     "Mevcut araçlarda donanımlar, tablodaki tarihlerden sonraki ilk muayeneye kadar aranmayacak. Şart kaldırılmadı; yalnızca geçiş süreleri uzatıldı."
   ],
