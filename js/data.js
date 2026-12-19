@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (12–18 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (13–19 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-12", to: "2026-12-18", label: "12–18 Aralık 2026", rgCount: 7, kurumCount: 16, srcCount: 111,
-  updated: "18 Aralık 2026, 06:10", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi ve Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-13", to: "2026-12-19", label: "13–19 Aralık 2026", rgCount: 7, kurumCount: 16, srcCount: 124,
+  updated: "19 Aralık 2026, 06:04", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı ve taksi, dolmuş ve otobüslerde kamera şartının model yılına göre 2028–2032'ye yayılması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-12", rg: "33458", note: "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunun boş kadrolarına ilişkin Cumhurbaşkanı kararı, eğitim süreçlerinin güvenliğine ilişkin 2026/15 sayılı Cumhurbaşkanlığı Genelgesi, SGK Sağlık Uygulama Tebliği değişikliği ve Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı ile doğal gaz piyasasında 2027 asgari sermaye tutarlarını da belirleyen 3 EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2076,6 +2076,52 @@ const ITEMS = [
   dates: [["2026-12-18", "Yayım ve yürürlük"]],
   src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/ticaret-bakanligi-tasra-teskilati-hakkinda-yonetmelikte-degisiklik-yapilmasina-dair-yonetmelik-eYbxx"], ["Kurtalan Gazetesi, 18.12.2026 Resmî Gazete içindekiler", "https://www.kurtalangazetesi.com/haber/bugunku-resmi-gazete-de-neler-var-18-aralik-2026-kararlari-aciklandi-107922.html"]] },
 
+{ id: "made-in-eu-ticaret-bakanligi-aciklama", d: "2026-12-18", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Açıklama", rg: null, yur: "Taslak; yürürlükte değil",
+  title: "Ticaret Bakanlığı: AB'nin Made in EU düzenlemesi henüz yasalaşmadı, girişimler sürüyor",
+  spot: "Avrupa Parlamentosu'nun 17 Aralık'ta müzakere pozisyonunu kabul etmesinin ardından Bakanlık, Sanayi Hızlandırma Yasası'nın henüz yasalaşmadığını ve üçlü müzakerelerin gerektiğini açıkladı. Türkiye, Türkiye'de monte edilen araçların ve üretilen parçaların AB üretimiyle eşdeğer sayılmasını istiyor.",
+  key: { kv: "2027 ilk yarı", ks: "Bakanlığa göre sürecin en erken sonuçlanabileceği dönem" },
+  body: [
+    "Avrupa Komisyonu'nun 4 Mart 2026'da önerdiği Sanayi Hızlandırma Yasası, stratejik sektörlerde üçüncü ülke yatırımlarına şart getirmeyi, sanayi yatırımlarında izinleri hızlandırmayı ve belirli sektörlerde kamu alımları ile desteklerde AB menşeli ürünlere öncelik vermeyi öngörüyor. Avrupa Parlamentosu 17 Aralık'ta müzakere pozisyonunu 318 kabul, 185 ret ve 20 çekimser oyla kabul etti; üye ülkelerin daimi temsilcileri aynı gün ortak pozisyonda uzlaşamadı.",
+    "Bakanlık, Parlamento oylamasının nihai kabul anlamına gelmediğini, yasalaşma için Komisyon, Parlamento ve Konsey arasında üçlü müzakere gerektiğini ve sürecin en erken 2027'nin ilk yarısında sonuçlanabileceğini bildirdi. Parlamento komitelerinde kabul edilen metinde AB, EFTA ve İngiltere'de monte edilen belirli araçlar Avrupa menşeli sayılırken Türkiye bu listede yer almıyor.",
+    "Açıklamaya göre Türkiye, AB kurumları ve üye ülkelerle temaslarını sürdürecek, Gümrük Birliği'nden doğan hakları ve sanayinin çıkarlarını korumak için gerekli tedbirleri alacak; sanayiciye ve ihracatçıya yönelik destekler de sürecek. Ticaret Bakanı Bolat, kısıtlayıcı bir kararın Bakanlığın hesaplarına göre Avrupa'da 250 bin kişinin işini kaybetmesine yol açacağını söyledi."
+  ],
+  who: ["AB'ye ihracat yapan otomotiv ve yan sanayi firmaları", "AB'deki kamu alımlarına ürün veren ihracatçılar"],
+  todo: [],
+  dates: [["2026-03-04", "Komisyon önerisi"], ["2026-12-17", "Avrupa Parlamentosu müzakere pozisyonu"], ["2026-12-18", "Ticaret Bakanlığı açıklaması"]],
+  src: [["Ekonomi Gazetesi, 18.12.2026", "https://www.ekonomigazetesi.com/ekonomi/ticaret-bakanligi-made-in-eu-henuz-yasalasmadi-girisimlerimiz-suruyor-94797"], ["Ekonomist, 18.12.2026", "https://www.ekonomist.com.tr/gundem/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-82064"], ["Ekovitrin", "https://www.ekovitrin.com/made-in-eu-cikmaza-girdi-turkiye-icin-kritik-gorusme-ertelendi"], ["Posta (AA), 19.12.2026", "https://www.posta.com.tr/ekonomi/bakan-bolattan-abye-made-in-eu-uyarisi-avrupada-250-bin-istihdam-kaybolur-3077496"]] },
+
+{ id: "kgk-e-sinav-yeni-konular", d: "2026-12-18", kind: "d", cat: ["denetim", "muhasebe"], imp: "bilgi",
+  kurum: "KGK", tur: "Duyuru 2026-52", rg: null, yur: "21 Aralık 2026",
+  title: "Bağımsız denetçilik e-sınavına sermaye piyasası mevzuatı ve sürdürülebilirlik eklendi",
+  spot: "KGK, elektronik ortamda yapılan bağımsız denetçilik sınavına iki yeni konu ekledi. Başvurular 18 Aralık'ta açıldı, bu konulardaki sınavlar 21 Aralık Pazartesi başlıyor.",
+  key: { kv: "21 Aralık", ks: "Yeni konularda e-sınavların başlangıcı" },
+  body: [
+    "E-sınav sistemine Sermaye Piyasası Mevzuatı ile Kurumsal Sürdürülebilirlik Raporlaması ve Sürdürülebilirlik Denetimi konularını kapsayan Sürdürülebilirlik modülü eklendi. KGK, SPL ile iş birliği içinde 23 Kasım'da başlattığı e-sınav uygulamasına konuların kademeli olarak ekleneceğini duyurmuştu.",
+    "Başvurular SPL Başvuru Sistemi'ndeki Bağımsız Denetçilik Sınavları bölümünden yapılıyor. Aday modülü seçtikten sonra kontenjanı uygun sınav merkezi ve seanslardan birini tercih ediyor."
+  ],
+  who: ["Bağımsız denetçi adayları", "Bağımsız denetim kuruluşları", "Mali müşavirler"],
+  todo: ["Yeni konulardan sınava girecekseniz SPL Başvuru Sistemi'nden modül, sınav merkezi ve seans seçerek başvurun"],
+  dates: [["2026-12-18", "Duyuru; başvuruların açılması"], ["2026-12-21", "Yeni konularda sınavların başlangıcı"]],
+  src: [["KGK duyurular sayfası, 18.12.2026", "https://www.kgk.gov.tr/Assignments/1/0/Duyurular-"], ["Alomaliye, 18.12.2026", "https://www.alomaliye.com/2026/12/18/kgk-bagimsiz-denetcilik-e-sinavi-yeni-moduller-ve-basvuru/"], ["Alomaliye, e-sınav dönemi, 05.11.2026", "https://www.alomaliye.com/2026/11/05/bagimsiz-denetcilik-ve-surdurulebilirlik-denetciliginde-e-sinav-donemi/"]] },
+
+/* ───────── 19 ARALIK ───────── */
+{ id: "ticari-yolcu-araci-kamera-takvimi-2028", d: "2026-12-19", kind: "m", cat: ["lojistik"], imp: "kolay",
+  kurum: "İçişleri Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33465", yur: "Yayım günü",
+  title: "Taksi, dolmuş ve otobüslerde kamera şartı için model yılına göre 2028–2032 takvimi",
+  spot: "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle araç takip ve kamera sistemi, görüntü kayıt cihazı ve acil durum butonu şartı, mevcut araçlarda model yılına göre 1 Ocak 2028 ile 1 Ocak 2032 arasındaki tarihlerden sonraki ilk muayenede aranacak. 1 Ocak 2028'den sonra ilk kez tescil edilecek araçlarda ise ilk tescilde aranacak.",
+  key: { kv: "2028–2032", ks: "Mevcut araçlarda model yılına göre geçiş takvimi" },
+  body: [
+    "Değişiklik 19 Aralık'ta 33465 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Yönetmeliğin 1 sayılı cetvelinde yer alan araç takip ve kamera sistemi, görüntü kayıt cihazı ve acil durum butonu için geçiş hükmünü yeniden düzenliyor.",
+    "Şart; taksi, dolmuş, minibüs ve otobüs gibi ticari ve toplu taşıma araçlarını kapsıyor. Yeni araçlarda başlangıç da değişti: donanımlar, 1 Ocak 2028'den sonra ilk kez tescil edilecek araçlarda ilk tescil sırasında aranacak.",
+    "Mevcut araçlarda donanımlar, tablodaki tarihlerden sonraki ilk muayeneye kadar aranmayacak. Şart kaldırılmadı; yalnızca geçiş süreleri uzatıldı."
+  ],
+  tbl: { cap: "Mevcut araçlarda şartın aranacağı muayene", h: ["Model yılı", "Şu tarihten sonraki ilk muayene"], r: [["2025–2027", "1 Ocak 2028"], ["2022–2024", "1 Ocak 2029"], ["2018–2021", "1 Ocak 2030"], ["2014–2017", "1 Ocak 2031"], ["2013 ve öncesi", "1 Ocak 2032"]] },
+  who: ["Taksi ve dolmuş işletmecileri", "Otobüs ve minibüsle yolcu taşıyan firmalar", "Toplu taşıma işletmeleri"],
+  todo: ["Araçlarınızın model yılına göre kamera, takip sistemi ve acil durum butonunun hangi muayenede aranacağını belirleyin", "1 Ocak 2028'den sonra ilk kez tescil ettireceğiniz araçlarda bu donanımların ilk tescilde aranacağını hesaba katın"],
+  dates: [["2026-12-19", "Yayım ve yürürlük"], ["2028-01-01", "Yeni tescillerde şartın başlaması; 2025–2027 modellerde ilk eşik"], ["2032-01-01", "2013 ve öncesi modellerde eşik"]],
+  src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/karayollari-trafik-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-cogNJ"], ["TGRT Haber, 19.12.2026", "https://www.tgrthaber.com/ekonomi/arac-ici-kamera-zorunlulugunda-takvim-degisikligi-taksi-dolmus-ve-otobusleri-kapsiy-3378036"], ["Taşıma Dünyası", "https://www.tasimadunyasi.com/arac-takip-sistemi-kamera-ve-acil-durum-butonu-zorunlulugunda-sure-uzatildi"], ["Malatya Cadde, 19.12.2026 Resmî Gazete içindekiler", "https://www.malatyacadde.com/19-aralik-2026-resmi-gazete-kararlari-yayimlandi-5-yonetmelikte-degisiklik-yapildi/119072"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -2281,7 +2327,7 @@ const ITEMS = [
 const LEAD = "akaryakit-otv-aralik-2026";
 const TOP = ["kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026", "gekap-2027-tutarlari"];
 const GUMRUK_LEAD = "kapikoy-esendere-on-beyan";
-const ARCHIVE_PICKS = ["pet-cips-korunma-onlemi-uzatma", "gumruk-2027-usulsuzluk-fazla-calisma", "kanun-7599-gss-istihdam-tesviki", "lisansli-depoculuk-cezalari-2027"];
+const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "kanun-7599-gss-istihdam-tesviki", "pet-cips-korunma-onlemi-uzatma"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
@@ -2306,6 +2352,7 @@ const DATES = [
   { d: "2026-12-17", t: "Birleşik Krallık kaplamalı çelik soruşturmasına kayıt son günü", s: "TRA anti-damping soruşturması; Türkiye, Hindistan, Tayvan ve Vietnam", c: "distic", id: "uk-kaplamali-celik-damping" },
   { d: "2026-12-17", t: "AB SKDM beyan taslağına görüş bildirme son günü", s: "Avrupa Komisyonu taslak uygulama tüzüğü", c: "distic", id: "ab-skdm-beyan-taslak-istisare" },
   { d: "2026-12-17", t: "ParamPOS üye iş yerlerine %8 ödeme", s: "TMSF duyurusu; doğmuş hak edişler için beşinci ödeme", c: "finans", id: "parampos-yuzde-8-odeme" },
+  { d: "2026-12-21", t: "Bağımsız denetçilik e-sınavında yeni konular başlıyor", s: "Sermaye piyasası mevzuatı ve sürdürülebilirlik; başvuru SPL üzerinden", c: "denetim", id: "kgk-e-sinav-yeni-konular" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-25", t: "Taksi mali cihaza geçiş son günü", s: "591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz" },
   { d: "2026-12-30", t: "Vergi borçluları listesinin ilanında son gün", s: "GİB internet sitesinde 16–30 Aralık; 79.211 mükellef", c: "vergi", id: "vergi-borclulari-listesi-2026" },
@@ -2353,6 +2400,7 @@ const DATES = [
   { d: "2027-06-11", t: "Araç sigortalarında çağrı merkezi ve kayıt sistemi hükümleri yürürlüğe giriyor", s: "SEDDK hasar ve tazminat yönetmeliği; yayımdan 6 ay sonra", c: "finans", id: "motorlu-arac-sigortasi-hasar-tazminat" },
   { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
+  { d: "2028-01-01", t: "Taksi, dolmuş ve otobüslerde kamera şartı yeni tescillerde başlıyor", s: "2025–2027 modellerde bu tarihten sonraki ilk muayenede aranacak", c: "lojistik", id: "ticari-yolcu-araci-kamera-takvimi-2028" },
   { d: "2028-01-01", t: "Bina Yangın Yönetmeliği yürürlüğe giriyor", s: "Depolama tesisleri ve otoparklarda yeni kurallar", c: "depolama", id: "bina-yangin-yonetmeligi" },
   { d: "2028-01-01", t: "Araç kiralamada yaş, kilometre ve filo şartlarına uyum süresi doluyor", s: "Faaliyetteki işletmeler için geçiş süresinin sonu", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2028-01-01", t: "Sigorta şirketlerinde yeni finansal tablo ve hesap planı başlıyor", s: "SEDDK bir yıl erteledi", c: "muhasebe", id: "sigorta-finansal-raporlama-2028" },
@@ -2364,8 +2412,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "17 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,31"], ["EUR/TRY", "55,03"], ["Gram altın", "6.060 TL"], ["BIST 100", "10.891,46", "17 Aralık kapanışı, %1,72 artış"]]
+  asof: "18 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,42"], ["EUR/TRY", "54,94"], ["Gram altın", "6.006 TL"], ["BIST 100", "11.009,96", "18 Aralık kapanışı, %1,09 artış"]]
 };
 
 const SOURCES = [
