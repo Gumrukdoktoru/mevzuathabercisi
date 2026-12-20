@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (13–19 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (14–20 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-13", to: "2026-12-19", label: "13–19 Aralık 2026", rgCount: 7, kurumCount: 16, srcCount: 124,
-  updated: "19 Aralık 2026, 06:04", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı ve taksi, dolmuş ve otobüslerde kamera şartının model yılına göre 2028–2032'ye yayılması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-14", to: "2026-12-20", label: "14–20 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 126,
+  updated: "20 Aralık 2026, 06:20", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması ve Rusya geçiş belgelerinin 2026 kotasının tükenmesi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-13", rg: "33459", note: "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz'ın Cumhurbaşkanlığına vekâlet etmesine dair tezkere, bir üniversite yönetmeliği ve tekstilde iplik üretimine ilişkin beş meslek standardını güncelleyen Ulusal Meslek Standartlarına Dair Tebliğ (No: 2026/14) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-20", rg: "33466", note: "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelik'in yürürlüğünü 1 Ocak 2027'den 1 Ocak 2028'e erteleyen değişiklik ile Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -1731,6 +1731,21 @@ const ITEMS = [
   dates: [["2026-12-15", "Gümrükler Genel Müdürlüğü yazısı"]],
   src: [["Ankara Gümrük Müşavirleri Derneği duyurusu, 15.12.2026", "https://www.agm.org.tr/dernek-duyurulari/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithaline-iliskin-teblig-ithalat_2026_17de-tps-izni-kullanimi"], ["Gümrükler Genel Müdürlüğü yazısı (PDF)", "https://www.agm.org.tr/uploads/agm.org.tr/files/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithaline-iliskin-teblig-ithalat_2026_17de-tps-izni-kullanimi.pdf"], ["İstanbul Gümrük Müşavirleri Derneği, 15.12.2026", "https://www.igmd.org.tr/kimyasal-silahlar-sozlesmesi-ekinde-yer-alan-kimyasal-maddelerin-ithali-hakkinda_haberi"]] },
 
+{ id: "lisansli-depo-urun-acigi-bakanlik-aciklamasi", d: "2026-12-15", kind: "d", cat: ["depolama", "denetim"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "Açıklama", rg: null, yur: "Açıklama günü",
+  title: "Ticaret Bakanlığı: lisanslı depodaki 5.300 ton ürün açığında mudiler zarar görmedi",
+  spot: "Ticaret Bakanlığı, Muş'un ardından Van'daki bir lisanslı depoda yaklaşık 80 milyon TL değerinde 5.300 ton ürün açığı tespit edildiğini açıkladı. Bakanlığa göre TMO dahil hiçbir mudi zarar görmedi; zararın büyük kısmı teminat mektuplarıyla karşılandı.",
+  key: { kv: "5.300 ton", ks: "Van'daki tesiste tespit edilen ürün açığı; yaklaşık 80 milyon TL" },
+  body: [
+    "Açıklamaya göre Şevginler Tarım Ürünleri Lisanslı Depoculuk AŞ'nin Muş'un Bulanık ilçesindeki tesisinde Temmuz 2026'daki denetimde ürün eksikliği bulundu. Şirketin diğer depolarında yapılan özel denetimlerde Van'daki tesiste de açık tespit edildi. Sorumlular hakkında suç duyurusunda bulunuldu; yargı süreci sürüyor.",
+    "Tazmin fonu, şirketin teminat mektuplarını nakde çevirerek zararın büyük bölümünü karşıladı; kalan kısım şirket ortaklarının mal varlıklarından tahsil edilecek. Bakanlık kamu zararı oluşmadığını bildirdi.",
+    "Bakanlık, ruhsatlı 287 şirket ve 380 lisanslı depoda rutin denetimlerin sürdüğünü açıkladı. Lisanslı depoculuk sisteminin yıllık saklama kapasitesi 15,5 milyon ton, mevcut doluluk yaklaşık 12 milyon ton."
+  ],
+  who: ["Lisanslı depolarda ürün saklayan üreticiler ve tüccarlar", "Lisanslı depo işletmeleri"],
+  todo: [],
+  dates: [["2026-12-15", "Ticaret Bakanlığı açıklaması"]],
+  src: [["Anadolu Ajansı, 15.12.2026", "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligindan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4160280"], ["Bloomberg HT, 15.12.2026", "https://www.bloomberght.com/ticaret-bakanligi-ndan-lisansli-depolardaki-urun-eksikligine-iliskin-aciklama-3797785"]] },
+
 /* ───────── 16 ARALIK ───────── */
 { id: "akaryakit-otv-aralik-2026", d: "2026-12-16", kind: "m", cat: ["vergi", "lojistik"], imp: "yuk",
   kurum: "Cumhurbaşkanlığı", tur: "CB Kararı 12131", rg: "33462", yur: "Yayım günü",
@@ -2105,6 +2120,51 @@ const ITEMS = [
   dates: [["2026-12-18", "Duyuru; başvuruların açılması"], ["2026-12-21", "Yeni konularda sınavların başlangıcı"]],
   src: [["KGK duyurular sayfası, 18.12.2026", "https://www.kgk.gov.tr/Assignments/1/0/Duyurular-"], ["Alomaliye, 18.12.2026", "https://www.alomaliye.com/2026/12/18/kgk-bagimsiz-denetcilik-e-sinavi-yeni-moduller-ve-basvuru/"], ["Alomaliye, e-sınav dönemi, 05.11.2026", "https://www.alomaliye.com/2026/11/05/bagimsiz-denetcilik-ve-surdurulebilirlik-denetciliginde-e-sinav-donemi/"]] },
 
+{ id: "ab-moah-azami-seviyeleri-2027", d: "2026-12-18", kind: "m", cat: ["distic"], imp: "yuk",
+  kurum: "Avrupa Komisyonu", tur: "Tüzük (AB) 2026/2695", rg: null, yur: "1 Ocak 2027; bazı ürünlerde 2030'a kadar kademeli",
+  title: "AB'de gıdalarda mineral yağ kalıntısı (MOAH) sınırları 1 Ocak'ta başlıyor",
+  spot: "Avrupa Komisyonu, gıdalarda mineral yağ aromatik hidrokarbonları (MOAH) için ilk bağlayıcı azami seviyeleri belirledi. Sınırların çoğu 1 Ocak 2027'de uygulanmaya başlıyor; zeytinyağı, bazı bitkisel yağlar ve baharatta kademeli takvim var.",
+  key: { kv: "4 mg/kg", ks: "Zeytinyağında 1 Mart 2027'den itibaren MOAH sınırı; 2028'de 2 mg/kg" },
+  body: [
+    "8 Aralık 2026 tarihli ve 2026/2695 sayılı Komisyon Tüzüğü, gıdalardaki bulaşanların azami seviyelerini düzenleyen (AB) 2023/915 sayılı Tüzüğü değiştiriyor ve 9 Aralık'ta AB Resmî Gazetesi'nde yayımlandı. Doğu Anadolu İhracatçılar Birliği tüzüğü 18 Aralık'ta üyelerine duyurdu. Sınırlar bitkisel ve hayvansal yağlar, tahıllar, baklagiller, sert kabuklu meyveler, baharatlar, süt ürünleri ve işlenmiş gıdaları kapsıyor.",
+    "Zeytinyağında (pirina yağı hariç) sınır 1 Mart 2027'den itibaren 4 mg/kg, 1 Ocak 2028'den itibaren 2 mg/kg olacak. Baharatlarda sınır 2027'de 10 mg/kg, 2030'da 5 mg/kg; yer fıstığı, susam ve hindistan cevizi yağında 6 mg/kg'dan başlayıp 2030'da 2 mg/kg'a iniyor. İşlenmiş ve bileşik gıdalarda sınırlar 1 Ocak 2030'da uygulanacak.",
+    "Sınır uygulanmaya başlamadan önce mevzuata uygun olarak piyasaya arz edilen gıdalar, tavsiye edilen tüketim ya da son tüketim tarihine kadar piyasada kalabilecek."
+  ],
+  tbl: { cap: "Seçilmiş MOAH azami seviyeleri (mg/kg)", h: ["Ürün", "Sınır ve başlangıç"], r: [["Sert kabuklu meyveler", "2,0"], ["Yağlı tohumlar ve yağlı meyveler", "2,0"], ["Ayçiçeği, mısır, kolza, soya ve keten tohumu yağı; tereyağı", "2,0"], ["Zeytinyağı (pirina yağı hariç)", "4,0 (1 Mart 2027); 2,0 (1 Ocak 2028)"], ["Pirina yağı", "10,0 (1 Mart 2028); 5,0 (1 Mart 2029); 2,0 (1 Ocak 2030)"], ["Yer fıstığı, susam ve hindistan cevizi yağı", "6,0 (2027); 4,0 (2028); 2,0 (2030)"], ["Baharatlar; bileşen olarak kullanılan kurutulmuş ot ve kuru çay", "10,0 (2027); 5,0 (2030)"], ["Tahıl taneleri, baklagiller ve süt", "0,50"], ["Kakao tozu", "1,0"]] },
+  who: ["AB'ye gıda ihraç eden firmalar", "Zeytinyağı, sert kabuklu meyve, baharat ve bitkisel yağ ihracatçıları"],
+  todo: ["AB'ye ihraç ettiğiniz ürün için geçerli MOAH sınırını ve başlangıç tarihini tüzüğün ekinden kontrol edin"],
+  dates: [["2026-12-09", "AB Resmî Gazetesi'nde yayım"], ["2026-12-18", "DAİB duyurusu"], ["2027-01-01", "Sınırların büyük bölümünün uygulanması"], ["2027-03-01", "Zeytinyağında 4 mg/kg"], ["2028-01-01", "Zeytinyağında 2 mg/kg"], ["2030-01-01", "İşlenmiş gıdalarda sınırlar ve son kademeler"]],
+  src: [["DAİB sirküleri 2026-666, 18.12.2026", "https://daib.org.tr/moah-limitlerinin-belirlenmesine-iliskin-komisyon-tuzugu/"], ["AB Resmî Gazetesi, Tüzük (AB) 2026/2695 metni", "https://publications.europa.eu/resource/cellar/85e09d08-f371-11f1-a9c0-01aa75ed71a1.0006.01/DOC_1"], ["EUR-Lex, Tüzük (AB) 2026/2695", "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602695"], ["FoodTimes, 11.12.2026", "https://www.foodtimes.eu/consumers-and-health/moah-food-eu-maximum-levels-2027/"]] },
+
+{ id: "rusya-gecis-belgeleri-2026-tukendi", d: "2026-12-18", kind: "d", cat: ["lojistik", "distic"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "TİM yazısı (DAİB sirküleri 2026-665)", rg: null, yur: "Duyuru günü",
+  title: "Rusya geçiş belgelerinin 2026 kotası tükendi; ek belge iki şarta bağlandı",
+  spot: "Türkiye'ye 2026 için ayrılan 33 bin Rusya geçiş belgesi 23 Kasım itibarıyla tükendi. Rus tarafı ek belgeyi, Rus plakalı araçlara Türk limanlarından yükleme izni verilmesi ve fazla yakıta uygulanan verginin kaldırılması şartlarına bağladı.",
+  key: { kv: "33 bin", ks: "2026 için Türkiye'ye ayrılan ve tükenen Rusya geçiş belgesi" },
+  body: [
+    "Ticaret Bakanlığı İhracat Genel Müdürlüğü'nün yazısını aktaran TİM bildirimine göre 2026 kotasındaki 20 bin ikili ve 13 bin üçüncü ülke ya da tek tip belge 23 Kasım itibarıyla tükendi. Doğu Anadolu İhracatçılar Birliği bildirimi 18 Aralık'ta üyelerine duyurdu.",
+    "Rus tarafının ek geçiş izni için öne sürdüğü şartlar, Türk limanlarından Rus plakalı araçların yükleme yapmasına izin verilmesi ve 500 litrenin üzerinde yakıt taşıyan Rus plakalı araçlardan bu miktarın üzerindeki her litre için alınan verginin kaldırılması.",
+    "Moskova Ticaret Müşavirliği, Türkiye'den taşıma yapabilecek Rus taşımacılık firmalarının listesini iletti. Tek Referans'ın aktardığına göre listedeki 39 firmadan 6'sı Türkiye ile çalışmaya hazır; 31 firmadan net yanıt alınamadı."
+  ],
+  who: ["Rusya'ya karayoluyla ihracat yapan firmalar", "Uluslararası nakliyeciler", "Yaş meyve ve sebze ihracatçıları"],
+  todo: ["Rusya sevkiyatlarınız için Moskova Ticaret Müşavirliği'nin ilettiği Rus taşımacılık firmaları listesini inceleyin; sorularınızı moskova@ticaret.gov.tr adresine iletin"],
+  dates: [["2026-11-23", "2026 kotasının tükendiği tarih"], ["2026-12-18", "DAİB duyurusu"]],
+  src: [["DAİB sirküleri 2026-665, 18.12.2026", "https://daib.org.tr/rusya-gecis-izin-belgelerinin-dozvola-tukenmesi-rus-tasimacilik-firmalari/"], ["Tek Referans, 19.12.2026", "https://tekreferans.com/haber/rusya-ya-ihracatta-kritik-adim-ilave-gecis-belgesi-icin-iki-kosul"]] },
+
+{ id: "avusturya-euro3-gecis-belgesi-transit", d: "2026-12-18", kind: "d", cat: ["lojistik"], imp: "kolay",
+  kurum: "Ulaştırma ve Altyapı Bakanlığı", tur: "UHDGM yazısı (DAİB sirküleri 2026-663)", rg: null, yur: "Duyuru günü",
+  title: "Avusturya transit geçiş belgeleri tükendi; 2.297 Euro3 belgesi transite açıldı",
+  spot: "Transit taşımalar için ayrılan Avusturya geçiş belgeleri tükendi. Ulaştırma ve Altyapı Bakanlığı, elde kalan 2.297 Avusturya Euro3 geçiş belgesinin Avusturya'yı transit geçen taşımalarda da kullanılmasını uygun buldu.",
+  key: { kv: "2.297", ks: "Transit taşımalara da tahsis edilen Avusturya Euro3 geçiş belgesi" },
+  body: [
+    "Ulaştırma Hizmetleri Düzenleme Genel Müdürlüğü'nün TİM aracılığıyla ihracatçı birliklerine iletilen yazısına göre kota kapsamında temin edilen Avusturya Euro3 geçiş belgelerinden 2.297 adet bulunuyor.",
+    "Yazıda bu belgelerin mevcut dağıtım kapsamında yıl sonuna kadar kullanılamayacağı belirtildi; bu nedenle Avusturya'yı transit geçerek yapılacak taşımalara da tahsis edilmeleri uygun bulundu. Doğu Anadolu İhracatçılar Birliği yazıyı 18 Aralık'ta üyelerine duyurdu."
+  ],
+  who: ["Avrupa'ya karayoluyla taşıma yapan nakliyeciler", "Avusturya üzerinden sevkiyat yapan ihracatçılar"],
+  todo: [],
+  dates: [["2026-12-18", "DAİB duyurusu"]],
+  src: [["DAİB sirküleri 2026-663, 18.12.2026", "https://daib.org.tr/avusturya-gecis-belgeleri/"]] },
+
 /* ───────── 19 ARALIK ───────── */
 { id: "ticari-yolcu-araci-kamera-takvimi-2028", d: "2026-12-19", kind: "m", cat: ["lojistik"], imp: "kolay",
   kurum: "İçişleri Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33465", yur: "Yayım günü",
@@ -2327,7 +2387,7 @@ const ITEMS = [
 const LEAD = "akaryakit-otv-aralik-2026";
 const TOP = ["kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026", "gekap-2027-tutarlari"];
 const GUMRUK_LEAD = "kapikoy-esendere-on-beyan";
-const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "kanun-7599-gss-istihdam-tesviki", "pet-cips-korunma-onlemi-uzatma"];
+const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "kanun-7599-gss-istihdam-tesviki", "bira-otv-asgari-maktu-aralik-2026"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
@@ -2385,12 +2445,14 @@ const DATES = [
   { d: "2027-01-01", t: "EFT, FAST ve havalede 2027 azami ücretleri uygulanıyor", s: "Parasal sınırlar ve ücretler %21 arttı", c: "finans", id: "eft-havale-ucretleri-2027" },
   { d: "2027-01-01", t: "Mevduat sigorta limiti 1,6 milyon TL'ye çıkıyor", s: "TMSF Fon Kurulu Kararı 2026/880", c: "finans", id: "mevduat-sigorta-limiti-2027" },
   { d: "2027-01-01", t: "Geri kazanım katılım payları %27,83 artıyor", s: "Plastik poşette 1,30 TL; Tebliğ 2027/1", c: "vergi", id: "gekap-2027-tutarlari" },
+  { d: "2027-01-01", t: "AB'de gıdalarda MOAH sınırları uygulanmaya başlıyor", s: "Tüzük (AB) 2026/2695; sert kabuklu meyvede 2 mg/kg", c: "distic", id: "ab-moah-azami-seviyeleri-2027" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-02-01", t: "SGK borçlarında %18 faizli tecil için başvuru ve ilk taksit son günü", s: "SGK Genelgesi 2026/24, 72 aya kadar taksit", c: "muhasebe", id: "sgk-tecil-72-ay-genelge" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
+  { d: "2027-03-01", t: "AB'de zeytinyağında MOAH sınırı 4 mg/kg", s: "1 Ocak 2028'den itibaren 2 mg/kg; Tüzük (AB) 2026/2695", c: "distic", id: "ab-moah-azami-seviyeleri-2027" },
   { d: "2027-03-17", t: "Kredi kartı ve ihtiyaç kredisi yapılandırmasında başvuru son günü", s: "BDDK Kararı 11619; 48 aya kadar vade", c: "finans", id: "bddk-kredi-yapilandirma-48-ay" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 fiziki gümrük müşavirliği (GM) kursu başlıyor", s: "Tek dönem, Baset Temiz liderliğinde; başlangıç Mart 2027, kesin gün duyurulacak. Erken kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-03-31", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı fiziki kursu başlıyor", s: "1. dönem, Ramazan Bayramı sonrası; Gayrettepe, Altınbaş Üniversitesi, 09.00–14.00; eğitmen Erkan Yavuz; ders kitabı, soru bankası ve genel kültür videoları dahil. Bilgi: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
