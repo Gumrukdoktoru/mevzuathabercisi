@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (14–20 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (15–21 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-14", to: "2026-12-20", label: "14–20 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 126,
-  updated: "20 Aralık 2026, 06:20", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım paylarının %27,83 yükselmesi, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, Kapıköy ile Esendere'de 1 Ocak'ta başlayacak ön beyan şartı, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması ve Rusya geçiş belgelerinin 2026 kotasının tükenmesi haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-15", to: "2026-12-21", label: "15–21 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 111,
+  updated: "21 Aralık 2026, 06:10", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, geri kazanım katılım paylarının %27,83 yükselmesi ve plastik poşetin 1 Ocak'tan itibaren 1,30 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması ve Rusya geçiş belgelerinin 2026 kotasının tükenmesi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-14", rg: "33460", note: "Abdullah Gül, İstanbul Sabahattin Zaim ve Nuh Naci Yazgan üniversitelerine ait 3 yönetmelik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-20", rg: "33466", note: "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelik'in yürürlüğünü 1 Ocak 2027'den 1 Ocak 2028'e erteleyen değişiklik ile Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-20", rg: "33466", note: "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelik'in yürürlüğünü 1 Ocak 2027'den 1 Ocak 2028'e erteleyen değişiklik ile Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2182,6 +2182,37 @@ const ITEMS = [
   dates: [["2026-12-19", "Yayım ve yürürlük"], ["2028-01-01", "Yeni tescillerde şartın başlaması; 2025–2027 modellerde ilk eşik"], ["2032-01-01", "2013 ve öncesi modellerde eşik"]],
   src: [["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/karayollari-trafik-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-cogNJ"], ["TGRT Haber, 19.12.2026", "https://www.tgrthaber.com/ekonomi/arac-ici-kamera-zorunlulugunda-takvim-degisikligi-taksi-dolmus-ve-otobusleri-kapsiy-3378036"], ["Taşıma Dünyası", "https://www.tasimadunyasi.com/arac-takip-sistemi-kamera-ve-acil-durum-butonu-zorunlulugunda-sure-uzatildi"], ["Malatya Cadde, 19.12.2026 Resmî Gazete içindekiler", "https://www.malatyacadde.com/19-aralik-2026-resmi-gazete-kararlari-yayimlandi-5-yonetmelikte-degisiklik-yapildi/119072"]] },
 
+{ id: "plastik-poset-satis-bedeli-2027", d: "2026-12-19", kind: "m", cat: ["denetim"], imp: "yuk",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Usul ve esaslar değişikliği (Bakan Oluru)", rg: null, yur: "1 Ocak 2027",
+  title: "Plastik poşet 2027'de 1,30 TL; zincir mağazalara alternatif taşıma ekipmanı şartı",
+  spot: "Çevre Bakanlığı, ücretlendirmeye tabi plastik poşetlerin 2027 satış bedelini boyut ve içeriğe bakılmaksızın vergiler dahil adet başına 1,30 TL olarak belirledi. Zincir mağazalar kasalarda kâğıt torba, bez çanta ya da file gibi alternatif taşıma ekipmanı da bulunduracak.",
+  key: { kv: "1,30 TL", ks: "2027'de plastik poşetin vergiler dahil adet başına satış bedeli" },
+  body: [
+    "Plastik Poşetlerin Ücretlendirilmesine İlişkin Usul ve Esaslar, 18 Aralık 2026 tarihli Bakan Oluru ile güncellendi ve 19 Aralık'ta duyuruldu. Yeni bedel 1 Ocak 2027'den itibaren uygulanacak; 2027 boyunca satış noktalarında bu tutarın altında ya da üzerinde ücret alınamayacak.",
+    "Düzenleme 'zincir market' tanımını 'zincir mağaza' olarak değiştirdi; kâğıt torba, tekrar kullanılabilir bez çanta ve file gibi ürünleri 'alternatif taşıma ekipmanı' olarak tanımladı. Zincir mağazalar kasalarda plastik poşetle birlikte alternatif ekipman bulunduracak. Alternatif ekipman poşetle aynı ya da daha düşük fiyata veya ücretsiz sunulursa plastik poşet bulundurma zorunluluğu aranmayacak.",
+    "Plastik poşetle gönderim yapılan uzaktan satışlarda tüketiciye alternatif taşıma ekipmanı seçeneği sunulacak; alternatif ekipman poşetle aynı ya da daha düşük fiyata veya ücretsiz sunulursa plastik poşetle gönderim zorunluluğu aranmayacak. Alternatif ekipmanın satın alınan ürünü taşıyabilecek boyut ve dayanıklılıkta olması gerekiyor."
+  ],
+  who: ["Zincir mağazalar ve marketler", "Plastik poşetle gönderim yapan uzaktan satış işletmeleri", "Perakende işletmeleri"],
+  todo: ["1 Ocak 2027'den itibaren plastik poşeti adet başına vergiler dahil 1,30 TL'den satın", "Zincir mağazaysanız kasalarda plastik poşetin yanında kâğıt torba, bez çanta ya da file gibi alternatif taşıma ekipmanı bulundurun", "Uzaktan satışta plastik poşetle gönderim yapıyorsanız müşteriye alternatif taşıma ekipmanı seçeneği sunun"],
+  dates: [["2026-12-18", "Bakan Oluru"], ["2026-12-19", "Duyuru"], ["2027-01-01", "Yeni satış bedelinin uygulanması"]],
+  src: [["Alomaliye, usul ve esaslar metni, 19.12.2026", "https://www.alomaliye.com/2026/12/19/plastik-posetlerin-ucretlendirilmesine-iliskin-usul-ve-esaslar-2027/"], ["Akşam (İHA), 19.12.2026", "https://www.aksam.com.tr/guncel/plastik-posetlerin-satis-fiyati-guncellendi/haber-1723757"], ["Tekha, 19.12.2026", "https://tekha.com.tr/plastik-posetlerin-satis-fiyati-1-ocak-2027-itibariyla-1-lira-30-kurus-oldu"]] },
+
+{ id: "enerji-verimliligi-destek-limitleri-2027", d: "2026-12-19", kind: "d", cat: ["finans"], imp: "bilgi",
+  kurum: "Enerji ve Tabii Kaynaklar Bakanlığı", tur: "Açıklama", rg: null, yur: "2027",
+  title: "Enerji verimliliği projelerinde 2027 destek üst limiti 34,6 milyon TL",
+  spot: "Enerji ve Tabii Kaynaklar Bakanlığı, verimlilik artırıcı proje (VAP) ve enerji performans sözleşmesi (EPS) desteklerinde 2027 üst limitini 34.632.551 TL olarak açıkladı. Destek bedelleri 2026 yeniden değerleme oranı olan %27,83 kadar artırıldı.",
+  key: { kv: "34,6 milyon TL", ks: "VAP ve EPS desteklerinde 2027 üst limiti" },
+  body: [
+    "Bakanlığın 19 Aralık'taki yazılı açıklamasına göre destek bedelleri, 5627 sayılı Enerji Verimliliği Kanunu'nun 8. maddesi gereği her yıl yeniden değerleme oranında artırılıyor. Enerji ve Karbon Azaltım (EKA) destek programındaki enerji gideri desteğinin üst limiti 23.088.366 TL oldu.",
+    "VAP'ta daha önce başvurusu olmayan işletmelerin projeleri ile zorunlu enerji etüdü kapsamındaki projeler %30, diğer projeler %25 oranında destekleniyor. Süresi dolan ya da 2027'de yenilenen etütler onaylandıktan sonra yapılan başvurularda da %30 uygulanacak; işletmeler onayı beklemeden başvurabilecek.",
+    "Başvurular evdes.enerji.gov.tr üzerinden elektronik ortamda alınıyor ve yatırım bedeli 5 milyon TL'yi aşan projeler değerlendiriliyor. Azami geri ödeme süresi kojenerasyon, atık ısıdan elektrik ve yenilenebilir ısı projelerinde 10 yıl, diğer projelerde 7 yıl."
+  ],
+  tbl: { cap: "2027 destek üst limitleri", h: ["Program", "Üst limit"], r: [["Verimlilik Artırıcı Proje (VAP)", "34.632.551 TL"], ["Enerji Performans Sözleşmeleri (EPS)", "34.632.551 TL"], ["Enerji ve Karbon Azaltım (EKA), enerji gideri desteği", "23.088.366 TL"]] },
+  who: ["Enerji verimliliği yatırımı planlayan sanayi işletmeleri", "Zorunlu enerji etüdü kapsamındaki işletmeler", "Enerji verimliliği danışmanlık şirketleri"],
+  todo: ["2027'de destekten yararlanmak için başvurunuzu evdes.enerji.gov.tr üzerinden yapın"],
+  dates: [["2026-12-19", "Bakanlık açıklaması"]],
+  src: [["Enerji Günlüğü, 19.12.2026", "https://www.enerjigunlugu.net/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-71055h.htm"], ["Sanayi Gazetesi (AA), 19.12.2026", "https://sanayigazetesi.com.tr/sanayi/enerji-verimliligi-desteklerinde-2027-limitleri-belli-oldu-273664"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -2386,8 +2417,8 @@ const ITEMS = [
 
 const LEAD = "akaryakit-otv-aralik-2026";
 const TOP = ["kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026", "gekap-2027-tutarlari"];
-const GUMRUK_LEAD = "kapikoy-esendere-on-beyan";
-const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "kanun-7599-gss-istihdam-tesviki", "bira-otv-asgari-maktu-aralik-2026"];
+const GUMRUK_LEAD = "ab-moah-azami-seviyeleri-2027";
+const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "bira-otv-asgari-maktu-aralik-2026", "kapikoy-esendere-on-beyan"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
@@ -2397,7 +2428,6 @@ const TILES = [
 ];
 
 const DATES = [
-  { d: "2026-11-20", t: "Vergi borçlu listesine esas tarih", s: "5 milyon TL ve üzeri borçlar", c: "vergi", id: "vuk-597-borclu-listesi" },
   { d: "2026-11-23", t: "Bağımsız denetçilik sınavları e-sınava geçiyor", s: "KGK ve SPL iş birliği", c: "denetim", id: "kgk-e-sinav" },
   { d: "2026-11-24", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 24–26 Kasım, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-24-25-26-kasim-2026" },
   { d: "2026-11-24", t: "UK SKDM seminerleri için kayıt son günü", s: "Form ve sorular yesilekonomi@oaib.org.tr adresine", c: "distic", id: "uk-skdm-seminer" },
@@ -2445,6 +2475,7 @@ const DATES = [
   { d: "2027-01-01", t: "EFT, FAST ve havalede 2027 azami ücretleri uygulanıyor", s: "Parasal sınırlar ve ücretler %21 arttı", c: "finans", id: "eft-havale-ucretleri-2027" },
   { d: "2027-01-01", t: "Mevduat sigorta limiti 1,6 milyon TL'ye çıkıyor", s: "TMSF Fon Kurulu Kararı 2026/880", c: "finans", id: "mevduat-sigorta-limiti-2027" },
   { d: "2027-01-01", t: "Geri kazanım katılım payları %27,83 artıyor", s: "Plastik poşette 1,30 TL; Tebliğ 2027/1", c: "vergi", id: "gekap-2027-tutarlari" },
+  { d: "2027-01-01", t: "Plastik poşetin satış bedeli 1,30 TL oluyor", s: "Vergiler dahil, boyut ve içeriğe bakılmaksızın; zincir mağazalarda alternatif taşıma ekipmanı şartı", c: "denetim", id: "plastik-poset-satis-bedeli-2027" },
   { d: "2027-01-01", t: "AB'de gıdalarda MOAH sınırları uygulanmaya başlıyor", s: "Tüzük (AB) 2026/2695; sert kabuklu meyvede 2 mg/kg", c: "distic", id: "ab-moah-azami-seviyeleri-2027" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
