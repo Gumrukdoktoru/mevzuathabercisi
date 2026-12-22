@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (15–21 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (16–22 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-15", to: "2026-12-21", label: "15–21 Aralık 2026", rgCount: 7, kurumCount: 23, srcCount: 140,
-  updated: "22 Aralık 2026, 01:55", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, geri kazanım katılım paylarının %27,83 yükselmesi ve plastik poşetin 1 Ocak'tan itibaren 1,30 TL'ye çıkması, trafik sigortasında 2027 teminatlarının kişi başına 5 milyon TL'ye yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması, Rusya geçiş belgelerinin 2026 kotasının tükenmesi, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU'da uzlaşamayıp görüşmeleri 13 Ocak'a bırakması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-16", to: "2026-12-22", label: "16–22 Aralık 2026", rgCount: 7, kurumCount: 23, srcCount: 116,
+  updated: "22 Aralık 2026, 06:20", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, geri kazanım katılım paylarının %27,83 yükselmesi ve plastik poşetin 1 Ocak'tan itibaren 1,30 TL'ye çıkması, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması, Rusya geçiş belgelerinin 2026 kotası tükenirken 2027 belgelerinin dağıtımına başlanması, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU'da uzlaşamayıp görüşmeleri 13 Ocak'a bırakması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-15", rg: "33461", note: "Dijital materyallerde aramayı da düzenleyen Adlî ve Önleme Aramaları Yönetmeliği değişikliği ile Danıştay Dördüncü Dairesinin bir ecrimisil davasına ilişkin kanun yararına bozma kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-20", rg: "33466", note: "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-22", rg: "33468", note: "Ulusal Gıda Referans Laboratuvar Müdürlüğüne ilişkin yönetmelikte değişiklik, engelli bireylere yönelik sınav uygulamalarında ve engelli kontenjanında aranacak sağlık şartlarına dair yönetmelikte değişiklik ile Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde değişiklik yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2378,6 +2378,22 @@ const ITEMS = [
   dates: [["2026-11-30", "Verinin ait olduğu tarih"], ["2026-12-21", "Açıklanması"]],
   src: [["Dünya, 21.12.2026", "https://www.dunya.com/ekonomi/merkezi-yonetim-brut-borc-stoku-166-trilyon-lirayi-asti-haberi-851755"], ["Finans Hattı", "https://finanshatti.com/hazine-borc-stoku-16-65-trilyon-tlye-ulasti/"]] },
 
+{ id: "rusya-gecis-belgeleri-2027-dagitim", d: "2026-12-21", kind: "d", cat: ["lojistik", "distic"], imp: "kolay",
+  kurum: "Ulaştırma ve Altyapı Bakanlığı", tur: "UHDGM açıklaması (ATSO duyurusu)", rg: null, yur: "1 Ocak 2027",
+  title: "Rusya geçiş belgelerinin 2027 dağıtımı başladı; sınırda 1 Ocak'tan önce kullanılmamalı",
+  spot: "2027 yılına ait Rusya geçiş belgelerinin dağıtımına 21 Aralık'ta başlandı. Belgeler Rusya sınırında 1 Ocak 2027'den itibaren kullanılabilecek; daha önce kullanılırsa Rus makamları cezai işlem uygulayabilir.",
+  key: { kv: "1 Ocak 2027", ks: "2027 belgelerinin Rusya sınırında kullanılabileceği ilk gün" },
+  body: [
+    "Ardahan Ticaret ve Sanayi Odası'nın, Ulaştırma Hizmetleri Düzenleme Genel Müdürlüğü'nün açıklamasına dayanan duyurusuna göre dağıtım ikili ve tek tip (ikili ya da üçüncü ülke) belgeleri kapsıyor. Firmalar ve sürücüler, mağduriyet yaşanmaması için belgelerin kullanım başlangıç tarihine dikkat etmeleri konusunda uyarıldı.",
+    "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, TBMM Genel Kurulu'ndaki bütçe görüşmelerinde 2026 belgelerinin bittiğini ve bütün girişimlere rağmen yenilerinin alınamadığını söylemiş; 2027 belgelerinin alındığını ve 31 Aralık gece yarısı itibarıyla kullanıma açılacağını açıklamıştı.",
+    "Uraloğlu, Karadeniz'de gemilerin vurulma riski nedeniyle Akdeniz'den deniz yoluyla Rusya'ya yapılan yaş sebze ve meyve ihracatının da durduğunu belirtti."
+  ],
+  who: ["Rusya'ya karayoluyla taşıma yapan nakliyeciler", "Rusya'ya ihracat yapan firmalar", "Yaş meyve ve sebze ihracatçıları"],
+  todo: ["2027 Rusya geçiş belgelerini Rusya sınırında 1 Ocak 2027'den önce kullanmayın", "Sürücülerinizi belgelerin kullanım başlangıç tarihi konusunda bilgilendirin"],
+  warn: "Belgeler 21 Aralık'tan itibaren dağıtılsa da 1 Ocak 2027'den önce Rusya sınırında kullanılması hâlinde Rus makamları cezai işlem uygulayabilir.",
+  dates: [["2026-12-21", "2027 belgelerinin dağıtımının başlaması"], ["2027-01-01", "Belgelerin Rusya sınırında kullanılmaya başlanması"]],
+  src: [["Ardahan Medya, ATSO duyurusu, 21.12.2026", "https://ardahanmedyagazetesi.com/haber/rusyaya-gecis-belgelerinde-yeni-donem-dagitim-basladi-15491"], ["Yeni Şafak, 20.12.2026", "https://www.yenisafak.com/ekonomi/rusyaya-ihracatta-2027-belgeleri-hazir-4884265"], ["Patronlar Dünyası, 19.12.2026", "https://www.patronlardunyasi.com/bakan-uraloglu-acikladi-rusyaya-kara-yolu-ihracatinda-bu-yilin-40-bin-gecis-belgesi-bitti-deniz-yoluyla-yas-meyve-ve-sebze-ihracati-da-durdu"]] },
+
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
   kurum: "Gümrükler Genel Müdürlüğü", tur: "Yazı 128396161", rg: null, yur: "Yazı tarihi",
@@ -2583,13 +2599,13 @@ const ITEMS = [
 const LEAD = "akaryakit-otv-aralik-2026";
 const TOP = ["made-in-eu-13-ocak-ertelendi", "kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026"];
 const GUMRUK_LEAD = "gumruk-laboratuvari-tahlil-ucretleri-2027";
-const ARCHIVE_PICKS = ["gumruk-2027-usulsuzluk-fazla-calisma", "simsek-vergi-harc-artisi-enflasyon-hedefi", "bira-otv-asgari-maktu-aralik-2026", "kapikoy-esendere-on-beyan"];
+const ARCHIVE_PICKS = ["trafik-sigortasi-2027-teminatlari", "kimyasal-silahlar-tps-izni-serbest-dolasim", "kapikoy-esendere-on-beyan", "gumruk-2027-usulsuzluk-fazla-calisma"];
 
 const TILES = [
   { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
   { id: "reeskont-avans-faizi-aralik-2026", c: "finans", v: "%36,75", old: "%38,75", l: "TCMB reeskont faizi; avans faizi %39,75'ten %37,75'e indi" },
-  { id: "trafik-sigortasi-2027-teminatlari", c: "lojistik", v: "5 milyon TL", old: "3,6 milyon", l: "Trafik sigortasında 2027 için kişi başına bedeni teminat" },
-  { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" }
+  { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" },
+  { id: "gumruk-laboratuvari-tahlil-ucretleri-2027", c: "gumruk", v: "2.970 TL", old: "2.330", l: "Gümrük laboratuvarında ikinci tahlil, numune başına (2027)" }
 ];
 
 const DATES = [
@@ -2635,6 +2651,7 @@ const DATES = [
   { d: "2027-01-01", t: "E-ihracat desteklerinde yıllık toplam sınır", s: "Destek toplamı e-ihracat değerinin yarısını geçemeyecek", c: "distic", id: "e-ihracat-genelge-guncelleme" },
   { d: "2027-01-01", t: "Ukrayna STA'da gümrük vergisi indirimleri başlıyor", s: "Ürün listelerindeki indirimler", c: "gumruk", id: "ukrayna-sta-yururluk" },
   { d: "2027-01-01", t: "Gürbulak'ta ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "gurbulak-tir-on-beyan" },
+  { d: "2027-01-01", t: "2027 Rusya geçiş belgeleri sınırda kullanılabilir", s: "Dağıtım 21 Aralık'ta başladı; daha önce kullanımda Rus makamları ceza uygulayabilir", c: "lojistik", id: "rusya-gecis-belgeleri-2027-dagitim" },
   { d: "2027-01-01", t: "Kapıköy ve Esendere'de ön beyansız araç sahaya alınmayacak", s: "NCTS'de LRN, TIR'da TIRCUS veya TIR-EPD verisi şart", c: "gumruk", id: "kapikoy-esendere-on-beyan" },
   { d: "2027-01-01", t: "Mersin Limanı'nda 2027 tarifesi yürürlüğe giriyor", s: "İthal konteyner ardiyesinde artış %84'e varıyor", c: "lojistik", id: "mersin-limani-2027-tarife" },
   { d: "2027-01-01", t: "Doğal çiçek soğanlarında 2027 ihracat kotaları başlıyor", s: "Tebliğ 2026/32; altı tür kotaya bağlı", c: "distic", id: "dogal-cicek-soganlari-2027-ihracat" },
