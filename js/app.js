@@ -54,72 +54,42 @@ const href = x => "#haber-" + x.id;
 const figTxt = key => key.old ? "<s>" + esc(key.old) + "</s>" + esc(key.neu) : esc(key.kv);
 const kc = (x, k) => (k && x.cat.indexOf(k) >= 0) ? k : c0(x);
 const badge = (x, sm) => '<span class="badge' + (sm ? " sm" : "") + '"><b>' + figTxt(x.key) + "</b><small>" + esc(x.key.ks) + "</small></span>";
-const kick = (x, k) => { k = kc(x, k); return '<a class="kick" style="--c:' + cv(k) + '" href="#kategori-' + k + '">' + esc(CAT[k].ad) + "</a>" + (isNew(x) ? '<span class="new">Yeni</span>' : ""); };
+const kick = (x, k) => { k = kc(x, k); return '<a class="kick" style="--c:' + cv(k) + '" href="#kategori-' + k + '">' + esc(CAT[k].ad) + "</a>"; };
 const impP = x => x.kind === "g" ? '<span class="gd">Ekonomi gündemi</span>' : '<span class="imp imp-' + x.imp + '">' + M.IMP[x.imp] + "</span>";
-/* Habere özel temsili görseller. Burada adı geçmeyen haberlere alanın
-   fotoğraf havuzundan sırayla görsel verilir (media/haber/alan/<alan>-<n>.webp). */
-const photos = {
-  "ihale-borc-siniri": "kamu-1",
-  "sgk-ihale-borc-genelgesi": "kamu-2",
-  "deniz-hava-muafiyet-genelgesi": "konteyner-limani",
-  "iplik-damping-surdurme": "iplik",
-  "dir-kumas-kirpinti-gozetim": "iplik",
-  "yabanci-yatirimci-ikamet": "istanbul",
-  "ab-soguk-celik-antidamping": "celik",
-  "lisansli-depo-tarife": "depo",
-  "tio-tehlikeli-madde-cezalari": "nakliye",
-  "ncts-ihracat-kapatma": "nakliye",
-  "vuk-597-borclu-listesi": "mali-kayit",
-  "kdv-beyannamesi-511": "mali-kayit",
-  "bm-malvarligi-listesi": "mali-kayit",
-  "kgk-surdurulebilirlik-tfrs18": "mali-kayit"
-};
-/* Alan fotoğraf havuzu: her alanda kaç görsel var. Aynı alandaki haberler
-   tarih sırasıyla havuzu dolaşır; böylece yan yana iki haber aynı görseli almaz. */
-const POOL = { gumruk: 3, distic: 2, vergi: 3, muhasebe: 3, finans: 3, lojistik: 3, depolama: 3, denetim: 2 };
-const poolPhoto = {};
-Object.keys(POOL).forEach(k => {
-  let i = 0;
-  ALL.forEach(x => { if (x.cat.indexOf(k) >= 0 && !photos[x.id]) poolPhoto[k + "|" + x.id] = "alan/" + k + "-" + (i++ % POOL[k] + 1); });
-});
-const photoOf = (x, k) => photos[x.id] || poolPhoto[k + "|" + x.id] || poolPhoto[c0(x) + "|" + x.id];
+/* Haber görselleri: seçim kuralları js/gorsel.js içindedir. Sayfa çizilirken gosterilen, o sayfada
+   kullanılmış görselleri tutar; aynı fotoğraf bir sayfada ikinci kez görünmez (render() sıfırlar). */
+const GRS = window.MHGORSEL.kur(ALL);
+let gosterilen = new Map();
+const imgTag = (photo, priority) => '<img class="news-photo" src="media/haber/' + photo + '.webp" alt="" ' +
+  (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">';
 function visual(x, k, priority = false) {
-  const photo = photoOf(x, k);
-  if (!photo) return ART.scene(k, x.id, { label: CAT[k].ad + " için temsili çizim" });
-  return '<img class="news-photo" src="media/haber/' + photo + '.webp" alt="" ' +
-    (priority ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">';
+  const photo = GRS.sec(x, k, gosterilen);
+  return photo ? imgTag(photo, priority) : ART.scene(k, x.id, { label: CAT[k].ad + " için temsili çizim" });
 }
 /* Canlı video döngüleri: media/haber/video/<görsel adı>.mp4 dosyası olan görseller manşet slaytında,
-   gümrük masasının başında ve alan bölümlerinin başında sessiz video olarak oynar. Haberin kendi
-   fotoğrafı yoksa aynı alandaki videolardan biri seçilir. Hareket azaltma ya da veri tasarrufu açıksa
-   yalnızca görsel gösterilir. Yeni video eklerken adını bu listeye yazın. */
+   gümrük masasının başında ve alan bölümlerinin başında sessiz video olarak oynar. Hareket azaltma ya da
+   veri tasarrufu açıksa yalnızca görsel gösterilir. Yeni video eklerken adını bu listeye yazın. */
 const VIDS = ["alan/distic-1", "alan/distic-2", "alan/lojistik-1", "alan/depolama-2", "alan/finans-3"];
 const SAVE = !!(navigator.connection && navigator.connection.saveData);
 const vidSrc = p => "media/haber/video/" + p.replace("/", "-") + ".mp4";
-function vidFor(x, k) {
-  const p = photoOf(x, k);
-  if (p && VIDS.indexOf(p) >= 0) return p;
-  if (photos[x.id]) return null;
-  const c = kc(x, k), list = VIDS.filter(v => v.indexOf("alan/" + c + "-") === 0);
-  if (!list.length) return null;
-  let h = 0;
-  for (let i = 0; i < x.id.length; i++) h = (h * 31 + x.id.charCodeAt(i)) >>> 0;
-  return list[h % list.length];
-}
 function media(x, k, first) {
-  const v = RM || SAVE ? null : vidFor(x, k);
-  if (v)
+  const v = GRS.sec(x, k, gosterilen);
+  if (!v) return ART.scene(k, x.id, { label: CAT[k].ad + " için temsili çizim" });
+  if (!RM && !SAVE && VIDS.indexOf(v) >= 0)
     return '<video class="news-photo" muted loop playsinline preload="' + (first ? "auto" : "metadata") + '" poster="media/haber/' + v + '.webp" aria-hidden="true" tabindex="-1"><source src="' + vidSrc(v) + '" type="video/mp4"></video>';
-  return visual(x, k, first);
+  return imgTag(v, first);
 }
 const art = (x, cls, withBadge, k, vid) => { k = kc(x, k); return '<a class="img' + (cls ? " " + cls : "") + '" href="' + href(x) + '" tabindex="-1" aria-hidden="true" style="--c:' + cv(k) + '">' + (vid ? media(x, k, false) : visual(x, k, withBadge)) + (withBadge ? badge(x) : "") + "</a>"; };
-const meta = (x, full) => '<div class="meta"><span>' + (full ? fD(x.d) : fDs(x.d)) + "</span>" + (full ? "<span>" + esc(x.kurum) + "</span>" : "") + impP(x) + "</div>";
+/* Listelerde yalnızca karar verdiren etiket görünür: yükümlülük ve kolaylık. Tür ve etki, haber sayfasındaki künyededir. */
+const impT = x => x.kind !== "g" && (x.imp === "yuk" || x.imp === "kolay") ? '<span class="impt impt-' + x.imp + '">' + M.IMP[x.imp] + "</span>" : "";
+const newT = x => isNew(x) ? '<span class="new">Yeni</span>' : "";
+const meta = (x, full) => '<div class="meta"><span>' + (full ? fD(x.d) : fDs(x.d)) + "</span>" + (full ? '<span class="mk">' + esc(x.kurum) + "</span>" : "") + impT(x) + newT(x) + "</div>";
 const head = (x, tag) => "<" + tag + ' class="hl"><a href="' + href(x) + '">' + esc(x.title) + "</a></" + tag + ">";
 
 const stLead = (x, k) => '<article class="st st-lead">' + art(x, "", true, k) + '<div class="kk">' + kick(x, k) + "</div>" + head(x, "h2") + '<p class="spot">' + esc(x.spot) + "</p>" + meta(x, true) + "</article>";
-const stMd = (x, o) => '<article class="st st-md">' + art(x, "", false, o && o.k, o && o.video) + '<div class="kk">' + kick(x, o && o.k) + "</div>" + head(x, "h3") + (o && o.spot ? '<p class="spot">' + esc(x.spot) + "</p>" : "") + meta(x) + "</article>";
-const stSm = (x, k) => '<article class="st st-sm"><div class="kk">' + kick(x, typeof k === "string" ? k : null) + "</div>" + head(x, "h3") + meta(x) + "</article>";
-const stRow = (x, k) => { k = typeof k === "string" ? k : null; return '<article class="st-row"><div class="txt"><div class="kk">' + kick(x, k) + "</div>" + head(x, "h3") + '<p class="spot">' + esc(x.spot) + "</p>" + meta(x, true) + "</div>" + art(x, "r43", false, k) + "</article>"; };
+const stMd = (x, o) => '<article class="st st-md">' + art(x, "", false, o && o.k, o && o.video) + (o && o.k ? "" : '<div class="kk">' + kick(x) + "</div>") + head(x, "h3") + (o && o.spot ? '<p class="spot">' + esc(x.spot) + "</p>" : "") + meta(x) + "</article>";
+const stSm = (x, k) => '<article class="st st-sm">' + (typeof k === "string" ? "" : '<div class="kk">' + kick(x) + "</div>") + head(x, "h3") + meta(x) + "</article>";
+const stRow = (x, k) => { k = typeof k === "string" ? k : null; return '<article class="st-row"><div class="txt">' + (k ? "" : '<div class="kk">' + kick(x) + "</div>") + head(x, "h3") + '<p class="spot">' + esc(x.spot) + "</p>" + meta(x, true) + "</div>" + art(x, "r43", false, k) + "</article>"; };
 
 const sech = (title, sub, more, c) => '<div class="sech"' + (c ? ' style="--c:' + c + '"' : "") + "><div><h2>" + title + "</h2>" + (sub ? "<p>" + sub + "</p>" : "") + "</div>" + (more ? '<a class="more" href="' + more[0] + '">' + more[1] + "</a>" : "") + "</div>";
 
@@ -162,9 +132,8 @@ function srcGrid(groups) {
   return groups.map(g => '<h2 class="grp">' + esc(g.g) + '</h2><div class="srcs">' + g.items.map(s =>
     '<a class="src" href="' + esc(s[3]) + '" target="_blank" rel="noopener"><span class="mono">' + esc(s[0]) + '</span><span><b>' + esc(s[1]) + '</b><span class="sd">' + esc(s[2]) + '</span><span class="dots" aria-label="Takip edilen alanlar: ' + s[4].map(k => CAT[k] ? CAT[k].ad : k).join(", ") + '">' + s[4].map(k => '<i style="--c:' + cv(k) + '"></i>').join("") + "</span></span></a>").join("") + "</div>").join("");
 }
-function newsletter() {
-  return '<div class="nl"><h3>Günlük bülten</h3><p>Her sabah, günün değişiklikleri ve yaklaşan tarihler e-postanızda.</p>' +
-    '<form id="nlf" novalidate><label class="sr" for="nle">E-posta adresi</label><input id="nle" type="email" placeholder="ornek@firma.com.tr" autocomplete="email"><button type="submit">Abone ol</button></form><div class="msg" id="nlm" role="status" aria-live="polite"></div></div>';
+function contact() {
+  return '<div class="nl"><h3>Gözden kaçan bir düzenleme mi var?</h3><p>Duyurmamızı istediğiniz mevzuat değişikliğini ya da düzeltmenizi yazın.</p><a class="cta" href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></div>';
 }
 const crumb = parts => '<nav class="crumb" aria-label="Konum"><a href="#ana">Ana sayfa</a>' + parts.map(p => ic("chev") + (p[1] ? '<a href="' + p[1] + '">' + esc(p[0]) + "</a>" : "<span>" + esc(p[0]) + "</span>")).join("") + "</nav>";
 
@@ -180,10 +149,12 @@ function rgPanel() {
     return Object.keys(groups).map(g => '<h3 class="rgh">' + g + '</h3><ul class="rgl">' + groups[g].map(x => '<li style="--c:' + cv(c0(x)) + '"><a href="' + href(x) + '"><span class="rgt">' + esc(x.tur) + '<span class="sr">, ' + esc(CAT[c0(x)].ad) + '</span></span><span class="rgn">' + esc(x.title) + "</span></a></li>").join("") + "</ul>").join("");
   };
   let body;
-  if (today.items.length) body = list(today.items) + (today.d.note ? '<p class="rgnote">' + esc(today.d.note) + "</p>" : "");
-  else body = '<p class="rgnone">' + esc(today.d.note || "Bugünkü sayıda takip alanlarına giren düzenleme yok.") + "</p>" +
-    (lastFull ? '<details><summary class="rgprev">Son düzenleme içeren sayı: ' + fDm(lastFull.d.d) + ", sayı " + esc(rgNo(lastFull.d)) + "</summary>" + list(lastFull.items.slice(0, 4)) + "</details>" : "");
-  return '<section class="rgp" aria-labelledby="rg-h"><div class="rgtop"><span class="rgseal" aria-hidden="true">RG</span><div><h2 id="rg-h">Bugünün Resmî Gazetesi</h2><p>' + fD(today.d.d) + ", " + dayName(today.d.d) + "</p></div><span class=\"rgno\">Sayı " + esc(rgNo(today.d)) + "</span></div>" + body +
+  const notu = t => today.d.note ? '<details class="rgdet"><summary>' + t + '</summary><p class="rgnote">' + esc(today.d.note) + "</p></details>" : "";
+  if (today.items.length) body = list(today.items) + notu("Sayıda başka neler var?");
+  else body = '<p class="rgnone">Bugünkü sayıda takip alanlarına giren düzenleme yok.</p>' +
+    notu("Sayıda neler var?") +
+    (lastFull ? '<h3 class="rgh rgprev">Son düzenlemeler: ' + fDm(lastFull.d.d) + ", sayı " + esc(rgNo(lastFull.d)) + "</h3>" + list(lastFull.items.slice(0, 3)) : "");
+  return '<section class="rgp" aria-labelledby="rg-h"><div class="rgtop"><span class="rgseal" aria-hidden="true">RG</span><div><h2 id="rg-h">Bugünün Resmî Gazetesi</h2><p>' + fD(today.d.d) + ", " + dayName(today.d.d) + ', <b>sayı ' + esc(rgNo(today.d)) + "</b></p></div></div>" + body +
     '<a class="more rgmore" href="#bu-hafta">Son 7 günün sayıları</a></section>';
 }
 
@@ -266,18 +237,25 @@ function pageHome() {
   const tops = M.TOP.map(id => byId[id]).filter(x => x && x !== lead);
   const slides = [lead].concat(tops).slice(0, 5);
   while (slides.length < 5) { const n = ALL.find(x => inWeek(x) && slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
-  const under = WEEKM.filter(x => slides.indexOf(x) < 0).slice(0, 3);
-  while (under.length < 3) { const n = ALL.find(x => slides.indexOf(x) < 0 && under.indexOf(x) < 0); if (!n) break; under.push(n); }
-  const flow = ALL.filter(x => slides.indexOf(x) < 0 && !under.includes(x)).slice(0, 4);
-  const gLead = byId[M.GUMRUK_LEAD] || ALL.find(x => x.cat.includes("gumruk"));
-  const gList = ALL.filter(x => inWeek(x) && x.kind !== "g" && x !== gLead && (x.cat.includes("gumruk") || x.cat.includes("distic"))).slice(0, 5);
+  /* Bir haber ana sayfada bir kez görünür: her bölüm, kendinden öncekilerin göstermediği haberleri alır. */
+  const used = new Set(slides.map(x => x.id));
+  const al = (list, n) => { const r = list.filter(x => !used.has(x.id)).slice(0, n); r.forEach(x => used.add(x.id)); return r; };
+  let gLead = byId[M.GUMRUK_LEAD];
+  if (!gLead || used.has(gLead.id)) gLead = ALL.find(x => x.cat.includes("gumruk") && !used.has(x.id));
+  if (gLead) used.add(gLead.id);
+  const flow = al(ALL, 4);
+  const under = al(WEEKM, 3);
+  while (under.length < 3) { const n = al(ALL, 1); if (!n.length) break; under.push(n[0]); }
+  const gList = al(ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))), 5);
   const gCount = ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))).length;
   const up = M.DATES.filter(x => until(x.d) >= 0).sort((a, b) => a.d < b.d ? -1 : 1);
   const cats6 = M.CATS.filter(c => c.k !== "gumruk" && c.k !== "distic");
   const gItems = ALL.filter(x => x.kind === "g");
   const chartItem = gItems.find(x => x.chart) || ALL.find(x => x.chart);
-  const ecoList = gItems.filter(x => x !== chartItem).slice(0, 3);
-  const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(Boolean);
+  const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(x => x && !used.has(x.id));
+  archive.forEach(x => used.add(x.id));
+  if (chartItem) used.add(chartItem.id);
+  const ecoList = al(gItems, 3);
 
   let h = '<div class="wrap"><div class="edition">' +
     cine(slides) +
@@ -285,10 +263,10 @@ function pageHome() {
       flow.map(x => '<li><a href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><span class="flow-meta"><span class="k">' + esc(CAT[c0(x)].ad) + '</span><time datetime="' + x.d + '">' + fDs(x.d) + '</time></span><span class="t">' + esc(x.title) + "</span></a></li>").join("") + "</ol></section>" +
     '<section class="picks"><div class="boxh"><h2>Gündemden</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
     '<aside class="issue-rail" aria-label="Resmî Gazete ve piyasalar">' + rgPanel() +
-      '<details><summary>Piyasa kapanışları</summary><table class="mtab"><tbody>' + M.MARKET.items.map(m => "<tr><td>" + esc(m[0]) + (m[2] ? ' <small style="color:var(--ink-3)">(' + esc(m[2]) + ")</small>" : "") + "</td><td>" + esc(m[1]) + "</td></tr>").join("") + '</tbody></table><p class="mnote">' + esc(M.MARKET.asof) + "</p></details>" +
+      '<section class="mkt" aria-labelledby="mk-h"><h2 id="mk-h">Piyasa kapanışı</h2><dl>' + M.MARKET.items.map(m => "<div><dt>" + esc(m[0]) + "</dt><dd>" + esc(m[1]) + "</dd></div>").join("") + '</dl><p class="mnote">' + esc(M.MARKET.asof) + "</p></section>" +
     "</aside></div></div>";
 
-  if (gLead) h += '<section class="blk wrap">' + sech('<a href="#kategori-gumruk">Gümrük ve dış ticaret</a>', "Son 7 günde " + gCount + " gelişme: tebliğler, genelgeler, GGM yazıları ve AB kararları", ["#kategori-gumruk", "Tüm gümrük haberleri"], cv("gumruk")) +
+  if (gLead) h += '<section class="blk wrap">' + sech('<a href="#kategori-gumruk">Gümrük ve dış ticaret</a>', "Son 7 günde " + gCount + " gelişme", ["#kategori-gumruk", "Tümü"], cv("gumruk")) +
     '<div class="desk">' + stMd(gLead, { spot: true, video: true }) + "<div>" + gList.map(stSm).join("") + "</div>" +
     '<div class="dates"><h3>Yaklaşan tarihler</h3><ul class="dl">' + up.slice(0, 5).map(x => dlItem(x)).join("") + '</ul><p style="margin:10px 0 8px"><a class="more" href="#takvim">Takvimin tamamı</a></p></div></div></section>';
 
@@ -297,23 +275,21 @@ function pageHome() {
     '<div class="week2"><div><div class="wcap"><b>Günlere göre mevzuat değişikliği</b><span>Bir güne dokunun, o günün haberleri açılsın</span></div>' + bars() + "</div>" +
     '<button class="vcard" id="vplay" type="button" aria-label="Günün özeti videosunu tam ekran izle"><img src="media/poster.jpg" alt=""><span class="vp"><i>' + ic("play") + "</i><span><b>Günün özeti videosu</b><small>Son 7 gün, 15 saniyede</small></span></span></button></div></section>";
 
-  const used = new Set([...slides, ...under, gLead].filter(Boolean).map(x => x.id));
-  h += '<section class="blk wrap"><div class="cgrid">' + cats6.map(c => {
+  h += '<section class="blk wrap" aria-label="Haber alanları"><div class="cgrid snap" tabindex="0" role="group" aria-label="Alanlara göre haberler; telefonda yana kaydırılır">' + cats6.map(c => {
     const list = ALL.filter(x => x.cat.includes(c.k)), wk = list.filter(inWeek).length;
-    const top = list.find(x => !used.has(x.id) && c0(x) === c.k) || list.find(x => !used.has(x.id)) || list[0];
-    if (top) used.add(top.id);
-    const rest = list.filter(x => x !== top).sort((a, b) => (used.has(a.id) ? 1 : 0) - (used.has(b.id) ? 1 : 0) || (a.d < b.d ? 1 : a.d > b.d ? -1 : 0)).slice(0, 3);
+    const top = al(list.filter(x => c0(x) === c.k), 1)[0] || al(list, 1)[0] || list[0];
+    const rest = al(list, 3);
     return '<div class="csec">' + sech('<a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a>", wk ? "Son 7 günde " + wk + " haber" : "Son 7 günde haber yok; son düzenlemeler", ["#kategori-" + c.k, "Tümü"], cv(c.k)) +
       (top ? stMd(top, { k: c.k, video: true }) + rest.map(x => stSm(x, c.k)).join("") : '<p class="cempty">Bu alanda henüz haber yok.</p>') + "</div>";
   }).join("") + "</div></section>";
 
   if (chartItem) h += '<section class="blk wrap">' + sech("Ekonomi gündemi", "Mevzuatın arka planındaki rakamlar", ["#haberler", "Tüm haberler"], cv("finans")) +
     '<div class="eco"><a class="chartbox" href="' + href(chartItem) + '" style="--c:' + cv(c0(chartItem)) + '"><span class="kick" style="--c:' + cv(c0(chartItem)) + '">' + esc(CAT[c0(chartItem)].ad) + '</span><h3 class="hl">' + esc(chartItem.title) + "</h3><p>" + esc(chartItem.spot) + "</p>" + (chartItem.chart ? chartHTML(chartItem.chart) : "") + "</a>" +
-    "<div>" + ecoList.map(stRow).join("") + "</div></div></section>";
+    "<div>" + ecoList.map(x => stRow(x)).join("") + "</div></div></section>";
 
-  if (archive.length) h += '<section class="blk wrap">' + sech("Önceki haftalardan", "Hâlâ gündemde olan düzenlemeler", ["#haberler", "Arşiv"]) + '<div class="row4">' + archive.map(x => stMd(x)).join("") + "</div></section>";
+  if (archive.length) h += '<section class="blk wrap">' + sech("Önceki haftalardan", "Hâlâ gündemde olan düzenlemeler", ["#haberler", "Arşiv"]) + '<div class="row4 snap" tabindex="0" role="group" aria-label="Önceki haftalardan haberler; telefonda yana kaydırılır">' + archive.map(x => stMd(x)).join("") + "</div></section>";
 
-  h += '<section class="blk wrap"><div class="duo"><div class="partner"><span class="seal" aria-hidden="true">UÇ</span><div><small>Eğitim ortağı</small><h3>Gümrük Koçu - Ufuk Çetintaş</h3><p>Gümrük mevzuatı ve gümrük müşavirliği sınavlarına hazırlık eğitimleri.</p></div></div>' + newsletter() + "</div></section>";
+  h += '<section class="blk wrap"><div class="duo"><a class="partner" href="https://gumrukkocu.com" target="_blank" rel="noopener"><span class="seal" aria-hidden="true">UÇ</span><span><small>Eğitim ortağı</small><b class="ph">Gümrük Koçu - Ufuk Çetintaş</b><span class="pp">Gümrük mevzuatı ve gümrük müşavirliği sınavlarına hazırlık eğitimleri.</span><span class="pl">gumrukkocu.com<span class="sr"> (yeni sekmede açılır)</span></span></span></a>' + contact() + "</div></section>";
   return h;
 }
 
@@ -396,8 +372,8 @@ function pageArticle(id) {
         "<h1>" + esc(x.title) + '</h1><p class="spot">' + esc(x.spot) + "</p></header>" +
       '<div class="ameta"><span>Yayım <b>' + fD(x.d) + "</b></span><span>Kurum <b>" + esc(x.kurum) + "</b></span>" +
         '<div class="article-actions"><button type="button" id="sources-jump">Kaynakları gör</button><button type="button" id="copy">' + ic("link") + "Bağlantıyı kopyala</button></div></div>" +
-      '<figure class="hero-img"><span class="img">' + visual(x, k, true) + badge(x) + "</span><figcaption>" + (photoOf(x, k) ? "Yapay zekâ ile oluşturulmuş temsili görsel." : "Temsili çizim.") + "</figcaption></figure>" +
-      '<div class="prose">' +
+      '<figure class="hero-img"><span class="img">' + visual(x, k, true) + badge(x) + "</span><figcaption>" + (GRS.asil(x, k) ? "Yapay zekâ ile oluşturulmuş temsili görsel." : "Temsili çizim.") + "</figcaption></figure>" +
+      '<div class="prose' + (/^[A-Za-zÇĞİÖŞÜçğıöşü]/.test(x.body[0]) ? "" : " nodc") + '">' +
         "<h2>" + (x.kind === "g" ? "Ayrıntılar" : "Ne değişti?") + "</h2>" + x.body.map(p => "<p>" + esc(p) + "</p>").join("") +
         (x.chart ? '<div style="font-family:var(--sans);margin:10px 0 24px"><b style="font-size:15px">' + esc(x.chart.cap || "") + "</b>" + chartHTML(x.chart) + "</div>" : "") + tbl +
         (x.warn ? '<div class="warn">' + ic("alert") + "<div><b>Dikkat</b>" + esc(x.warn) + "</div></div>" : "") +
@@ -543,6 +519,7 @@ function render(keepScroll) {
   const R = route();
   $(".areas").open = false;
   const main = $("#icerik");
+  gosterilen = new Map();
   let html, title;
   if (R.r === "bu-hafta") { html = pageWeek(); title = "Son 7 gün, " + M.WEEK.label + " | Mevzuat Habercisi"; }
   else if (R.r === "haberler") { html = pageList(); title = "Tüm haberler | Mevzuat Habercisi"; }
@@ -581,13 +558,6 @@ function wire(R) {
   $$(".fbtn[data-list]").forEach(b => b.addEventListener("click", () => { state.list = b.getAttribute("data-list"); render(true); }));
   const cq = $("#clearq");
   if (cq) cq.addEventListener("click", e => { e.preventDefault(); state.q = ""; state.list = "all"; $("#q").value = ""; render(true); });
-  const nl = $("#nlf");
-  if (nl) nl.addEventListener("submit", e => {
-    e.preventDefault();
-    const v = $("#nle").value.trim(), m = $("#nlm");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { m.textContent = "Geçerli bir e-posta adresi yazın, örneğin ad@firma.com.tr."; return; }
-    m.textContent = "Teşekkürler. Bu önizlemede kayıt tutulmuyor; site yayına alındığında abonelik bu formdan yapılacak.";
-  });
   const sources = $("#sources-jump");
   if (sources) sources.addEventListener("click", () => {
     const heading = $("#article-sources");
