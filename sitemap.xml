@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mevzuathabercin.com/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://mevzuathabercin.com/haberler/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://mevzuathabercin.com/alan/gumruk/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mevzuathabercin.com/alan/distic/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mevzuathabercin.com/haberler/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mevzuathabercin.com/alan/gumruk/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/alan/distic/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://mevzuathabercin.com/alan/vergi/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mevzuathabercin.com/alan/muhasebe/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mevzuathabercin.com/alan/finans/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/alan/muhasebe/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/alan/finans/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://mevzuathabercin.com/alan/lojistik/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://mevzuathabercin.com/alan/depolama/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-  <url><loc>https://mevzuathabercin.com/alan/denetim/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/alan/denetim/</loc><lastmod>2026-12-23</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/cevre-kanunu-idari-para-cezalari-2027/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/asgari-ucret-2027-36521/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/birlesik-krallik-sta-elektrikli-arac-mense/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/spk-yesil-borclanma-fon-kullanim-raporu/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/ab-kompozit-girdileri-korunma-kapsam/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/gumruk-laboratuvari-tahlil-ucretleri-2027/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/made-in-eu-13-ocak-ertelendi/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/yn-okc-muafiyet-entegrasyon-taslagi/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -35,6 +40,7 @@
   <url><loc>https://mevzuathabercin.com/haber/ab-moah-azami-seviyeleri-2027/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/rusya-gecis-belgeleri-2026-tukendi/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/avusturya-euro3-gecis-belgesi-transit/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://mevzuathabercin.com/haber/tcmb-2027-para-politikasi-metni/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/ab-paslanmaz-sicak-hadde-damping-turkiye/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/reeskont-avans-faizi-aralik-2026/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mevzuathabercin.com/haber/dogal-cicek-soganlari-2027-ihracat/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

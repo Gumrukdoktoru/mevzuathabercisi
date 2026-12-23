@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (16–22 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (17–23 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-16", to: "2026-12-22", label: "16–22 Aralık 2026", rgCount: 7, kurumCount: 23, srcCount: 116,
-  updated: "22 Aralık 2026, 06:20", note: "Kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, motorinde ÖTV'nin litrede 16,0166 TL'ye çıkması, geri kazanım katılım paylarının %27,83 yükselmesi ve plastik poşetin 1 Ocak'tan itibaren 1,30 TL'ye çıkması, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması, Rusya geçiş belgelerinin 2026 kotası tükenirken 2027 belgelerinin dağıtımına başlanması, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU'da uzlaşamayıp görüşmeleri 13 Ocak'a bırakması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-17", to: "2026-12-23", label: "17–23 Aralık 2026", rgCount: 7, kurumCount: 23, srcCount: 106,
+  updated: "23 Aralık 2026, 06:10", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması ve işverene asgari ücret desteğinin 2.270 TL'ye yükselmesi, kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması ve borçlara 48 aya kadar yapılandırma imkânı, EFT ve havalede 2027 ücretlerinin %21 artması, geri kazanım katılım payları ile Çevre Kanunu cezalarının %27,83 yükselmesi, Merkez Bankası'nın reeskont ve avans faizini 2'şer puan indirmesi ve 2027 takvimini açıklaması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması, Rusya geçiş belgelerinde 2027 dağıtımının başlaması, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU görüşmelerini 13 Ocak'a bırakması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-16", rg: "33462", note: "Millî Savunma Üniversitesi Askerî Okullar Yönetmeliği ile ormancılıkta kullanılan damga ve işaretlere ilişkin yönetmelikte değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-17", rg: "33463", note: "Hâkimler ve Savcılar Kurulu Genel Kurulunun 1771 sayılı kararı, Türk Silahlı Kuvvetleri, Jandarma ve Sahil Güvenlikte ilk nasıp istihkakına dair yönetmelikte değişiklik ve biri İmar Kanunu'nun 18. maddesinde iptal kararı olmak üzere 9 Anayasa Mahkemesi kararı daha yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-20", rg: "33466", note: "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-22", rg: "33468", note: "Ulusal Gıda Referans Laboratuvar Müdürlüğüne ilişkin yönetmelikte değişiklik, engelli bireylere yönelik sınav uygulamalarında ve engelli kontenjanında aranacak sağlık şartlarına dair yönetmelikte değişiklik ile Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde değişiklik yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-22", rg: "33468", note: "Ulusal Gıda Referans Laboratuvar Müdürlüğüne ilişkin yönetmelikte değişiklik, engelli bireylere yönelik sınav uygulamalarında ve engelli kontenjanında aranacak sağlık şartlarına dair yönetmelikte değişiklik ile Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde değişiklik yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-23", rg: "33469", note: "YÖK üyeliklerine dört akademisyenin seçilmesine ilişkin karar, MEB Özel Eğitim Kurumları Yönetmeliği değişikliği, Adalet Bakanlığının 2027 tanıklık ücret tarifesi ile lisanslı yediemin depoları ve icra satış giderleri tarifeleri, 2027 Yılı Genel Yatırım ve Finansman Programı uygulama tebliği, tütün mamulleri, alkollü içki ve etil alkol yönetmeliklerinin uygulanmasına dair dört tebliğ (2026/33–36) ve elektrik piyasasına ilişkin iki EPDK kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2210,6 +2210,22 @@ const ITEMS = [
   dates: [["2026-12-18", "DAİB duyurusu"]],
   src: [["DAİB sirküleri 2026-663, 18.12.2026", "https://daib.org.tr/avusturya-gecis-belgeleri/"]] },
 
+{ id: "tcmb-2027-para-politikasi-metni", d: "2026-12-18", kind: "g", cat: ["finans"], imp: "bilgi",
+  kurum: "TCMB", tur: "2027 Para Politikası Metni", rg: null, yur: "2027 yılı",
+  title: "TCMB 2027 takvimini açıkladı: ilk faiz kararı 21 Ocak, kur rejimi aynı kalıyor",
+  spot: "Merkez Bankası, 18 Aralık'ta yayımladığı 2027 Para Politikası Metni'nde sekiz Para Politikası Kurulu toplantısının tarihlerini duyurdu. İhracatçılara yönelik reeskont kredileri ve Yatırım Taahhütlü Avans Kredileri 2027'de sürecek; kur için seviye hedefi konmayacak.",
+  key: { kv: "21 Ocak 2027", ks: "2027'nin ilk Para Politikası Kurulu toplantısı; yılda 8 toplantı" },
+  body: [
+    "Temel politika aracı bir haftalık repo ihale faizi olmaya devam edecek. Faiz kararı ve kısa gerekçe toplantı günü saat 14.00'te, ayrıntılı toplantı özeti 5 iş günü içinde yayımlanacak. Orta vadeli enflasyon hedefi %5, belirsizlik aralığı her iki yönde 2 puan.",
+    "Mevcut kur rejimi korunacak; Merkez Bankası kurun düzeyini ya da yönünü belirlemek için döviz alım satımı yapmayacak. İhracatçılar ve döviz kazandırıcı hizmet firmalarına yönelik reeskont kredileri, para takası kaynaklı reeskont kredileri ve Yatırım Taahhütlü Avans Kredileri sürecek.",
+    "Kredi büyüme sınırları ve düzenleme istisnaları 2027 içinde gözden geçirilecek. Açık piyasa işlemleri portföyünün 2027 için hedef büyüklüğü nominal 800 milyar lira; portföy 17 Aralık itibarıyla 594,6 milyar liraydı."
+  ],
+  tbl: { cap: "Merkez Bankası'nın 2027 takvimi", h: ["Yayın", "Tarihler"], r: [["Para Politikası Kurulu toplantıları", "21 Ocak, 18 Mart, 22 Nisan, 10 Haziran, 22 Temmuz, 16 Eylül, 21 Ekim, 16 Aralık"], ["Enflasyon Raporu", "11 Şubat, 13 Mayıs, 12 Ağustos, 18 Kasım"], ["Finansal İstikrar Raporu", "4 Haziran, 10 Aralık"]] },
+  who: ["Reeskont kredisi kullanan ihracatçılar", "Bankalar", "Şirketlerin finans ve hazine birimleri"],
+  todo: [],
+  dates: [["2026-12-18", "Metnin yayımlanması"], ["2027-01-21", "2027'nin ilk Para Politikası Kurulu toplantısı"]],
+  src: [["Bloomberg HT, 18.12.2026", "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289"], ["12punto, 18.12.2026", "https://12punto.com.tr/ekonomi/merkez-bankasi-2027-para-politikasi-metnini-acikladi-faizde-ihtiyatli-durus-kurda-seviye-hedefi-yok-172716"]] },
+
 /* ───────── 19 ARALIK ───────── */
 { id: "ticari-yolcu-araci-kamera-takvimi-2028", d: "2026-12-19", kind: "m", cat: ["lojistik"], imp: "kolay",
   kurum: "İçişleri Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33465", yur: "Yayım günü",
@@ -2393,6 +2409,85 @@ const ITEMS = [
   warn: "Belgeler 21 Aralık'tan itibaren dağıtılsa da 1 Ocak 2027'den önce Rusya sınırında kullanılması hâlinde Rus makamları cezai işlem uygulayabilir.",
   dates: [["2026-12-21", "2027 belgelerinin dağıtımının başlaması"], ["2027-01-01", "Belgelerin Rusya sınırında kullanılmaya başlanması"]],
   src: [["Ardahan Medya, ATSO duyurusu, 21.12.2026", "https://ardahanmedyagazetesi.com/haber/rusyaya-gecis-belgelerinde-yeni-donem-dagitim-basladi-15491"], ["Yeni Şafak, 20.12.2026", "https://www.yenisafak.com/ekonomi/rusyaya-ihracatta-2027-belgeleri-hazir-4884265"], ["Patronlar Dünyası, 19.12.2026", "https://www.patronlardunyasi.com/bakan-uraloglu-acikladi-rusyaya-kara-yolu-ihracatinda-bu-yilin-40-bin-gecis-belgesi-bitti-deniz-yoluyla-yas-meyve-ve-sebze-ihracati-da-durdu"]] },
+
+/* ───────── 22 ARALIK ───────── */
+{ id: "asgari-ucret-2027-36521", d: "2026-12-22", kind: "m", cat: ["muhasebe"], imp: "yuk",
+  kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Asgari Ücret Tespit Komisyonu kararı", rg: null, yur: "1 Ocak 2027",
+  title: "2027 asgari ücreti net 36.521 TL oldu; işverene maliyet 53.170 TL",
+  spot: "Asgari Ücret Tespit Komisyonu, 1 Ocak 2027'den itibaren uygulanacak asgari ücreti brüt 42.966 TL, net 36.521,10 TL olarak belirledi. Artış yaklaşık %30; işverene ödenen aylık asgari ücret desteği 1.270 TL'den 2.270 TL'ye çıkarıldı.",
+  key: { old: "28.075,50 TL", neu: "36.521,10 TL", ks: "Net asgari ücret: 2026 ve 2027" },
+  body: [
+    "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, rakamı 22 Aralık'ta komisyonun üçüncü toplantısının ardından açıkladı. Toplantıya hükümet ve TİSK temsilcileri katıldı, Türk-İş temsilcileri yer almadı. 2026'da brüt asgari ücret 33.030 TL, net asgari ücret 28.075,50 TL idi.",
+    "Brüt ücretten 6.015,24 TL SGK primi ve 429,66 TL işsizlik sigortası primi kesiliyor. İşverenin ödediği 9.345,11 TL SGK payı ve 859,32 TL işsizlik sigortası primiyle, prim indirimi uygulanmayan işverene aylık maliyet 53.170,43 TL.",
+    "Euronews'in aktardığı SGK verilerine göre 2025 itibarıyla yaklaşık 17 milyon sigortalı işçinin 6,9 milyonu asgari ücretle çalışıyor."
+  ],
+  tbl: { cap: "2027'de asgari ücretlinin işverene aylık maliyeti (TL)", h: ["Durum", "Maliyet", "Asgari ücret desteği düşülünce"], r: [["Prim indirimi uygulanmayan işveren", "53.170,43", "50.900,43"], ["2 puan prim indirimi (imalat dışı)", "52.311,11", "50.041,11"], ["5 puan prim indirimi (imalat)", "51.022,13", "48.752,13"]] },
+  who: ["İşverenler ve İK birimleri", "Mali müşavirler ve bordro hizmeti verenler", "Asgari ücretle çalışanlar"],
+  todo: ["Ocak 2027 bordrolarını brüt 42.966 TL asgari ücret üzerinden hazırlayın", "2027 personel bütçesinde aylık asgari ücret desteğini 2.270 TL olarak hesaba katın"],
+  dates: [["2026-12-22", "Komisyonun kararı ve açıklama"], ["2027-01-01", "Yeni asgari ücretin uygulanması"]],
+  src: [["Anadolu Ajansı, 22.12.2026", "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"], ["Ekotürk, işveren maliyeti", "https://www.ekoturk.com/ekonomi-verileri/2027de-asgari-ucretin-isverene-maliyeti-belli-oldu"], ["Euronews, 22.12.2026", "https://tr.euronews.com/2026/12/22/2027-yilinda-asgari-ucret-36521-tl-olarak-belirlendi"], ["Sözcü, 2026 tutarları", "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765"]] },
+
+{ id: "birlesik-krallik-sta-elektrikli-arac-mense", d: "2026-12-22", kind: "m", cat: ["distic", "gumruk"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı", tur: "Ortak Komite Kararı 1/2026", rg: null, yur: "Yönetmelikle iç hukuka aktarılacak",
+  title: "Birleşik Krallık STA'da elektrikli araç ve pilde menşe kuralları 2029 sonuna kadar esnetildi",
+  spot: "Türkiye ile Birleşik Krallık, serbest ticaret anlaşmasının menşe protokolünü değiştiren 1/2026 sayılı Ortak Komite Kararı'nı 21 Aralık'ta Ankara'da imzaladı. Elektrikli araçlar ile pil hücresi, modül ve paketlerinde esnek menşe uygulaması 31 Aralık 2029'a kadar geçerli olacak.",
+  key: { kv: "31 Aralık 2029", ks: "Elektrikli araç ve pillerde esnek menşe uygulamasının son günü" },
+  body: [
+    "Ticaret Bakanlığı'nın 22 Aralık'taki açıklamasına göre karar, 9 Aralık 2020'de imzalanan anlaşmaya ekli Menşe Kuralları ve Menşe İşlemlerine İlişkin Protokol'ün EK-MENŞE 2B ve EK-4 bölümlerini değiştiriyor. Esneklik, ürüne özgü menşe kurallarının ve muhasebesel ayrım yönteminin uygulanmasını kapsıyor.",
+    "2026'daki geçici kurallara uygun tedarikçi beyanına dayanılarak 2026, 2027 ve 2028'de düzenlenen menşe beyanları, çoklu sevkiyatlar dahil 31 Aralık 2028'e kadar geçerli kalacak. Aynı eşyanın 12 ay boyunca yapılacak tüm sevkiyatları için tek bir toplu menşe beyanı düzenlenebilecek.",
+    "Bakanlık, değişikliğin iç hukuka aktarılması için yönetmelik çalışmasının sürdüğünü bildirdi."
+  ],
+  who: ["Birleşik Krallık'a elektrikli araç ihraç eden otomotiv firmaları", "Pil hücresi, modülü ve paketi üreticileri", "Gümrük müşavirleri"],
+  todo: ["Kararı iç hukuka aktaracak yönetmeliğin yayımını takip edin"],
+  dates: [["2026-12-21", "Kararın imzalanması"], ["2026-12-22", "Bakanlık açıklaması"], ["2028-12-31", "2026–2028 menşe beyanlarının geçerlilik sonu"], ["2029-12-31", "Esnek menşe uygulamasının sonu"]],
+  src: [["Anadolu Ajansı, 22.12.2026", "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-birlesik-krallik-arasindaki-stada-elektrikli-arac-ve-pil-kurallari-guncellendi/4166997"], ["Ekonomi Gazetesi, 22.12.2026", "https://www.ekonomigazetesi.com/sektor-haberleri/birlesik-krallik-ile-arac-ve-pil-kurallarinda-guncelleme-95065"], ["24 Saat, Ticaret Bakanlığı açıklaması", "https://www.24saatgazetesi.com/ticaret-bakanligi-turkiye-birlesik-krallik-sta-protokolunde-degisiklige-gidildi"]] },
+
+{ id: "spk-yesil-borclanma-fon-kullanim-raporu", d: "2026-12-22", kind: "m", cat: ["finans", "denetim"], imp: "yuk",
+  kurum: "SPK", tur: "İlke kararı (Bülten 2026/92)", rg: null, yur: "Bülten tarihi",
+  title: "Yurt dışında yeşil tahvil ihraç edenler fon kullanım raporunu 3 ay içinde açıklayacak",
+  spot: "SPK, yurt dışında yeşil, sürdürülebilir ya da sosyal borçlanma aracı ihraç eden kuruluşların fon kullanım raporlarını hazırlanmalarından itibaren üç ay içinde kamuya açıklamasını zorunlu tuttu. Karar 22 Aralık tarihli 2026/92 sayılı bültende yer aldı.",
+  key: { kv: "3 ay", ks: "Fon kullanım raporunun hazırlanmasından itibaren açıklama süresi" },
+  body: [
+    "İlke kararı, yurt dışı ihraç başvurusu Kurulca onaylanan ihraççıları kapsıyor. Bu kuruluşlar ihraçtan sonra yabancı standartlara uygun olarak hazırladıkları fon kullanım raporlarını üç ay içinde yayımlayacak.",
+    "Raporlar, ihraççı KAP üyesiyse KAP'ta ve/veya şirketin internet sitesinde, KAP üyesi değilse kendi internet sitesinde açıklanacak.",
+    "Aynı bültende dört şirkete toplam 33.831.905,48 TL idari para cezası verildi; bunlardan biri GYO statüsü olmadığı hâlde unvanında ve ilanlarında GYO ibaresini kullanan bir şirket."
+  ],
+  who: ["Yurt dışında yeşil, sürdürülebilir veya sosyal tahvil ihraç eden bankalar ve şirketler", "Yatırımcı ilişkileri ve uyum birimleri"],
+  todo: ["Yurt dışında ihraç ettiğiniz yeşil, sürdürülebilir veya sosyal borçlanma araçlarının fon kullanım raporlarını hazırlanmalarından itibaren üç ay içinde KAP'ta ya da internet sitenizde yayımlayın"],
+  dates: [["2026-12-22", "SPK bülteni 2026/92"]],
+  src: [["Foreks, 23.12.2026", "https://www.foreks.com/haber/detay/6b2af7e35623134edb2e0cc3/PICNEWS/tr/spk-dan-yesil-ve-surdurulebilir-borclanma-araclarina-iliskin-yeni-karar-23-12-26/"], ["Ekotürk, SPK bülteni", "https://www.ekoturk.com/borsa/spkdan-yeni-kararlar-milyarlarca-liralik-borclanmaya-onay-dort-sirkete-ceza"], ["Borsa Gündem, 23.12.2026", "https://www.borsagundem.com.tr/spk-fon-kullanim-raporlari-icin-uc-aylik-sure-belirledi"]] },
+
+{ id: "ab-kompozit-girdileri-korunma-kapsam", d: "2026-12-22", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Avrupa Komisyonu / Ticaret Bakanlığı", tur: "Korunma önlemi soruşturması (OAİB sirküleri)", rg: null, yur: "Soruşturma sürüyor; önlem yok",
+  title: "AB'nin kompozit girdileri korunma soruşturmasına izosiyanatlar da eklendi",
+  spot: "Avrupa Komisyonu'nun 23 Kasım'da başlattığı kompozit girdileri korunma önlemi soruşturmasının kapsamı 17 Aralık'ta genişletildi; belirli alifatik izosiyanat ve poliizosiyanatlar da soruşturmaya alındı. OAİB, Ticaret Bakanlığı bildirimini 22 Aralık'ta ihracatçılara duyurdu.",
+  key: { kv: "15 gün", ks: "AB bildiriminden itibaren ilgili taraf kaydı ve soru formu talebi süresi" },
+  body: [
+    "Soruşturma kırpılmış cam elyafı, fitil ve keçeler ile epoksi, doymamış polyester ve vinil ester reçinelerini ve bazı reçine girdilerini kapsıyor. Başvuru verilerine göre bu ürünlerin AB'ye tüm kaynaklardan ithalatı 2019'daki 697 bin tondan 2025'te 898 bin tona çıktı.",
+    "17 Aralık tarihli AB Resmî Gazetesi bildirimiyle alifatik izosiyanat ve poliizosiyanatlar için ex 2929.10.00, ex 3824.99.92, ex 3824.99.93, ex 3909.50.90 ve ex 3911.90.19 CN kodları kapsama eklendi. Zaten kapsamda olan izoforon diaminin tanımı değişmedi; bu ürün için ex 3907.29.20, ex 3908.90.00 ve ex 3911.90.19 kodları da eklendi.",
+    "Bildirimin yayımından itibaren ürünlerin kapsama alınmasına ilişkin görüşler 7 gün, ilgili taraf kaydı ve soru formu talepleri 15 gün, diğer yazılı görüşler ve dinlenme talepleri 21 gün içinde sunulabiliyor. İstanbul Kimyevi Maddeler ve Mamulleri İhracatçıları Birliği Başkan Yardımcısı Eralp Erdem, sektörün AB'ye yıllık ihracatının 250 milyon avro olduğunu söylemişti."
+  ],
+  who: ["Kompozit hammaddesi ve reçine ihracatçıları", "Cam elyafı üreticileri", "Kimya sektörü ihracatçıları"],
+  todo: ["AB'ye ihraç ettiğiniz ürünlerin CN kodlarını soruşturma kapsamındaki kodlarla karşılaştırın", "İlgili taraf olarak kayıt yaptıracaksanız AB bildirimindeki sürelere uyun"],
+  dates: [["2026-11-23", "Soruşturmanın başlaması"], ["2026-12-17", "Kapsamın genişletilmesi (AB Resmî Gazetesi)"], ["2026-12-22", "OAİB duyurusu"]],
+  src: [["OAİB sirküleri 2026/2076, 22.12.2026", "https://oaib.org.tr/Uploads/Sirkuler/20262076-12452.pdf"], ["Yeşil Haber, soruşturmanın kapsamı", "https://yesilhaber.net/ab-kompozit-girdileri-korunma-sorusturmasi/"], ["EtikHaber, 29.11.2026", "https://www.etikhaber.com/abnin-kompozit-girdilerine-yonelik-korunma-onlemi-sorusturmasi-sektorde-endiseye-yolacti"]] },
+
+/* ───────── 23 ARALIK ───────── */
+{ id: "cevre-kanunu-idari-para-cezalari-2027", d: "2026-12-23", kind: "m", cat: ["denetim"], imp: "yuk",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Tebliğ 2027/1", rg: "33469", yur: "1 Ocak 2027",
+  title: "Çevre Kanunu cezaları 2027'de %27,83 artıyor; tehlikeli atıkta 89,4 milyon TL'ye çıkıyor",
+  spot: "2872 sayılı Çevre Kanunu'na göre verilecek idari para cezalarının 2027 tutarları 23 Aralık'ta Resmî Gazete'de yayımlandı. Cezalar %27,83 artırıldı ve 1 Ocak–31 Aralık 2027 arasında uygulanacak.",
+  key: { kv: "%27,83", ks: "Çevre Kanunu idari para cezalarındaki artış" },
+  body: [
+    "2027/1 sayılı Tebliğ, 2026 için Vergi Usul Kanunu Genel Tebliği (Sıra No: 599) ile belirlenen %27,83'lük yeniden değerleme oranını esas alıyor.",
+    "İzne tabi hava kirletici tesisi izinsiz kuran ya da işletenlere 1.072.649 TL, emisyon sınırlarını aşan tesislere 2.145.446 TL, zorunlu atık ve arıtma tesislerini kurmayan veya işletmeyenlere 2.681.869 TL ceza uygulanacak. ÇED taahhütlerine aykırılıkta her ihlal için 446.809 TL öngörülüyor.",
+    "Sıfır atık yönetim sistemi yükümlülüğünü yerine getirmeyenlere 222.169 TL, ücretsiz plastik poşet veren kapalı satış alanlarına metrekare başına 183,76 TL ceza verilecek. Tehlikeli atık ve kimyasal yönetimine ilişkin cezalar 4.469.917 TL'den başlıyor, en ağır ihlallerde 89.401.676 TL'ye çıkıyor."
+  ],
+  tbl: { cap: "Seçilmiş 2027 cezaları (TL)", h: ["İhlal", "Ceza"], r: [["Kamuya açık alanı kirletmek", "11.104"], ["Egzoz emisyon ölçümü yaptırmamak", "22.954"], ["Sıfır atık yönetim sistemi yükümlülüğüne uymamak", "222.169"], ["ÇED taahhüdüne aykırılık (her ihlal için)", "446.809"], ["İzne tabi hava kirletici tesisi izinsiz kurmak ya da işletmek", "1.072.649"], ["Zorunlu atık ve arıtma tesislerini kurmamak ya da işletmemek", "2.681.869"], ["Tehlikeli atık ve kimyasal yönetimi ihlalleri", "4.469.917 – 44.700.721"], ["Tehlikeli atıklarda en ağır ihlaller", "89.401.676"]] },
+  who: ["Sanayi tesisleri", "Atık toplama ve bertaraf firmaları", "Perakende ve zincir mağazalar", "Akaryakıt istasyonları ve terminaller"],
+  todo: ["Çevre izni, emisyon ve sıfır atık yükümlülüklerinizi gözden geçirin; 1 Ocak 2027'den sonraki ihlallerde yeni tutarlar uygulanacak"],
+  dates: [["2026-12-23", "Yayım"], ["2027-01-01", "Yeni tutarların uygulanması"], ["2027-12-31", "Tutarların geçerli olduğu son gün"]],
+  src: [["Alomaliye, tebliğ metni, 23.12.2026", "https://www.alomaliye.com/2026/12/23/cevre-kanunu-idari-para-cezalari-tebligi-2027-1-2027/"], ["Ekotürk, 23.12.2026", "https://www.ekoturk.com/gundem/cevre-cezalarina-yuzde-27-83-artis-2027-tutarlari-belli-oldu"], ["Nokta Gazetesi, 23.12.2026", "https://www.noktagazetesi.com.tr/turkiye-gundemi/cevreyi-kirletenlere-agir-ceza-resmi-gazetede-yayimlandi-396993"], ["Ekonomim, 23.12.2026", "https://www.ekonomim.com/gundem/2027-yili-cevre-cezalari-belli-oldu-milyonlarca-liralik-yaptirimlar-uygulanacak-haberi-939226"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -2596,13 +2691,13 @@ const ITEMS = [
   src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] }
 ];
 
-const LEAD = "akaryakit-otv-aralik-2026";
-const TOP = ["made-in-eu-13-ocak-ertelendi", "kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026"];
-const GUMRUK_LEAD = "gumruk-laboratuvari-tahlil-ucretleri-2027";
-const ARCHIVE_PICKS = ["trafik-sigortasi-2027-teminatlari", "kimyasal-silahlar-tps-izni-serbest-dolasim", "kapikoy-esendere-on-beyan", "gumruk-2027-usulsuzluk-fazla-calisma"];
+const LEAD = "asgari-ucret-2027-36521";
+const TOP = ["kredi-karti-faiz-esikleri-2027", "cevre-kanunu-idari-para-cezalari-2027", "eft-havale-ucretleri-2027", "reeskont-avans-faizi-aralik-2026"];
+const GUMRUK_LEAD = "birlesik-krallik-sta-elektrikli-arac-mense";
+const ARCHIVE_PICKS = ["akaryakit-otv-aralik-2026", "yazar-kasa-e-belge-kagit-cikti", "kapikoy-esendere-on-beyan", "trafik-sigortasi-2027-teminatlari"];
 
 const TILES = [
-  { id: "akaryakit-otv-aralik-2026", c: "vergi", v: "16,0166 TL", old: "12,0000", l: "Motorinde litre başına ÖTV; 95 oktan benzinde 16,2777 TL" },
+  { id: "asgari-ucret-2027-36521", c: "muhasebe", v: "36.521 TL", old: "28.075", l: "2027 net asgari ücret; brüt 42.966 TL, artış yaklaşık %30" },
   { id: "reeskont-avans-faizi-aralik-2026", c: "finans", v: "%36,75", old: "%38,75", l: "TCMB reeskont faizi; avans faizi %39,75'ten %37,75'e indi" },
   { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" },
   { id: "gumruk-laboratuvari-tahlil-ucretleri-2027", c: "gumruk", v: "2.970 TL", old: "2.330", l: "Gümrük laboratuvarında ikinci tahlil, numune başına (2027)" }
@@ -2632,6 +2727,8 @@ const DATES = [
   { d: "2026-12-31", t: "2027 kanuni faizine esas reeskont oranının belirleneceği gün", s: "Oran değişmezse kanuni faiz %29,4, ticari temerrüt faizi %37,75", c: "finans", id: "reeskont-avans-faizi-aralik-2026" },
   { d: "2026-12-31", t: "Irak'ta yumurta, tavuk, canlı hayvan ve ilaçta %0 oranı sona eriyor", s: "Genel oran 1 Aralık'tan beri %5", c: "distic", id: "irak-tek-oranli-gumruk-tarifesi" },
   { d: "2026-12-31", t: "Taksicilerde hasılat esaslı kazanç için başvuru son günü", s: "2027'den itibaren yararlanmak için; GVK Genel Tebliği 336", c: "vergi", id: "taksi-hasilat-esasli-kazanc" },
+  { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
+  { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
   { d: "2027-01-01", t: "Gümrük laboratuvarlarında 2027 tahlil ücretleri uygulanıyor", s: "Genelge 2026/13; ikinci tahlilde numune başına 2.970 TL", c: "gumruk", id: "gumruk-laboratuvari-tahlil-ucretleri-2027" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
@@ -2665,6 +2762,7 @@ const DATES = [
   { d: "2027-01-13", t: "AB ülkeleri Made in EU görüşmelerine yeniden başlıyor", s: "COREPER I; dönem başkanlığı 1 Ocak'tan itibaren Litvanya'da", c: "distic", id: "made-in-eu-13-ocak-ertelendi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
+  { d: "2027-01-21", t: "Merkez Bankası 2027'nin ilk faiz kararını açıklıyor", s: "Para Politikası Kurulu toplantısı; karar saat 14.00'te", c: "finans", id: "tcmb-2027-para-politikasi-metni" },
   { d: "2027-02-01", t: "SGK borçlarında %18 faizli tecil için başvuru ve ilk taksit son günü", s: "SGK Genelgesi 2026/24, 72 aya kadar taksit", c: "muhasebe", id: "sgk-tecil-72-ay-genelge" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
@@ -2687,12 +2785,13 @@ const DATES = [
   { d: "2028-07-01", t: "İlk tek kullanımlık plastik yasakları ve takılı kapak şartı", s: "Okso-bozunur plastik, karıştırıcı, pamuklu çubuk, yemek ve balon çubuğu", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" },
   { d: "2028-12-31", t: "Kadın, genç ve mesleki belgeli işsiz istihdamı teşvikinin kanuni süresi doluyor", s: "7599 sayılı Kanun; Cumhurbaşkanı 2029 sonuna kadar uzatabilir", c: "muhasebe", id: "kanun-7599-gss-istihdam-tesviki" },
   { d: "2028-12-31", t: "Hayvan nakil araçlarında ertelenen GPS ve uzun yolculuk hükümleri", s: "Tarım ve Orman Bakanlığı yönetmeliğiyle 2026 sonundan ertelendi", c: "lojistik", id: "hayvan-nakli-gps-2028" },
-  { d: "2029-07-01", t: "Plastik çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", s: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" }
+  { d: "2029-07-01", t: "Plastik çatal-bıçak-kaşık, pipet, tabak ve EPS kap yasağı", s: "Tek Kullanımlık Plastiklere İlişkin Yönetmelik", c: "denetim", id: "tek-kullanimlik-plastik-yasagi" },
+  { d: "2029-12-31", t: "Birleşik Krallık STA'da elektrikli araç ve pilde esnek menşe uygulaması sona eriyor", s: "Ortak Komite Kararı 1/2026; muhasebesel ayrım yöntemi dahil", c: "distic", id: "birlesik-krallik-sta-elektrikli-arac-mense" }
 ];
 
 const MARKET = {
-  asof: "21 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,44"], ["EUR/TRY", "55,11"], ["Gram altın", "5.989 TL"], ["BIST 100", "11.098,00", "21 Aralık kapanışı, %0,80 artış"]]
+  asof: "22 Aralık kapanışı; kur ve altın Bloomberg HT, BIST 100 CNBC-e",
+  items: [["USD/TRY", "51,47"], ["EUR/TRY", "55,14"], ["Gram altın", "5.968 TL"], ["BIST 100", "10.929,59", "22 Aralık kapanışı, %1,52 düşüş"]]
 };
 
 const SOURCES = [
