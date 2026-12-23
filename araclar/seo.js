@@ -6,7 +6,7 @@
      alan/<alan>/index.html    sekiz alanın haber listesi
      haberler/index.html       bütün haberlerin arşivi
      sitemap.xml               ana sayfa, liste sayfaları ve bütün haberler
-   Sayfalar js/data.js'ten okunur; görsel eşlemesi js/app.js içindeki photos ve POOL'dan alınır. */
+   Sayfalar js/data.js'ten okunur; haber görseli js/gorsel.js kurallarıyla seçilir. */
 "use strict";
 const fs = require("fs");
 const path = require("path");
@@ -23,23 +23,15 @@ vm.runInContext(fs.readFileSync(path.join(ROOT, "js/data.js"), "utf8"), ctx);
 const M = ctx.window.MH;
 if (!M || !Array.isArray(M.ITEMS)) { console.error("HATA: js/data.js okunamadı"); process.exit(1); }
 
-const appSrc = fs.readFileSync(path.join(ROOT, "js/app.js"), "utf8");
-const grab = re => { const m = appSrc.match(re); return m ? vm.runInNewContext("(" + m[1] + ")") : {}; };
-const photos = grab(/const photos = (\{[\s\S]*?\});/);
-const POOL = grab(/const POOL = (\{[^}]*\});/);
+vm.runInContext(fs.readFileSync(path.join(ROOT, "js/gorsel.js"), "utf8"), ctx);
 
 const CAT = {};
 M.CATS.forEach(c => { CAT[c.k] = c.ad; });
 const order = new Map(M.ITEMS.map((x, i) => [x.id, i]));
 const ALL = M.ITEMS.slice().sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : order.get(a.id) - order.get(b.id)));
 
-/* app.js ile aynı havuz mantığı: aynı alandaki haberler tarih sırasıyla havuzu dolaşır */
-const poolPhoto = {};
-Object.keys(POOL).forEach(k => {
-  let i = 0;
-  ALL.forEach(x => { if (x.cat.indexOf(k) >= 0 && !photos[x.id]) poolPhoto[k + "|" + x.id] = "alan/" + k + "-" + (i++ % POOL[k] + 1); });
-});
-const photoOf = x => photos[x.id] || poolPhoto[x.cat[0] + "|" + x.id] || null;
+const GRS = ctx.window.MHGORSEL.kur(ALL);
+const photoOf = x => GRS.asil(x);
 
 /* ── yardımcılar ── */
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -67,7 +59,7 @@ function photoTag(x) {
   if (!p) return "";
   const file = path.join(ROOT, "media/haber", p + ".webp");
   if (!fs.existsSync(file)) return "";
-  const wh = p.indexOf("alan/") === 0 ? 'width="1280" height="720"' : 'width="768" height="512"';
+  const wh = /^(alan|konu)\//.test(p) ? 'width="1280" height="720"' : 'width="768" height="512"';
   return '<figure><img src="/media/haber/' + p + '.webp" ' + wh + ' alt="" fetchpriority="high" decoding="async"><figcaption>Temsili görsel</figcaption></figure>';
 }
 

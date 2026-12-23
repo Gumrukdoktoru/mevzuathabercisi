@@ -13,7 +13,7 @@
 :root{
   --bg:#fcfbf8;--paper:#fff;--soft:#f0f1eb;--accent:#21574b;
   --ink:#172b26;--ink-2:#45564f;--ink-3:#586962;--rule:#d6dcd4;--rule-2:#b4c0b7;
-  --brand:#0E1630;--signal:#FFD43B;--red:#C92A2A;
+  --brand:#173b35;--signal:#e6c06a;--red:#C92A2A;
   --c-gumruk:#0B7285;--c-distic:#3B5BDB;--c-vergi:#E8590C;--c-muhasebe:#9C36B5;--c-finans:#2F9E44;--c-lojistik:#B08900;--c-depolama:#5C6B82;--c-denetim:#C2255C;
   --serif:Newsreader,"Iowan Old Style",Georgia,serif;
   --sans:Plex,"IBM Plex Sans","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
@@ -26,7 +26,7 @@ body::before{content:"";display:block;height:4px;background:var(--stripe)}
 a{color:inherit}
 img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid #3B5BDB;outline-offset:2px;border-radius:3px}
-.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--signal);color:#0E1630;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--signal);color:#10231f;padding:10px 14px;border-radius:6px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,3.6vw,36px)}
 

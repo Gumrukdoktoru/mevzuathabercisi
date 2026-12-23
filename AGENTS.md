@@ -9,7 +9,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 
 ## Neye dokunulur, neye dokunulmaz
 
-- Tasarım ve arayüz değişiklikleri: `index.html` (CSS) ve `js/app.js`.
+- Tasarım ve arayüz değişiklikleri: `index.html` (CSS), `js/app.js` ve `js/gorsel.js` (haber fotoğrafı seçimi).
 - `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` her sabah otomatik güncellenir. Bu dosyaları tasarım çalışmasında değiştirmeyin; aksi hâlde ertesi sabahki güncellemeyle çakışır.
 - `js/data.js` içindeki veri yapısını (alan adları: `WEEK`, `DAYS`, `ITEMS`, `LEAD`, `TOP`, `GUMRUK_LEAD`, `ARCHIVE_PICKS`, `TILES`, `DATES`, `MARKET`, `SOURCES`, `CATS`, `IMP`) değiştirmeyin. Yeni bir alana ihtiyaç varsa önce çekme isteğinde önerin; `araclar/kontrol.js`, `araclar/make_vdata.js` ve `araclar/GUNLUK-GUNCELLEME.md` birlikte güncellenmelidir.
 - `araclar/` klasöründeki dosyalar günlük güncellemenin parçasıdır; değiştirirseniz nedenini çekme isteğinde açıkça yazın.
@@ -31,6 +31,9 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Yazı tipleri: başlıklar ve haber metni Newsreader (serif), arayüz ve rakamlar IBM Plex Sans. Dosyalar `fonts/` klasöründe (`nr-*`, `px-*`); `sg-*` dosyaları yalnızca giriş videosu için.
 - Haber görselleri yapay zekâ ile üretilmiş temsili fotoğraflardır (`media/haber/`); fotoğrafı olmayan alanlarda `js/art.js` çizim sahneleri kullanılır. Yeni görsel lisanslı ya da üretilmiş olmalı ve hangi haberle ya da alanla eşleştiği belirtilmelidir.
 - Sekiz alanın renk şeridi sayfanın en üstünde ve alt bilgide durur.
+- Ana renk koyu yeşildir (`--brand`), vurgu altın sarısıdır (`--signal`); lacivert yalnızca Gümrük Koçu mühründe kullanılır.
+- Listelerde etiket azdır: bölüm başlığı alanı söylüyorsa haberin üstünde alan adı yinelenmez; yalnızca “Yükümlülük” ve “Kolaylık” yazılır. Tür ve etki haber sayfasındaki künyededir.
+- Telefonda ana sayfa kısa tutulur: alan bölümleri ve arşiv yana kaydırılır (`.snap`).
 - Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). Logo § işaretli mühürdür.
 - Şablon izlerinden kaçının: bağlantı metinlerine ok (→) eklemeyin, bilgileri orta nokta (·) ile birleştirmeyin, başlıklara büyük harfli etiket koymayın.
 - Mevzuat metinleri fıkra numarasıyla ("Md. 3/2" gibi) gösterilmez.
@@ -54,9 +57,9 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 
 Her sabahki otomatik güncelleme `gunluk/YYYY-AA-GG` dalında "Günlük güncelleme: GG Ay YYYY" başlıklı bir çekme isteği açar; yalnızca `js/data.js`, `media/intro.mp4`, `media/poster.jpg` ve `araclar/seo.js`'in ürettiği `haber/`, `alan/`, `haberler/`, `sitemap.xml` dosyalarını değiştirir. ChatGPT incelemesini en çok 15 dakika bekler; inceleme gelirse bulguları kaynağından doğrulayıp düzeltir, gelmezse kendi kaynak denetimiyle devam eder ve isteği kendisi birleştirir. Canlı site GitHub Pages'tir (`main` dalı): https://mevzuathabercin.com (eski adres https://gumrukdoktoru.github.io/mevzuathabercisi/ buraya yönlenir)
 
-Yayına alma: tasarım değişiklikleri (`index.html`, `js/app.js`, `js/art.js`, `fonts/`, `media/haber/`) ayrı bir çekme isteğiyle gelir; Claude dener, `main` dalına alır ve canlı siteye taşır.
+Yayına alma: tasarım değişiklikleri (`index.html`, `js/app.js`, `js/gorsel.js`, `js/art.js`, `fonts/`, `media/haber/`) ayrı bir çekme isteğiyle gelir; Claude dener, `main` dalına alır ve canlı siteye taşır.
 
-Haber fotoğrafları: `media/haber/` altındaki görseller `js/app.js` içindeki `photos` eşlemesiyle haberlere bağlanır. Eşlemesi olmayan haberler, alanlarının `media/haber/alan/<alan>-<n>.webp` havuzundan tarih sırasıyla görsel alır (kaç görsel olduğu `POOL` içinde yazılı). Havuzu olmayan alanlarda `js/art.js` çizimi kullanılır. Havuza görsel eklerken dosyayı 1280x720 WebP olarak koyun ve `POOL` sayısını artırın; görselde okunur yazı, marka ya da logo bulunmamalı.
+Haber fotoğrafları: seçim kuralları `js/gorsel.js` içindedir; hem site hem `araclar/seo.js` bu dosyayı kullanır. Sıra: habere özel görsel (`OZEL`), haberin kimliği, başlığı ve türünde geçen kelimeye göre konu görseli (`KONULAR`, `media/haber/konu/`), hiçbiri yoksa alanın genel havuzu (`HAVUZ`). Aynı ya da çok benzer (`AILE`) fotoğraf bir sayfada iki kez gösterilmez; bir haber de ana sayfada bir kez görünür. Yeni konu görseli eklerken 1280x720 WebP olarak `media/haber/konu/` altına, JPEG kopyasını `media/paylas/konu-<ad>.jpg` olarak koyun ve kelimesini `KONULAR`'a yazın; görselde okunur yazı, marka ya da logo bulunmamalı.
 
 
 ## Code Review Rules
