@@ -102,16 +102,19 @@ function head(o) {
     '<link rel="stylesheet" href="/css/statik.css">\n' +
     o.ld.map(ldJson).join("\n") + "\n</head>\n<body>\n";
 }
+/* Ana logo Can'lı 7/24 Eğitim Merkezi, siteyi yöneten Ufuk Çetintaş. Ana sayfadaki (index.html) düzenin aynısıdır; 404.html da bu başlığı kullanır. */
+const UST = `<a class="brand" href="/" aria-label="Can'lı 7/24 Eğitim Merkezi, Mevzuat Habercisi, ana sayfa"><img class="lg" src="/media/logo/canli-724.webp" width="486" height="279" alt=""><b>Mevzuat <i>Habercisi</i></b></a><a class="yon" href="https://gumrukkocu.com" target="_blank" rel="noopener"><img class="lg" src="/media/logo/uc.webp" width="215" height="160" alt=""><span><small>Siteyi yöneten</small> <b>Ufuk Çetintaş</b> <i>Gümrük Eğitim Koçu</i></span></a>`;
+const KUNYE = `<div class="kunye"><div class="k-kurum"><img class="lg" src="/media/logo/canli-724.webp" width="486" height="279" alt="Can Yılmaz, Can'lı 7/24 Eğitim Merkezi" loading="lazy" decoding="async"><p>Mevzuat Habercisi, Can'lı 7/24 Eğitim Merkezi'nin haber sitesidir.</p></div><div class="k-yon"><img class="lg" src="/media/logo/ufuk-cetintas.webp" width="720" height="396" alt="Ufuk Çetintaş, Gümrük Eğitim Koçu" loading="lazy" decoding="async"><p><b>Siteyi yöneten</b>Gümrük Koçu, Can'lı 7/24 Eğitim Merkezi'nin bir parçasıdır. <a href="https://gumrukkocu.com" target="_blank" rel="noopener">gumrukkocu.com</a></p></div></div>`;
 function mast(cur) {
   const links = [["/", "Ana sayfa", "ana"], ["/haberler/", "Tüm haberler", "haberler"]].concat(M.CATS.slice(0, 4).map(c => ["/alan/" + c.k + "/", c.ad, c.k]));
   return '<a class="skip" href="#icerik">İçeriğe geç</a>\n<header class="mast"><div class="wrap">' +
-    '<a class="brand" href="/"><span class="seal" aria-hidden="true">§</span><b>Mevzuat <i>Habercisi</i></b></a>' +
+    UST +
     '<nav aria-label="Ana menü">' + links.map(l => '<a href="' + l[0] + '"' + (l[2] === cur ? ' aria-current="page"' : "") + ">" + esc(l[1]) + "</a>").join("") + "</nav>" +
     "</div></header>\n";
 }
 function foot() {
-  return '<footer class="foot"><div class="wrap">' +
-    "<p><b>Mevzuat Habercisi</b> gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişiklikleri her sabah sade bir dille özetler. Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.</p>" +
+  return '<footer class="foot"><div class="wrap">' + KUNYE +
+    "<p><b>Mevzuat Habercisi</b> gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişiklikleri her sabah sade bir dille özetler.</p>" +
     "<p>Özetler bilgilendirme amaçlıdır; işlemlerde Resmî Gazete'de ve kurumun sitesinde yayımlanan metni esas alın.</p>" +
     '<p>İletişim: <a href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></p>' +
     "<p>Alanlar: " + M.CATS.map(c => '<a href="/alan/' + c.k + '/">' + esc(c.ad) + "</a>").join(", ") + "</p>" +

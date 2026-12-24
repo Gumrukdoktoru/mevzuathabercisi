@@ -1,8 +1,8 @@
 # Mevzuat Habercisi
 
-mevzuathabercisi.com: gümrük, dış ticaret, vergi, muhasebe/SGK, finansman, lojistik, depolama ve denetim alanlarındaki Resmî Gazete değişikliklerini ve kurum duyurularını her gün özetleyen bağımsız haber sitesi.
+mevzuathabercin.com: gümrük, dış ticaret, vergi, muhasebe/SGK, finansman, lojistik, depolama ve denetim alanlarındaki Resmî Gazete değişikliklerini ve kurum duyurularını her gün özetleyen haber sitesi.
 
-Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.
+Site, Can'lı 7/24 Eğitim Merkezi'nin haber sitesidir (ana logo); siteyi Ufuk Çetintaş (Gümrük Eğitim Koçu) yönetir. Gümrük Koçu, Can'lı 7/24 Eğitim Merkezi'nin bir parçasıdır. Logolar `media/logo/` klasöründedir.
 
 ## Klasörler
 

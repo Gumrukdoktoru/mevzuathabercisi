@@ -31,10 +31,11 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Yazı tipleri: başlıklar ve haber metni Newsreader (serif), arayüz ve rakamlar IBM Plex Sans. Dosyalar `fonts/` klasöründe (`nr-*`, `px-*`); `sg-*` dosyaları yalnızca giriş videosu için.
 - Haber görselleri yapay zekâ ile üretilmiş temsili fotoğraflardır (`media/haber/`); fotoğrafı olmayan alanlarda `js/art.js` çizim sahneleri kullanılır. Yeni görsel lisanslı ya da üretilmiş olmalı ve hangi haberle ya da alanla eşleştiği belirtilmelidir.
 - Sekiz alanın renk şeridi sayfanın en üstünde ve alt bilgide durur.
-- Ana renk koyu yeşildir (`--brand`), vurgu altın sarısıdır (`--signal`); lacivert yalnızca Gümrük Koçu mühründe kullanılır.
+- Ana logo her sayfanın sol üstünde Can'lı 7/24 Eğitim Merkezi logosudur; ondan büyük ya da önce gelen başka logo konmaz. Ufuk Çetintaş (Gümrük Eğitim Koçu) logosu “Siteyi yöneten” olarak sağda ve daha küçük durur. Alt bilgideki künye bandında ikisi bu sırayla yer alır. “Eğitim ortağı” yazılmaz. Logolar `media/logo/` klasöründedir; renkleri değiştirilmez, koyu zeminde beyaz plaka üzerinde gösterilir (`.lg`).
+- Ana renk koyu yeşildir (`--brand`), vurgu altın sarısıdır (`--signal`); turuncu ve lacivert yalnızca logolarda ve alan renklerinde görünür.
 - Listelerde etiket azdır: bölüm başlığı alanı söylüyorsa haberin üstünde alan adı yinelenmez; yalnızca “Yükümlülük” ve “Kolaylık” yazılır. Tür ve etki haber sayfasındaki künyededir.
 - Telefonda ana sayfa kısa tutulur: alan bölümleri ve arşiv yana kaydırılır (`.snap`).
-- Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). Logo § işaretli mühürdür.
+- Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). § işaretli mühür yalnızca tarayıcı sekmesi simgesidir.
 - Şablon izlerinden kaçının: bağlantı metinlerine ok (→) eklemeyin, bilgileri orta nokta (·) ile birleştirmeyin, başlıklara büyük harfli etiket koymayın.
 - Mevzuat metinleri fıkra numarasıyla ("Md. 3/2" gibi) gösterilmez.
 - Telefonda (390 px) yatay taşma olmamalı; klavyeyle gezinme ve odak görünürlüğü korunmalı; `prefers-reduced-motion` dikkate alınmalı.

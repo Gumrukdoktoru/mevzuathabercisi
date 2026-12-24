@@ -133,7 +133,7 @@ function srcGrid(groups) {
     '<a class="src" href="' + esc(s[3]) + '" target="_blank" rel="noopener"><span class="mono">' + esc(s[0]) + '</span><span><b>' + esc(s[1]) + '</b><span class="sd">' + esc(s[2]) + '</span><span class="dots" aria-label="Takip edilen alanlar: ' + s[4].map(k => CAT[k] ? CAT[k].ad : k).join(", ") + '">' + s[4].map(k => '<i style="--c:' + cv(k) + '"></i>').join("") + "</span></span></a>").join("") + "</div>").join("");
 }
 function contact() {
-  return '<div class="nl"><h3>Gözden kaçan bir düzenleme mi var?</h3><p>Duyurmamızı istediğiniz mevzuat değişikliğini ya da düzeltmenizi yazın.</p><a class="cta" href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></div>';
+  return '<div class="nl"><div><h3>Gözden kaçan bir düzenleme mi var?</h3><p>Duyurmamızı istediğiniz mevzuat değişikliğini ya da düzeltmenizi yazın.</p></div><a class="cta" href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></div>';
 }
 const crumb = parts => '<nav class="crumb" aria-label="Konum"><a href="#ana">Ana sayfa</a>' + parts.map(p => ic("chev") + (p[1] ? '<a href="' + p[1] + '">' + esc(p[0]) + "</a>" : "<span>" + esc(p[0]) + "</span>")).join("") + "</nav>";
 
@@ -289,7 +289,7 @@ function pageHome() {
 
   if (archive.length) h += '<section class="blk wrap">' + sech("Önceki haftalardan", "Hâlâ gündemde olan düzenlemeler", ["#haberler", "Arşiv"]) + '<div class="row4 snap" tabindex="0" role="group" aria-label="Önceki haftalardan haberler; telefonda yana kaydırılır">' + archive.map(x => stMd(x)).join("") + "</div></section>";
 
-  h += '<section class="blk wrap"><div class="duo"><a class="partner" href="https://gumrukkocu.com" target="_blank" rel="noopener"><span class="seal" aria-hidden="true">UÇ</span><span><small>Eğitim ortağı</small><b class="ph">Gümrük Koçu - Ufuk Çetintaş</b><span class="pp">Gümrük mevzuatı ve gümrük müşavirliği sınavlarına hazırlık eğitimleri.</span><span class="pl">gumrukkocu.com<span class="sr"> (yeni sekmede açılır)</span></span></span></a>' + contact() + "</div></section>";
+  h += '<section class="blk wrap">' + contact() + "</section>";
   return h;
 }
 

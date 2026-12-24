@@ -5,7 +5,7 @@ Bu dosya, her sabah çalışan zamanlanmış görevin izleyeceği adımları anl
 - Canlı site: https://mevzuathabercin.com (GitHub Pages, `main` dalından yayımlanır; eski https://gumrukdoktoru.github.io/mevzuathabercisi/ adresi buraya yönlenir). Depodaki `CNAME` dosyasına dokunma.
 - Depo: https://github.com/Gumrukdoktoru/mevzuathabercisi
 - Önizleme kopyası (isteğe bağlı): Claude artifact `e5fcacbf-119f-4f76-a72b-1d94b0a99639`
-- Marka: Mevzuat Habercisi, bağımsız haber markası. Eğitim ortağı: Gümrük Koçu - Ufuk Çetintaş.
+- Marka: Mevzuat Habercisi, Can'lı 7/24 Eğitim Merkezi'nin haber sitesi. Siteyi yöneten: Ufuk Çetintaş, Gümrük Eğitim Koçu (Gümrük Koçu, Can'lı 7/24 Eğitim Merkezi'nin bir parçasıdır). “Eğitim ortağı” ifadesi kullanılmaz.
 - Dil: kullanıcıya ve siteye yazılan her şey Türkçe. İngilizce yazma.
 
 Site `main` dalına giren her değişiklikle birkaç dakika içinde kendiliğinden güncellenir. Bu yüzden günün işi, `js/data.js` ve giriş videosunu depoda güncelleyip arama motoru sayfalarını yeniden ürettikten sonra günün çekme isteğini `main` dalına almaktır.
