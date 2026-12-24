@@ -2530,7 +2530,7 @@ const ITEMS = [
     "Aynı usul ve %1,5 oran 2019'dan beri il sınırları içinde şehir içi toplu taşıma yapan otobüs işletmelerine, 2023'ten beri de dolmuş işletmelerine uygulanıyor. Taksiciler için 18 Aralık'ta gelir vergisinde hasılatın %10'unu kazanç sayan usul de getirilmişti."
   ],
   who: ["Taksi işletmecileri", "Mali müşavirler"],
-  todo: ["Hasılatın tamamının taksi mali cihazıyla tespit edilip belgelendiğinden emin olun", "Taksicilik dışında bir faaliyetiniz varsa bu usulden yararlanamayacağınızı hesaba katın"],
+  todo: ["Hasılatın tamamının taksi mali cihazıyla tespit edilip belgelendiğinden emin olun", "Kararın kapsamı dışında kalan başka bir faaliyetiniz varsa bu usulden yararlanamayacağınızı hesaba katın"],
   dates: [["2026-12-24", "Yayım"], ["2027-01-01", "Yürürlük"]],
   src: [["Alomaliye, karar metni, 24.12.2026", "https://www.alomaliye.com/2026/12/24/hasilat-esasli-vergilendirmede-sektor-ve-vergi-orani-12144-sayili-karar/"], ["Ekonomim, 24.12.2026", "https://www.ekonomim.com/ekonomi/taksicilere-yeni-vergi-duzenlemesi-1-ocakta-baslayacak-haberi-939477"], ["Ekotürk, 24.12.2026", "https://www.ekoturk.com/ekonomi-verileri/taksi-isletmelerine-yeni-vergilendirme-duzenlemesi"], ["Alomaliye, 718 sayılı Karar", "https://www.alomaliye.com/2019/02/07/hasilat-esasli-vergilendirme/"]] },
 
@@ -2772,7 +2772,7 @@ const ARCHIVE_PICKS = ["reeskont-avans-faizi-aralik-2026", "bddk-kredi-yapilandi
 
 const TILES = [
   { id: "asgari-ucret-2027-36521", c: "muhasebe", v: "36.521 TL", old: "28.075", l: "2027 net asgari ücret; brüt 42.966 TL, artış yaklaşık %30" },
-  { id: "taksi-kdv-hasilat-esasli-yuzde-1-5", c: "vergi", v: "%1,5", l: "Taksi hasılatına KDV'de hasılat esaslı oran (1 Ocak 2027)" },
+  { id: "taksi-kdv-hasilat-esasli-yuzde-1-5", c: "vergi", v: "%1,5", l: "Taksi hasılatına KDV'de hasılat esaslı oran; 2027'den itibaren" },
   { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" },
   { id: "gumruk-laboratuvari-tahlil-ucretleri-2027", c: "gumruk", v: "2.970 TL", old: "2.330", l: "Gümrük laboratuvarında ikinci tahlil, numune başına (2027)" }
 ];
