@@ -2602,11 +2602,12 @@ const ITEMS = [
   key: { kv: "1 iş günü", ks: "Gün içi sevklerin elektronik onayı için süre: takip eden iş günü sonu" },
   body: [
     "Değişiklik 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Firmanın deposu ile aynı gümrük müdürlüğünün denetimindeki mağazası arasındaki eşya sevki, yönetmeliğin 16. maddesi kapsamında gümrük müdürlüğüne yapılacak elektronik bildirimle gerçekleştirilecek.",
-    "Gün içinde yapılan sevkler en geç takip eden iş günü sonunda elektronik ortamda onaylanacak. Eşyanın çıkışında ve girişinde yetkili gümrük müşaviri tespit yapacak, işletmeci de stok kayıtlarını düzeltecek. Aynı firmanın aynı gümrük müdürlüğü denetimindeki mağazaları arasındaki sevklerde de aynı usul uygulanacak.",
+    "Gün içinde yapılan sevkler gümrük müdürlüğünce en geç takip eden iş günü sonunda elektronik ortamda onaylanacak. Depodan eşya çıkışında ve depoya eşya girişinde yetkilendirilmiş gümrük müşaviri tespit yapacak, işletmeci de stok kayıtlarını düzeltecek.",
+    "Aynı firmanın aynı gümrük müdürlüğü denetimindeki mağazaları arasındaki sevkler de elektronik bildirimle yapılacak ve aynı onay süresi uygulanacak; bu sevklerde mağaza stok kayıtları düzeltilecek, müşavir tespiti öngörülmüyor.",
     "BirGün'ün haberine göre bu sevklerde gümrük memuru refakatini öngören hükümler kaldırıldı."
   ],
   who: ["Gümrüksüz satış mağazası işletmecileri", "Gümrük müşavirleri"],
-  todo: ["25 Ocak 2027'den itibaren depo ile mağaza ve mağazalar arası sevkleri gümrük müdürlüğüne elektronik bildirimle yapın", "Sevklerin çıkışında ve girişinde yetkili gümrük müşavirinin tespitinden sonra stok kayıtlarını düzeltin"],
+  todo: ["25 Ocak 2027'den itibaren depo ile mağaza ve mağazalar arası sevkleri gümrük müdürlüğüne elektronik bildirimle yapın", "Depodan çıkış ve depoya girişte yetkilendirilmiş gümrük müşavirinin tespitinden sonra stok kayıtlarını düzeltin"],
   dates: [["2026-12-25", "Yayım"], ["2027-01-25", "Yürürlük"]],
   src: [["Alomaliye, yönetmelik metni, 25.12.2026", "https://www.alomaliye.com/2026/12/25/gumruksuz-satis-magazalari-yonetmeligi-degisikligi/"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/gumruksuz-satis-magazalari-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-6a3Hx"], ["BirGün, 25.12.2026", "https://www.birgun.net/haber/gumruksuz-satis-magazalarinda-degisiklik-yeni-kurallar-yayimlandi-753934"]] },
 
