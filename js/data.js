@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (18–24 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (19–25 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-18", to: "2026-12-24", label: "18–24 Aralık 2026", rgCount: 7, kurumCount: 20, srcCount: 104,
-  updated: "24 Aralık 2026, 06:20", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması ve işverene asgari ücret desteğinin 2.270 TL'ye yükselmesi, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, kredi kartında faiz eşiklerinin 40 bin ve 200 bin TL'ye çıkması, EFT ve havalede 2027 ücretlerinin %21 artması, prim borcu olan Bağ-Kur'lulara devlet hastanelerinde sağlık hizmetinin 2027 sonuna uzatılması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, geri kazanım katılım payları ile Çevre Kanunu cezalarının %27,83 yükselmesi, Merkez Bankası'nın 2027 takvimini açıklaması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, AB'nin gıdalarda mineral yağ kalıntısı (MOAH) sınırlarını 1 Ocak'tan itibaren uygulayacak olması, Rusya geçiş belgelerinde 2027 dağıtımının başlaması, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU görüşmelerini 13 Ocak'a bırakması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-19", to: "2026-12-25", label: "19–25 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 85,
+  updated: "25 Aralık 2026, 06:15", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması ve komisyon kararının Resmî Gazete'de yayımlanması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, tehlikeli madde ve tüp gaz sigortasında teminatların yenilenmesi, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, Çevre Kanunu cezalarının %27,83 artması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması ve AB ülkelerinin Made in EU görüşmelerini 13 Ocak'a bırakması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-18", rg: "33464", note: "Defterdarlıkların Kuruluş ve Görev Yönetmeliği, Ticaret Bakanlığı Yer Değiştirme Yönetmeliği değişikliği, tahıl tohumu sertifikasyonu ve orman ürünleri satışına ilişkin yönetmelik değişiklikleri, nükleer düzenlemede 2027 idari para cezalarını belirleyen tebliğ ve bir işçilik alacağı davasında kanun yararına bozmaya ilişkin Yargıtay 9. Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-19", rg: "33465", note: "Yapı müteahhitlerinin sınıflandırılması, elektrik piyasası yan hizmetler, Resmî İlan ve Reklam ve Aile ve Sosyal Hizmetler Bakanlığı disiplin amirleri yönetmeliklerinde değişiklik, Sperma Üretimine Dair Tebliğ (No: 2026/4) ile doğal gazda serbest tüketici sınırına ve şirket bazlı akaryakıt iletim ve depolama tarifelerine ilişkin EPDK kararları yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-20", rg: "33466", note: "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği değişikliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-22", rg: "33468", note: "Ulusal Gıda Referans Laboratuvar Müdürlüğüne ilişkin yönetmelikte değişiklik, engelli bireylere yönelik sınav uygulamalarında ve engelli kontenjanında aranacak sağlık şartlarına dair yönetmelikte değişiklik ile Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-23", rg: "33469", note: "YÖK üyeliklerine dört akademisyenin seçilmesine ilişkin karar, MEB Özel Eğitim Kurumları Yönetmeliği değişikliği, Adalet Bakanlığının 2027 tanıklık ücret tarifesi ile lisanslı yediemin depoları ve icra satış giderleri tarifeleri, 2027 Yılı Genel Yatırım ve Finansman Programı uygulama tebliği, tütün mamulleri, alkollü içki ve etil alkol yönetmeliklerinin uygulanmasına dair dört tebliğ (2026/33–36) ve elektrik piyasasına ilişkin iki EPDK kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-24", rg: "33470", note: "Hazine ve Maliye Bakanlığında atamalar, doğum yardımı tutarının yeniden belirlenmesi, devlet memurlarına zam ve tazminat cetvellerinin 2027'de de uygulanması, EİT Kültür Enstitüsü Şartının Türkiye bakımından sona erdirilmesi, Ankara Kızılcahamam'da Türkiye Sağlık Vadisi Endüstri Bölgesi ilanı, Yataklı Tedavi Kurumları İşletme Yönetmeliği ile tasarım gözetimi, planlı alanlar imar, trafik görevleri, sayaç muayenesi, ölçü aletleri muayene ve damgalama ücretleri ve odalar ve borsalar bütçe ve muhasebe yönetmeliklerinde değişiklik, su, elektrik ve gaz sayaçları tamir ve ayar ücret tarifesi ile bir Danıştay Onüçüncü Daire kararı yayımlandı; takip alanlarının dışında. Türkiye Ürün İhtisas Borsası aracılık yönetmeliğindeki geçiş süresi de 31 Aralık 2028'e uzatıldı." }
+  { d: "2026-12-24", rg: "33470", note: "Hazine ve Maliye Bakanlığında atamalar, doğum yardımı tutarının yeniden belirlenmesi, devlet memurlarına zam ve tazminat cetvellerinin 2027'de de uygulanması, EİT Kültür Enstitüsü Şartının Türkiye bakımından sona erdirilmesi, Ankara Kızılcahamam'da Türkiye Sağlık Vadisi Endüstri Bölgesi ilanı, Yataklı Tedavi Kurumları İşletme Yönetmeliği ile tasarım gözetimi, planlı alanlar imar, trafik görevleri, sayaç muayenesi, ölçü aletleri muayene ve damgalama ücretleri ve odalar ve borsalar bütçe ve muhasebe yönetmeliklerinde değişiklik, su, elektrik ve gaz sayaçları tamir ve ayar ücret tarifesi ile bir Danıştay Onüçüncü Daire kararı yayımlandı; takip alanlarının dışında. Türkiye Ürün İhtisas Borsası aracılık yönetmeliğindeki geçiş süresi de 31 Aralık 2028'e uzatıldı." },
+  { d: "2026-12-25", rg: "33471", note: "Enerji nakil hatları ve Palandöken GİS projesi için acele kamulaştırma, İzmir'de arazi toplulaştırması ve Fatih'te yenileme alanına ilişkin Cumhurbaşkanı kararları, atamalar, İşkolları Yönetmeliği ile Binalarda Enerji Performansı Yönetmeliği değişiklikleri, elektrik ve doğal gaz iletim yatırımlarına ilişkin 2026/16 sayılı Cumhurbaşkanlığı Genelgesi, yurt dışı tebligat ve istinabe tebliği, enerji kimlik belgesi uzmanlarına ilişkin tebliğ değişikliği ile doğal gaz, petrol, LPG ve elektrik piyasalarında 2027 idari para cezalarını belirleyen dört tebliğ yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2412,20 +2412,21 @@ const ITEMS = [
 
 /* ───────── 22 ARALIK ───────── */
 { id: "asgari-ucret-2027-36521", d: "2026-12-22", kind: "m", cat: ["muhasebe"], imp: "yuk",
-  kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Asgari Ücret Tespit Komisyonu kararı", rg: null, yur: "1 Ocak 2027",
+  kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Asgari Ücret Tespit Komisyonu kararı 2026/1", rg: "33471", yur: "1 Ocak 2027",
   title: "2027 asgari ücreti net 36.521 TL oldu; işverene maliyet 53.170 TL",
   spot: "Asgari Ücret Tespit Komisyonu, 1 Ocak 2027'den itibaren uygulanacak asgari ücreti brüt 42.966 TL, net 36.521,10 TL olarak belirledi. Artış yaklaşık %30; işverene ödenen aylık asgari ücret desteği 1.270 TL'den 2.270 TL'ye çıkarıldı.",
   key: { old: "28.075,50 TL", neu: "36.521,10 TL", ks: "Net asgari ücret: 2026 ve 2027" },
   body: [
     "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, rakamı 22 Aralık'ta komisyonun üçüncü toplantısının ardından açıkladı. Toplantıya hükümet ve TİSK temsilcileri katıldı, Türk-İş temsilcileri yer almadı. 2026'da brüt asgari ücret 33.030 TL, net asgari ücret 28.075,50 TL idi.",
     "Brüt ücretten 6.015,24 TL SGK primi ve 429,66 TL işsizlik sigortası primi kesiliyor. İşverenin ödediği 9.345,11 TL SGK payı ve 859,32 TL işsizlik sigortası primiyle, prim indirimi uygulanmayan işverene aylık maliyet 53.170,43 TL.",
-    "Euronews'in aktardığı SGK verilerine göre 2025 itibarıyla yaklaşık 17 milyon sigortalı işçinin 6,9 milyonu asgari ücretle çalışıyor."
+    "Euronews'in aktardığı SGK verilerine göre 2025 itibarıyla yaklaşık 17 milyon sigortalı işçinin 6,9 milyonu asgari ücretle çalışıyor.",
+    "Komisyonun 22 Aralık tarihli ve 2026/1 sayılı kararı 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Karara göre günlük brüt asgari ücret 1.432,20 TL; ücret 1 Ocak–31 Aralık 2027 arasında uygulanacak."
   ],
   tbl: { cap: "2027'de asgari ücretlinin işverene aylık maliyeti (TL)", h: ["Durum", "Maliyet", "Asgari ücret desteği düşülünce"], r: [["Prim indirimi uygulanmayan işveren", "53.170,43", "50.900,43"], ["2 puan prim indirimi (imalat dışı)", "52.311,11", "50.041,11"], ["5 puan prim indirimi (imalat)", "51.022,13", "48.752,13"]] },
   who: ["İşverenler ve İK birimleri", "Mali müşavirler ve bordro hizmeti verenler", "Asgari ücretle çalışanlar"],
   todo: ["Ocak 2027 bordrolarını brüt 42.966 TL asgari ücret üzerinden hazırlayın", "2027 personel bütçesinde aylık asgari ücret desteğini 2.270 TL olarak hesaba katın"],
-  dates: [["2026-12-22", "Komisyonun kararı ve açıklama"], ["2027-01-01", "Yeni asgari ücretin uygulanması"]],
-  src: [["Anadolu Ajansı, 22.12.2026", "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"], ["Ekotürk, işveren maliyeti", "https://www.ekoturk.com/ekonomi-verileri/2027de-asgari-ucretin-isverene-maliyeti-belli-oldu"], ["Euronews, 22.12.2026", "https://tr.euronews.com/2026/12/22/2027-yilinda-asgari-ucret-36521-tl-olarak-belirlendi"], ["Sözcü, 2026 tutarları", "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765"]] },
+  dates: [["2026-12-22", "Komisyonun kararı ve açıklama"], ["2026-12-25", "Kararın Resmî Gazete'de yayımı"], ["2027-01-01", "Yeni asgari ücretin uygulanması"]],
+  src: [["Anadolu Ajansı, 22.12.2026", "https://www.aa.com.tr/tr/gundem/asgari-ucret-2027-yili-icin-net-36-bin-521-lira-olarak-belirlendi/4167454"], ["Türkgün, 25.12.2026 Resmî Gazete kararları", "https://www.turkgun.com/gundem/25-aralik-2026-resmi-gazete-asgari-ucret-otomobil-atama-kararlari/429363"], ["Ekotürk, işveren maliyeti", "https://www.ekoturk.com/ekonomi-verileri/2027de-asgari-ucretin-isverene-maliyeti-belli-oldu"], ["Euronews, 22.12.2026", "https://tr.euronews.com/2026/12/22/2027-yilinda-asgari-ucret-36521-tl-olarak-belirlendi"], ["Sözcü, 2026 tutarları", "https://www.sozcu.com.tr/2027-asgari-ucrette-3-toplanti-basladi-milyonlarca-calisanin-gozu-cikacak-rakamda-p392765"]] },
 
 { id: "birlesik-krallik-sta-elektrikli-arac-mense", d: "2026-12-22", kind: "m", cat: ["distic", "gumruk"], imp: "kolay",
   kurum: "Ticaret Bakanlığı", tur: "Ortak Komite Kararı 1/2026", rg: null, yur: "Yönetmelikle iç hukuka aktarılacak",
@@ -2562,6 +2563,99 @@ const ITEMS = [
   who: ["Kuzey Makedonya ile ticaret yapan ihracatçı ve ithalatçılar", "Gümrük müşavirleri"],
   dates: [["2025-12-22", "Menşe değişikliğinin Üsküp'te imzalanması"], ["2026-01-01", "Revize kuralların uygulanmaya başlaması"], ["2026-12-24", "Onay kararının yayımı"]],
   src: [["İlkhaber, 24.12.2026 Resmî Gazete özeti", "https://www.ilkhaber-gazetesi.com/genel/resm-gazete-de-yayimlandi-dogum-yardimi-ve-bircok-duzenleme-degisti-476685"], ["Afyon Türkeli, 24.12.2026 Resmî Gazete özeti", "https://www.afyonturkeligazetesi.com/24-aralik-2026-resmi-gazete-yayimlandi/154490"], ["İKV bilgi notu, Kuzey Makedonya STA menşe güncellemesi", "https://www.ikv.org.tr/images/files/ikv_bilgi_notu_turkiye_kuzey_makedonya_stasinda_mense_kurallari_guncellemesi_ahmet_emre_usta.pdf"], ["İlgim Gümrük, Aralık 2025", "https://ilgimgumruk.com/turkiye-ile-kuzey-makedonya-arasinda-ticaret-anlasmasi-imzalandi/"]] },
+
+{ id: "bddk-kredi-karti-limit-azaltimi-kaldirildi", d: "2026-12-24", kind: "m", cat: ["finans"], imp: "kolay",
+  kurum: "BDDK", tur: "Kurul Kararı 11628", rg: null, yur: "Karar tarihi",
+  title: "BDDK, kullanılmayan kredi kartı limitlerinin azaltılması hükmünü kaldırdı",
+  spot: "BDDK, mevcut kredi kartlarındaki kullanılmayan limitlerin azaltılmasını öngören hükümleri 24 Aralık tarihli kararla yürürlükten kaldırdı. Bankalara, kart limitlerini belgelenebilir gelirle uyumlu hâle getirecek altyapıyı kurmaları için 1 Temmuz 2027'ye kadar süre verildi.",
+  key: { old: "1 Ocak 2027", neu: "1 Temmuz 2027", ks: "Bankaların gelir tespiti ve teyidi altyapısını kurma süresi" },
+  body: [
+    "11628 sayılı Kurul Kararı, 29 Ocak 2026 tarihli ve 11367 sayılı kararın mevcut kartlardaki kullanılmayan limitlerin azaltılmasına ilişkin hükümlerini kaldırdı. Memurlar.net'in aktardığına göre önceki karar, toplam limiti 400 bin TL'yi aşıp 750 bin TL'yi geçmeyen kartlarda kullanılmayan limitin %50'si, 750 bin TL'nin üzerindeki kartlarda %80'i kadar azaltım öngörüyordu; gelirle uyum için bankalara tanınan süre de 1 Ocak 2027'de doluyordu.",
+    "Geçiş sürecinde 400 bin TL'ye kadar limitlerde, müşterinin başlattığı yeni kart ve limit artışı talepleri bankaların mevcut değerlendirme süreçleriyle ele alınmaya devam edecek.",
+    "Açıklamaya göre 1 Nisan 2027'de yürürlüğe girmesi planlanan Basel III standartlarıyla, bireysel müşterilerin kullanılmayan kart limitlerine sermaye yeterliliği hesabında %10 kredi dönüşüm oranı uygulanacak."
+  ],
+  who: ["Bankalar", "Kredi kartı kullanan bireysel müşteriler"],
+  todo: [],
+  dates: [["2026-01-29", "11367 sayılı karar"], ["2026-12-24", "11628 sayılı karar"], ["2027-04-01", "Basel III standartlarının planlanan yürürlüğü"], ["2027-07-01", "Gelir teyidi altyapısı için bankalara tanınan sürenin sonu"]],
+  src: [["CNBC-e, 24.12.2026", "https://www.cnbce.com/haberler/bddkdan-kredi-karti-limitleri-icin-yeni-karar-bankalara-ek-sure-verildi-h44798"], ["Memurlar.net, 24.12.2026", "https://www.memurlar.net/haber/1188338/kredi-karti-limitleri-dusecek-mi-bddk-yeni-kararini-acikladi.html"], ["Ekotürk, 24.12.2026", "https://www.ekoturk.com/sektorler/bddk-kredi-karti-limitlerinde-takvimi-degistirdi-kullanilmayan-limitlerin-azaltilmasi-karari-kaldirildi"]] },
+
+/* ───────── 25 ARALIK ───────── */
+{ id: "tasfiye-esyasi-ek-mali-yukumluluk-12153", d: "2026-12-25", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12153", rg: "33471", yur: "Yayım günü",
+  title: "Tasfiye edilecek ithal eşyaya İthalat Rejimi'ndeki nispi ek mali yükümlülük uygulanacak",
+  spot: "Gümrük Kanunu'na göre tasfiye edilecek ve İthalat Rejimi Kararı'nın II sayılı listesinde yer alan eşyaya, bu kararda öngörülen ek mali yükümlülüğün nispi olanı uygulanacak. Karar yayımlandığı gün yürürlüğe girdi; tasfiyesi tamamlanmamış eşyayı da kapsıyor.",
+  key: { kv: "II sayılı liste", ks: "Nispi ek mali yükümlülüğün uygulanacağı İthalat Rejimi Kararı listesi" },
+  body: [
+    "12153 sayılı Cumhurbaşkanı Kararı 24 Aralık'ta imzalandı ve 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Dayanağı 474 sayılı Gümrük Giriş Tarife Cetveli Hakkında Kanun ile 2976 sayılı Dış Ticaretin Düzenlenmesi Hakkında Kanun.",
+    "Kapsam, 4458 sayılı Gümrük Kanunu'na göre tasfiye edilecek ve 31 Aralık 2020 tarihli, 3350 sayılı İthalat Rejimi Kararı'nın II sayılı listesinde yer alan eşya. Bu eşyaya, İthalat Rejimi Kararı'nda öngörülen ek mali yükümlülüklerden nispi olanı uygulanacak.",
+    "Geçiş hükmüne göre kararın yürürlüğe girdiği tarihte tasfiye işlemleri tamamlanmamış eşya da kapsamda. Uygulamanın usul ve esaslarını Ticaret Bakanlığı belirleyecek."
+  ],
+  who: ["Tasfiyelik eşyası bulunan ithalatçılar", "Gümrük müşavirleri"],
+  todo: ["Tasfiye sürecindeki eşyanızın İthalat Rejimi Kararı'nın II sayılı listesinde olup olmadığını kontrol edin", "Ticaret Bakanlığı'nın belirleyeceği uygulama usul ve esaslarını takip edin"],
+  dates: [["2026-12-24", "Kararın imzalanması"], ["2026-12-25", "Yayım ve yürürlük"]],
+  src: [["Alomaliye, karar metni, 25.12.2026", "https://www.alomaliye.com/2026/12/25/tasfiye-edilecek-esyaya-ek-mali-yukumluluk-duzenlemesi/"], ["Son Mühür, 25.12.2026", "https://www.sonmuhur.com/resmi-gazetede-yeni-gumruk-karari-ek-mali-yukumluluk-getirildi"], ["BirGün, 25.12.2026", "https://birgun.net/haber/gumrukte-ek-mali-yukumluluk-karari-hangi-urunleri-kapsiyor-753930"]] },
+
+{ id: "gumruksuz-satis-magazasi-sevk-elektronik-bildirim", d: "2026-12-25", kind: "m", cat: ["gumruk", "depolama"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33471", yur: "25 Ocak 2027",
+  title: "Gümrüksüz satış mağazalarında depo ve mağazalar arası sevk elektronik bildirimle yapılacak",
+  spot: "Gümrüksüz Satış Mağazaları Yönetmeliği'nde yapılan değişiklikle, aynı gümrük müdürlüğü denetimindeki depo ile mağaza arasındaki ve aynı firmanın mağazaları arasındaki sevkler gümrük müdürlüğüne elektronik bildirimle yapılacak. Değişiklik yayımdan bir ay sonra, 25 Ocak 2027'de yürürlüğe giriyor.",
+  key: { kv: "1 iş günü", ks: "Gün içi sevklerin elektronik onayı için süre: takip eden iş günü sonu" },
+  body: [
+    "Değişiklik 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Firmanın deposu ile aynı gümrük müdürlüğünün denetimindeki mağazası arasındaki eşya sevki, yönetmeliğin 16. maddesi kapsamında gümrük müdürlüğüne yapılacak elektronik bildirimle gerçekleştirilecek.",
+    "Gün içinde yapılan sevkler gümrük müdürlüğünce en geç takip eden iş günü sonunda elektronik ortamda onaylanacak. Depodan eşya çıkışında ve depoya eşya girişinde yetkilendirilmiş gümrük müşaviri tespit yapacak, işletmeci de stok kayıtlarını düzeltecek.",
+    "Aynı firmanın aynı gümrük müdürlüğü denetimindeki mağazaları arasındaki sevkler de elektronik bildirimle yapılacak ve aynı onay süresi uygulanacak; bu sevklerde mağaza stok kayıtları düzeltilecek, müşavir tespiti öngörülmüyor.",
+    "BirGün'ün haberine göre bu sevklerde gümrük memuru refakatini öngören hükümler kaldırıldı."
+  ],
+  who: ["Gümrüksüz satış mağazası işletmecileri", "Gümrük müşavirleri"],
+  todo: ["25 Ocak 2027'den itibaren depo ile mağaza ve mağazalar arası sevkleri gümrük müdürlüğüne elektronik bildirimle yapın", "Depodan çıkış ve depoya girişte yetkilendirilmiş gümrük müşavirinin tespitinden sonra stok kayıtlarını düzeltin"],
+  dates: [["2026-12-25", "Yayım"], ["2027-01-25", "Yürürlük"]],
+  src: [["Alomaliye, yönetmelik metni, 25.12.2026", "https://www.alomaliye.com/2026/12/25/gumruksuz-satis-magazalari-yonetmeligi-degisikligi/"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/gumruksuz-satis-magazalari-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-6a3Hx"], ["BirGün, 25.12.2026", "https://www.birgun.net/haber/gumruksuz-satis-magazalarinda-degisiklik-yeni-kurallar-yayimlandi-753934"]] },
+
+{ id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi", d: "2026-12-25", kind: "m", cat: ["denetim"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33471", yur: "Yayım günü",
+  title: "İkinci el araç satışında bekleme 4 aya indi, 6 bin kilometre şartı kalktı",
+  spot: "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik'te yapılan değişiklikle, ikinci el araç ticaretinde ilk tescilden sonra satış için aranan süre 6 aydan 4 aya indirildi ve 6 bin kilometre şartı kaldırıldı. Satış kısıtlaması ile ilan fiyatı sınırı 1 Temmuz 2027'ye kadar sürecek.",
+  key: { old: "6 ay ve 6.000 km", neu: "4 ay", ks: "İlk tescilden sonra satışa sunulabilmek için aranan şart" },
+  body: [
+    "Değişiklik 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. 27 Ağustos 2024 tarihli yönetmeliğin geçici 2. maddesindeki altı aylık süre dört ay oldu, altı bin kilometre şartı metinden çıkarıldı.",
+    "Geçici 2. ve 3. maddelerdeki 1 Temmuz 2026 tarihi 1 Temmuz 2027 olarak değiştirildi. Böylece ikinci el araçların üretici ya da distribütörün tavsiye ettiği güncel satış fiyatının üzerinde ilana konulamaması kuralı da 1 Temmuz 2027'ye kadar uygulanacak.",
+    "Kısıtlama otomobil, arazi taşıtı ve motosikletleri kapsıyor. Uygulama Ağustos 2022'de başlamış ve birçok kez uzatılmıştı."
+  ],
+  who: ["İkinci el araç ticareti yapan işletmeler ve galericiler", "Araç ilan platformları"],
+  todo: ["İlk tescilinden bu yana 4 ay dolmayan araçları satışa sunmayın; kilometre şartı artık aranmıyor", "1 Temmuz 2027'ye kadar ilanlarda üretici ya da distribütörün tavsiye ettiği güncel satış fiyatını aşmayın"],
+  dates: [["2026-12-25", "Yayım ve yürürlük"], ["2027-07-01", "Satış kısıtlaması ve ilan fiyatı sınırının sona ereceği tarih"]],
+  src: [["Alomaliye, 25.12.2026", "https://www.alomaliye.com/2026/12/25/ikinci-el-aracta-6-ay-6-bin-km-kurali-degisti-sure-4-aya-indi-km-sarti-kalkti/"], ["Karar, 25.12.2026", "https://www.karar.com/guncel-haberler/ikinci-el-arac-satisinda-yeni-donem-6-bin-kilometre-sarti-kalkti-6-ay-2092391"], ["Müşavirler Kulübü, yönetmelik metni", "https://musavirlerkulubu.com.tr/mevzuat/motorlu-kara-tasitlarinin-ticareti-hakkinda-yonetmelikte-degisiklik-yapilmasina-dair-yonetmelik-1wL8b"]] },
+
+{ id: "tuketici-hakem-heyeti-siniri-2027", d: "2026-12-25", kind: "m", cat: ["denetim"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğler (6502 sayılı Kanun)", rg: "33471", yur: "1 Ocak 2027",
+  title: "Tüketici hakem heyeti sınırı 2027'de 237 bin TL; tüketici cezaları %27,83 artıyor",
+  spot: "Ticaret Bakanlığı, tüketici hakem heyetlerinin görevli olduğu uyuşmazlık sınırını 186 bin TL'den 237 bin TL'ye çıkardı ve 2027'de uygulanacak tüketici mevzuatı cezalarını belirledi. Tutarlar %27,83 yeniden değerleme oranıyla artırıldı; 1 Ocak 2027'de uygulanmaya başlayacak.",
+  key: { old: "186.000 TL", neu: "237.000 TL", ks: "Tüketici hakem heyetlerinin görevli olduğu uyuşmazlık sınırı" },
+  body: [
+    "Üç tebliğ 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Değeri 237 bin TL'nin altındaki tüketici uyuşmazlıklarında il ve ilçe tüketici hakem heyetleri görevli olacak. Tüketici, ikamet ettiği ya da işlemin yapıldığı yerdeki heyete başvurabiliyor; heyet bulunmayan ilçelerde başvurular kaymakamlıklara yapılıyor.",
+    "6502 sayılı Kanun'a göre 2027'de uygulanacak idari para cezaları da %27,83 artırıldı. Endeks24'ün aktardığına göre malı süresinde teslim etmeme ya da monte etmeme cezası işlem başına 3.973 TL'den 5.078 TL'ye çıktı; satıştan kaçınmada ceza ürün bedelinin %10'u, ancak 5.078 TL'den az olamıyor.",
+    "İş Yeri Dışında Kurulan Sözleşmeler Yönetmeliği'ndeki parasal sınır da 400 TL oldu; bedeli bu tutarı aşmayan satışlara ilişkin sözleşmelere yönetmelik hükümleri uygulanmayacak."
+  ],
+  who: ["Perakendeciler ve e-ticaret firmaları", "Satıcı ve sağlayıcılar", "Tüketiciler"],
+  todo: ["1 Ocak 2027'den itibaren tüketici uyuşmazlıklarında 237 bin TL hakem heyeti sınırını dikkate alın"],
+  dates: [["2026-12-25", "Yayım"], ["2027-01-01", "Yeni sınırların ve cezaların uygulanması"]],
+  src: [["Foreks, 25.12.2026", "https://www.foreks.com/haber/detay/6b2dd70b02cc4f6e734a8843/PICNEWS/tr/tuketici-hakem-heyetlerine-basvuru-siniri-237-bin-tl-ye-yukseltildi-25-12-26/"], ["Endeks24, 25.12.2026", "https://www.endeks24.com/tuketici-hakem-heyetine-basvuru-siniri-yilbasinda-237-bin-liraya-cikiyor"], ["Alomaliye, 2027 tüketici cezaları tebliği", "https://www.alomaliye.com/2026/12/25/2027-yilinda-tuketici-kanununa-gore-uygulanacak-idari-para-cezalari/"], ["Alomaliye, iş yeri dışında kurulan sözleşmelerde parasal sınır", "https://www.alomaliye.com/2026/12/25/2027-yili-is-yeri-disinda-kurulan-sozlesmeler-parasal-sinirin-artirilmasi/"]] },
+
+{ id: "tehlikeli-madde-tup-gaz-sigorta-teminatlari-2027", d: "2026-12-25", kind: "m", cat: ["depolama", "lojistik", "finans"], imp: "yuk",
+  kurum: "SEDDK", tur: "Tarife ve talimat değişikliği", rg: "33471", yur: "1 Ocak 2027",
+  title: "Tehlikeli madde ve tüp gaz zorunlu sigortasında teminatlar yenilendi; her yıl TÜFE ile artacak",
+  spot: "SEDDK, tehlikeli madde ve tehlikeli atıkların üretimi, depolanması, taşınması ve kullanımına ilişkin zorunlu mali sorumluluk sigortası ile tüp gaz zorunlu sigortasının asgari teminat tablolarını yeniden düzenledi. Tüp gazda kaza başına bedeni teminat 11.375.000 TL oldu; değişiklik 1 Ocak 2027'de yürürlüğe giriyor.",
+  key: { kv: "11.375.000 TL", ks: "Tüp gaz sigortasında kaza başına tedavi, sakatlık ve ölüm teminatı" },
+  body: [
+    "Tarife ve talimat değişikliği 25 Aralık tarihli, 33471 sayılı Resmî Gazete'de yayımlandı. Tehlikeli maddeler ve tehlikeli atık zorunlu mali sorumluluk sigortası ile tüp gaz zorunlu mali sorumluluk sigortasındaki asgari teminat tabloları yeniden düzenlendi; tarife ve talimatın eki yürürlükten kaldırıldı.",
+    "Tüp gaz sigortasında maddi zararlar için kaza başına teminat 1.950.000 TL; tedavi giderleri, daimi sakatlık ve ölüm için kişi başına 2.275.000 TL, kaza başına 11.375.000 TL oldu.",
+    "Teminat tutarları ile satış hasılatı ve kullanım tutarları bundan sonra her yıl TÜİK'in aralıkta açıkladığı yıllık TÜFE oranında artırılacak. Oran sıfırın altında kalırsa sıfır esas alınacak; tutarlar bin TL'nin katlarına yuvarlanacak."
+  ],
+  tbl: { cap: "Tüp gaz zorunlu sigortasında 2027 asgari teminatları", h: ["Teminat", "Tutar"], r: [["Maddi zararlar, kaza başına", "1.950.000 TL"], ["Tedavi, daimi sakatlık ve ölüm, kişi başına", "2.275.000 TL"], ["Tedavi, daimi sakatlık ve ölüm, kaza başına", "11.375.000 TL"]] },
+  who: ["Tehlikeli madde üreten, depolayan, taşıyan ve kullanan işletmeler", "Tüp gaz sektöründeki işletmeler", "Sigorta şirketleri ve acenteler"],
+  todo: ["1 Ocak 2027'den sonra düzenlenecek poliçelerde teminat tutarlarını yeni asgari tablolara göre kontrol edin"],
+  dates: [["2026-12-25", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Ekonomim, 25.12.2026", "https://www.ekonomim.com/sektorler/sigortacilik/seddkdan-zorunlu-sorumluluk-sigortalarina-iliskin-yeni-duzenleme-haberi-939700"], ["Alomaliye, tarife ve talimat metni, 25.12.2026", "https://www.alomaliye.com/2026/12/25/tehlikeli-maddeler-sigortasi-tarife-ve-talimatinda-degisiklik/"], ["Türkiye'de İş Dünyası, 25.12.2026", "https://turkiyedeisdunyasi.com/ekonomi/tup-gaz-ve-tehlikeli-madde-sigortasinda-limitler-artti-28997"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -2766,20 +2860,18 @@ const ITEMS = [
 ];
 
 const LEAD = "asgari-ucret-2027-36521";
-const TOP = ["kredi-karti-faiz-esikleri-2027", "imalat-sgk-prim-indirimi-2027-uzatma", "cevre-kanunu-idari-para-cezalari-2027", "eft-havale-ucretleri-2027"];
+const TOP = ["imalat-sgk-prim-indirimi-2027-uzatma", "ikinci-el-arac-4-ay-km-sarti-kaldirildi", "bddk-kredi-karti-limit-azaltimi-kaldirildi", "cevre-kanunu-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "birlesik-krallik-sta-elektrikli-arac-mense";
-const ARCHIVE_PICKS = ["reeskont-avans-faizi-aralik-2026", "bddk-kredi-yapilandirma-48-ay", "yazar-kasa-e-belge-kagit-cikti", "kapikoy-esendere-on-beyan"];
+const ARCHIVE_PICKS = ["kredi-karti-faiz-esikleri-2027", "eft-havale-ucretleri-2027", "gekap-2027-tutarlari", "ab-moah-azami-seviyeleri-2027"];
 
 const TILES = [
   { id: "asgari-ucret-2027-36521", c: "muhasebe", v: "36.521 TL", old: "28.075", l: "2027 net asgari ücret; brüt 42.966 TL, artış yaklaşık %30" },
   { id: "taksi-kdv-hasilat-esasli-yuzde-1-5", c: "vergi", v: "%1,5", l: "Taksi hasılatına KDV'de hasılat esaslı oran; 2027'den itibaren" },
-  { id: "gekap-2027-tutarlari", c: "denetim", v: "1,30 TL", old: "1 TL", l: "Plastik poşet başına 2027 geri kazanım payı; artış %27,83" },
+  { id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi", c: "denetim", v: "4 ay", old: "6 ay", l: "İkinci el araçta satış için bekleme; 6 bin km şartı kalktı" },
   { id: "gumruk-laboratuvari-tahlil-ucretleri-2027", c: "gumruk", v: "2.970 TL", old: "2.330", l: "Gümrük laboratuvarında ikinci tahlil, numune başına (2027)" }
 ];
 
 const DATES = [
-  { d: "2026-11-24", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 24–26 Kasım, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-24-25-26-kasim-2026" },
-  { d: "2026-11-24", t: "UK SKDM seminerleri için kayıt son günü", s: "Form ve sorular yesilekonomi@oaib.org.tr adresine", c: "distic", id: "uk-skdm-seminer" },
   { d: "2026-12-01", t: "Trafik sigortasında Aralık tavanları", s: "Genel %1, taksi, minibüs ve otobüste %3", c: "lojistik", id: "trafik-sigortasi-aralik" },
   { d: "2026-12-01", t: "Borçlu listeleri vergi dairelerinde", s: "1–15 Aralık; GİB sitesinde 16–30 Aralık", c: "vergi", id: "vuk-597-borclu-listesi" },
   { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
@@ -2832,11 +2924,14 @@ const DATES = [
   { d: "2027-01-01", t: "Geri kazanım katılım payları %27,83 artıyor", s: "Plastik poşette 1,30 TL; Tebliğ 2027/1", c: "vergi", id: "gekap-2027-tutarlari" },
   { d: "2027-01-01", t: "Plastik poşetin satış bedeli 1,30 TL oluyor", s: "Vergiler dahil, boyut ve içeriğe bakılmaksızın; zincir mağazalarda alternatif taşıma ekipmanı şartı", c: "denetim", id: "plastik-poset-satis-bedeli-2027" },
   { d: "2027-01-01", t: "AB'de gıdalarda MOAH sınırları uygulanmaya başlıyor", s: "Tüzük (AB) 2026/2695; sert kabuklu meyvede 2 mg/kg", c: "distic", id: "ab-moah-azami-seviyeleri-2027" },
+  { d: "2027-01-01", t: "Tüketici hakem heyeti sınırı 237 bin TL oluyor", s: "Tüketici cezaları %27,83 artıyor; kapıdan satışta sınır 400 TL", c: "denetim", id: "tuketici-hakem-heyeti-siniri-2027" },
+  { d: "2027-01-01", t: "Tehlikeli madde ve tüp gaz zorunlu sigortasında yeni teminatlar", s: "SEDDK; tüp gazda kaza başına bedeni teminat 11.375.000 TL", c: "depolama", id: "tehlikeli-madde-tup-gaz-sigorta-teminatlari-2027" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-13", t: "AB ülkeleri Made in EU görüşmelerine yeniden başlıyor", s: "COREPER I; dönem başkanlığı 1 Ocak'tan itibaren Litvanya'da", c: "distic", id: "made-in-eu-13-ocak-ertelendi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-21", t: "Merkez Bankası 2027'nin ilk faiz kararını açıklıyor", s: "Para Politikası Kurulu toplantısı; karar saat 14.00'te", c: "finans", id: "tcmb-2027-para-politikasi-metni" },
+  { d: "2027-01-25", t: "Gümrüksüz satış mağazalarında elektronik sevk bildirimi başlıyor", s: "Depo ile mağaza ve mağazalar arası sevklerde; gün içi sevklere takip eden iş günü sonuna kadar onay", c: "gumruk", id: "gumruksuz-satis-magazasi-sevk-elektronik-bildirim" },
   { d: "2027-02-01", t: "SGK borçlarında %18 faizli tecil için başvuru ve ilk taksit son günü", s: "SGK Genelgesi 2026/24, 72 aya kadar taksit", c: "muhasebe", id: "sgk-tecil-72-ay-genelge" },
   { d: "2027-02-05", t: "72 aya kadar taksit için başvuru son günü", s: "Tahsilat Genel Tebliği B-21, yıllık %18 tecil faizi", c: "vergi", id: "tahsilat-b21-72-taksit" },
   { d: "2027-02-28", t: "AB hibrit kotasında ilk dönem sona eriyor", s: "Türkiye menşeli hibritlere 56.844 araç", c: "distic", id: "ab-hibrit-otomobil-kotasi" },
@@ -2849,6 +2944,8 @@ const DATES = [
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-06-11", t: "Araç sigortalarında çağrı merkezi ve kayıt sistemi hükümleri yürürlüğe giriyor", s: "SEDDK hasar ve tazminat yönetmeliği; yayımdan 6 ay sonra", c: "finans", id: "motorlu-arac-sigortasi-hasar-tazminat" },
   { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
+  { d: "2027-07-01", t: "İkinci el araçta 4 ay kuralı ve ilan fiyatı sınırı sona eriyor", s: "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik; km şartı kaldırıldı", c: "denetim", id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi" },
+  { d: "2027-07-01", t: "Bankalara kart limitlerinde gelir teyidi altyapısı için tanınan süre doluyor", s: "BDDK Kararı 11628; kullanılmayan limitlerin azaltılması kaldırıldı", c: "finans", id: "bddk-kredi-karti-limit-azaltimi-kaldirildi" },
   { d: "2027-12-31", t: "İmalatta 5 puanlık SGK prim indiriminin son günü", s: "12145 sayılı Karar; diğer sektörlerde indirim 2 puan", c: "muhasebe", id: "imalat-sgk-prim-indirimi-2027-uzatma" },
   { d: "2027-12-31", t: "Prim borcu olan Bağ-Kur'lulara devlet hastanelerinde sağlık hizmetinin son günü", s: "12142 sayılı Karar; özel ve vakıf hastaneleri kapsam dışında", c: "muhasebe", id: "bagkur-gss-prim-borcu-saglik-2027" },
   { d: "2027-12-31", t: "Konaklama vergisinde %1 oranının son günü", s: "12059 sayılı Kararla 2027 sonuna uzatıldı", c: "vergi", id: "konaklama-vergisi-2027" },
@@ -2866,8 +2963,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "23 Aralık kapanışı; kur ve altın Bloomberg HT, BIST 100 CNBC-e",
-  items: [["USD/TRY", "51,49"], ["EUR/TRY", "55,14"], ["Gram altın", "5.921 TL"], ["BIST 100", "10.949,43", "23 Aralık kapanışı, %0,18 artış"]]
+  asof: "24 Aralık kapanışı; kur ve altın Bloomberg HT, BIST 100 CNBC-e",
+  items: [["USD/TRY", "51,63"], ["EUR/TRY", "55,33"], ["Gram altın", "6.053 TL"], ["BIST 100", "11.094,44", "24 Aralık kapanışı, %1,32 artış"]]
 };
 
 const SOURCES = [
