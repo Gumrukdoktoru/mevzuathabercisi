@@ -363,11 +363,6 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 .todo input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--c);flex:none}
 .todo input:checked + span{color:var(--ink-3);text-decoration:line-through}
 .prog{font:500 14px var(--sans);color:var(--ink-3);margin:6px 0 0}
-.srclist{list-style:none;margin:0;padding:0;font-family:var(--sans)}
-.srclist a{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--rule);text-decoration:none;font-size:15px;font-weight:600}
-.srclist li:first-child a{border-top:0}
-.srclist a:hover{text-decoration:underline}
-.srclist .ic{width:16px;height:16px;color:var(--ink-3)}
 .aside{display:flex;flex-direction:column;gap:26px}
 @media (min-width:981px){.aside{position:sticky;top:70px;align-self:start}}
 .abox h3{margin:0 0 8px;font:700 15px var(--sans);border-bottom:2px solid var(--ink);padding-bottom:8px}
@@ -399,18 +394,6 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px}
 .dgrid .dl a{grid-template-columns:58px minmax(0,1fr);padding:14px 0}
 .dgrid .dl li:first-child a{border-top:1px solid var(--rule-2)}
-
-/* kaynaklar */
-.grp{font:700 18px var(--serif);margin:30px 0 10px}
-.srcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 28px}
-.src{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);text-decoration:none}
-.src:hover b{text-decoration:underline}
-.mono{width:40px;height:40px;border-radius:4px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12.5px;flex:none}
-:root[data-theme="dark"] .mono{background:var(--soft-2)}
-.src b{display:block;font-size:15px}
-.src .sd{display:block;font-size:13px;color:var(--ink-3)}
-.dots{display:flex;gap:4px;margin-top:4px}
-.dots i{width:7px;height:7px;border-radius:2px;background:var(--c)}
 
 /* alt bilgi */
 .foot{margin-top:clamp(56px,7vw,90px);background:var(--stripe) top/100% 4px no-repeat,var(--soft);padding:40px 0 34px;font-size:14px;color:var(--ink-2)}
@@ -802,7 +785,7 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
 <nav class="catnav" aria-label="Ana menü"><div class="wrap" id="catnav"></div></nav>
 <div class="ticker" id="ticker" role="region" aria-label="Son gelişmeler ve piyasa kapanışları"></div>
 
-<main id="icerik" tabindex="-1"><noscript><div class="wrap" style="padding-top:32px;padding-bottom:32px"><p>Haberlerin tamamı <a href="/haberler/">haber arşivinde</a>: gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim alanlarındaki mevzuat değişiklikleri, kaynak bağlantılarıyla.</p></div></noscript></main>
+<main id="icerik" tabindex="-1"><noscript><div class="wrap" style="padding-top:32px;padding-bottom:32px"><p>Haberlerin tamamı <a href="/haberler/">haber arşivinde</a>: gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim alanlarındaki mevzuat değişiklikleri.</p></div></noscript></main>
 
 <footer class="foot"><div class="wrap">
   <div class="kunye">
@@ -812,8 +795,8 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
   <div class="cols">
     <div><span class="wm">Mevzuat Habercisi</span><p>Gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişiklikleri her sabah sade bir dille özetler.</p></div>
     <div><h4>Alanlar</h4><ul id="fcats"></ul></div>
-    <div><h4>Sayfalar</h4><ul><li><a href="#ana">Ana sayfa</a></li><li><a href="#bu-hafta">Son 7 gün</a></li><li><a href="#haberler">Tüm haberler</a></li><li><a href="#takvim">Takvim</a></li><li><a href="#kaynaklar">Kaynaklar</a></li></ul></div>
-    <div><h4>Bilgi</h4><ul><li>Her sabah güncellenir</li><li>Kaynak bağlantıları her haberin sonunda</li><li><a href="/haberler/">Haber arşivi</a></li><li><a href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></li></ul></div>
+    <div><h4>Sayfalar</h4><ul><li><a href="#ana">Ana sayfa</a></li><li><a href="#bu-hafta">Son 7 gün</a></li><li><a href="#haberler">Tüm haberler</a></li><li><a href="#takvim">Takvim</a></li></ul></div>
+    <div><h4>Bilgi</h4><ul><li>Her sabah güncellenir</li><li><a href="/haberler/">Haber arşivi</a></li><li><a href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></li></ul></div>
   </div>
   <p class="fine">Özetler bilgilendirme amaçlıdır; işlemlerde Resmî Gazete ve kurumun yayımladığı metni esas alın. mevzuathabercin.com</p>
 </div></footer>

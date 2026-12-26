@@ -20,7 +20,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Dış kütüphane, çerçeve, derleme adımı veya CDN yok. Site düz HTML, CSS ve JavaScript'tir; dosyalar olduğu gibi yayınlanır.
 - Harici kaynaktan yazı tipi, görsel ya da betik yüklenmez. Görseller SVG olarak koda gömülür veya depoya eklenir.
 - Tarayıcı depolaması (`localStorage`, `sessionStorage`) yalnızca `try/catch` içinde kullanılır.
-- Gezinme hash ile çalışır: `#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaynaklar`. Bu adresler korunmalıdır.
+- Gezinme hash ile çalışır: `#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaynaklar`. Bu adresler korunmalıdır; `#kaynaklar` artık ana sayfayı açar.
 
 ## Tasarım ilkeleri
 
@@ -38,6 +38,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). § işaretli mühür yalnızca tarayıcı sekmesi simgesidir.
 - Şablon izlerinden kaçının: bağlantı metinlerine ok (→) eklemeyin, bilgileri orta nokta (·) ile birleştirmeyin, başlıklara büyük harfli etiket koymayın.
 - Mevzuat metinleri fıkra numarasıyla ("Md. 3/2" gibi) gösterilmez.
+- Kaynaklar bölümü sitede hiçbir yerde gösterilmez: üst menüde, alt bilgide, haber sayfalarında ve `araclar/seo.js`'in ürettiği sayfalarda kaynak listesi, kaynak ağı sayfası ya da “Kaynakları gör” düğmesi yoktur. Kaynak bağlantıları yalnızca doğrulama için `js/data.js` içindeki `src` ve `SOURCES` alanlarında tutulur.
 - Telefonda (390 px) yatay taşma olmamalı; klavyeyle gezinme ve odak görünürlüğü korunmalı; `prefers-reduced-motion` dikkate alınmalı.
 
 ## İçerik kuralları (haber eklenecekse)
