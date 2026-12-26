@@ -128,10 +128,6 @@ function chartHTML(ch) {
     '<div class="gplot">' + ch.rows.map(r => '<div class="ggrp"><span class="gb a" style="height:' + (r[1] / mx * 100) + '%" title="' + r[0] + " sonu, " + esc(ch.a) + ": " + pc(r[1]) + '"><span>' + pc(r[1]) + '</span></span><span class="gb b" style="height:' + (r[2] / mx * 100) + '%" title="' + r[0] + " sonu, " + esc(ch.b) + ": " + pc(r[2]) + '"><span>' + pc(r[2]) + "</span></span></div>").join("") + "</div>" +
     '<div class="gx">' + ch.rows.map(r => "<span>" + r[0] + " sonu</span>").join("") + "</div></div>";
 }
-function srcGrid(groups) {
-  return groups.map(g => '<h2 class="grp">' + esc(g.g) + '</h2><div class="srcs">' + g.items.map(s =>
-    '<a class="src" href="' + esc(s[3]) + '" target="_blank" rel="noopener"><span class="mono">' + esc(s[0]) + '</span><span><b>' + esc(s[1]) + '</b><span class="sd">' + esc(s[2]) + '</span><span class="dots" aria-label="Takip edilen alanlar: ' + s[4].map(k => CAT[k] ? CAT[k].ad : k).join(", ") + '">' + s[4].map(k => '<i style="--c:' + cv(k) + '"></i>').join("") + "</span></span></a>").join("") + "</div>").join("");
-}
 function contact() {
   return '<div class="nl"><div><h3>Gözden kaçan bir düzenleme mi var?</h3><p>Duyurmamızı istediğiniz mevzuat değişikliğini ya da düzeltmenizi yazın.</p></div><a class="cta" href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></div>';
 }
@@ -371,7 +367,7 @@ function pageArticle(id) {
       '<header class="ahead"><div class="tags">' + x.cat.map(c => '<a class="kick" style="--c:' + cv(c) + '" href="#kategori-' + c + '">' + esc(CAT[c].ad) + "</a>").join("") + impP(x) + (isNew(x) ? '<span class="new">Yeni</span>' : "") + "</div>" +
         "<h1>" + esc(x.title) + '</h1><p class="spot">' + esc(x.spot) + "</p></header>" +
       '<div class="ameta"><span>Yayım <b>' + fD(x.d) + "</b></span><span>Kurum <b>" + esc(x.kurum) + "</b></span>" +
-        '<div class="article-actions"><button type="button" id="sources-jump">Kaynakları gör</button><button type="button" id="copy">' + ic("link") + "Bağlantıyı kopyala</button></div></div>" +
+        '<div class="article-actions"><button type="button" id="copy">' + ic("link") + "Bağlantıyı kopyala</button></div></div>" +
       '<figure class="hero-img"><span class="img">' + visual(x, k, true) + badge(x) + "</span><figcaption>" + (GRS.asil(x, k) ? "Yapay zekâ ile oluşturulmuş temsili görsel." : "Temsili çizim.") + "</figcaption></figure>" +
       '<div class="prose' + (/^[A-Za-zÇĞİÖŞÜçğıöşü]/.test(x.body[0]) ? "" : " nodc") + '">' +
         "<h2>" + (x.kind === "g" ? "Ayrıntılar" : "Ne değişti?") + "</h2>" + x.body.map(p => "<p>" + esc(p) + "</p>").join("") +
@@ -379,7 +375,6 @@ function pageArticle(id) {
         (x.warn ? '<div class="warn">' + ic("alert") + "<div><b>Dikkat</b>" + esc(x.warn) + "</div></div>" : "") +
         "<h2>Kimleri etkiliyor?</h2>" + '<div class="who">' + x.who.map(w => "<span>" + ic("user") + esc(w) + "</span>").join("") + "</div>" +
         (x.todo && x.todo.length ? '<h2>Ne yapmalısınız?</h2><ul class="todo" id="todo">' + x.todo.map((t, i) => '<li><label><input type="checkbox" data-i="' + i + '"><span>' + esc(t) + "</span></label></li>").join("") + '</ul><p class="prog" id="prog">' + x.todo.length + " adımdan 0 tamamlandı.</p>" : "") +
-        '<h2 id="article-sources" tabindex="-1">Kaynaklar</h2><ul class="srclist">' + x.src.map(s => '<li><a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + ic("ext") + esc(s[0]) + '<span class="sr"> (yeni sekmede açılır)</span></a></li>').join("") + "</ul>" +
       "</div></div>" +
       '<aside class="aside" aria-label="Haber künyesi"><div class="abox"><h3>Künye</h3><dl class="kv"><dt>Kurum</dt><dd>' + esc(x.kurum) + "</dd><dt>Tür</dt><dd>" + esc(x.tur) + "</dd><dt>Yayım</dt><dd>" + fD(x.d) + "</dd>" + (x.rg ? "<dt>Resmî Gazete</dt><dd>Sayı " + esc(x.rg) + "</dd>" : "") + "<dt>" + (x.kind === "g" ? "Tarih" : "Yürürlük") + "</dt><dd>" + esc(x.yur) + "</dd><dt>Etki</dt><dd>" + (x.kind === "g" ? "Ekonomi gündemi" : M.IMP[x.imp]) + "</dd></dl></div>" +
         (tl ? '<div class="abox"><h3>Önemli tarihler</h3><ul class="tl">' + tl + "</ul></div>" : "") +
@@ -399,11 +394,6 @@ function pageTakvim() {
     Object.keys(months).map(m => '<section class="blk wrap">' + sech(m, months[m].length + " tarih") + '<ul class="dl dgrid">' + months[m].map(x => dlItem(x, true)).join("") + "</ul></section>").join("");
 }
 
-function pageKaynak() {
-  return '<section class="phead wrap">' + crumb([["Kaynaklar"]]) + '<h1><span class="cb"></span>Kaynak ağı</h1><p class="lede">Haberler bu resmî kaynaklardan ve meslek kuruluşlarından derlenir. Renkli işaretler, kaynağın hangi alanlar için tarandığını gösterir.</p><div class="hr"></div></section>' +
-    '<section class="wrap">' + srcGrid(M.SOURCES) + "</section>";
-}
-
 /* ── çerçeve: üst şerit, menü, alt bilgi ── */
 const NAVN = { muhasebe: "Muhasebe ve SGK", lojistik: "Lojistik", denetim: "Denetim" };
 function frame() {
@@ -411,7 +401,7 @@ function frame() {
   $("#tbrg").innerHTML = '<i aria-hidden="true"></i>Resmî Gazete ' + esc(rgNo(LASTDAY));
   ticker();
   const links = M.CATS.map(c => '<a href="#kategori-' + c.k + '" data-r="kategori-' + c.k + '" style="--c:' + cv(c.k) + '"><i aria-hidden="true"></i>' + esc(NAVN[c.k] || c.ad) + '</a>').join("");
-  const extra = '<a href="#takvim" data-r="takvim">Takvim</a><a href="#kaynaklar" data-r="kaynaklar">Kaynaklar</a>';
+  const extra = '<a href="#takvim" data-r="takvim">Takvim</a>';
   $("#catnav").innerHTML = '<a href="#ana" data-r="ana">Ana sayfa</a><a href="#haberler" data-r="haberler">Tüm haberler</a><a href="#bu-hafta" data-r="bu-hafta">Son 7 gün</a>' +
     '<span class="nav-topics">' + M.CATS.filter(c => ["gumruk", "distic", "vergi"].includes(c.k)).map(c => '<a href="#kategori-' + c.k + '" data-r="kategori-' + c.k + '">' + esc(c.ad) + '</a>').join("") + '</span><span class="nav-extra">' + extra + '</span><details class="areas"><summary><span class="wide-label">Haber alanları</span><span class="narrow-label">Menü</span></summary>' +
     '<div class="areas-panel">' + links + '<div class="mobile-links">' + extra + '</div></div></details>';
@@ -509,7 +499,8 @@ function initMotion(root) {
 function route() {
   let h = (location.hash || "#ana").slice(1);
   if (h === "hafta") h = "bu-hafta";
-  if (["takvim", "kaynaklar", "haberler", "bu-hafta", "ana"].indexOf(h) >= 0) return { r: h };
+  /* Kaynaklar bölümü sitede gösterilmiyor; eski #kaynaklar adresi ana sayfayı açar. */
+  if (["takvim", "haberler", "bu-hafta", "ana"].indexOf(h) >= 0) return { r: h };
   if (h.indexOf("haber-") === 0 && byId[h.slice(6)]) return { r: "haber", id: h.slice(6) };
   if (h.indexOf("kategori-") === 0 && CAT[h.slice(9)]) return { r: "kategori", k: h.slice(9) };
   return { r: "ana" };
@@ -524,7 +515,6 @@ function render(keepScroll) {
   if (R.r === "bu-hafta") { html = pageWeek(); title = "Son 7 gün, " + M.WEEK.label + " | Mevzuat Habercisi"; }
   else if (R.r === "haberler") { html = pageList(); title = "Tüm haberler | Mevzuat Habercisi"; }
   else if (R.r === "takvim") { html = pageTakvim(); title = "Yaklaşan tarihler | Mevzuat Habercisi"; }
-  else if (R.r === "kaynaklar") { html = pageKaynak(); title = "Kaynak ağı | Mevzuat Habercisi"; }
   else if (R.r === "kategori") { html = pageCat(R.k); title = CAT[R.k].ad + " haberleri | Mevzuat Habercisi"; }
   else if (R.r === "haber") { html = pageArticle(R.id); title = byId[R.id].title + " | Mevzuat Habercisi"; }
   else { html = pageHome(); title = "Mevzuat Habercisi | Gümrük, dış ticaret, vergi ve finansman mevzuatı"; }
@@ -558,12 +548,6 @@ function wire(R) {
   $$(".fbtn[data-list]").forEach(b => b.addEventListener("click", () => { state.list = b.getAttribute("data-list"); render(true); }));
   const cq = $("#clearq");
   if (cq) cq.addEventListener("click", e => { e.preventDefault(); state.q = ""; state.list = "all"; $("#q").value = ""; render(true); });
-  const sources = $("#sources-jump");
-  if (sources) sources.addEventListener("click", () => {
-    const heading = $("#article-sources");
-    heading.focus({ preventScroll: true });
-    heading.scrollIntoView({ block: "start" });
-  });
   const cp = $("#copy");
   /* Paylaşılan bağlantı, arama motorlarının da okuduğu kalıcı haber sayfasıdır (araclar/seo.js üretir;
      sayfası henüz üretilmemiş bir haberde 404.html etkileşimli görünüme yönlendirir). */

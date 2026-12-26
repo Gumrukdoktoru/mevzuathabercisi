@@ -166,7 +166,6 @@ function haberSayfasi(x) {
   if (x.warn) h += '<div class="warn"><h2>Dikkat</h2><p>' + esc(x.warn) + "</p></div>\n";
   if (x.dates && x.dates.length) h += "<h2>Tarihler</h2>\n<dl class=\"kv\">" + x.dates.map(d => '<dt><time datetime="' + esc(d[0]) + '">' + esc(fDx(d[0])) + "</time></dt><dd>" + esc(d[1]) + "</dd>").join("") + "</dl>\n";
   h += "<h2>Künye</h2>\n<dl class=\"kv\">" + kv.map(r => "<dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd>").join("") + "</dl>\n";
-  h += "<h2>Kaynaklar</h2>\n<ul class=\"l src\">" + (x.src || []).map(s => '<li><a href="' + esc(s[1]) + '" rel="noopener" target="_blank">' + esc(s[0]) + "</a></li>").join("") + "</ul>\n";
   h += '<p class="live">Bu haberi yapılacaklar listesi ve son 7 günün panosuyla birlikte <a href="/#haber-' + x.id + '">sitenin etkileşimli görünümünde açın</a>.</p>\n';
   h += "</article>\n";
   h += '<aside class="rel" style="--c:var(--c-' + k + ')"><h2>' + esc(CAT[k]) + " alanında diğer haberler</h2><ul>" +
@@ -206,7 +205,7 @@ function alanSayfasi(k) {
 }
 function arsivSayfasi() {
   const url = SITE + "/haberler/", title = "Tüm mevzuat haberleri: gümrük, dış ticaret, vergi ve finansman | " + AD;
-  const desc = "Gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişikliklerin tam arşivi; her haberde kaynak bağlantısı.";
+  const desc = "Gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişikliklerin tam arşivi.";
   let h = head({ title, ogTitle: "Tüm mevzuat haberleri", desc, url, img: { url: SITE + "/media/poster.jpg", w: 1280, h: 720 }, ld: [listeLd("Tüm haberler", url, ALL), Object.assign({ "@context": "https://schema.org" }, crumbsLd([["Ana sayfa", SITE + "/"], ["Tüm haberler", url]]))] });
   h += mast("haberler");
   h += '<main id="icerik" class="wrap">\n<nav class="crumbs" aria-label="Konum"><a href="/">Ana sayfa</a></nav>\n';
