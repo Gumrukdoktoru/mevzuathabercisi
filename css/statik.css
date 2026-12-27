@@ -81,6 +81,9 @@ ul.l li,ol.l li{margin:0 0 6px}
 .warn{background:#FFF3BF;border-left:4px solid #8A5A00;padding:12px 16px;margin:24px 0}
 .warn h2{margin:0 0 6px;font-size:18px}
 .warn p{margin:0}
+.sonrasi{border-left:3px solid var(--brand);background:#fff;padding:10px 14px;margin:0 0 16px}
+.sonrasi b{display:block;font-size:14px;color:var(--ink-2);font-weight:600}
+.sonrasi a{font-weight:600}
 dl.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;font-size:15px}
 dl.kv dt{color:var(--ink-3)}
 dl.kv dd{margin:0}

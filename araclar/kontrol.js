@@ -16,6 +16,13 @@ M.ITEMS.forEach(x => {
   (x.cat || []).forEach(c => { if (!CAT.has(c)) err.push(x.id + ": kategori geçersiz " + c); });
   if (!Array.isArray(x.src) || !x.src.length || x.src.some(s => !/^https?:\/\//.test(s[1]))) err.push(x.id + ": en az bir kaynak bağlantısı gerekli");
   if ((x.src || []).some(s => /mevzuat\.net/i.test(s.join(" ")))) err.push(x.id + ": mevzuat.net kaynak olarak gösterilmez; asıl kurum duyurusunu ya da metni bağlayın");
+  if (x.sonrasi !== undefined) {
+    const y = M.ITEMS.find(o => o.id === x.sonrasi);
+    if (!y || y === x) err.push(x.id + ": sonrasi bulunamayan id: " + x.sonrasi);
+    else if (y.d < x.d) err.push(x.id + ": sonrasi daha eski bir habere bağlanamaz: " + x.sonrasi);
+    else if (y.sonrasi) err.push(x.id + ": sonrasi en son habere bağlanmalı, " + y.id + " de aşılmış");
+    if ([M.LEAD, M.GUMRUK_LEAD].concat(M.TOP, M.ARCHIVE_PICKS, M.TILES.map(t => t.id)).indexOf(x.id) >= 0) err.push(x.id + ": sonrasi olan haber LEAD, TOP, GUMRUK_LEAD, ARCHIVE_PICKS ya da TILES içinde olamaz");
+  }
   if (x.key && !x.key.ks) warn.push(x.id + ": key.ks boş");
   if (x.tbl && x.tbl.r.some(r => r.length !== x.tbl.h.length)) err.push(x.id + ": tablo satırı sütun sayısıyla uyuşmuyor");
   (x.dates || []).forEach(dd => { if (!isD(dd[0])) err.push(x.id + ": dates biçimi hatalı"); });

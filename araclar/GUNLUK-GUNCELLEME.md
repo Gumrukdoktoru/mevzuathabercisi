@@ -62,8 +62,11 @@ Haber şeması:
   tbl: { cap: "isteğe bağlı", h: ["Sütun", ...], r: [["satır", ...]] },   (isteğe bağlı)
   who: ["Etkilenenler"], todo: ["Yapılacaklar, emir kipiyle"], warn: "isteğe bağlı dikkat notu",
   dates: [["YYYY-AA-GG", "Yayım ve yürürlük"]],
+  sonrasi: "yeni-haberin-idsi",   (isteğe bağlı; aşağıya bakın)
   src: [["Kaynak adı, tarih", "https://..."]] }
 ```
+
+`sonrasi`: Yeni bir haber, sitedeki eski bir haberin sonucunu açıklıyorsa (toplantı bekleniyordu, karar çıktı; taslak görüşteydi, yayımlandı; süre uzatıldı) eski habere `sonrasi: "<yeni haberin id'si>"` ekleyin. Eski haber ana sayfadan ve önerilerden kalkar; sayfası, arşivdeki yeri ve metni durur, üstünde yeni habere yönlendiren bir not çıkar. Her sabah yeni haberleri yazdıktan sonra son 15 günün haberlerine bu gözle bakın. Yalnızca gerçekten geçerliliğini yitiren haberde kullanın; aynı konudaki ayrı bir gelişme için kullanmayın.
 
 - `kind`: `m` = bağlayıcı düzenleme (Resmî Gazete'de yayımlanan kanun, karar, yönetmelik, tebliğ; genelge; GGM yazısı ve talimatı; kurul kararı; Türk ihracatçısını doğrudan bağlayan yabancı ülke önlemi). `d` = kurum duyurusu ve bilgilendirme (sınav sonucu, birlik duyurusu, yabancı ülke soruşturması bildirimi). `g` = ekonomi gündemi (rapor, veri, destek paketi).
 - `imp`: `yuk` yeni yükümlülük ya da maliyet, `usul` usul ve süreç değişikliği, `bilgi` bilgilendirme, `kolay` kolaylık ya da süre uzatımı.
