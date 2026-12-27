@@ -137,7 +137,8 @@ const crumb = parts => '<nav class="crumb" aria-label="Konum"><a href="#ana">Ana
 
 /* ── Bugünün Resmî Gazetesi ── */
 function rgPanel() {
-  const tracked = M.DAYS.slice().reverse().map(d => ({ d: d, items: ALL.filter(x => x.rg && String(x.rg).split(" ")[0] === rgNo(d)) }));
+  const sayida = (x, d) => x.rg && String(x.rg).split(" ")[0] === rgNo(d);
+  const tracked = M.DAYS.slice().reverse().map(d => ({ d: d, items: ALL.filter(x => sayida(x, d) && !asildi(x)) }));
   const today = tracked[0];
   const lastFull = tracked.find(t => t.items.length);
   const groupOf = x => { const t = String(x.tur || ""); if (/cumhurba/i.test(t)) return "Cumhurbaşkanı kararları"; if (/yönetmelik/i.test(t)) return "Yönetmelikler"; if (/tebliğ/i.test(t)) return "Tebliğler"; if (/genelge/i.test(t)) return "Genelgeler"; if (/karar/i.test(t)) return "Kararlar"; return "Diğer düzenlemeler"; };
@@ -149,7 +150,7 @@ function rgPanel() {
   let body;
   const notu = t => today.d.note ? '<details class="rgdet"><summary>' + t + '</summary><p class="rgnote">' + esc(today.d.note) + "</p></details>" : "";
   if (today.items.length) body = list(today.items) + notu("Sayıda başka neler var?");
-  else body = '<p class="rgnone">Bugünkü sayıda takip alanlarına giren düzenleme yok.</p>' +
+  else body = (ALL.some(x => sayida(x, today.d)) ? "" : '<p class="rgnone">Bugünkü sayıda takip alanlarına giren düzenleme yok.</p>') +
     notu("Sayıda neler var?") +
     (lastFull ? '<h3 class="rgh rgprev">Son düzenlemeler: ' + fDm(lastFull.d.d) + ", sayı " + esc(rgNo(lastFull.d)) + "</h3>" + list(lastFull.items.slice(0, 3)) : "");
   return '<section class="rgp" aria-labelledby="rg-h"><div class="rgtop"><span class="rgseal" aria-hidden="true">RG</span><div><h2 id="rg-h">Bugünün Resmî Gazetesi</h2><p>' + fD(today.d.d) + ", " + dayName(today.d.d) + ', <b>sayı ' + esc(rgNo(today.d)) + "</b></p></div></div>" + body +
