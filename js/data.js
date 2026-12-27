@@ -2336,7 +2336,7 @@ const ITEMS = [
   dates: [["2026-12-21", "Duyuru"], ["2026-12-28", "Görüş bildirme son günü"]],
   src: [["GİB duyurusu", "https://www.gib.gov.tr/duyuru-arsivi/guncel/19809"], ["Müşavirler Kulübü, duyuru metni", "https://musavirlerkulubu.com.tr/mevzuat/vergi-usul-kanunu-genel-teblig-taslagi-hakkinda-duyuru-cki30"], ["Müşavirler Kulübü, 507 sıra numaralı Tebliğ taslağı", "https://musavirlerkulubu.com.tr/mevzuat/baskanligimizca-vergi-usul-kanunu-genel-tebliginde-degisiklik-yapilmasina-dair-tebligsira-no507-taslagi-hazirlanmistir-X63kQ"]] },
 
-{ id: "asgari-ucret-2027-ucuncu-toplanti", sonrasi: "asgari-ucret-2027-36521", d: "2026-12-21", kind: "d", cat: ["muhasebe"], imp: "bilgi",
+{ id: "asgari-ucret-2027-ucuncu-toplanti", d: "2026-12-21", kind: "d", cat: ["muhasebe"], imp: "bilgi",
   kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Bakan açıklaması", rg: null, yur: "Ücret henüz belirlenmedi",
   title: "2027 asgari ücreti için üçüncü toplantı bu hafta; günü henüz açıklanmadı",
   spot: "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı 21–25 Aralık haftasında bekleniyor, ancak 21 Aralık itibarıyla gün ve saat duyurulmadı. Bakan Işıkhan, komisyonun yapısı için yeni yılın başında çalıştay yapılacağını söyledi.",
