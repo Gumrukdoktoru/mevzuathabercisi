@@ -248,8 +248,8 @@ function pageHome() {
   const gCount = ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))).length;
   const up = M.DATES.filter(x => until(x.d) >= 0).sort((a, b) => a.d < b.d ? -1 : 1);
   const cats6 = M.CATS.filter(c => c.k !== "gumruk" && c.k !== "distic");
-  const gItems = ALL.filter(x => x.kind === "g");
-  const chartItem = gItems.find(x => x.chart) || ALL.find(x => x.chart);
+  const gItems = ALL.filter(x => x.kind === "g" && !asildi(x));
+  const chartItem = gItems.find(x => x.chart) || ALL.find(x => x.chart && !asildi(x));
   const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(x => x && !used.has(x.id) && !asildi(x));
   archive.forEach(x => used.add(x.id));
   if (chartItem) used.add(chartItem.id);
@@ -275,7 +275,7 @@ function pageHome() {
 
   h += '<section class="blk wrap" aria-label="Haber alanları"><div class="cgrid snap" tabindex="0" role="group" aria-label="Alanlara göre haberler; telefonda yana kaydırılır">' + cats6.map(c => {
     const list = ALL.filter(x => x.cat.includes(c.k)), wk = list.filter(inWeek).length;
-    const top = al(list.filter(x => c0(x) === c.k), 1)[0] || al(list, 1)[0] || list[0];
+    const top = al(list.filter(x => c0(x) === c.k), 1)[0] || al(list, 1)[0] || list.find(x => !asildi(x));
     const rest = al(list, 3);
     return '<div class="csec">' + sech('<a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a>", wk ? "Son 7 günde " + wk + " haber" : "Son 7 günde haber yok; son düzenlemeler", ["#kategori-" + c.k, "Tümü"], cv(c.k)) +
       (top ? stMd(top, { k: c.k, video: true }) + rest.map(x => stSm(x, c.k)).join("") : '<p class="cempty">Bu alanda henüz haber yok.</p>') + "</div>";
