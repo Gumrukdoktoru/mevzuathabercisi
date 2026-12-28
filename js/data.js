@@ -2869,14 +2869,14 @@ const ITEMS = [
   spot: "Gümrükler Genel Müdürlüğü, A.TR Dolaşım Belgesi ile menşe ispat belgelerinin 2027 bedellerini 2026/14 sayılı Genelge ile belirledi. Satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor; onaylanmış ihracatçılar A.TR'de onay bedeli ödemiyor.",
   key: { old: "30 TL", neu: "40 TL", ks: "Belge başına satış bedeli; onay bedeli de aynı tutarda" },
   body: [
-    "24 Aralık 2026 tarihli ve 129807683 sayılı yazıyla duyurulan Genelge, 1 Ocak 2027'den itibaren uygulanacak bedelleri gösteriyor. A.TR Dolaşım Belgesi ve menşe ispat belgelerinde satış bedeli 40 TL, onay bedeli 40 TL.",
+    "129807683 evrak sayılı Genelge, 1 Ocak 2027'den itibaren uygulanacak bedelleri gösteriyor. A.TR Dolaşım Belgesi ve menşe ispat belgelerinde satış bedeli 40 TL, onay bedeli 40 TL.",
     "Onaylanmış ihracatçı yetkisi bulunan firmalar A.TR Dolaşım Belgesi için yalnızca satış bedelini ödeyecek. Diğer firmalar ve gümrük müşavirleri hem satış hem onay bedelini ödeyecek.",
     "2026 bedellerini düzenleyen 2025/15 sayılı Genelge 1 Ocak 2027'de yürürlükten kalkıyor. Bu Genelge'de bedeller 30 TL olarak belirlenmişti."
   ],
   tbl: { cap: "2027 satış ve onay bedelleri", h: ["Belge", "Satış bedeli", "Onay bedeli"], r: [["A.TR, onaylanmış ihracatçılar", "40 TL", "Yok"], ["A.TR, diğer firmalar ve gümrük müşavirleri", "40 TL", "40 TL"], ["Menşe ispat belgeleri", "40 TL", "40 TL"]] },
   who: ["İhracatçılar", "Onaylanmış ihracatçılar", "Gümrük müşavirleri"],
   todo: ["1 Ocak 2027'den itibaren A.TR ve menşe ispat belgesi giderlerinizi yeni bedellerle hesaplayın"],
-  dates: [["2026-12-24", "Genelge tarihi"], ["2026-12-28", "Duyuru"], ["2027-01-01", "Yeni bedellerin uygulanması"]],
+  dates: [["2026-12-28", "Duyuru"], ["2027-01-01", "Yeni bedellerin uygulanması"]],
   src: [["Alomaliye, Genelge 2026/14, 28.12.2026", "https://www.alomaliye.com/2026/12/28/2027-yili-a-tr-dolasim-belgesi-ve-mense-ispat-belgelerinin-satis-ve-onay-bedelleri/"], ["Alomaliye, 2026 bedelleri, Genelge 2025/15", "https://www.alomaliye.com/2025/12/22/2026-a-tr-dolasim-belgesi-ve-mense-belgeleri-ucretleri-belli-oldu/"]] },
 
 { id: "isg-ulusal-politika-belgesi-2027-2031-genelge", d: "2026-12-28", kind: "m", cat: ["muhasebe"], imp: "bilgi",
