@@ -2336,7 +2336,7 @@ const ITEMS = [
   dates: [["2026-12-21", "Duyuru"], ["2026-12-28", "Görüş bildirme son günü"]],
   src: [["GİB duyurusu", "https://www.gib.gov.tr/duyuru-arsivi/guncel/19809"], ["Müşavirler Kulübü, duyuru metni", "https://musavirlerkulubu.com.tr/mevzuat/vergi-usul-kanunu-genel-teblig-taslagi-hakkinda-duyuru-cki30"], ["Müşavirler Kulübü, 507 sıra numaralı Tebliğ taslağı", "https://musavirlerkulubu.com.tr/mevzuat/baskanligimizca-vergi-usul-kanunu-genel-tebliginde-degisiklik-yapilmasina-dair-tebligsira-no507-taslagi-hazirlanmistir-X63kQ"]] },
 
-{ id: "asgari-ucret-2027-ucuncu-toplanti", d: "2026-12-21", kind: "d", cat: ["muhasebe"], imp: "bilgi",
+{ id: "asgari-ucret-2027-ucuncu-toplanti", sonrasi: "asgari-ucret-2027-36521", d: "2026-12-21", kind: "d", cat: ["muhasebe"], imp: "bilgi",
   kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Bakan açıklaması", rg: null, yur: "Ücret henüz belirlenmedi",
   title: "2027 asgari ücreti için üçüncü toplantı bu hafta; günü henüz açıklanmadı",
   spot: "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı 21–25 Aralık haftasında bekleniyor, ancak 21 Aralık itibarıyla gün ve saat duyurulmadı. Bakan Işıkhan, komisyonun yapısı için yeni yılın başında çalıştay yapılacağını söyledi.",
@@ -3111,7 +3111,6 @@ const TILES = [
 const DATES = [
   { d: "2026-12-01", t: "Trafik sigortasında Aralık tavanları", s: "Genel %1, taksi, minibüs ve otobüste %3", c: "lojistik", id: "trafik-sigortasi-aralik" },
   { d: "2026-12-01", t: "Borçlu listeleri vergi dairelerinde", s: "1–15 Aralık; GİB sitesinde 16–30 Aralık", c: "vergi", id: "vuk-597-borclu-listesi" },
-  { d: "2026-12-04", t: "Gümrük Koçu 2027 kayıtları başladı", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2026-12-07", t: "Birleşik Krallık SKDM bilgilendirme toplantıları", s: "Ankara 7 Aralık, İstanbul 8 Aralık", c: "distic", id: "uk-skdm-seminer" },
   { d: "2026-12-09", t: "Asgari Ücret Tespit Komisyonu ilk toplantısı", s: "Çalışma ve Sosyal Güvenlik Bakanlığı duyurusu; asgari ücretin 31 Aralık'a kadar belirlenmesi gerekiyor", c: "muhasebe", u: "https://www.ekonomigazetesi.com/ekonomi/asgari-ucret-tespit-komisyonu-9-aralikta-toplanacak-93582" },
   { d: "2026-12-10", t: "TCMB faiz kararı", s: "Politika faizi %36'da sabit tutuldu; gecelik borç verme faizi %39", c: "finans", id: "tcmb-aralik-2026-faiz-sabit" },
@@ -3132,6 +3131,7 @@ const DATES = [
   { d: "2026-12-31", t: "Taksicilerde hasılat esaslı kazanç için başvuru son günü", s: "2027'den itibaren yararlanmak için; GVK Genel Tebliği 336", c: "vergi", id: "taksi-hasilat-esasli-kazanc" },
   { d: "2026-12-31", t: "Kâğıt envanter defterine dönüşte açılış tasdiki için önerilen son gün", s: "İSMMMO bilgilendirmesi; elektronik envanter 2027'de de isteğe bağlı", c: "muhasebe", id: "envanter-defteri-2027-kagida-donus-tasdik" },
   { d: "2026-12-31", t: "Gümrük idareleri yıl sonu ihracat işlemleri için açık tutuluyor", s: "GGM yazısı; ihracat beyannamelerinin kapatma işlemleri geciktirilmeyecek", c: "gumruk", id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026" },
+  { d: "2027-01-01", t: "Gümrük Koçu 2027 çalışmaları başlıyor; kayıtlar sürüyor", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
   { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
   { d: "2027-01-01", t: "A.TR ve menşe ispat belgelerinde yeni bedeller uygulanıyor", s: "Genelge 2026/14; satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor", c: "gumruk", id: "atr-mense-ispat-belgeleri-bedelleri-2027" },
