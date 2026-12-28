@@ -44,6 +44,10 @@ const inWeek = x => x.d >= M.WEEK.from && x.d <= M.WEEK.to;
 const WEEKM = ALL.filter(x => inWeek(x) && x.kind === "m");
 /* Sonucu başka bir haberde açıklanan haber (veride sonrasi: "<id>") ana sayfada ve önerilerde gösterilmez; sayfası ve arşivdeki yeri durur. */
 const asildi = x => !!(x.sonrasi && byId[x.sonrasi]);
+/* Taze haber: sitenin son güncellendiği gün ve önceki iki gün. Manşet slaytı ve kayan bant yalnızca bunlardan kurulur. */
+const TAZE_GUN = 3;
+const tazeSinir = pd(M.WEEK.to); tazeSinir.setDate(tazeSinir.getDate() - (TAZE_GUN - 1));
+const GUNCEL = ALL.filter(x => !asildi(x)), TAZE = GUNCEL.filter(x => pd(x.d) >= tazeSinir);
 const cv = k => "var(--c-" + k + ")";
 const c0 = x => x.cat[0];
 const LASTDAY = M.DAYS[M.DAYS.length - 1];
@@ -169,7 +173,7 @@ function cine(slides) {
       const k = c0(x), H = i === 0 ? "h1" : "h2";
       return '<article class="cine-slide' + (i === 0 ? " on" : "") + '" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + n + '"' + (i ? ' aria-hidden="true"' : "") + '>' +
         '<a href="' + href(x) + '"' + (i ? ' tabindex="-1"' : "") + '><span class="cover-image kb' + (i % 2) + '" aria-hidden="true">' + media(x, k, i === 0) + "</span>" +
-        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Haftanın manşeti" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
+        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Manşet" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
         "<" + H + ' class="cine-h">' + esc(x.title) + "</" + H + "><p>" + esc(x.spot) + '</p><div class="cover-foot"><time datetime="' + esc(x.d) + '">' + fD(x.d) + "</time><span>Haberi oku</span></div></div></a></article>";
     }).join("") + "</div>" +
     (n > 1 ? '<div class="cine-bars">' + slides.map((x, i) => '<button type="button" class="cine-bar' + (i === 0 ? " on" : "") + '" data-go="' + i + '" aria-label="' + (i + 1) + ". manşet: " + esc(x.title) + '"' + (i === 0 ? ' aria-current="true"' : "") + "><i></i></button>").join("") + "</div>" +
@@ -234,8 +238,10 @@ function initCine() {
 function pageHome() {
   const lead = byId[M.LEAD] || ALL[0];
   const tops = M.TOP.map(id => byId[id]).filter(x => x && x !== lead);
-  const slides = [lead].concat(tops).slice(0, 5);
-  while (slides.length < 5) { const n = ALL.find(x => inWeek(x) && !asildi(x) && slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
+  /* Slayt: taze haberler, yeni gün önde; aynı günde önce günlük güncellemenin seçtikleri, sonra düzenlemeler. Taze haber azsa slayt kısalır ki "Son eklenenler" de yeni kalsın. */
+  const secki = [lead].concat(tops), agir = x => secki.indexOf(x) >= 0 ? 0 : x.kind === "m" ? 1 : x.kind === "g" ? 3 : 2;
+  const slides = TAZE.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : agir(a) - agir(b) || secki.indexOf(a) - secki.indexOf(b) || order.get(a.id) - order.get(b.id)).slice(0, Math.min(5, Math.max(3, TAZE.length - 4)));
+  while (slides.length < 3) { const n = GUNCEL.find(x => slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
   /* Bir haber ana sayfada bir kez görünür: her bölüm, kendinden öncekilerin göstermediği haberleri alır. */
   const used = new Set(slides.map(x => x.id));
   const al = (list, n) => { const r = list.filter(x => !used.has(x.id) && !asildi(x)).slice(0, n); r.forEach(x => used.add(x.id)); return r; };
@@ -243,7 +249,7 @@ function pageHome() {
   if (!gLead || used.has(gLead.id)) gLead = ALL.find(x => x.cat.includes("gumruk") && !used.has(x.id) && !asildi(x));
   if (gLead) used.add(gLead.id);
   const flow = al(ALL, 4);
-  const under = al(WEEKM, 3);
+  const under = al(secki.filter(inWeek).concat(WEEKM), 3);
   while (under.length < 3) { const n = al(ALL, 1); if (!n.length) break; under.push(n[0]); }
   const gList = al(ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))), 5);
   const gCount = ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))).length;
@@ -260,7 +266,7 @@ function pageHome() {
     cine(slides) +
     '<section class="latest"><div class="boxh"><h2>Son eklenenler</h2><a class="more" href="#haberler">Tümü</a></div><ol class="flow">' +
       flow.map(x => '<li><a href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><span class="flow-meta"><span class="k">' + esc(CAT[c0(x)].ad) + '</span><time datetime="' + x.d + '">' + fDs(x.d) + '</time></span><span class="t">' + esc(x.title) + "</span></a></li>").join("") + "</ol></section>" +
-    '<section class="picks"><div class="boxh"><h2>Gündemden</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
+    '<section class="picks"><div class="boxh"><h2>Haftanın öne çıkanları</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
     '<aside class="issue-rail" aria-label="Resmî Gazete ve piyasalar">' + rgPanel() +
       '<section class="mkt" aria-labelledby="mk-h"><h2 id="mk-h">Piyasa kapanışı</h2><dl>' + M.MARKET.items.map(m => "<div><dt>" + esc(m[0]) + "</dt><dd>" + esc(m[1]) + "</dd></div>").join("") + '</dl><p class="mnote">' + esc(M.MARKET.asof) + "</p></section>" +
     "</aside></div></div>";
@@ -443,7 +449,7 @@ function ticker() {
   const el = $("#ticker");
   if (!el) return;
   const mk = M.MARKET.items.map(m => '<span class="tk-m">' + esc(m[0]) + " <b>" + esc(m[1]) + "</b></span>").join("");
-  const news = ALL.filter(x => !asildi(x)).slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i>' + esc(x.title) + "</a>").join("");
+  const news = (TAZE.length > 3 ? TAZE : GUNCEL.slice(0, 4)).slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i><time datetime="' + esc(x.d) + '">' + (until(x.d) === 0 ? "Bugün" : fDs(x.d)) + "</time>" + esc(x.title) + "</a>").join("");
   const group = '<div class="tk-g">' + mk + news + "</div>";
   el.innerHTML = '<div class="wrap tk-wrap"><span class="tk-label">Son gelişmeler</span><div class="tk-view"><div class="tk-track">' + group +
     (RM ? "" : group.replace('<div class="tk-g">', '<div class="tk-g" aria-hidden="true">').replace(/<a /g, '<a tabindex="-1" ')) + "</div></div>" +
