@@ -2,8 +2,8 @@
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-22", to: "2026-12-28", label: "22–28 Aralık 2026", rgCount: 7, kurumCount: 18, srcCount: 84,
-  updated: "28 Aralık 2026, 06:07", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi mali cihazına geçiş süresinin 31 Aralık'a uzatılması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, Çevre Kanunu cezalarının %27,83 artması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, terörizmin finansmanı kapsamında 9 kişi ve 11 kuruluşun malvarlığının dondurulması, 2027 Yunanistan geçiş belgelerinin erken kullanıma açılması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması, YMM karşıt inceleme tutanaklarının elektronik gönderiminin 1 Ocak'ta zorunlu olması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-22", to: "2026-12-28", label: "22–28 Aralık 2026", rgCount: 7, kurumCount: 19, srcCount: 86,
+  updated: "28 Aralık 2026, 17:37", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi mali cihazına geçiş süresinin 31 Aralık'a uzatılması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, Çevre Kanunu cezalarının %27,83 artması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, terörizmin finansmanı kapsamında 9 kişi ve 11 kuruluşun malvarlığının dondurulması, 2027 Yunanistan geçiş belgelerinin erken kullanıma açılması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, YMM karşıt inceleme tutanaklarının elektronik gönderiminin 1 Ocak'ta zorunlu olması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -2863,6 +2863,22 @@ const ITEMS = [
   src: [["Alomaliye, İSMMMO bilgilendirmesi, 26.12.2026", "https://www.alomaliye.com/2026/12/26/2027-yili-envanter-defteri-kullanimina-iliskin-bilgilendirme/"], ["Muhasebe News", "https://www.muhasebenews.com/2027-envanter-defteri-nasil-tutulur-e-envanter-noter-tasdiki-ve-kagida-donus/"]] },
 
 /* ───────── 28 ARALIK ───────── */
+{ id: "atr-mense-ispat-belgeleri-bedelleri-2027", d: "2026-12-28", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
+  kurum: "Gümrükler Genel Müdürlüğü", tur: "Genelge 2026/14", rg: null, yur: "1 Ocak 2027",
+  title: "A.TR ve menşe ispat belgelerinde satış ve onay bedelleri 2027'de 40 TL oluyor",
+  spot: "Gümrükler Genel Müdürlüğü, A.TR Dolaşım Belgesi ile menşe ispat belgelerinin 2027 bedellerini 2026/14 sayılı Genelge ile belirledi. Satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor; onaylanmış ihracatçılar A.TR'de onay bedeli ödemiyor.",
+  key: { old: "30 TL", neu: "40 TL", ks: "Belge başına satış bedeli; onay bedeli de aynı tutarda" },
+  body: [
+    "129807683 evrak sayılı Genelge, 1 Ocak 2027'den itibaren uygulanacak bedelleri gösteriyor. A.TR Dolaşım Belgesi ve menşe ispat belgelerinde satış bedeli 40 TL, onay bedeli 40 TL.",
+    "Onaylanmış ihracatçı yetkisi bulunan firmalar A.TR Dolaşım Belgesi için yalnızca satış bedelini ödeyecek. Diğer firmalar ve gümrük müşavirleri hem satış hem onay bedelini ödeyecek.",
+    "2026 bedellerini düzenleyen 2025/15 sayılı Genelge 1 Ocak 2027'de yürürlükten kalkıyor. Bu Genelge'de bedeller 30 TL olarak belirlenmişti."
+  ],
+  tbl: { cap: "2027 satış ve onay bedelleri", h: ["Belge", "Satış bedeli", "Onay bedeli"], r: [["A.TR, onaylanmış ihracatçılar", "40 TL", "Yok"], ["A.TR, diğer firmalar ve gümrük müşavirleri", "40 TL", "40 TL"], ["Menşe ispat belgeleri", "40 TL", "40 TL"]] },
+  who: ["İhracatçılar", "Onaylanmış ihracatçılar", "Gümrük müşavirleri"],
+  todo: ["1 Ocak 2027'den itibaren A.TR ve menşe ispat belgesi giderlerinizi yeni bedellerle hesaplayın"],
+  dates: [["2026-12-28", "Duyuru"], ["2027-01-01", "Yeni bedellerin uygulanması"]],
+  src: [["Alomaliye, Genelge 2026/14, 28.12.2026", "https://www.alomaliye.com/2026/12/28/2027-yili-a-tr-dolasim-belgesi-ve-mense-ispat-belgelerinin-satis-ve-onay-bedelleri/"], ["Alomaliye, 2026 bedelleri, Genelge 2025/15", "https://www.alomaliye.com/2025/12/22/2026-a-tr-dolasim-belgesi-ve-mense-belgeleri-ucretleri-belli-oldu/"]] },
+
 { id: "isg-ulusal-politika-belgesi-2027-2031-genelge", d: "2026-12-28", kind: "m", cat: ["muhasebe"], imp: "bilgi",
   kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanlığı Genelgesi 2026/17", rg: "33474", yur: "Yayım günü",
   title: "İş sağlığı ve güvenliğinde 2027–2031 ulusal politika belgesi için genelge yayımlandı",
@@ -3118,6 +3134,7 @@ const DATES = [
   { d: "2026-12-31", t: "Gümrük idareleri yıl sonu ihracat işlemleri için açık tutuluyor", s: "GGM yazısı; ihracat beyannamelerinin kapatma işlemleri geciktirilmeyecek", c: "gumruk", id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026" },
   { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
   { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
+  { d: "2027-01-01", t: "A.TR ve menşe ispat belgelerinde yeni bedeller uygulanıyor", s: "Genelge 2026/14; satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor", c: "gumruk", id: "atr-mense-ispat-belgeleri-bedelleri-2027" },
   { d: "2027-01-01", t: "Gümrük laboratuvarlarında 2027 tahlil ücretleri uygulanıyor", s: "Genelge 2026/13; ikinci tahlilde numune başına 2.970 TL", c: "gumruk", id: "gumruk-laboratuvari-tahlil-ucretleri-2027" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
