@@ -35,7 +35,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Ana renk koyu yeşildir (`--brand`), vurgu altın sarısıdır (`--signal`); turuncu ve lacivert yalnızca logolarda ve alan renklerinde görünür.
 - Listelerde etiket azdır: bölüm başlığı alanı söylüyorsa haberin üstünde alan adı yinelenmez; yalnızca “Yükümlülük” ve “Kolaylık” yazılır. Tür ve etki haber sayfasındaki künyededir.
 - Telefonda ana sayfa kısa tutulur: alan bölümleri ve arşiv yana kaydırılır (`.snap`).
-- Manşet slaytı ve kayan bant yalnızca taze haberi gösterir: sitenin son güncellendiği gün ve önceki iki gün (`js/app.js` içinde `TAZE_GUN`). Yeni gün önde gelir; kayan bantta her haberin günü yazar. Haftanın büyük haberi eskidiyse manşette değil, “Haftanın öne çıkanları” bölümünde durur.
+- Manşet slaytı ve kayan bant yalnızca taze haberi gösterir: sitenin son güncellendiği gün ve önceki iki gün (`js/app.js` içinde `TAZE_GUN`). Haber azsa eski haberle tamamlanmaz, daha az öğe görünür. Yeni gün önde gelir; kayan bantta her haberin günü yazar. Haftanın büyük haberi eskidiyse manşette değil, “Haftanın öne çıkanları” bölümünde durur.
 - Sonucu başka bir haberde açıklanan haber (`js/data.js` içinde isteğe bağlı `sonrasi` alanı) ana sayfada ve önerilerde gösterilmez; sayfası ve arşivdeki yeri durur.
 - Takvim sayfası yaklaşan tarihlerle başlar; altı aydan uzak tarihler ve geçenler en altta kapalı durur, aynı güne yığılan tarihlerin ilk altısı görünür.
 - Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). § işaretli mühür yalnızca tarayıcı sekmesi simgesidir.

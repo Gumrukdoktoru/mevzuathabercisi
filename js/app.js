@@ -241,10 +241,10 @@ function pageHome() {
   /* Slayt: taze haberler, yeni gün önde; aynı günde önce günlük güncellemenin seçtikleri, sonra düzenlemeler. Taze haber azsa slayt kısalır ki "Son eklenenler" de yeni kalsın. */
   const secki = [lead].concat(tops), agir = x => secki.indexOf(x) >= 0 ? 0 : x.kind === "m" ? 1 : x.kind === "g" ? 3 : 2;
   const slides = TAZE.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : agir(a) - agir(b) || secki.indexOf(a) - secki.indexOf(b) || order.get(a.id) - order.get(b.id)).slice(0, Math.min(5, Math.max(3, TAZE.length - 4)));
-  while (slides.length < 3) { const n = GUNCEL.find(x => slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
+  if (!slides.length) slides.push(GUNCEL[0]); /* üç gün hiç haber yoksa manşet boş kalmasın */
   /* Bir haber ana sayfada bir kez görünür: her bölüm, kendinden öncekilerin göstermediği haberleri alır. */
   const used = new Set(slides.map(x => x.id));
-  const al = (list, n) => { const r = list.filter(x => !used.has(x.id) && !asildi(x)).slice(0, n); r.forEach(x => used.add(x.id)); return r; };
+  const al = (list, n) => { const r = []; for (const x of list) { if (r.length >= n) break; if (used.has(x.id) || asildi(x)) continue; used.add(x.id); r.push(x); } return r; };
   let gLead = byId[M.GUMRUK_LEAD];
   if (!gLead || used.has(gLead.id)) gLead = ALL.find(x => x.cat.includes("gumruk") && !used.has(x.id) && !asildi(x));
   if (gLead) used.add(gLead.id);
@@ -449,7 +449,7 @@ function ticker() {
   const el = $("#ticker");
   if (!el) return;
   const mk = M.MARKET.items.map(m => '<span class="tk-m">' + esc(m[0]) + " <b>" + esc(m[1]) + "</b></span>").join("");
-  const news = (TAZE.length > 3 ? TAZE : GUNCEL.slice(0, 4)).slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i><time datetime="' + esc(x.d) + '">' + (until(x.d) === 0 ? "Bugün" : fDs(x.d)) + "</time>" + esc(x.title) + "</a>").join("");
+  const news = TAZE.slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i><time datetime="' + esc(x.d) + '">' + (until(x.d) === 0 ? "Bugün" : fDs(x.d)) + "</time>" + esc(x.title) + "</a>").join("");
   const group = '<div class="tk-g">' + mk + news + "</div>";
   el.innerHTML = '<div class="wrap tk-wrap"><span class="tk-label">Son gelişmeler</span><div class="tk-view"><div class="tk-track">' + group +
     (RM ? "" : group.replace('<div class="tk-g">', '<div class="tk-g" aria-hidden="true">').replace(/<a /g, '<a tabindex="-1" ')) + "</div></div>" +
