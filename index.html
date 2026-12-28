@@ -392,8 +392,14 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 
 /* takvim */
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px}
-.dgrid .dl a{grid-template-columns:58px minmax(0,1fr);padding:14px 0}
-.dgrid .dl li:first-child a{border-top:1px solid var(--rule-2)}
+.dgrid li:first-child a{border-top:1px solid var(--rule-2)}
+.tdet{border-top:1px solid var(--rule-2)}
+.tdet summary{cursor:pointer;color:var(--ink);font:600 14.5px/1.5 var(--sans);padding:12px 0}
+.tay{font:600 18px/1.3 var(--serif);margin:20px 0 8px}
+.tdet summary:hover{text-decoration:underline;text-underline-offset:3px}
+.sonrasi{border-left:3px solid var(--brand);background:var(--paper);padding:10px 14px;margin:14px 0 0;font-size:15px;line-height:1.45}
+.sonrasi b{display:block;font-size:13.5px;color:var(--ink-2);font-weight:600}
+.sonrasi a{font-weight:600}
 
 /* alt bilgi */
 .foot{margin-top:clamp(56px,7vw,90px);background:var(--stripe) top/100% 4px no-repeat,var(--soft);padding:40px 0 34px;font-size:14px;color:var(--ink-2)}
@@ -593,6 +599,7 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 .tk-n{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font:600 14px/1.2 var(--serif);color:var(--ink);text-decoration:none}
 .tk-n:hover{text-decoration:underline;text-underline-offset:3px}
 .tk-n i{width:6px;height:6px;border-radius:50%;background:var(--c)}
+.tk-n time{font:500 13px/1.2 var(--sans);color:var(--ink-3)}
 .tk-btn{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--rule-2);background:var(--paper);color:var(--ink-2);display:grid;place-items:center;cursor:pointer}
 .tk-btn .ic{width:14px;height:14px}
 .tk-btn:hover{color:var(--ink);border-color:var(--ink-3)}
@@ -654,7 +661,7 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
 /* Manşet başlığı kısa satırda kalsın */
 .cine .cine-h{font-size:clamp(31px,3.25vw,51px);line-height:1.05}
 
-/* Manşet, yanındaki akış kadar uzar; Gündemden fotoğrafları sağ sütunla dengelenir */
+/* Manşet, yanındaki akış kadar uzar; “Haftanın öne çıkanları” fotoğrafları sağ sütunla dengelenir */
 @media(min-width:941px){
   .edition{align-items:stretch}
   .cine,.cine-track{height:100%}

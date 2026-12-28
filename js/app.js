@@ -42,6 +42,12 @@ const sorted = list => list.slice().sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? 
 const ALL = sorted(M.ITEMS);
 const inWeek = x => x.d >= M.WEEK.from && x.d <= M.WEEK.to;
 const WEEKM = ALL.filter(x => inWeek(x) && x.kind === "m");
+/* Sonucu başka bir haberde açıklanan haber (veride sonrasi: "<id>") ana sayfada ve önerilerde gösterilmez; sayfası ve arşivdeki yeri durur. */
+const asildi = x => !!(x.sonrasi && byId[x.sonrasi]);
+/* Taze haber: sitenin son güncellendiği gün ve önceki iki gün. Manşet slaytı ve kayan bant yalnızca bunlardan kurulur. */
+const TAZE_GUN = 3;
+const tazeSinir = pd(M.WEEK.to); tazeSinir.setDate(tazeSinir.getDate() - (TAZE_GUN - 1));
+const GUNCEL = ALL.filter(x => !asildi(x)), TAZE = GUNCEL.filter(x => pd(x.d) >= tazeSinir);
 const cv = k => "var(--c-" + k + ")";
 const c0 = x => x.cat[0];
 const LASTDAY = M.DAYS[M.DAYS.length - 1];
@@ -135,7 +141,8 @@ const crumb = parts => '<nav class="crumb" aria-label="Konum"><a href="#ana">Ana
 
 /* ── Bugünün Resmî Gazetesi ── */
 function rgPanel() {
-  const tracked = M.DAYS.slice().reverse().map(d => ({ d: d, items: ALL.filter(x => x.rg && String(x.rg).split(" ")[0] === rgNo(d)) }));
+  const sayida = (x, d) => x.rg && String(x.rg).split(" ")[0] === rgNo(d);
+  const tracked = M.DAYS.slice().reverse().map(d => ({ d: d, items: ALL.filter(x => sayida(x, d) && !asildi(x)) }));
   const today = tracked[0];
   const lastFull = tracked.find(t => t.items.length);
   const groupOf = x => { const t = String(x.tur || ""); if (/cumhurba/i.test(t)) return "Cumhurbaşkanı kararları"; if (/yönetmelik/i.test(t)) return "Yönetmelikler"; if (/tebliğ/i.test(t)) return "Tebliğler"; if (/genelge/i.test(t)) return "Genelgeler"; if (/karar/i.test(t)) return "Kararlar"; return "Diğer düzenlemeler"; };
@@ -147,7 +154,7 @@ function rgPanel() {
   let body;
   const notu = t => today.d.note ? '<details class="rgdet"><summary>' + t + '</summary><p class="rgnote">' + esc(today.d.note) + "</p></details>" : "";
   if (today.items.length) body = list(today.items) + notu("Sayıda başka neler var?");
-  else body = '<p class="rgnone">Bugünkü sayıda takip alanlarına giren düzenleme yok.</p>' +
+  else body = (ALL.some(x => sayida(x, today.d)) ? "" : '<p class="rgnone">Bugünkü sayıda takip alanlarına giren düzenleme yok.</p>') +
     notu("Sayıda neler var?") +
     (lastFull ? '<h3 class="rgh rgprev">Son düzenlemeler: ' + fDm(lastFull.d.d) + ", sayı " + esc(rgNo(lastFull.d)) + "</h3>" + list(lastFull.items.slice(0, 3)) : "");
   return '<section class="rgp" aria-labelledby="rg-h"><div class="rgtop"><span class="rgseal" aria-hidden="true">RG</span><div><h2 id="rg-h">Bugünün Resmî Gazetesi</h2><p>' + fD(today.d.d) + ", " + dayName(today.d.d) + ', <b>sayı ' + esc(rgNo(today.d)) + "</b></p></div></div>" + body +
@@ -155,7 +162,7 @@ function rgPanel() {
 }
 
 /* ── sayfalar ── */
-const state = { cat: null, day: null, list: "all", q: "" };
+const state = { cat: null, day: null, tcat: null, list: "all", q: "" };
 
 /* Manşet slaytı: haftanın manşeti ve öne çıkan haberler sırayla geçer. */
 const CINE_MS = 7000;
@@ -166,7 +173,7 @@ function cine(slides) {
       const k = c0(x), H = i === 0 ? "h1" : "h2";
       return '<article class="cine-slide' + (i === 0 ? " on" : "") + '" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + n + '"' + (i ? ' aria-hidden="true"' : "") + '>' +
         '<a href="' + href(x) + '"' + (i ? ' tabindex="-1"' : "") + '><span class="cover-image kb' + (i % 2) + '" aria-hidden="true">' + media(x, k, i === 0) + "</span>" +
-        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Haftanın manşeti" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
+        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Manşet" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
         "<" + H + ' class="cine-h">' + esc(x.title) + "</" + H + "><p>" + esc(x.spot) + '</p><div class="cover-foot"><time datetime="' + esc(x.d) + '">' + fD(x.d) + "</time><span>Haberi oku</span></div></div></a></article>";
     }).join("") + "</div>" +
     (n > 1 ? '<div class="cine-bars">' + slides.map((x, i) => '<button type="button" class="cine-bar' + (i === 0 ? " on" : "") + '" data-go="' + i + '" aria-label="' + (i + 1) + ". manşet: " + esc(x.title) + '"' + (i === 0 ? ' aria-current="true"' : "") + "><i></i></button>").join("") + "</div>" +
@@ -231,24 +238,26 @@ function initCine() {
 function pageHome() {
   const lead = byId[M.LEAD] || ALL[0];
   const tops = M.TOP.map(id => byId[id]).filter(x => x && x !== lead);
-  const slides = [lead].concat(tops).slice(0, 5);
-  while (slides.length < 5) { const n = ALL.find(x => inWeek(x) && slides.indexOf(x) < 0); if (!n) break; slides.push(n); }
+  /* Slayt: taze haberler, yeni gün önde; aynı günde önce günlük güncellemenin seçtikleri, sonra düzenlemeler. Taze haber azsa slayt kısalır ki "Son eklenenler" de yeni kalsın. */
+  const secki = [lead].concat(tops), agir = x => secki.indexOf(x) >= 0 ? 0 : x.kind === "m" ? 1 : x.kind === "g" ? 3 : 2;
+  const slides = TAZE.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : agir(a) - agir(b) || secki.indexOf(a) - secki.indexOf(b) || order.get(a.id) - order.get(b.id)).slice(0, Math.min(5, Math.max(3, TAZE.length - 4)));
+  if (!slides.length) slides.push(GUNCEL[0]); /* üç gün hiç haber yoksa manşet boş kalmasın */
   /* Bir haber ana sayfada bir kez görünür: her bölüm, kendinden öncekilerin göstermediği haberleri alır. */
   const used = new Set(slides.map(x => x.id));
-  const al = (list, n) => { const r = list.filter(x => !used.has(x.id)).slice(0, n); r.forEach(x => used.add(x.id)); return r; };
+  const al = (list, n) => { const r = []; for (const x of list) { if (r.length >= n) break; if (used.has(x.id) || asildi(x)) continue; used.add(x.id); r.push(x); } return r; };
   let gLead = byId[M.GUMRUK_LEAD];
-  if (!gLead || used.has(gLead.id)) gLead = ALL.find(x => x.cat.includes("gumruk") && !used.has(x.id));
+  if (!gLead || used.has(gLead.id)) gLead = ALL.find(x => x.cat.includes("gumruk") && !used.has(x.id) && !asildi(x));
   if (gLead) used.add(gLead.id);
   const flow = al(ALL, 4);
-  const under = al(WEEKM, 3);
+  const under = al(secki.filter(inWeek).concat(WEEKM), 3);
   while (under.length < 3) { const n = al(ALL, 1); if (!n.length) break; under.push(n[0]); }
   const gList = al(ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))), 5);
   const gCount = ALL.filter(x => inWeek(x) && x.kind !== "g" && (x.cat.includes("gumruk") || x.cat.includes("distic"))).length;
   const up = M.DATES.filter(x => until(x.d) >= 0).sort((a, b) => a.d < b.d ? -1 : 1);
   const cats6 = M.CATS.filter(c => c.k !== "gumruk" && c.k !== "distic");
-  const gItems = ALL.filter(x => x.kind === "g");
-  const chartItem = gItems.find(x => x.chart) || ALL.find(x => x.chart);
-  const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(x => x && !used.has(x.id));
+  const gItems = ALL.filter(x => x.kind === "g" && !asildi(x));
+  const chartItem = gItems.find(x => x.chart) || ALL.find(x => x.chart && !asildi(x));
+  const archive = M.ARCHIVE_PICKS.map(id => byId[id]).filter(x => x && !used.has(x.id) && !asildi(x));
   archive.forEach(x => used.add(x.id));
   if (chartItem) used.add(chartItem.id);
   const ecoList = al(gItems, 3);
@@ -257,7 +266,7 @@ function pageHome() {
     cine(slides) +
     '<section class="latest"><div class="boxh"><h2>Son eklenenler</h2><a class="more" href="#haberler">Tümü</a></div><ol class="flow">' +
       flow.map(x => '<li><a href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><span class="flow-meta"><span class="k">' + esc(CAT[c0(x)].ad) + '</span><time datetime="' + x.d + '">' + fDs(x.d) + '</time></span><span class="t">' + esc(x.title) + "</span></a></li>").join("") + "</ol></section>" +
-    '<section class="picks"><div class="boxh"><h2>Gündemden</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
+    '<section class="picks"><div class="boxh"><h2>Haftanın öne çıkanları</h2></div><div class="under">' + under.map(x => stMd(x)).join("") + '</div></section>' +
     '<aside class="issue-rail" aria-label="Resmî Gazete ve piyasalar">' + rgPanel() +
       '<section class="mkt" aria-labelledby="mk-h"><h2 id="mk-h">Piyasa kapanışı</h2><dl>' + M.MARKET.items.map(m => "<div><dt>" + esc(m[0]) + "</dt><dd>" + esc(m[1]) + "</dd></div>").join("") + '</dl><p class="mnote">' + esc(M.MARKET.asof) + "</p></section>" +
     "</aside></div></div>";
@@ -273,7 +282,7 @@ function pageHome() {
 
   h += '<section class="blk wrap" aria-label="Haber alanları"><div class="cgrid snap" tabindex="0" role="group" aria-label="Alanlara göre haberler; telefonda yana kaydırılır">' + cats6.map(c => {
     const list = ALL.filter(x => x.cat.includes(c.k)), wk = list.filter(inWeek).length;
-    const top = al(list.filter(x => c0(x) === c.k), 1)[0] || al(list, 1)[0] || list[0];
+    const top = al(list.filter(x => c0(x) === c.k), 1)[0] || al(list, 1)[0] || list.find(x => !asildi(x));
     const rest = al(list, 3);
     return '<div class="csec">' + sech('<a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a>", wk ? "Son 7 günde " + wk + " haber" : "Son 7 günde haber yok; son düzenlemeler", ["#kategori-" + c.k, "Tümü"], cv(c.k)) +
       (top ? stMd(top, { k: c.k, video: true }) + rest.map(x => stSm(x, c.k)).join("") : '<p class="cempty">Bu alanda henüz haber yok.</p>') + "</div>";
@@ -338,13 +347,14 @@ function pageCat(k) {
   const c = CAT[k];
   const list = ALL.filter(x => x.cat.includes(k));
   const wk = list.filter(inWeek);
+  const guncel = list.filter(x => !asildi(x)), ust = (guncel.length ? guncel : list).slice(0, 4), alt = list.filter(x => ust.indexOf(x) < 0);
   const dts = M.DATES.filter(x => x.c === k && until(x.d) >= 0);
   let h = '<section class="phead wrap" style="--c:' + cv(k) + '">' + crumb([[c.ad]]) + '<h1><span class="cb"></span>' + esc(c.ad) + '</h1><p class="lede">' + list.length + " haber. " + (wk.length ? "Son 7 günde " + wk.length + " gelişme var." : "Son 7 günde bu alanda değişiklik yayımlanmadı; aşağıda son düzenlemeler yer alıyor.") + '</p><div class="hr"></div></section>';
   if (!list.length) return h + '<section class="wrap" style="margin-top:24px"><div class="empty">Bu alanda henüz haber yok.</div></section>';
-  h += '<div class="wrap"><div class="front"><div>' + stLead(list[0], k) + (list.length > 1 ? '<div class="under">' + list.slice(1, 4).map(x => stMd(x, { k: k })).join("") + "</div>" : "") + "</div>" +
+  h += '<div class="wrap"><div class="front"><div>' + stLead(ust[0], k) + (ust.length > 1 ? '<div class="under">' + ust.slice(1).map(x => stMd(x, { k: k })).join("") + "</div>" : "") + "</div>" +
     '<aside class="side">' + (dts.length ? '<section><div class="boxh"><h2>Bu alanda yaklaşan tarihler</h2></div><ul class="dl">' + dts.map(x => dlItem(x)).join("") + "</ul></section>" : "") +
     '<section><div class="boxh"><h2>Diğer alanlar</h2></div><ul class="mini">' + M.CATS.filter(o => o.k !== k).map(o => '<li><a href="#kategori-' + o.k + '" style="font-family:var(--sans);font-size:15px;display:flex;align-items:center;gap:8px"><span style="width:9px;height:9px;border-radius:2px;background:' + cv(o.k) + '"></span>' + esc(o.ad) + "</a></li>").join("") + "</ul></section></aside></div></div>";
-  if (list.length > 4) h += '<section class="blk wrap" style="--c:' + cv(k) + '">' + sech("Daha önceki haberler", "", null, cv(k)) + list.slice(4).map(x => stRow(x, k)).join("") + "</section>";
+  if (alt.length) h += '<section class="blk wrap" style="--c:' + cv(k) + '">' + sech("Daha önceki haberler", "", null, cv(k)) + alt.map(x => stRow(x, k)).join("") + "</section>";
   return h;
 }
 
@@ -352,8 +362,8 @@ function pageArticle(id) {
   const x = byId[id];
   const k = c0(x);
   const idx = ALL.indexOf(x), prev = ALL[idx + 1], next = ALL[idx - 1];
-  const rel = ALL.filter(o => o !== x && o.cat.some(c => x.cat.includes(c))).slice(0, 3);
-  const same = ALL.filter(o => o !== x && o.cat.includes(k) && rel.indexOf(o) < 0).slice(0, 5);
+  const rel = ALL.filter(o => o !== x && !asildi(o) && o.cat.some(c => x.cat.includes(c))).slice(0, 3);
+  const same = ALL.filter(o => o !== x && !asildi(o) && o.cat.includes(k) && rel.indexOf(o) < 0).slice(0, 5);
   const t0 = today();
   let nowMarked = false;
   const tl = (x.dates || []).map(dd => {
@@ -365,7 +375,7 @@ function pageArticle(id) {
   return '<article class="art wrap" style="--c:' + cv(k) + '">' + crumb([[CAT[k].ad, "#kategori-" + k], [x.kind === "g" ? "Ekonomi gündemi" : "Mevzuat"]]) +
     '<div class="agrid"><div>' +
       '<header class="ahead"><div class="tags">' + x.cat.map(c => '<a class="kick" style="--c:' + cv(c) + '" href="#kategori-' + c + '">' + esc(CAT[c].ad) + "</a>").join("") + impP(x) + (isNew(x) ? '<span class="new">Yeni</span>' : "") + "</div>" +
-        "<h1>" + esc(x.title) + '</h1><p class="spot">' + esc(x.spot) + "</p></header>" +
+        "<h1>" + esc(x.title) + '</h1><p class="spot">' + esc(x.spot) + "</p>" + (asildi(x) ? '<p class="sonrasi"><b>Bu haberden sonra sonuç açıklandı</b><a href="' + href(byId[x.sonrasi]) + '">' + esc(byId[x.sonrasi].title) + "</a></p>" : "") + "</header>" +
       '<div class="ameta"><span>Yayım <b>' + fD(x.d) + "</b></span><span>Kurum <b>" + esc(x.kurum) + "</b></span>" +
         '<div class="article-actions"><button type="button" id="copy">' + ic("link") + "Bağlantıyı kopyala</button></div></div>" +
       '<figure class="hero-img"><span class="img">' + visual(x, k, true) + badge(x) + "</span><figcaption>" + (GRS.asil(x, k) ? "Yapay zekâ ile oluşturulmuş temsili görsel." : "Temsili çizim.") + "</figcaption></figure>" +
@@ -387,11 +397,30 @@ function pageArticle(id) {
       "</nav></article>";
 }
 
+/* Takvim: önce yaklaşan tarihler; altı aydan uzak olanlar ve geçenler en altta kapalı durur. Aynı güne sekizden fazla tarih yığılırsa ilk altısı görünür; bir iki tarih için kapalı bölüm açılmaz. */
+const GUNLUK_SINIR = 6, YIGILMA = 8, UZAK_GUN = 180;
 function pageTakvim() {
-  const months = {};
-  M.DATES.slice().sort((a, b) => a.d < b.d ? -1 : 1).forEach(x => { const m = pd(x.d); const key = MON[m.getMonth()] + " " + m.getFullYear(); (months[key] = months[key] || []).push(x); });
+  const f = state.tcat, sira = Object.fromEntries(M.CATS.map((c, i) => [c.k, i]));
+  const hepsi = M.DATES.slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : sira[a.c] - sira[b.c]);
+  const gelen = hepsi.filter(x => until(x.d) >= 0), vis = gelen.filter(x => !f || x.c === f);
+  const gecen = hepsi.filter(x => until(x.d) < 0 && (!f || x.c === f)).reverse();
+  const btn = (k, label, n) => '<button type="button" class="fbtn" data-tcat="' + k + '" aria-pressed="' + ((f || "") === k) + '"' + (k ? ' style="--c:' + cv(k) + '"' : "") + ">" + (k ? "<i></i>" : "") + label + " <small>" + n + "</small></button>";
+  const ul = l => '<ul class="dl dgrid">' + l.map(x => dlItem(x, true)).join("") + "</ul>";
+  const aylar = l => { const r = {}; l.forEach(x => { const m = pd(x.d), key = MON[m.getMonth()] + " " + m.getFullYear(); (r[key] = r[key] || []).push(x); }); return r; };
+  const months = aylar(vis.filter(x => until(x.d) <= UZAK_GUN)), uzakL = vis.filter(x => until(x.d) > UZAK_GUN), uzak = aylar(uzakL);
+  const ay = m => {
+    const gun = {}; months[m].forEach(x => { const g = x.d + (x.ay ? "ay" : ""); (gun[g] = gun[g] || []).push(x); });
+    const ilk = [], fazla = [];
+    Object.keys(gun).forEach(g => { const l = gun[g], cok = l.length > YIGILMA; ilk.push(...(cok ? l.slice(0, GUNLUK_SINIR) : l)); if (cok) fazla.push(l.slice(GUNLUK_SINIR)); });
+    return '<section class="blk wrap">' + sech(m, months[m].length + " tarih") + ul(ilk) +
+      fazla.map(l => '<details class="tdet"><summary>' + fD(l[0].d) + " için " + l.length + " tarih daha</summary>" + ul(l) + "</details>").join("") + "</section>";
+  };
   return '<section class="phead wrap">' + crumb([["Takvim"]]) + '<h1><span class="cb"></span>Yaklaşan tarihler</h1><p class="lede">Yürürlük tarihleri, son başvuru günleri ve ilanlar. Her tarih, ayrıntısını anlatan habere bağlanır.</p><div class="hr"></div></section>' +
-    Object.keys(months).map(m => '<section class="blk wrap">' + sech(m, months[m].length + " tarih") + '<ul class="dl dgrid">' + months[m].map(x => dlItem(x, true)).join("") + "</ul></section>").join("");
+    '<section class="wrap"><div class="filters" role="group" aria-label="Alana göre süz">' + btn("", "Tümü", gelen.length) +
+      M.CATS.map(c => [c, gelen.filter(x => x.c === c.k).length]).filter(o => o[1]).map(o => btn(o[0].k, esc(o[0].ad), o[1])).join("") + '</div><p class="status" role="status" aria-live="polite">' + vis.length + " yaklaşan tarih</p></section>" +
+    Object.keys(months).map(ay).join("") +
+    (uzakL.length ? '<section class="blk wrap"><details class="tdet"><summary>Altı aydan uzak tarihler, ' + uzakL.length + "</summary>" + Object.keys(uzak).map(m => '<h3 class="tay">' + m + "</h3>" + ul(uzak[m])).join("") + "</details></section>" : "") +
+    (gecen.length ? '<section class="' + (uzakL.length ? "" : "blk ") + 'wrap"><details class="tdet"><summary>Geçen tarihler, ' + gecen.length + "</summary>" + ul(gecen) + "</details></section>" : "");
 }
 
 /* ── çerçeve: üst şerit, menü, alt bilgi ── */
@@ -419,7 +448,7 @@ function ticker() {
   const el = $("#ticker");
   if (!el) return;
   const mk = M.MARKET.items.map(m => '<span class="tk-m">' + esc(m[0]) + " <b>" + esc(m[1]) + "</b></span>").join("");
-  const news = ALL.slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i>' + esc(x.title) + "</a>").join("");
+  const news = TAZE.slice(0, 10).map(x => '<a class="tk-n" href="' + href(x) + '" style="--c:' + cv(c0(x)) + '"><i aria-hidden="true"></i><time datetime="' + esc(x.d) + '">' + (until(x.d) === 0 ? "Bugün" : fDs(x.d)) + "</time>" + esc(x.title) + "</a>").join("");
   const group = '<div class="tk-g">' + mk + news + "</div>";
   el.innerHTML = '<div class="wrap tk-wrap"><span class="tk-label">Son gelişmeler</span><div class="tk-view"><div class="tk-track">' + group +
     (RM ? "" : group.replace('<div class="tk-g">', '<div class="tk-g" aria-hidden="true">').replace(/<a /g, '<a tabindex="-1" ')) + "</div></div>" +
@@ -545,6 +574,7 @@ function wire(R) {
   }));
   $$(".fbtn[data-cat]").forEach(b => b.addEventListener("click", () => { state.cat = b.getAttribute("data-cat") || null; render(true); }));
   $$(".fbtn[data-clearday]").forEach(b => b.addEventListener("click", () => { state.day = null; render(true); }));
+  $$(".fbtn[data-tcat]").forEach(b => b.addEventListener("click", () => { state.tcat = b.getAttribute("data-tcat") || null; render(true); }));
   $$(".fbtn[data-list]").forEach(b => b.addEventListener("click", () => { state.list = b.getAttribute("data-list"); render(true); }));
   const cq = $("#clearq");
   if (cq) cq.addEventListener("click", e => { e.preventDefault(); state.q = ""; state.list = "all"; $("#q").value = ""; render(true); });

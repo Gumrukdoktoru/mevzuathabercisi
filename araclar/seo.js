@@ -31,6 +31,9 @@ const order = new Map(M.ITEMS.map((x, i) => [x.id, i]));
 const ALL = M.ITEMS.slice().sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : order.get(a.id) - order.get(b.id)));
 
 const GRS = ctx.window.MHGORSEL.kur(ALL);
+/* Sonucu başka bir haberde açıklanan haber: önerilerde gösterilmez, sayfasında yeni habere yönlendirilir (js/app.js ile aynı kural). */
+const ID = Object.fromEntries(ALL.map(x => [x.id, x]));
+const asildi = x => !!(x.sonrasi && ID[x.sonrasi]);
 const photoOf = x => GRS.asil(x);
 
 /* ── yardımcılar ── */
@@ -139,7 +142,7 @@ function haberSayfasi(x) {
   };
   const meta = '<meta property="article:published_time" content="' + iso(x.d) + '">\n' +
     x.cat.map(c => '<meta property="article:section" content="' + esc(CAT[c]) + '">\n').join("");
-  const rel = ALL.filter(y => y.id !== x.id && y.cat.indexOf(k) >= 0).slice(0, 6);
+  const rel = ALL.filter(y => y.id !== x.id && !asildi(y) && y.cat.indexOf(k) >= 0).slice(0, 6);
   const kv = [["Kurum", x.kurum], ["Tür", x.tur], ["Yayım", fD(x.d)]];
   if (x.rg) kv.push(["Resmî Gazete", "Sayı " + x.rg]);
   kv.push([x.kind === "g" ? "Tarih" : "Yürürlük", fDx(x.yur)]);
@@ -152,6 +155,7 @@ function haberSayfasi(x) {
   h += '<p class="kick">' + x.cat.map(c => '<a style="--c:var(--c-' + c + ')" href="/alan/' + c + '/">' + esc(CAT[c]) + "</a>").join("") + "</p>\n";
   h += "<h1>" + esc(x.title) + "</h1>\n";
   h += '<p class="spot">' + esc(x.spot) + "</p>\n";
+  if (asildi(x)) h += '<p class="sonrasi"><b>Bu haberden sonra sonuç açıklandı</b> <a href="/haber/' + x.sonrasi + '/">' + esc(ID[x.sonrasi].title) + "</a></p>\n";
   h += '<p class="meta"><time datetime="' + x.d + '">' + fD(x.d) + "</time>, <b>" + esc(x.kurum) + "</b>" + (x.rg ? ", Resmî Gazete sayı " + esc(x.rg) : "") + "</p>\n";
   h += photoTag(x) + "\n";
   if (x.key) h += '<div class="key"><b>' + figTxt(x.key) + "</b><span>" + esc(x.key.ks) + "</span></div>\n";
