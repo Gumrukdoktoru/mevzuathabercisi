@@ -397,8 +397,8 @@ function pageArticle(id) {
       "</nav></article>";
 }
 
-/* Takvim: önce yaklaşan tarihler; altı aydan uzak olanlar ve geçenler en altta kapalı durur. Aynı güne yığılan tarihlerin ilk altısı görünür. */
-const GUNLUK_SINIR = 6, UZAK_GUN = 180;
+/* Takvim: önce yaklaşan tarihler; altı aydan uzak olanlar ve geçenler en altta kapalı durur. Aynı güne sekizden fazla tarih yığılırsa ilk altısı görünür; bir iki tarih için kapalı bölüm açılmaz. */
+const GUNLUK_SINIR = 6, YIGILMA = 8, UZAK_GUN = 180;
 function pageTakvim() {
   const f = state.tcat, sira = Object.fromEntries(M.CATS.map((c, i) => [c.k, i]));
   const hepsi = M.DATES.slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : sira[a.c] - sira[b.c]);
@@ -406,22 +406,21 @@ function pageTakvim() {
   const gecen = hepsi.filter(x => until(x.d) < 0 && (!f || x.c === f)).reverse();
   const btn = (k, label, n) => '<button type="button" class="fbtn" data-tcat="' + k + '" aria-pressed="' + ((f || "") === k) + '"' + (k ? ' style="--c:' + cv(k) + '"' : "") + ">" + (k ? "<i></i>" : "") + label + " <small>" + n + "</small></button>";
   const ul = l => '<ul class="dl dgrid">' + l.map(x => dlItem(x, true)).join("") + "</ul>";
-  const months = {};
-  vis.forEach(x => { const m = pd(x.d), key = MON[m.getMonth()] + " " + m.getFullYear(); (months[key] = months[key] || []).push(x); });
-  const yakin = Object.keys(months).filter(m => until(months[m][0].d) <= UZAK_GUN), uzak = Object.keys(months).filter(m => yakin.indexOf(m) < 0);
+  const aylar = l => { const r = {}; l.forEach(x => { const m = pd(x.d), key = MON[m.getMonth()] + " " + m.getFullYear(); (r[key] = r[key] || []).push(x); }); return r; };
+  const months = aylar(vis.filter(x => until(x.d) <= UZAK_GUN)), uzakL = vis.filter(x => until(x.d) > UZAK_GUN), uzak = aylar(uzakL);
   const ay = m => {
     const gun = {}; months[m].forEach(x => { const g = x.d + (x.ay ? "ay" : ""); (gun[g] = gun[g] || []).push(x); });
     const ilk = [], fazla = [];
-    Object.keys(gun).forEach(g => { const l = gun[g], cok = l.length > GUNLUK_SINIR + 2; ilk.push(...(cok ? l.slice(0, GUNLUK_SINIR) : l)); if (cok) fazla.push(l.slice(GUNLUK_SINIR)); });
+    Object.keys(gun).forEach(g => { const l = gun[g], cok = l.length > YIGILMA; ilk.push(...(cok ? l.slice(0, GUNLUK_SINIR) : l)); if (cok) fazla.push(l.slice(GUNLUK_SINIR)); });
     return '<section class="blk wrap">' + sech(m, months[m].length + " tarih") + ul(ilk) +
       fazla.map(l => '<details class="tdet"><summary>' + fD(l[0].d) + " için " + l.length + " tarih daha</summary>" + ul(l) + "</details>").join("") + "</section>";
   };
   return '<section class="phead wrap">' + crumb([["Takvim"]]) + '<h1><span class="cb"></span>Yaklaşan tarihler</h1><p class="lede">Yürürlük tarihleri, son başvuru günleri ve ilanlar. Her tarih, ayrıntısını anlatan habere bağlanır.</p><div class="hr"></div></section>' +
     '<section class="wrap"><div class="filters" role="group" aria-label="Alana göre süz">' + btn("", "Tümü", gelen.length) +
       M.CATS.map(c => [c, gelen.filter(x => x.c === c.k).length]).filter(o => o[1]).map(o => btn(o[0].k, esc(o[0].ad), o[1])).join("") + '</div><p class="status" role="status" aria-live="polite">' + vis.length + " yaklaşan tarih</p></section>" +
-    yakin.map(ay).join("") +
-    (uzak.length ? '<section class="blk wrap"><details class="tdet"><summary>Altı aydan uzak tarihler, ' + uzak.reduce((n, m) => n + months[m].length, 0) + "</summary>" + uzak.map(m => '<h3 class="tay">' + m + "</h3>" + ul(months[m])).join("") + "</details></section>" : "") +
-    (gecen.length ? '<section class="' + (uzak.length ? "" : "blk ") + 'wrap"><details class="tdet"><summary>Geçen tarihler, ' + gecen.length + "</summary>" + ul(gecen) + "</details></section>" : "");
+    Object.keys(months).map(ay).join("") +
+    (uzakL.length ? '<section class="blk wrap"><details class="tdet"><summary>Altı aydan uzak tarihler, ' + uzakL.length + "</summary>" + Object.keys(uzak).map(m => '<h3 class="tay">' + m + "</h3>" + ul(uzak[m])).join("") + "</details></section>" : "") +
+    (gecen.length ? '<section class="' + (uzakL.length ? "" : "blk ") + 'wrap"><details class="tdet"><summary>Geçen tarihler, ' + gecen.length + "</summary>" + ul(gecen) + "</details></section>" : "");
 }
 
 /* ── çerçeve: üst şerit, menü, alt bilgi ── */

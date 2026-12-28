@@ -37,7 +37,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Telefonda ana sayfa kısa tutulur: alan bölümleri ve arşiv yana kaydırılır (`.snap`).
 - Manşet slaytı ve kayan bant yalnızca taze haberi gösterir: sitenin son güncellendiği gün ve önceki iki gün (`js/app.js` içinde `TAZE_GUN`). Haber azsa eski haberle tamamlanmaz, daha az öğe görünür. Yeni gün önde gelir; kayan bantta her haberin günü yazar. Haftanın büyük haberi eskidiyse manşette değil, “Haftanın öne çıkanları” bölümünde durur.
 - Sonucu başka bir haberde açıklanan haber (`js/data.js` içinde isteğe bağlı `sonrasi` alanı) ana sayfada ve önerilerde gösterilmez; sayfası ve arşivdeki yeri durur.
-- Takvim sayfası yaklaşan tarihlerle başlar; altı aydan uzak tarihler ve geçenler en altta kapalı durur, aynı güne yığılan tarihlerin ilk altısı görünür.
+- Takvim sayfası yaklaşan tarihlerle başlar; altı aydan uzak tarihler ve geçenler en altta kapalı durur, aynı güne sekizden fazla tarih yığılırsa ilk altısı görünür.
 - Ana sayfanın imzası "Bugünün Resmî Gazetesi" panelidir (günün sayısı ve takip alanına giren kalemler, Gazete'nin içindekiler düzeninde). § işaretli mühür yalnızca tarayıcı sekmesi simgesidir.
 - Şablon izlerinden kaçının: bağlantı metinlerine ok (→) eklemeyin, bilgileri orta nokta (·) ile birleştirmeyin, başlıklara büyük harfli etiket koymayın.
 - Mevzuat metinleri fıkra numarasıyla ("Md. 3/2" gibi) gösterilmez.
