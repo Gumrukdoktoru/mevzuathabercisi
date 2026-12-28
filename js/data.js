@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (21–27 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (22–28 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-21", to: "2026-12-27", label: "21–27 Aralık 2026", rgCount: 7, kurumCount: 21, srcCount: 93,
-  updated: "27 Aralık 2026, 06:10", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi mali cihazına geçiş süresinin 31 Aralık'a uzatılması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, Çevre Kanunu cezalarının %27,83 artması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, gümrük laboratuvarlarında ikinci tahlil ücretinin 2.970 TL'ye çıkması, terörizmin finansmanı kapsamında 9 kişi ve 11 kuruluşun malvarlığının dondurulması, 2027 Yunanistan geçiş belgelerinin erken kullanıma açılması, YMM karşıt inceleme tutanaklarının elektronik gönderiminin 1 Ocak'ta zorunlu olması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-22", to: "2026-12-28", label: "22–28 Aralık 2026", rgCount: 7, kurumCount: 19, srcCount: 86,
+  updated: "28 Aralık 2026, 17:37", note: "2027 asgari ücretinin net 36.521 TL'ye çıkması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi mali cihazına geçiş süresinin 31 Aralık'a uzatılması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, Çevre Kanunu cezalarının %27,83 artması, Birleşik Krallık ile elektrikli araç ve pilde menşe kurallarının 2029 sonuna kadar esnetilmesi, terörizmin finansmanı kapsamında 9 kişi ve 11 kuruluşun malvarlığının dondurulması, 2027 Yunanistan geçiş belgelerinin erken kullanıma açılması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, YMM karşıt inceleme tutanaklarının elektronik gönderiminin 1 Ocak'ta zorunlu olması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-21", rg: "33467", note: "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-22", rg: "33468", note: "Ulusal Gıda Referans Laboratuvar Müdürlüğüne ilişkin yönetmelikte değişiklik, engelli bireylere yönelik sınav uygulamalarında ve engelli kontenjanında aranacak sağlık şartlarına dair yönetmelikte değişiklik ile Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde değişiklik yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-23", rg: "33469", note: "YÖK üyeliklerine dört akademisyenin seçilmesine ilişkin karar, MEB Özel Eğitim Kurumları Yönetmeliği değişikliği, Adalet Bakanlığının 2027 tanıklık ücret tarifesi ile lisanslı yediemin depoları ve icra satış giderleri tarifeleri, 2027 Yılı Genel Yatırım ve Finansman Programı uygulama tebliği, tütün mamulleri, alkollü içki ve etil alkol yönetmeliklerinin uygulanmasına dair dört tebliğ (2026/33–36) ve elektrik piyasasına ilişkin iki EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-24", rg: "33470", note: "Hazine ve Maliye Bakanlığında atamalar, doğum yardımı tutarının yeniden belirlenmesi, devlet memurlarına zam ve tazminat cetvellerinin 2027'de de uygulanması, EİT Kültür Enstitüsü Şartının Türkiye bakımından sona erdirilmesi, Ankara Kızılcahamam'da Türkiye Sağlık Vadisi Endüstri Bölgesi ilanı, Yataklı Tedavi Kurumları İşletme Yönetmeliği ile tasarım gözetimi, planlı alanlar imar, trafik görevleri, sayaç muayenesi, ölçü aletleri muayene ve damgalama ücretleri ve odalar ve borsalar bütçe ve muhasebe yönetmeliklerinde değişiklik, su, elektrik ve gaz sayaçları tamir ve ayar ücret tarifesi ile bir Danıştay Onüçüncü Daire kararı yayımlandı; takip alanlarının dışında. Türkiye Ürün İhtisas Borsası aracılık yönetmeliğindeki geçiş süresi de 31 Aralık 2028'e uzatıldı." },
   { d: "2026-12-25", rg: "33471", note: "Enerji nakil hatları ve Palandöken GİS projesi için acele kamulaştırma, İzmir'de arazi toplulaştırması ve Fatih'te yenileme alanına ilişkin Cumhurbaşkanı kararları, atamalar, İşkolları Yönetmeliği ile Binalarda Enerji Performansı Yönetmeliği değişiklikleri, elektrik ve doğal gaz iletim yatırımlarına ilişkin 2026/16 sayılı Cumhurbaşkanlığı Genelgesi, yurt dışı tebligat ve istinabe tebliği, enerji kimlik belgesi uzmanlarına ilişkin tebliğ değişikliği ile doğal gaz, petrol, LPG ve elektrik piyasalarında 2027 idari para cezalarını belirleyen dört tebliğ yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-26", rg: "33472", note: "İzmir'de kentsel dönüşüm kapsamında yapım yardımına ilişkin Cumhurbaşkanı kararı, bir atama kararı, Orman Kanunu ek 15. maddesinin uygulanmasına dair yönetmelik, iki Sayıştay yönetmeliği değişikliği, 2027 bilirkişilik asgari ücret tarifesi, Hukuk Muhakemeleri Kanunu gider avansı ve tanık ücret tarifeleri ile içme suyu arıtma tesislerini işletecek personelin eğitimi ve sertifikalandırılmasına ilişkin tebliğ yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-27", rg: "33473", note: "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği, Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği ile EPDK'nın 17 ve 24 Aralık tarihli kurul kararları (organize sanayi bölgelerinin elektrik dağıtım bedelleri, 2027 serbest tüketici limiti ve doğal gaz iletim tarifesi gibi enerji piyasası kararları) yayımlandı; takip alanlarının dışında." }
+  { d: "2026-12-27", rg: "33473", note: "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği, Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği ile EPDK'nın 17 ve 24 Aralık tarihli kurul kararları (organize sanayi bölgelerinin elektrik dağıtım bedelleri, 2027 serbest tüketici limiti ve doğal gaz iletim tarifesi gibi enerji piyasası kararları) yayımlandı; takip alanlarının dışında." },
+  { d: "2026-12-28", rg: "33474", note: "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği, Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği, İstanbul Arel Üniversitesi Ana Yönetmeliğinde değişiklik ile ön lisans ve lisans yönetmeliği ve Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -2520,6 +2520,22 @@ const ITEMS = [
   dates: [["2026-12-23", "Duyuru"], ["2027-01-01", "Elektronik gönderimin zorunlu olması"]],
   src: [["Alomaliye, duyuru metni, 23.12.2026", "https://www.alomaliye.com/2026/12/23/ymm-tasdik-raporlarinda-karsit-inceleme-tutanaklari-elektronik-gonderilecek/"], ["Alomaliye, Sıra No: 2 tebliğ, 21.08.2026", "https://www.alomaliye.com/2026/08/21/ymm-karsit-inceleme-tutanaklarinin-elektronik-gonderiminde-degisiklik/"], ["Mizan, 25.12.2026", "https://www.mizan.com.tr/2026/12/25/ymm-tasdik-raporlarina-eklenecek-karsit-inceleme-tutanaklarinin-elektronik-ortamda-gonderilmesi-hakkinda-duyuru/"]] },
 
+{ id: "endonezya-hali-korunma-onlemi-ikinci-uzatma-sorusturmasi", d: "2026-12-23", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Endonezya Ticaret Bakanlığı Korunma Önlemleri Komitesi (KPPI)", tur: "Gözden geçirme soruşturması (DAİB sirküleri 2026-676)", rg: null, yur: "17 Aralık 2026",
+  title: "Endonezya, halı ithalatındaki korunma önlemini ikinci kez uzatmak için soruşturma açtı",
+  spot: "Endonezya, 2021'den beri halı ve tekstilden yer kaplamalarına uyguladığı metrekare başına spesifik vergiyi ikinci kez uzatıp uzatmayacağını inceliyor. Dinleme toplantısı için yazılı görüş bildirmenin son günü 11 Ocak 2027.",
+  key: { kv: "11 Ocak 2027", ks: "Dinleme toplantısı için yazılı görüş ve delil son günü" },
+  body: [
+    "Endonezya Ticaret Bakanlığı Korunma Önlemleri Komitesi (KPPI), 57. fasıldaki halılar ve tekstilden diğer yer kaplamalarına uygulanan korunma önleminin ikinci kez uzatılmasına yönelik gözden geçirme soruşturmasını 17 Aralık 2026'da bildirdi. Cakarta Ticaret Müşavirliği ve Ticaret Bakanlığı İthalat Genel Müdürlüğü üzerinden gelen bildirimi Doğu Anadolu İhracatçılar Birliği 23 Aralık'ta üyelerine duyurdu.",
+    "Önlem 17 Şubat 2021'den beri uygulanıyor ve 2024'te tamamlanan gözden geçirmeyle üç yıl uzatıldı. Uzatma döneminde metrekare başına spesifik vergi birinci yıl 74.461, ikinci yıl 71.058, üçüncü yıl 67.811 Endonezya rupisi olarak uygulanıyor.",
+    "Soruşturmaya taraf olmak isteyenler, soruşturmanın başlangıcından itibaren 21 gün içinde yazılı başvuru yapmalı. Kamuya açık dinleme toplantısına katılmak isteyenler yazılı delil ve görüşlerini en geç 11 Ocak 2027'ye kadar iletmeli."
+  ],
+  tbl: { cap: "2024 uzatmasında metrekare başına spesifik vergi", h: ["Dönem", "Tutar"], r: [["1. yıl", "74.461 rupi"], ["2. yıl", "71.058 rupi"], ["3. yıl", "67.811 rupi"]] },
+  who: ["Endonezya'ya halı ve yer kaplaması ihraç edenler", "Halı sektörü ihracatçı birlikleri"],
+  todo: ["Soruşturmaya taraf olmak istiyorsanız başlangıçtan itibaren 21 gün içinde KPPI'ya yazılı başvuru yapın", "Dinleme toplantısına katılacaksanız yazılı delil ve görüşlerinizi en geç 11 Ocak 2027'ye kadar iletin"],
+  dates: [["2026-12-17", "KPPI bildirimi"], ["2026-12-23", "DAİB duyurusu"], ["2027-01-11", "Yazılı görüş ve delil son günü"]],
+  src: [["DAİB sirküleri 2026-676, 23.12.2026", "https://daib.org.tr/endonezya-hali-ve-tekstilden-diger-yer-kaplamalari-korunma-onlemi-2/"]] },
+
 /* ───────── 24 ARALIK ───────── */
 { id: "imalat-sgk-prim-indirimi-2027-uzatma", d: "2026-12-24", kind: "m", cat: ["muhasebe"], imp: "kolay",
   kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12145", rg: "33470", yur: "Yayım günü",
@@ -2743,6 +2759,63 @@ const ITEMS = [
   dates: [["2026-12-25", "Duyuru"], ["2027-01-01", "Yeni başvurulara aranın başlaması"], ["2027-01-11", "2026 başvurularının bölge müdürlüğüne iletilmesi için son gün"], ["2027-02-15", "2027 kontenjanlarının belirlenmesi için son gün"]],
   src: [["Malatya Cadde, MHA, 26.12.2026", "https://www.malatyacadde.com/malatyali-ihracatcilar-dikkat-yesil-pasaport-basvurularinda-tarih-belli-oldu/119314"], ["Pusula Malatya, MHA, 26.12.2026", "https://www.pusulamalatya.com/ihracatcilara-yesil-pasaport-uyarisi-basvurular-15-subat-a-kadar-durdurulacak/61531"], ["AKİB, hususi damgalı pasaport genelgesi", "https://www.akib.org.tr/files/documents/2026/MalIhracatinaYonelikHususi%20DamgaliPasaportVerilmesineDairMuracaatUygulamaUsulveEsaslarinaIliskinGenelge.pdf"]] },
 
+{ id: "ukrayna-plakali-tasit-sure-uzatimi-haziran-2027", d: "2026-12-25", kind: "m", cat: ["gumruk"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı Gümrükler Genel Müdürlüğü", tur: "GGM yazısı ve duyurusu", rg: null, yur: "Yayım günü",
+  title: "Ukrayna plakalı kişisel araçlara tanınan süre 30 Haziran 2027'ye uzatıldı",
+  spot: "Savaşın başlamasından sonra Türkiye'ye getirilen, Ukrayna'da tescilli kişisel kullanıma mahsus taşıtlara tanınan süre 31 Aralık 2026'dan 30 Haziran 2027'ye uzatıldı. Uzatma için en yakın gümrük idaresine başvurmak gerekiyor.",
+  key: { old: "31.12.2026", neu: "30.06.2027", ks: "Ukrayna plakalı kişisel taşıtlara tanınan süre" },
+  body: [
+    "Gümrükler Genel Müdürlüğü, savaş ve olağanüstü durumun sürmesi nedeniyle 24 Şubat 2022'den sonra Türkiye'ye getirilen Ukrayna'da tescilli kişisel kullanıma mahsus kara taşıtlarına 30 Haziran 2027 dahil süre uzatımı yapılmasını, gümrük ve dış ticaret bölge müdürlüklerine gönderdiği 24 Aralık 2026 tarihli yazıyla bildirdi; duyuru 25 Aralık'ta yayımlandı. Önceki uzatma 24 Haziran 2026 tarihli yazıyla 31 Aralık 2026'ya kadar verilmişti.",
+    "Uzatmadan emniyet ya da jandarma birimlerince yakalanmamış taşıtlar yararlanabiliyor. Başvuruda taşıt ve oturum izni dahil gerekli kontroller yapılıyor; sahibinin Ukrayna'daki oturumunun sürdüğünü gösteren, Ukrayna'nın Türkiye'deki büyükelçiliği ya da konsolosluğundan alınmış resmi belge isteniyor. Başvuru tarihinde süre aşılmışsa cezai işlem uygulanıyor."
+  ],
+  who: ["Türkiye'de bulunan Ukrayna plakalı kişisel taşıt sahipleri", "Gümrük idareleri"],
+  todo: ["Süre uzatımı için en yakın gümrük idaresine başvurun", "Ukrayna'daki oturumunuzun sürdüğünü gösteren resmi belgeyi Ukrayna'nın Türkiye'deki büyükelçiliği ya da konsolosluğundan alın"],
+  dates: [["2026-12-24", "GGM yazısı"], ["2026-12-25", "Duyuru"], ["2027-06-30", "Uzatılan sürenin sonu"]],
+  src: [["Gümrükler Genel Müdürlüğü duyurusu, 25.12.2026", "https://ggm.ticaret.gov.tr/duyurular/ukrayna-plakali-kisisel-kullanima-mahsus-tasitlara-sure-uzatimi-yapilmasi-hakkinda-duyuru"], ["Gümrükler Genel Müdürlüğü, önceki uzatma duyurusu", "https://ggm.ticaret.gov.tr/duyurular/ukrayna-plakali-kisisel-kullanima-mahsus-tasitlara-sure-uzatimi-yapilmasi-hakkinda-duyuru-24-06-2026"]] },
+
+{ id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026", d: "2026-12-25", kind: "m", cat: ["gumruk", "distic"], imp: "kolay",
+  kurum: "Ticaret Bakanlığı Gümrükler Genel Müdürlüğü", tur: "GGM yazısı (DAİB sirküleri 2026-686)", rg: null, yur: "31 Aralık 2026'ya kadar",
+  title: "Yıl sonu ihracatı için gümrük idareleri 31 Aralık'a kadar açık tutulacak",
+  spot: "Gümrükler Genel Müdürlüğü, 31 Aralık sonuna kadar ihracat taleplerinin karşılanması için gümrük idarelerinin fazla mesai mevzuatı çerçevesinde açık tutulmasını ve ihracat beyannamelerinin kapatma işlemlerinin geciktirilmemesini istedi.",
+  key: { kv: "31 Aralık 2026", ks: "İhracat ve bağlantılı gümrük taleplerinin karşılanacağı son gün" },
+  body: [
+    "Gümrükler Genel Müdürlüğü'nün Türkiye İhracatçılar Meclisi'ne ilettiği yazı, ihracatçı birlikleri aracılığıyla 25 Aralık'ta üyelere duyuruldu. Yazıda ihracat beyannamelerinin kapatma işlemlerinin gecikmeden yapılması istendi.",
+    "Buna göre 31 Aralık 2026 sonuna kadar ihracat ve bağlantılı gümrük işlemlerine ilişkin talepleri karşılamak için ilgili gümrük idareleri, fazla mesaiye ilişkin mevzuat dikkate alınarak açık tutulacak. Bağlantılı gümrük müdürlüklerinde beyannamelerin tescili ile tescilli beyannamelerin muayene dahil bütün işlemleri hızla tamamlanacak."
+  ],
+  who: ["İhracatçılar", "Gümrük müşavirleri", "Gümrük idareleri"],
+  todo: [],
+  dates: [["2026-12-25", "İhracatçı birliği duyurusu"], ["2026-12-31", "Taleplerin karşılanacağı son gün"]],
+  src: [["DAİB sirküleri 2026-686, 25.12.2026", "https://daib.org.tr/ihracat-beyannamelerinin-kapatilmasi-20/"]] },
+
+{ id: "macaristan-polonya-gecis-belgesi-yaptirim-5-kat", d: "2026-12-25", kind: "m", cat: ["lojistik"], imp: "yuk",
+  kurum: "Ulaştırma ve Altyapı Bakanlığı", tur: "UHDGM görüşü (DAİB sirküleri 2026-694)", rg: null, yur: "Başlangıç tarihi belirtilmedi",
+  title: "Macaristan ve Polonya geçiş belgelerinde yaptırım beş kat artırılarak uygulanacak",
+  spot: "Ulaştırma Hizmetleri Düzenleme Genel Müdürlüğü, kotası sınırlı Macaristan transit, Polonya transit ve Polonya üçüncü ülke geçiş belgelerinde Karayolu Taşıma Yönetmeliği'nde öngörülen yaptırımın beş kat artırılarak uygulanmasını uygun gördü. Polonya belgelerinde ayrıca 1 ceza puanı uygulanacak.",
+  key: { kv: "5 kat", ks: "Üç geçiş belgesinde Karayolu Taşıma Yönetmeliği yaptırımının artırım katı" },
+  body: [
+    "Türkiye İhracatçılar Meclisi'nin yazısı, ihracatçı birlikleri aracılığıyla 25 Aralık'ta üyelere duyuruldu. Yazıya göre geçiş belgelerine ilişkin işlemler Geçiş Belgesi Dağıtım Esasları Yönergesi'ne, UBAK izin belgelerine ilişkin işlemler ise UBAK İzin Belgesi Dağıtım Esasları Yönergesi'ne göre yürütülüyor.",
+    "Kotası sınırlı bu belgelerin daha verimli kullanılması için Geçiş Belgesi Dağıtım Esasları Yönergesi kapsamında Macaristan transit, Polonya transit ve Polonya üçüncü ülke geçiş belgelerinde Karayolu Taşıma Yönetmeliği'ndeki yaptırım beş kat artırılarak uygulanacak. UBAK İzin Belgesi Dağıtım Esasları Yönergesi kapsamında da Polonya transit ve Polonya üçüncü ülke geçiş belgeleri için 1 ceza puanı verilecek.",
+    "Duyuruda uygulamanın başlangıç tarihi ve yaptırımın tutarı yer almıyor; taşımacılardan planlamalarını buna göre yapmaları isteniyor."
+  ],
+  who: ["Uluslararası karayolu taşımacıları", "Avrupa'ya karayoluyla ihracat yapan firmalar"],
+  todo: ["Macaristan ve Polonya geçiş belgesi planlamanızı yeni yaptırımı dikkate alarak yapın"],
+  dates: [["2026-12-25", "İhracatçı birliği duyurusu"]],
+  src: [["DAİB sirküleri 2026-694, 25.12.2026", "https://daib.org.tr/gecis-belgesi-islemleri/"], ["DKİB 2026/356 Genel Sirküler, 25.12.2026", "https://dkib.org.tr/tr/faaliyetler-sirkuler-2026356-genel-sirkuler.html"]] },
+
+{ id: "ab-litvanya-ticari-sorunlar-gorus-29-aralik", d: "2026-12-25", kind: "d", cat: ["distic"], imp: "bilgi",
+  kurum: "Ticaret Bakanlığı", tur: "TİM yazısı (DAİB sirküleri 2026-690)", rg: null, yur: "Duyuru günü",
+  title: "AB ve Litvanya ile ticarette yaşanan sorunlar için ihracatçı görüşü toplanıyor",
+  spot: "Ticaret Bakanı'nın Ocak 2027'nin ilk yarısında, AB Konseyi Dönem Başkanlığını devralacak Litvanya'ya yapacağı ziyaret öncesinde ihracatçılardan gündeme getirilmesini istedikleri konular ve bu pazarlara girişte karşılaştıkları sorunlar isteniyor. DAİB duyurusuna göre görüşler 29 Aralık'a kadar TİM'e iletilecek.",
+  key: { kv: "29 Aralık", ks: "DAİB duyurusuna göre görüşlerin TİM'e iletilmesi için son gün, mesai bitimi" },
+  body: [
+    "Ticaret Bakanlığı'nın yazısı, Türkiye İhracatçılar Meclisi aracılığıyla ihracatçı birliklerine iletildi ve 24–25 Aralık'ta üyelere duyuruldu. Litvanya, AB Konseyi Dönem Başkanlığını 1 Ocak 2027'de İrlanda'dan devralacak.",
+    "Üyelerden AB ve Litvanya ile ticari ilişkilerde gündeme getirilmesi faydalı görülen konular ile pazara girişte karşılaşılan sorunlar, talep ve değerlendirmeler isteniyor. Doğu Anadolu İhracatçılar Birliği görüşlerin 29 Aralık mesai bitimine kadar doğrudan TİM'e e-postayla gönderilmesini istedi; Doğu Karadeniz İhracatçılar Birliği ise sorun bildirim formlarını 28 Aralık'a kadar kendi adresinden topluyor."
+  ],
+  who: ["AB'ye ihracat yapan firmalar", "Litvanya ile ticaret yapan firmalar"],
+  todo: ["AB ya da Litvanya pazarında yaşadığınız sorunları, üyesi olduğunuz ihracatçı birliğinin duyurusundaki süre içinde iletin"],
+  dates: [["2026-12-25", "İhracatçı birliği duyurusu"], ["2026-12-29", "DAİB duyurusuna göre görüş bildirme son günü"]],
+  src: [["DAİB sirküleri 2026-690, 25.12.2026", "https://daib.org.tr/ab-ve-litvanya-ile-ticari-iliskilerde-gundeme-getirilecek-hususlar/"], ["DKİB sirküleri 2026/354, 24.12.2026", "https://dkib.org.tr/tr/faaliyetler-sirkuler-2026354-ab-ve-litvanya-ile-ticari-iliskilerde-gundeme-getirilecek-hususlar-hk.html"]] },
+
 /* ───────── 26 ARALIK ───────── */
 { id: "malvarligi-dondurma-karari-2026-5", d: "2026-12-26", kind: "m", cat: ["denetim", "finans"], imp: "usul",
   kurum: "İçişleri Bakanlığı ve Hazine ve Maliye Bakanlığı", tur: "Karar 2026/5", rg: "33472", yur: "Yayım günü",
@@ -2788,6 +2861,38 @@ const ITEMS = [
   todo: ["2027'de kâğıt envanter defterine dönecekseniz açılış tasdikini Ocak'a bırakmadan, 31 Aralık 2026'ya kadar yaptırın", "Elektronik envanterden çıkıyorsanız Dijital Vergi Dairesi üzerinden uygulama kaydının iptali için dilekçe verin"],
   dates: [["2026-12-26", "Bilgilendirme"], ["2026-12-31", "Kâğıt defter açılış tasdiki için önerilen son gün"]],
   src: [["Alomaliye, İSMMMO bilgilendirmesi, 26.12.2026", "https://www.alomaliye.com/2026/12/26/2027-yili-envanter-defteri-kullanimina-iliskin-bilgilendirme/"], ["Muhasebe News", "https://www.muhasebenews.com/2027-envanter-defteri-nasil-tutulur-e-envanter-noter-tasdiki-ve-kagida-donus/"]] },
+
+/* ───────── 28 ARALIK ───────── */
+{ id: "atr-mense-ispat-belgeleri-bedelleri-2027", d: "2026-12-28", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
+  kurum: "Gümrükler Genel Müdürlüğü", tur: "Genelge 2026/14", rg: null, yur: "1 Ocak 2027",
+  title: "A.TR ve menşe ispat belgelerinde satış ve onay bedelleri 2027'de 40 TL oluyor",
+  spot: "Gümrükler Genel Müdürlüğü, A.TR Dolaşım Belgesi ile menşe ispat belgelerinin 2027 bedellerini 2026/14 sayılı Genelge ile belirledi. Satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor; onaylanmış ihracatçılar A.TR'de onay bedeli ödemiyor.",
+  key: { old: "30 TL", neu: "40 TL", ks: "Belge başına satış bedeli; onay bedeli de aynı tutarda" },
+  body: [
+    "129807683 evrak sayılı Genelge, 1 Ocak 2027'den itibaren uygulanacak bedelleri gösteriyor. A.TR Dolaşım Belgesi ve menşe ispat belgelerinde satış bedeli 40 TL, onay bedeli 40 TL.",
+    "Onaylanmış ihracatçı yetkisi bulunan firmalar A.TR Dolaşım Belgesi için yalnızca satış bedelini ödeyecek. Diğer firmalar ve gümrük müşavirleri hem satış hem onay bedelini ödeyecek.",
+    "2026 bedellerini düzenleyen 2025/15 sayılı Genelge 1 Ocak 2027'de yürürlükten kalkıyor. Bu Genelge'de bedeller 30 TL olarak belirlenmişti."
+  ],
+  tbl: { cap: "2027 satış ve onay bedelleri", h: ["Belge", "Satış bedeli", "Onay bedeli"], r: [["A.TR, onaylanmış ihracatçılar", "40 TL", "Yok"], ["A.TR, diğer firmalar ve gümrük müşavirleri", "40 TL", "40 TL"], ["Menşe ispat belgeleri", "40 TL", "40 TL"]] },
+  who: ["İhracatçılar", "Onaylanmış ihracatçılar", "Gümrük müşavirleri"],
+  todo: ["1 Ocak 2027'den itibaren A.TR ve menşe ispat belgesi giderlerinizi yeni bedellerle hesaplayın"],
+  dates: [["2026-12-28", "Duyuru"], ["2027-01-01", "Yeni bedellerin uygulanması"]],
+  src: [["Alomaliye, Genelge 2026/14, 28.12.2026", "https://www.alomaliye.com/2026/12/28/2027-yili-a-tr-dolasim-belgesi-ve-mense-ispat-belgelerinin-satis-ve-onay-bedelleri/"], ["Alomaliye, 2026 bedelleri, Genelge 2025/15", "https://www.alomaliye.com/2025/12/22/2026-a-tr-dolasim-belgesi-ve-mense-belgeleri-ucretleri-belli-oldu/"]] },
+
+{ id: "isg-ulusal-politika-belgesi-2027-2031-genelge", d: "2026-12-28", kind: "m", cat: ["muhasebe"], imp: "bilgi",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanlığı Genelgesi 2026/17", rg: "33474", yur: "Yayım günü",
+  title: "İş sağlığı ve güvenliğinde 2027–2031 ulusal politika belgesi için genelge yayımlandı",
+  spot: "Cumhurbaşkanlığı Genelgesi, Çalışma ve Sosyal Güvenlik Bakanlığı koordinasyonunda hazırlanan IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ndeki görevlerin ilgili kurumlarca özenle yerine getirilmesini istiyor. Genelgede işverenler için yeni bir yükümlülük ya da ceza yer almıyor.",
+  key: { kv: "2027–2031", ks: "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'nin kapsadığı dönem" },
+  body: [
+    "27 Aralık tarihli genelge, işyerlerinde sağlıklı ve güvenli çalışma ortamı sağlanarak iş kazaları ile meslek hastalıklarının önlenmesi ve çalışanların iyilik hâlinin korunması için kapsayıcı bir ulusal politikanın önemine dikkat çekiyor.",
+    "Politika belgesi, Ulusal İş Sağlığı ve Güvenliği Konseyi'nin sosyal taraf üyeleri ile kamu kurum ve kuruluşlarının katkısıyla hazırlandı; vizyonu “sorumlu işveren, bilinçli çalışan ve etkin otorite” olarak belirlendi. Uygulamada gereken her türlü desteğin kamu kurumlarınca sağlanması isteniyor.",
+    "Belgenin tam metni Çalışma ve Sosyal Güvenlik Bakanlığı'nın internet sitesinde yayımlanacak; hedefler ve eylemler bu metinle netleşecek."
+  ],
+  who: ["İşverenler", "İş sağlığı ve güvenliği profesyonelleri", "İK birimleri"],
+  todo: [],
+  dates: [["2026-12-28", "Yayım"]],
+  src: [["Alomaliye, genelge metni, 28.12.2026", "https://www.alomaliye.com/2026/12/28/iv-ulusal-isg-politika-belgesi-2027-2031-cumhurbaskanligi-genelgesi-2026-17/"], ["Gazete Merhaba, 28.12.2026", "https://gazetemerhaba.com/gundem/28-aralik-2026-resmi-gazete-is-sagligi-ve-guvenliginde-2027-2031-donemi-icin-yeni-politika-128332"], ["Türkgün, 28 Aralık 2026 Resmî Gazete", "https://www.turkgun.com/gundem/28-aralik-2026-resmi-gazetesi-yayimlandi-resmi-gazetede-bugun-neler-var/430067"]] },
 
 /* ───────── ARŞİV: 1–10 KASIM VE EKİM ───────── */
 { id: "ncts-ihracat-kapatma", d: "2026-11-10", kind: "m", cat: ["gumruk", "lojistik"], imp: "kolay",
@@ -2994,13 +3099,13 @@ const ITEMS = [
 const LEAD = "asgari-ucret-2027-36521";
 const TOP = ["imalat-sgk-prim-indirimi-2027-uzatma", "ikinci-el-arac-4-ay-km-sarti-kaldirildi", "bddk-kredi-karti-limit-azaltimi-kaldirildi", "cevre-kanunu-idari-para-cezalari-2027"];
 const GUMRUK_LEAD = "birlesik-krallik-sta-elektrikli-arac-mense";
-const ARCHIVE_PICKS = ["kredi-karti-faiz-esikleri-2027", "ticari-yolcu-araci-kamera-takvimi-2028", "gekap-2027-tutarlari", "ab-moah-azami-seviyeleri-2027"];
+const ARCHIVE_PICKS = ["gumruk-laboratuvari-tahlil-ucretleri-2027", "rusya-gecis-belgeleri-2027-dagitim", "yn-okc-muafiyet-entegrasyon-taslagi", "made-in-eu-13-ocak-ertelendi"];
 
 const TILES = [
   { id: "asgari-ucret-2027-36521", c: "muhasebe", v: "36.521 TL", old: "28.075", l: "2027 net asgari ücret; brüt 42.966 TL, artış yaklaşık %30" },
   { id: "taksi-kdv-hasilat-esasli-yuzde-1-5", c: "vergi", v: "%1,5", l: "Taksi hasılatına KDV'de hasılat esaslı oran; 2027'den itibaren" },
   { id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi", c: "denetim", v: "4 ay", old: "6 ay", l: "İkinci el araçta satış için bekleme; 6 bin km şartı kalktı" },
-  { id: "gumruk-laboratuvari-tahlil-ucretleri-2027", c: "gumruk", v: "2.970 TL", old: "2.330", l: "Gümrük laboratuvarında ikinci tahlil, numune başına (2027)" }
+  { id: "macaristan-polonya-gecis-belgesi-yaptirim-5-kat", c: "lojistik", v: "5 kat", l: "Macaristan ve Polonya geçiş belgelerinde yaptırım artışı" }
 ];
 
 const DATES = [
@@ -3018,6 +3123,7 @@ const DATES = [
   { d: "2026-12-21", t: "Bağımsız denetçilik e-sınavında yeni konular başlıyor", s: "Sermaye piyasası mevzuatı ve sürdürülebilirlik; başvuru SPL üzerinden", c: "denetim", id: "kgk-e-sinav-yeni-konular" },
   { d: "2026-12-22", t: "İhracat süreçleri ve devlet destekleri eğitimi", s: "Ticaret Bakanlığı, 22–24 Aralık, çevrimiçi ve ücretsiz", c: "distic", u: "https://ticaret.gov.tr/duyurular/ticaret-bakanligi-ihracat-surecleri-ve-devlet-destekleri-egitim-programi-22-23-24-aralik-2026" },
   { d: "2026-12-28", t: "Yazar kasa muafiyeti ve entegrasyon taslağına görüş bildirme son günü", s: "GİB tebliğ taslağı; mesai bitimine kadar 65.sube@gelirler.gov.tr", c: "vergi", id: "yn-okc-muafiyet-entegrasyon-taslagi" },
+  { d: "2026-12-29", t: "AB ve Litvanya ile ticarette yaşanan sorunlar için görüş bildirme son günü", s: "DAİB duyurusu; görüşler TİM'e, Ticaret Bakanı'nın Ocak'taki Litvanya ziyareti öncesi", c: "distic", id: "ab-litvanya-ticari-sorunlar-gorus-29-aralik" },
   { d: "2026-12-30", t: "Vergi borçluları listesinin ilanında son gün", s: "GİB internet sitesinde 16–30 Aralık; 79.211 mükellef", c: "vergi", id: "vergi-borclulari-listesi-2026" },
   { d: "2026-12-31", t: "Taksi mali cihazını kullanmaya başlama son günü", s: "GİB süreyi 25 Aralık'tan uzattı; 591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz-31-aralik" },
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
@@ -3025,8 +3131,10 @@ const DATES = [
   { d: "2026-12-31", t: "Irak'ta yumurta, tavuk, canlı hayvan ve ilaçta %0 oranı sona eriyor", s: "Genel oran 1 Aralık'tan beri %5", c: "distic", id: "irak-tek-oranli-gumruk-tarifesi" },
   { d: "2026-12-31", t: "Taksicilerde hasılat esaslı kazanç için başvuru son günü", s: "2027'den itibaren yararlanmak için; GVK Genel Tebliği 336", c: "vergi", id: "taksi-hasilat-esasli-kazanc" },
   { d: "2026-12-31", t: "Kâğıt envanter defterine dönüşte açılış tasdiki için önerilen son gün", s: "İSMMMO bilgilendirmesi; elektronik envanter 2027'de de isteğe bağlı", c: "muhasebe", id: "envanter-defteri-2027-kagida-donus-tasdik" },
+  { d: "2026-12-31", t: "Gümrük idareleri yıl sonu ihracat işlemleri için açık tutuluyor", s: "GGM yazısı; ihracat beyannamelerinin kapatma işlemleri geciktirilmeyecek", c: "gumruk", id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026" },
   { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
   { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
+  { d: "2027-01-01", t: "A.TR ve menşe ispat belgelerinde yeni bedeller uygulanıyor", s: "Genelge 2026/14; satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor", c: "gumruk", id: "atr-mense-ispat-belgeleri-bedelleri-2027" },
   { d: "2027-01-01", t: "Gümrük laboratuvarlarında 2027 tahlil ücretleri uygulanıyor", s: "Genelge 2026/13; ikinci tahlilde numune başına 2.970 TL", c: "gumruk", id: "gumruk-laboratuvari-tahlil-ucretleri-2027" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
   { d: "2027-01-01", t: "Trafik sigortasında yeni teminatlar ve elektrikli araç indirimi", s: "Kişi başına 5 milyon TL, araç başına maddi 550 bin TL", c: "finans", id: "trafik-sigortasi-2027-teminatlari" },
@@ -3063,6 +3171,7 @@ const DATES = [
   { d: "2027-01-04", t: "AB döşek soruşturmasında kapsam notlarına görüş bildirme son günü", s: "Ayrı satılan yay üniteleri ve tanıma uyan yatak pedleri kapsam dışı sayıldı", c: "distic", id: "ab-dosek-damping-sorusturmasi" },
   { d: "2027-01-04", t: "Avrupa Ürün Yasası taslağına görüş bildirme son günü", s: "GAİB üyeleri için; görüşler TİM'e iletilecek", c: "distic", id: "ab-urun-yasasi-taslagi" },
   { d: "2027-01-11", t: "2026 yeşil pasaport başvurularının bölge müdürlüğüne iletilmesi için son gün", s: "GAİB duyurusu; 1 Ocak–15 Şubat arasında yeni başvuru alınmıyor", c: "distic", id: "yesil-pasaport-basvuru-arasi-2027" },
+  { d: "2027-01-11", t: "Endonezya halı korunma önlemi soruşturmasında yazılı görüş son günü", s: "Dinleme toplantısına katılmak isteyenler için; KPPI ikinci uzatmayı inceliyor", c: "distic", id: "endonezya-hali-korunma-onlemi-ikinci-uzatma-sorusturmasi" },
   { d: "2027-01-13", t: "AB ülkeleri Made in EU görüşmelerine yeniden başlıyor", s: "COREPER I; dönem başkanlığı 1 Ocak'tan itibaren Litvanya'da", c: "distic", id: "made-in-eu-13-ocak-ertelendi" },
   { d: "2027-01-18", t: "Altınsoy: gümrük müşavirleri için Mersin'de yüz yüze eğitim başlıyor", s: "18 Ocak Pazartesi, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
   { d: "2027-01-19", t: "Altınsoy gümrük müşavir yardımcılığı kursu Mersin'de başlıyor", s: "19 Ocak Salı, yüz yüze, eğitmen Harun Altınsoy; kaçırılan derslerin tekrar videosu ücretsiz. Bilgi: 0543 386 58 73", c: "gumruk", u: "https://altinsoygumruk.com" },
@@ -3080,6 +3189,7 @@ const DATES = [
   { d: "2027-04-01", t: "Kurumlar vergisi beyannamesi e-Beyan sisteminde açılıyor", s: "GİB'in planladığı tarih; 2026 vergilendirme dönemi", c: "vergi", id: "e-beyan-kurumlar-vergisi-test" },
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-06-11", t: "Araç sigortalarında çağrı merkezi ve kayıt sistemi hükümleri yürürlüğe giriyor", s: "SEDDK hasar ve tazminat yönetmeliği; yayımdan 6 ay sonra", c: "finans", id: "motorlu-arac-sigortasi-hasar-tazminat" },
+  { d: "2027-06-30", t: "Ukrayna plakalı kişisel taşıtlara tanınan sürenin sonu", s: "GGM 24 Aralık 2026 tarihli yazısıyla uzatıldı; başvuru en yakın gümrük idaresine", c: "gumruk", id: "ukrayna-plakali-tasit-sure-uzatimi-haziran-2027" },
   { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-07-01", t: "İkinci el araçta 4 ay kuralı ve ilan fiyatı sınırı sona eriyor", s: "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik; km şartı kaldırıldı", c: "denetim", id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi" },
   { d: "2027-07-01", t: "Bankalara kart limitlerinde gelir teyidi altyapısı için tanınan süre doluyor", s: "BDDK Kararı 11628; kullanılmayan limitlerin azaltılması kaldırıldı", c: "finans", id: "bddk-kredi-karti-limit-azaltimi-kaldirildi" },
