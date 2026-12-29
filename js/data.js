@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (23–29 Aralık 2026 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (24–30 Aralık 2026 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-23", to: "2026-12-29", label: "23–29 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 83,
-  updated: "29 Aralık 2026, 06:20", note: "İmalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, geçici vergi beyannamelerinin 1 Ocak'tan itibaren yalnızca e-Beyan'dan alınacak olması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, Birleşik Krallık'ın sınırda karbon düzenlemesinin 1 Ocak'ta mali yükümlülükle başlaması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, PET cipste korunma önleminden muaf 10.926 tonluk kontenjanın kullanım usulünün belirlenmesi, Çevre Kanunu cezalarının %27,83 artması, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-24", to: "2026-12-30", label: "24–30 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 83,
+  updated: "30 Aralık 2026, 00:41", note: "Gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30 artırılması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, geçici vergi beyannamelerinin 1 Ocak'tan itibaren yalnızca e-Beyan'dan alınacak olması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, Birleşik Krallık'ın sınırda karbon düzenlemesinin 1 Ocak'ta mali yükümlülükle başlaması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, PET cipste korunma önleminden muaf 10.926 tonluk kontenjanın kullanım usulünün belirlenmesi, Çevre Kanunu cezalarının %27,83 artması, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-23", rg: "33469", note: "YÖK üyeliklerine dört akademisyenin seçilmesine ilişkin karar, MEB Özel Eğitim Kurumları Yönetmeliği değişikliği, Adalet Bakanlığının 2027 tanıklık ücret tarifesi ile lisanslı yediemin depoları ve icra satış giderleri tarifeleri, 2027 Yılı Genel Yatırım ve Finansman Programı uygulama tebliği, tütün mamulleri, alkollü içki ve etil alkol yönetmeliklerinin uygulanmasına dair dört tebliğ (2026/33–36) ve elektrik piyasasına ilişkin iki EPDK kararı yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-24", rg: "33470", note: "Hazine ve Maliye Bakanlığında atamalar, doğum yardımı tutarının yeniden belirlenmesi, devlet memurlarına zam ve tazminat cetvellerinin 2027'de de uygulanması, EİT Kültür Enstitüsü Şartının Türkiye bakımından sona erdirilmesi, Ankara Kızılcahamam'da Türkiye Sağlık Vadisi Endüstri Bölgesi ilanı, Yataklı Tedavi Kurumları İşletme Yönetmeliği ile tasarım gözetimi, planlı alanlar imar, trafik görevleri, sayaç muayenesi, ölçü aletleri muayene ve damgalama ücretleri ve odalar ve borsalar bütçe ve muhasebe yönetmeliklerinde değişiklik, su, elektrik ve gaz sayaçları tamir ve ayar ücret tarifesi ile bir Danıştay Onüçüncü Daire kararı yayımlandı; takip alanlarının dışında. Türkiye Ürün İhtisas Borsası aracılık yönetmeliğindeki geçiş süresi de 31 Aralık 2028'e uzatıldı." },
   { d: "2026-12-25", rg: "33471", note: "Enerji nakil hatları ve Palandöken GİS projesi için acele kamulaştırma, İzmir'de arazi toplulaştırması ve Fatih'te yenileme alanına ilişkin Cumhurbaşkanı kararları, atamalar, İşkolları Yönetmeliği ile Binalarda Enerji Performansı Yönetmeliği değişiklikleri, elektrik ve doğal gaz iletim yatırımlarına ilişkin 2026/16 sayılı Cumhurbaşkanlığı Genelgesi, yurt dışı tebligat ve istinabe tebliği, enerji kimlik belgesi uzmanlarına ilişkin tebliğ değişikliği ile doğal gaz, petrol, LPG ve elektrik piyasalarında 2027 idari para cezalarını belirleyen dört tebliğ yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-26", rg: "33472", note: "İzmir'de kentsel dönüşüm kapsamında yapım yardımına ilişkin Cumhurbaşkanı kararı, bir atama kararı, Orman Kanunu ek 15. maddesinin uygulanmasına dair yönetmelik, iki Sayıştay yönetmeliği değişikliği, 2027 bilirkişilik asgari ücret tarifesi, Hukuk Muhakemeleri Kanunu gider avansı ve tanık ücret tarifeleri ile içme suyu arıtma tesislerini işletecek personelin eğitimi ve sertifikalandırılmasına ilişkin tebliğ yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-27", rg: "33473", note: "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği, Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği ile EPDK'nın 17 ve 24 Aralık tarihli kurul kararları (organize sanayi bölgelerinin elektrik dağıtım bedelleri, 2027 serbest tüketici limiti ve doğal gaz iletim tarifesi gibi enerji piyasası kararları) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-28", rg: "33474", note: "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği, Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği, İstanbul Arel Üniversitesi Ana Yönetmeliğinde değişiklik ile ön lisans ve lisans yönetmeliği ve Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-29", rg: "33475", note: "İcra ve İflâs Kanunu uyarınca elektronik ortamda yapılacak satışlara ilişkin yönetmelikte değişiklik, Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik, uluslararası sağlık turizmi yönetmeliğinde değişiklik, 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ve kamu konutlarının 2027 kira bedellerini belirleyen Milli Emlak Genel Tebliği (Sıra No: 429) yayımlandı; takip alanlarının dışında. Yargı bölümünde Danıştay Dördüncü Dairesine ait bir karar yer aldı." }
+  { d: "2026-12-29", rg: "33475", note: "İcra ve İflâs Kanunu uyarınca elektronik ortamda yapılacak satışlara ilişkin yönetmelikte değişiklik, Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik, uluslararası sağlık turizmi yönetmeliğinde değişiklik, 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ve kamu konutlarının 2027 kira bedellerini belirleyen Milli Emlak Genel Tebliği (Sıra No: 429) yayımlandı; takip alanlarının dışında. Yargı bölümünde Danıştay Dördüncü Dairesine ait bir karar yer aldı." },
+  { d: "2026-12-30", rg: "33476", note: "Sayının öteki kalemleri sabah güncellemesinde eklenecek." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -3156,18 +3156,139 @@ const ITEMS = [
   who: ["Lisanslı depo işletmeleri", "Tarım ürünü tüccarları", "Ürün senedi yatırımcıları"],
   todo: ["Depolama sözleşmelerinizdeki tarife değişikliği hükümlerini güncelleyin"],
   dates: [["2026-10-03", "Yayım ve yürürlük"]],
-  src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] }
+  src: [["Foreks", "https://www.foreks.com/haber/detay/6ac0678195016b5817e6487b/PICNEWS/tr/lisansli-depoculukta-ucret-tarifeleri-ve-sigorta-bedellerine-yeni-duzenleme-03-10-26/"], ["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/10/03/tarim-urunleri-lisansli-depoculuk-yonetmeliginde-degisiklik-03-10-2026/"], ["Ekonomi Gazetesi", "https://www.ekonomigazetesi.com/sektor-haberleri/bakanlik-lisansli-depo-isletmelerinin-ucret-tarifelerini-yilda-2-defa-guncelleyebilecek-88930"]] },
+
+/* ───────── 30 ARALIK ───────── */
+{ id: "gumruk-musavirligi-asgari-ucret-tarifesi-2027", d: "2026-12-30", kind: "m", cat: ["gumruk", "distic"], imp: "yuk", sonDakika: "00:41",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ, asgari ücret tarifesi", rg: "33476", yur: "1 Ocak 2027",
+  title: "2027 gümrük müşavirliği asgari ücret tarifesi belli oldu: genel artış %30",
+  spot: "Yeni tarife 1 Ocak 2027'de başlıyor. Beyanname başına en az ücret, kara ve hava yoluyla kesin ihracatta 2.050 TL'den 2.670 TL'ye, kara yoluyla ithalatta 3.390 TL'den 4.410 TL'ye çıktı.",
+  key: { kv: "%30", ks: "Tarifedeki ücretlerin çoğunda 2026'ya göre artış" },
+  body: [
+    "Ticaret Bakanlığı'nın tebliği 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımlandı. Ücretlerin büyük bölümü %30 arttı. Gümrük müşavirliği ücretleri 70 TL ile 20.720 TL, yetkilendirilmiş gümrük müşavirliği (YGM) ücretleri 460 TL ile 432.850 TL arasında değişiyor.",
+    "Bazı kalemlerde artış daha yüksek. Dahilde işleme kapsamındaki ihracat, kesin ihracattan ayrılıp kendi satırına alındı: kara ve havada 2.930 TL, denizde 3.820 TL; artış yaklaşık %43. YGM tarifesinde 5.000 m²/m³'e kadar olanların aylık ücreti AN6 tespitinde %50, AN8 tespitinde %66,5 arttı.",
+    "TSE, tarım, ekspertiz ve laboratuvar gibi işlemleri toplayan ÖZ-4 satırına sözlü beyan formu, yükümlüden kaynaklanan beyanname düzeltme ve iptali ile üniversite raporu eklendi. Bu ücret aynı beyannamede ilk 10 kalem için tam, 11–100 arası için %50, 101 ve üzeri için %30 oranında uygulanacak. 2026'da 11 ve üzeri işlemin ücreti anlaşmayla belirleniyordu.",
+    "Toplam ücret ithalatta (İTH-13) 101.400 TL'yi, antrepoda (ANT-1) 33.800 TL'yi aşarsa aşan kısmı taraflar belirleyecek; bu sınırlar 78.000 TL ve 26.000 TL'ydi. Sektörel dış ticaret şirketleri, dış ticaret sermaye şirketleri ve yetkilendirilmiş yükümlü sertifikası sahiplerinin ihracat işlemlerinde uygulanabilen indirim de %20'den %15'e indi."
+  ],
+  tbl: { cap: "2026 ve 2027 tarifeleri (TL)", h: ["Kod ve işlem", "2026", "2027", "Artış"], r: [
+    ["Gümrük müşavirliği (Ek-1)", "", "", ""],
+    ["İHR-1 Kesin ihracat, kara ve hava", "2.050", "2.670", "%30,2"],
+    ["İHR-1 Kesin ihracat, deniz", "2.670", "3.470", "%30"],
+    ["İHR-1-a Dahilde işleme kapsamında ihracat, kara ve hava", "2.050", "2.930", "%43"],
+    ["İHR-1-a Dahilde işleme kapsamında ihracat, deniz", "2.670", "3.820", "%43"],
+    ["İHR-2 Geçici ihracat (hariçte işleme dahil)", "4.100", "5.330", "%30"],
+    ["İHR-3 ATA karneli ihracat", "4.100", "5.330", "%30"],
+    ["İHR-4 Gayri ticari çıkış (bedelsiz)", "2.740", "3.560", "%30"],
+    ["İHR-5 İkinci gümrük yoluyla ihracat (hava yolu hariç)", "5.470", "7.110", "%30"],
+    ["İHR-6 İhrakiye ve kumanya, 25 faturaya kadar", "2.740", "3.560", "%30"],
+    ["İHR-6 İhrakiye ve kumanya, 25 üzeri her fatura", "66", "90", "%36,4"],
+    ["İHR-7 Dökme eşya ihracatı", "8.260", "10.740", "%30"],
+    ["İHR-8 İhracatta ikinci ve sonraki her TIR, konteyner, araç, vagon", "690", "900", "%30,4"],
+    ["İHR-9 İhracatta 11. ve sonraki her kalem", "50", "70", "%40"],
+    ["İTH-1 İthalat, kara", "3.390", "4.410", "%30"],
+    ["İTH-1 İthalat, hava", "3.320", "4.320", "%30"],
+    ["İTH-2 İthalat, deniz yoluyla gelip limanda yapılan", "4.670", "6.070", "%30"],
+    ["İTH-3 Tam beyanlı yaygın basitleştirilmiş usul (ayrıca)", "2.160", "2.810", "%30"],
+    ["İTH-4 Dökme tarım ürünleri ithalatı", "12.900", "16.770", "%30"],
+    ["İTH-5 Diğer dökme eşya ithalatı", "10.140", "13.180", "%30"],
+    ["İTH-6 Geçici ithalat beyannamesi", "5.470", "7.110", "%30"],
+    ["İTH-7 ATA karneli ithalat", "3.900", "5.070", "%30"],
+    ["İTH-8 Dahilde işleme kapsamında ithalat", "4.670", "6.070", "%30"],
+    ["İTH-9 Boru hattı ve elektrik telleriyle taşınan eşya", "8.140", "10.580", "%30"],
+    ["İTH-10 Kıymetli maden, demir çelik, bakır, alüminyum: CIF 500.000 dolara kadar", "8.140", "10.580", "%30"],
+    ["İTH-10 CIF 500.001–1.000.000 dolar", "10.740", "13.960", "%30"],
+    ["İTH-10 CIF 1.000.001–1.500.000 dolar", "13.340", "17.340", "%30"],
+    ["İTH-10 CIF 1.500.001 dolar ve üzeri", "15.940", "20.720", "%30"],
+    ["İTH-11 Taahhütname ile ithalat, taahhütname başına", "2.090", "2.720", "%30"],
+    ["İTH-12 Gayri ticari giriş (bedelsiz)", "3.410", "4.430", "%30"],
+    ["İTH-14 İthalatta ikinci ve sonraki her TIR, konteyner, araç, vagon", "1.350", "1.760", "%30,4"],
+    ["İTH-15 İthalatta 11. ve sonraki her kalem", "70", "90", "%28,6"],
+    ["TR-1 Transit, serbest dolaşımda olmayan eşya", "3.670", "4.770", "%30"],
+    ["TR-2 Transit, serbest dolaşımdaki eşya (ihracat refakat belgesi dahil)", "940", "1.220", "%29,8"],
+    ["ANT-1 Antrepo beyannamesi, CIF 15.000 dolara kadar", "1.350", "1.760", "%30,4"],
+    ["ANT-2 Antrepoda eşya devri", "3.670", "4.770", "%30"],
+    ["ANT-3 Antrepoda ikinci ve sonraki her TIR, konteyner, araç, vagon", "1.000", "1.300", "%30"],
+    ["SB-1 Serbest bölge işlem formu", "1.350", "1.760", "%30,4"],
+    ["ÖZ-1 Teminat çözümü, geri verme ve kaldırma", "900", "1.170", "%30"],
+    ["ÖZ-2 Müfrez işlemler", "2.160", "2.810", "%30"],
+    ["ÖZ-3 Geçici ithalat, dahilde ve hariçte işleme, BTB, BMB, nihai kullanım gibi izinler", "1.590", "2.070", "%30,2"],
+    ["ÖZ-4 TSE, tarım, ekspertiz, laboratuvar, TPS başvurusu gibi işlemler", "940", "1.220", "%29,8"],
+    ["ÖZ-5 A.TR, EUR.1, EUR-MED, Form A düzenleme ve tasdik", "350", "460", "%31,4"],
+    ["DAN-1 Büroda sözlü danışma, ilk saat", "2.670", "3.470", "%30"],
+    ["DAN-1-1 Büroda danışma, sonraki her saat", "1.350", "1.760", "%30,4"],
+    ["DAN-2 Gidilen yerde danışma, ilk saat", "6.720", "8.740", "%30"],
+    ["DAN-2-1 Gidilen yerde danışma, sonraki her saat", "2.670", "3.470", "%30"],
+    ["DAN-3 Yazılı görüş", "6.720", "8.740", "%30"],
+    ["DAN-4 Sürekli danışma, aylık", "13.330", "17.330", "%30"],
+    ["Yetkilendirilmiş gümrük müşavirliği (Ek-2)", "", "", ""],
+    ["AN1 Genel antrepo (A, B tipi), rapor başına", "245.960", "319.750", "%30"],
+    ["AN1 Özel antrepo (C, D tipi), rapor başına", "173.460", "225.500", "%30"],
+    ["AN1 Özel antrepo (E tipi), rapor başına", "332.960", "432.850", "%30"],
+    ["AN2, AN3, AN4 Genel antrepo (A, B tipi), rapor başına", "115.470", "150.110", "%30"],
+    ["AN2, AN3, AN4 Özel antrepo (C, D tipi), rapor başına", "97.190", "126.350", "%30"],
+    ["AN2, AN3, AN4 Özel antrepo (E tipi), rapor başına", "173.460", "225.500", "%30"],
+    ["AN5 Genel antrepo (A, B tipi), rapor başına", "115.470", "150.110", "%30"],
+    ["AN5 Özel antrepo (C, D tipi), rapor başına", "97.190", "126.350", "%30"],
+    ["AN6 5.000 m²/m³ ve altı, aylık", "137.220", "205.990", "%50"],
+    ["AN6 5.001–10.000 m²/m³, aylık", "176.060", "228.880", "%30"],
+    ["AN6 10.001 m²/m³ ve üstü, aylık", "245.960", "319.750", "%30"],
+    ["AN7 Genel antrepo, yıllık", "245.960", "319.750", "%30"],
+    ["AN7 Özel antrepo, yıllık", "122.990", "159.890", "%30"],
+    ["AN8 5.000 m²/m³ ve altı, aylık", "143.720", "239.290", "%66,5"],
+    ["AN8 5.001–10.000 m²/m³, aylık", "204.520", "265.880", "%30"],
+    ["AN8 10.001 m²/m³ ve üstü, aylık", "258.870", "336.530", "%30"],
+    ["AN9 Tespit sözleşmesi başına", "12.300", "15.990", "%30"],
+    ["AN9 Antrepo içinde elleçleme, rapor başına", "1.160", "1.510", "%30,2"],
+    ["AN9 Antrepo dışında elleçleme, rapor başına", "2.520", "3.280", "%30,2"],
+    ["AN9 Tamamlanmayan elleçlemede aylık tutanak", "1.000", "1.300", "%30"],
+    ["GC1 En az tutar, rapor başına", "11.580", "15.050", "%30"],
+    ["GC2 En az tutar, rapor başına", "58.010", "75.410", "%30"],
+    ["NK1 Ayın ilk raporu", "33.680", "43.780", "%30"],
+    ["NK1 Aynı ayda sonraki her rapor", "11.670", "15.170", "%30"],
+    ["DR1, DR2 En az tutar, rapor başına", "24.620", "32.010", "%30"],
+    ["GK1, GK2 En az tutar, rapor başına", "24.620", "32.010", "%30"],
+    ["AT1 Belge başına", "24.620", "32.010", "%30"],
+    ["EU2 Rapor başına", "50.540", "65.700", "%30"],
+    ["OK1 Onaylanmış kişi başvurusu ön incelemesi", "19.440", "25.270", "%30"],
+    ["SK1 Tespit sözleşmesi başına", "10.890", "14.160", "%30"],
+    ["SK1 İlave her belge", "1.000", "1.300", "%30"],
+    ["INF4 Kısa dönem tedarikçi beyanı, belge başına", "24.620", "32.010", "%30"],
+    ["INF4 Uzun dönem tedarikçi beyanı, belge başına", "122.990", "159.890", "%30"],
+    ["ZD1 Rapor başına", "12.950", "16.840", "%30"],
+    ["BD1 Tespit sözleşmesi başına", "10.890", "14.160", "%30"],
+    ["BD1 İlave her beyanname, 30 adede kadar", "2.210", "2.870", "%30"],
+    ["TK1 En az tutar, sözleşme başına", "10.140", "13.180", "%30"],
+    ["MH1 En az tutar, rapor başına", "24.620", "32.010", "%30"],
+    ["TP1 Ayın ilk raporu", "24.620", "32.010", "%30"],
+    ["TP1 Aynı ayda sonraki her rapor", "8.550", "11.120", "%30"],
+    ["DK1 Aylık rapor", "17.550", "22.820", "%30"],
+    ["DK1 Aynı raporda her bir beyanname", "350", "460", "%31,4"],
+    ["Bu tutarların üstü tarafların anlaşmasına bağlı", "", "", ""],
+    ["İTH-13 ithalatta toplam ücret", "78.000", "101.400", "%30"],
+    ["ANT-1 antrepoda toplam ücret", "26.000", "33.800", "%30"],
+    ["AN9 aylık toplam", "76.800", "99.840", "%30"],
+    ["GC1 toplam", "122.990", "159.890", "%30"],
+    ["GC2 toplam", "127.820", "166.170", "%30"],
+    ["DR1, DR2, GK1, GK2, MH1 toplam", "94.510", "122.860", "%30"],
+    ["TK1 toplam", "91.860", "119.420", "%30"],
+    ["DK1 aylık toplam", "35.100", "45.630", "%30"]
+  ] },
+  who: ["Gümrük müşavirleri", "Yetkilendirilmiş gümrük müşavirleri", "İthalatçı ve ihracatçılar", "Antrepo işleticileri"],
+  todo: ["1 Ocak'tan sonraki işler için teklif ve sözleşmelerinizi yeni tutarlarla güncelleyin", "Dahilde işleme kapsamındaki ihracatı ayrı satırdan (İHR-1-a) fiyatlandırın", "Tebliğdeki ihracat indirimini uyguladığınız müşterilerde oranı en çok %15 alın"],
+  warn: "Tutarlar alt sınırdır ve KDV hariçtir. Tarifenin altında iş kabul edilemez; yalnızca tebliğde sayılan indirimler uygulanabilir.",
+  dates: [["2026-12-30", "Resmî Gazete'de yayım"], ["2027-01-01", "Yeni tarifenin yürürlüğü"]],
+  src: [["Resmî Gazete, 30.12.2026, sayı 33476", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm"], ["Resmî Gazete, 2027 tarifesi (Ek-1 ve Ek-2)", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10-1.pdf"], ["İGMD, 2026 tarifesi, 30.12.2025, sayı 33123", "https://files.igmd.org.tr/doc/30122025-115638_2026-yili-asgari-ucretpdf.pdf"], ["Lexpera, ana tebliğin güncel metni", "https://www.lexpera.com.tr/mevzuat/tebligler/gumruk-musavirligi-ve-yetkilendirilmis-gumruk-musavirligi-asgari-ucret-tarifesine-iliskin-teblig"]] }
 ];
 
 const LEAD = "imalat-sgk-prim-indirimi-2027-uzatma";
-const TOP = ["gecici-vergi-e-beyan-zorunlu-2027", "birlesik-krallik-skdm-1-ocak-2027-basliyor", "ikinci-el-arac-4-ay-km-sarti-kaldirildi", "bddk-kredi-karti-limit-azaltimi-kaldirildi"];
-const GUMRUK_LEAD = "atr-mense-ispat-belgeleri-bedelleri-2027";
+const TOP = ["gumruk-musavirligi-asgari-ucret-tarifesi-2027", "gecici-vergi-e-beyan-zorunlu-2027", "birlesik-krallik-skdm-1-ocak-2027-basliyor", "ikinci-el-arac-4-ay-km-sarti-kaldirildi"];
+const GUMRUK_LEAD = "gumruk-musavirligi-asgari-ucret-tarifesi-2027";
 const ARCHIVE_PICKS = ["asgari-ucret-2027-36521", "birlesik-krallik-sta-elektrikli-arac-mense", "rusya-gecis-belgeleri-2027-dagitim", "gumruk-laboratuvari-tahlil-ucretleri-2027"];
 
 const TILES = [
   { id: "imalat-sgk-prim-indirimi-2027-uzatma", c: "muhasebe", v: "5 puan", l: "İmalatta SGK prim indirimi; 2027 sonuna kadar uzatıldı" },
   { id: "taksi-kdv-hasilat-esasli-yuzde-1-5", c: "vergi", v: "%1,5", l: "Taksi hasılatına KDV'de hasılat esaslı oran; 2027'den itibaren" },
-  { id: "atr-mense-ispat-belgeleri-bedelleri-2027", c: "gumruk", v: "40 TL", old: "30", l: "A.TR ve menşe ispat belgesinde satış ve onay bedeli, 2027" },
+  { id: "gumruk-musavirligi-asgari-ucret-tarifesi-2027", c: "gumruk", v: "%30", l: "Gümrük müşavirliği asgari ücretlerinde genel artış, 2027" },
   { id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi", c: "denetim", v: "4 ay", old: "6 ay", l: "İkinci el araçta satış için bekleme; 6 bin km şartı kalktı" }
 ];
 
@@ -3195,6 +3316,7 @@ const DATES = [
   { d: "2026-12-31", t: "Kâğıt envanter defterine dönüşte açılış tasdiki için önerilen son gün", s: "İSMMMO bilgilendirmesi; elektronik envanter 2027'de de isteğe bağlı", c: "muhasebe", id: "envanter-defteri-2027-kagida-donus-tasdik" },
   { d: "2026-12-31", t: "Gümrük idareleri yıl sonu ihracat işlemleri için açık tutuluyor", s: "GGM yazısı; ihracat beyannamelerinin kapatma işlemleri geciktirilmeyecek", c: "gumruk", id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026" },
   { d: "2027-01-01", t: "Gümrük Koçu 2027 çalışmaları başlıyor; kayıtlar sürüyor", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
+  { d: "2027-01-01", t: "Gümrük müşavirliğinde 2027 asgari ücret tarifesi başlıyor", s: "Genel artış %30; kesin ihracatta kara ve hava yolu 2.670 TL", c: "gumruk", id: "gumruk-musavirligi-asgari-ucret-tarifesi-2027" },
   { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
   { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
   { d: "2027-01-01", t: "A.TR ve menşe ispat belgelerinde yeni bedeller uygulanıyor", s: "Genelge 2026/14; satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor", c: "gumruk", id: "atr-mense-ispat-belgeleri-bedelleri-2027" },
