@@ -23,6 +23,7 @@ M.ITEMS.forEach(x => {
     else if (y.sonrasi) err.push(x.id + ": sonrasi en son habere bağlanmalı, " + y.id + " de aşılmış");
     if ([M.LEAD, M.GUMRUK_LEAD].concat(M.TOP, M.ARCHIVE_PICKS, M.TILES.map(t => t.id)).indexOf(x.id) >= 0) err.push(x.id + ": sonrasi olan haber LEAD, TOP, GUMRUK_LEAD, ARCHIVE_PICKS ya da TILES içinde olamaz");
   }
+  if (x.sonDakika !== undefined && !/^([01]\d|2[0-3]):[0-5]\d$/.test(x.sonDakika)) err.push(x.id + ": sonDakika \"SS:DD\" biçiminde olmalı");
   if (x.key && !x.key.ks) warn.push(x.id + ": key.ks boş");
   if (x.tbl && x.tbl.r.some(r => r.length !== x.tbl.h.length)) err.push(x.id + ": tablo satırı sütun sayısıyla uyuşmuyor");
   (x.dates || []).forEach(dd => { if (!isD(dd[0])) err.push(x.id + ": dates biçimi hatalı"); });
@@ -47,6 +48,7 @@ M.DATES.forEach(x => {
   if (x.ay !== undefined && x.ay !== true) err.push("DATES ay alanı yalnızca true olabilir: " + x.t);
   if (x.ay && isD(x.d) && new Date(Date.UTC(+x.d.slice(0, 4), +x.d.slice(5, 7), 0)).getUTCDate() !== +x.d.slice(8)) err.push("DATES ay: true kaydında d ayın son günü olmalı: " + x.t);
 });
+if (M.ITEMS.filter(x => x.sonDakika && x.d === W.to).length > 1) err.push("Aynı gün yalnızca bir haberde sonDakika olabilir");
 const w = M.ITEMS.filter(inW);
 console.log("Pencere:", W.label, "| öğe:", w.length, "| mevzuat değişikliği:", w.filter(x => x.kind === "m").length);
 console.log("Günlere göre:", M.DAYS.map(o => o.d.slice(8) + ":" + w.filter(x => x.kind === "m" && x.d === o.d).length).join(" "));

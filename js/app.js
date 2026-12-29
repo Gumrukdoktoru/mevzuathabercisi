@@ -47,6 +47,8 @@ const asildi = x => !!(x.sonrasi && byId[x.sonrasi]);
 /* Taze haber: sitenin son güncellendiği gün ve önceki iki gün. Manşet slaytı ve kayan bant yalnızca bunlardan kurulur. */
 const TAZE_GUN = 3;
 const tazeSinir = pd(M.WEEK.to); tazeSinir.setDate(tazeSinir.getDate() - (TAZE_GUN - 1));
+/* Son dakika: haberde sonDakika: "SS:DD" varsa ve site o günden sonra güncellenmediyse kırmızı bantta görünür; ertesi günün güncellemesiyle kendiliğinden kalkar. */
+const sonDakika = x => !!x.sonDakika && x.d === M.WEEK.to && !asildi(x);
 const GUNCEL = ALL.filter(x => !asildi(x)), TAZE = GUNCEL.filter(x => pd(x.d) >= tazeSinir);
 const cv = k => "var(--c-" + k + ")";
 const c0 = x => x.cat[0];
@@ -173,7 +175,7 @@ function cine(slides) {
       const k = c0(x), H = i === 0 ? "h1" : "h2";
       return '<article class="cine-slide' + (i === 0 ? " on" : "") + '" aria-roledescription="slide" aria-label="' + (i + 1) + " / " + n + '"' + (i ? ' aria-hidden="true"' : "") + '>' +
         '<a href="' + href(x) + '"' + (i ? ' tabindex="-1"' : "") + '><span class="cover-image kb' + (i % 2) + '" aria-hidden="true">' + media(x, k, i === 0) + "</span>" +
-        '<div class="cover-copy"><div class="cover-kind">' + (i === 0 ? "Manşet" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
+        '<div class="cover-copy"><div class="cover-kind">' + (sonDakika(x) ? "Son dakika" : i === 0 ? "Manşet" : "Öne çıkan") + "<span>" + esc(CAT[k].ad) + "</span></div>" +
         "<" + H + ' class="cine-h">' + esc(x.title) + "</" + H + "><p>" + esc(x.spot) + '</p><div class="cover-foot"><time datetime="' + esc(x.d) + '">' + fD(x.d) + "</time><span>Haberi oku</span></div></div></a></article>";
     }).join("") + "</div>" +
     (n > 1 ? '<div class="cine-bars">' + slides.map((x, i) => '<button type="button" class="cine-bar' + (i === 0 ? " on" : "") + '" data-go="' + i + '" aria-label="' + (i + 1) + ". manşet: " + esc(x.title) + '"' + (i === 0 ? ' aria-current="true"' : "") + "><i></i></button>").join("") + "</div>" +
@@ -371,10 +373,10 @@ function pageArticle(id) {
     if (!nowMarked && pd(dd[0]) >= t0) { cls = ' class="now"'; nowMarked = true; }
     return "<li" + cls + "><b>" + fD(dd[0]) + "</b><span>" + esc(dd[1]) + (until(dd[0]) >= 0 ? " (" + cdLabel(until(dd[0])).toLocaleLowerCase("tr") + ")" : "") + "</span></li>";
   }).join("");
-  const tbl = x.tbl ? '<div class="tblw"><table class="tbl">' + (x.tbl.cap ? "<caption>" + esc(x.tbl.cap) + "</caption>" : "") + "<thead><tr>" + x.tbl.h.map(t => '<th scope="col">' + esc(t) + "</th>").join("") + "</tr></thead><tbody>" + x.tbl.r.map(r => "<tr>" + r.map(c => "<td>" + esc(c) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>" : "";
+  const tbl = tablo(x.tbl);
   return '<article class="art wrap" style="--c:' + cv(k) + '">' + crumb([[CAT[k].ad, "#kategori-" + k], [x.kind === "g" ? "Ekonomi gündemi" : "Mevzuat"]]) +
     '<div class="agrid"><div>' +
-      '<header class="ahead"><div class="tags">' + x.cat.map(c => '<a class="kick" style="--c:' + cv(c) + '" href="#kategori-' + c + '">' + esc(CAT[c].ad) + "</a>").join("") + impP(x) + (isNew(x) ? '<span class="new">Yeni</span>' : "") + "</div>" +
+      '<header class="ahead"><div class="tags">' + x.cat.map(c => '<a class="kick" style="--c:' + cv(c) + '" href="#kategori-' + c + '">' + esc(CAT[c].ad) + "</a>").join("") + impP(x) + (sonDakika(x) ? '<span class="sdk">Son dakika</span>' : isNew(x) ? '<span class="new">Yeni</span>' : "") + "</div>" +
         "<h1>" + esc(x.title) + '</h1><p class="spot">' + esc(x.spot) + "</p>" + (asildi(x) ? '<p class="sonrasi"><b>Bu haberden sonra sonuç açıklandı</b><a href="' + href(byId[x.sonrasi]) + '">' + esc(byId[x.sonrasi].title) + "</a></p>" : "") + "</header>" +
       '<div class="ameta"><span>Yayım <b>' + fD(x.d) + "</b></span><span>Kurum <b>" + esc(x.kurum) + "</b></span>" +
         '<div class="article-actions"><button type="button" id="copy">' + ic("link") + "Bağlantıyı kopyala</button></div></div>" +
@@ -396,6 +398,30 @@ function pageArticle(id) {
         (next ? '<a class="nx" href="' + href(next) + '"><small>Sonraki haber</small><b>' + esc(next.title) + "</b></a>" : "<span></span>") +
       "</nav></article>";
 }
+
+/* Haber tablosu. Yalnızca ilk hücresi dolu satır ara başlıktır. Uzun tablo ilk satırlarıyla açılır, kalanı düğmeyle gelir. */
+const TABLO_KISA = 14, TABLO_UZUN = 20;
+function tablo(t) {
+  if (!t) return "";
+  const uzun = t.r.length > TABLO_UZUN;
+  const satir = (r, i) => {
+    const c = uzun && i >= TABLO_KISA ? "fz" : "";
+    return r.length > 1 && r.slice(1).every(v => v === "")
+      ? '<tr class="grp ' + c + '"><th scope="colgroup" colspan="' + r.length + '">' + esc(r[0]) + "</th></tr>"
+      : "<tr" + (c ? ' class="' + c + '"' : "") + ">" + r.map(v => (/^%?\d[\d.,]*$/.test(v) ? '<td class="say">' : "<td>") + esc(v) + "</td>").join("") + "</tr>";
+  };
+  return '<div class="tblw' + (uzun ? " kisa" : "") + '"><table class="tbl">' + (t.cap ? "<caption>" + esc(t.cap) + "</caption>" : "") +
+    "<thead><tr>" + t.h.map(v => '<th scope="col">' + esc(v) + "</th>").join("") + "</tr></thead><tbody>" + t.r.map(satir).join("") + "</tbody></table>" +
+    (uzun ? '<button type="button" class="tbl-ac" aria-expanded="false">Tablonun tamamını göster</button>' : "") + "</div>";
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest(".tbl-ac");
+  if (!b) return;
+  const acik = !b.parentNode.classList.toggle("kisa");
+  b.setAttribute("aria-expanded", acik);
+  b.textContent = acik ? "Tabloyu kısalt" : "Tablonun tamamını göster";
+  if (!acik) b.parentNode.scrollIntoView({ block: "start" });
+});
 
 /* Takvim: önce yaklaşan tarihler; altı aydan uzak olanlar ve geçenler en altta kapalı durur. Aynı güne sekizden fazla tarih yığılırsa ilk altısı görünür; bir iki tarih için kapalı bölüm açılmaz. */
 const GUNLUK_SINIR = 6, YIGILMA = 8, UZAK_GUN = 180;
@@ -441,6 +467,14 @@ function frame() {
     if (e.key === "Escape" && areas.open) { areas.open = false; $("summary", areas).focus(); }
   });
   $("#fcats").innerHTML = M.CATS.map(c => '<li><a href="#kategori-' + c.k + '">' + esc(c.ad) + "</a></li>").join("");
+}
+
+/* Son dakika bandı: her sayfada, menünün altında; haberin kendi sayfasında gizlenir. */
+function sonDakikaBandi() {
+  const el = $("#sondakika"), x = ALL.find(sonDakika);
+  if (!el) return;
+  el.hidden = !x || location.hash === href(x);
+  if (x && !el.firstChild) el.innerHTML = '<a class="wrap" href="' + href(x) + '"><b>Son dakika</b><time datetime="' + esc(x.d + "T" + x.sonDakika + "+03:00") + '">' + esc(x.sonDakika.replace(":", ".")) + "</time><span>" + esc(x.title) + "</span></a>";
 }
 
 /* Kayan bant: son gelişmeler ve piyasa kapanışları. Üzerine gelince ya da düğmeyle durur. */
@@ -548,6 +582,7 @@ function render(keepScroll) {
   else if (R.r === "haber") { html = pageArticle(R.id); title = byId[R.id].title + " | Mevzuat Habercisi"; }
   else { html = pageHome(); title = "Mevzuat Habercisi | Gümrük, dış ticaret, vergi ve finansman mevzuatı"; }
   main.innerHTML = html;
+  sonDakikaBandi();
   document.title = title;
   const navKey = R.r === "kategori" ? "kategori-" + R.k : R.r === "haber" ? "kategori-" + c0(byId[R.id]) : R.r;
   $$("#catnav a").forEach(a => a.getAttribute("data-r") === navKey ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));

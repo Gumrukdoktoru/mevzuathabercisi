@@ -11,6 +11,7 @@
 (function () {
 "use strict";
 const OZEL = {
+  "gumruk-musavirligi-asgari-ucret-tarifesi-2027": "alan/muhasebe-1",
   "ihale-borc-siniri": "kamu-1",
   "sgk-ihale-borc-genelgesi": "kamu-2",
   "deniz-hava-muafiyet-genelgesi": "konteyner-limani",
