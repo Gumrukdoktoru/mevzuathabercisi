@@ -408,7 +408,7 @@ function tablo(t) {
     const c = uzun && i >= TABLO_KISA ? "fz" : "";
     return r.length > 1 && r.slice(1).every(v => v === "")
       ? '<tr class="grp ' + c + '"><th scope="colgroup" colspan="' + r.length + '">' + esc(r[0]) + "</th></tr>"
-      : "<tr" + (c ? ' class="' + c + '"' : "") + ">" + r.map(v => "<td>" + esc(v) + "</td>").join("") + "</tr>";
+      : "<tr" + (c ? ' class="' + c + '"' : "") + ">" + r.map(v => (/^%?\d[\d.,]*$/.test(v) ? '<td class="say">' : "<td>") + esc(v) + "</td>").join("") + "</tr>";
   };
   return '<div class="tblw' + (uzun ? " kisa" : "") + '"><table class="tbl">' + (t.cap ? "<caption>" + esc(t.cap) + "</caption>" : "") +
     "<thead><tr>" + t.h.map(v => '<th scope="col">' + esc(v) + "</th>").join("") + "</tr></thead><tbody>" + t.r.map(satir).join("") + "</tbody></table>" +
