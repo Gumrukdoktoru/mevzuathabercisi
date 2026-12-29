@@ -163,7 +163,7 @@ function haberSayfasi(x) {
   if (x.tbl && x.tbl.h) {
     h += '<div class="tbl"><table>' + (x.tbl.cap ? "<caption>" + esc(x.tbl.cap) + "</caption>" : "") +
       "<thead><tr>" + x.tbl.h.map(c => '<th scope="col">' + esc(c) + "</th>").join("") + "</tr></thead><tbody>" +
-      x.tbl.r.map(r => "<tr>" + r.map(c => "<td>" + esc(c) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>\n";
+      x.tbl.r.map(r => r.length > 1 && r.slice(1).every(c => c === "") ? '<tr><th scope="colgroup" colspan="' + r.length + '">' + esc(r[0]) + "</th></tr>" : "<tr>" + r.map(c => "<td>" + esc(c) + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>\n";
   }
   if (x.who && x.who.length) h += "<h2>Kimleri etkiliyor</h2>\n<ul class=\"l\">" + x.who.map(w => "<li>" + esc(w) + "</li>").join("") + "</ul>\n";
   if (x.todo && x.todo.length) h += "<h2>Yapılacaklar</h2>\n<ol class=\"l\">" + x.todo.map(w => "<li>" + esc(w) + "</li>").join("") + "</ol>\n";

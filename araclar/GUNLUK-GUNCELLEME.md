@@ -36,6 +36,8 @@ Bakılacak yerler (WebSearch ve WebFetch ile):
 
 Takip alanları: gümrük, dış ticaret, vergi, muhasebe/SGK/İK, finansman, lojistik ve nakliye, depolama, denetim ve uyum. Üniversite yönetmelikleri, atamalar, imar planları gibi alan dışı kalemler haber yapılmaz; günün notuna sayıca yazılır.
 
+**Bugün zaten eklenmişse:** `WEEK.to` bugünse gece ya da gün içinde bir son dakika haberi girilmiş ve pencere kaydırılmış demektir. Pencereyi bir daha kaydırma, eklenmiş haberi yeniden yazma; o günün kalan haberlerini ekle, `DAYS` içindeki bugünün notunu ve `WEEK` özetini tamamla, `updated` saatini yenile.
+
 **Eksik günler:** `WEEK.to` dünden eskiyse önceki çalışmalar yapılamamış demektir. Yeni pencerenin (bugün − 6 gün ile bugün arası) eksik kalan her günü için Resmî Gazete sayısını ve takip alanlarındaki gelişmeleri ayrı ayrı tara ve ekle. Pencerenin dışında kalan eski eksik günleri geriye dönük doldurma.
 
 ## 3. data.js'i güncelle
@@ -63,10 +65,15 @@ Haber şeması:
   who: ["Etkilenenler"], todo: ["Yapılacaklar, emir kipiyle"], warn: "isteğe bağlı dikkat notu",
   dates: [["YYYY-AA-GG", "Yayım ve yürürlük"]],
   sonrasi: "yeni-haberin-idsi",   (isteğe bağlı; aşağıya bakın)
+  sonDakika: "00:40",   (isteğe bağlı; aşağıya bakın)
   src: [["Kaynak adı, tarih", "https://..."]] }
 ```
 
 `sonrasi`: Yeni bir haber, sitedeki eski bir haberin sonucunu açıklıyorsa (toplantı bekleniyordu, karar çıktı; taslak görüşteydi, yayımlandı; süre uzatıldı) eski habere `sonrasi: "<yeni haberin id'si>"` ekleyin. Eski haber ana sayfadan ve önerilerden kalkar; sayfası, arşivdeki yeri ve metni durur, üstünde yeni habere yönlendiren bir not çıkar. Her sabah yeni haberleri yazdıktan sonra son 15 günün haberlerine bu gözle bakın. Yalnızca gerçekten geçerliliğini yitiren haberde kullanın; aynı konudaki ayrı bir gelişme için kullanmayın.
+
+`sonDakika`: Haberin siteye girdiği İstanbul saati, "SS:DD". Haber o gün boyunca menünün altındaki kırmızı bantta görünür, ertesi günün güncellemesiyle kendiliğinden kalkar. Sabah güncellemesinde kendiliğinden kullanma; yalnızca kullanıcı bir haberi son dakika olarak istediğinde ekle, gün içinde eklenmişi silme. Bir günde tek haberde olur.
+
+Tabloda (`tbl.r`) yalnızca ilk hücresi dolu, kalanları `""` olan satır ara başlık olarak çizilir.
 
 - `kind`: `m` = bağlayıcı düzenleme (Resmî Gazete'de yayımlanan kanun, karar, yönetmelik, tebliğ; genelge; GGM yazısı ve talimatı; kurul kararı; Türk ihracatçısını doğrudan bağlayan yabancı ülke önlemi). `d` = kurum duyurusu ve bilgilendirme (sınav sonucu, birlik duyurusu, yabancı ülke soruşturması bildirimi). `g` = ekonomi gündemi (rapor, veri, destek paketi).
 - `imp`: `yuk` yeni yükümlülük ya da maliyet, `usul` usul ve süreç değişikliği, `bilgi` bilgilendirme, `kolay` kolaylık ya da süre uzatımı.
