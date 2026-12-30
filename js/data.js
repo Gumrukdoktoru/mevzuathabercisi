@@ -2,8 +2,8 @@
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-24", to: "2026-12-30", label: "24–30 Aralık 2026", rgCount: 7, kurumCount: 17, srcCount: 83,
-  updated: "30 Aralık 2026, 00:41", note: "Gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30 artırılması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, geçici vergi beyannamelerinin 1 Ocak'tan itibaren yalnızca e-Beyan'dan alınacak olması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, Birleşik Krallık'ın sınırda karbon düzenlemesinin 1 Ocak'ta mali yükümlülükle başlaması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, PET cipste korunma önleminden muaf 10.926 tonluk kontenjanın kullanım usulünün belirlenmesi, Çevre Kanunu cezalarının %27,83 artması, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-24", to: "2026-12-30", label: "24–30 Aralık 2026", rgCount: 7, kurumCount: 16, srcCount: 89,
+  updated: "30 Aralık 2026, 06:10", note: "Gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30, mali müşavirlik asgari ücret tarifesinin %27,83 artırılması, imalatta 5 puanlık SGK prim indiriminin 2027 sonuna uzatılması, geçici vergi beyannamelerinin 1 Ocak'tan itibaren yalnızca e-Beyan'dan alınacak olması, ikinci el araç satışında bekleme süresinin 4 aya inip kilometre şartının kalkması, BDDK'nın kullanılmayan kart limitlerinin azaltılması hükmünü kaldırması, taksi işletmelerine KDV'de %1,5 oranlı hasılat esaslı usul getirilmesi, Birleşik Krallık'ın sınırda karbon düzenlemesinin 1 Ocak'ta mali yükümlülükle başlaması, tasfiye edilecek ithal eşyaya nispi ek mali yükümlülük uygulanması, gümrüksüz satış mağazalarında sevkin elektronik bildirime bağlanması, A.TR ve menşe ispat belgesi bedellerinin 2027'de 40 TL'ye çıkması, PET cipste korunma önleminden muaf 10.926 tonluk kontenjanın kullanım usulünün belirlenmesi, Çevre Kanunu ve İklim Kanunu cezalarının %27,83 artması, basit usul ve işletme esasında bütün faturaların 1 Ocak'tan itibaren e-Arşiv'e geçmesi, tüketici hakem heyeti sınırının 237 bin TL'ye çıkması, Macaristan ve Polonya geçiş belgelerinde yaptırımın beş kat artırılması ve restoran ve kahve zincirlerinde 27 teşebbüse rekabet soruşturması açılması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -25,7 +25,7 @@ const DAYS = [
   { d: "2026-12-27", rg: "33473", note: "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği, Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği ile EPDK'nın 17 ve 24 Aralık tarihli kurul kararları (organize sanayi bölgelerinin elektrik dağıtım bedelleri, 2027 serbest tüketici limiti ve doğal gaz iletim tarifesi gibi enerji piyasası kararları) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-28", rg: "33474", note: "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği, Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği, İstanbul Arel Üniversitesi Ana Yönetmeliğinde değişiklik ile ön lisans ve lisans yönetmeliği ve Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-29", rg: "33475", note: "İcra ve İflâs Kanunu uyarınca elektronik ortamda yapılacak satışlara ilişkin yönetmelikte değişiklik, Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik, uluslararası sağlık turizmi yönetmeliğinde değişiklik, 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ve kamu konutlarının 2027 kira bedellerini belirleyen Milli Emlak Genel Tebliği (Sıra No: 429) yayımlandı; takip alanlarının dışında. Yargı bölümünde Danıştay Dördüncü Dairesine ait bir karar yer aldı." },
-  { d: "2026-12-30", rg: "33476", note: "Sayının öteki kalemleri sabah güncellemesinde eklenecek." }
+  { d: "2026-12-30", rg: "33476", note: "Yurt dışından getirilen bazı cihazlardan alınan TRT maktu ücretlerinin 2027'de değişmeden uygulanmasına, kamu kurumlarının anlaşma yapmadan alabileceği mal ve hizmetlerin parasal limitlerine ve kamu kurumlarının mal ve hizmetlerinden ücretsiz ya da indirimli yararlanmaya ilişkin üç Cumhurbaşkanı kararı; taşınmaz değerleme raporu verilerinin Tapu ve Kadastro Genel Müdürlüğüne elektronik gönderimi, Hasta Hakları Yönetmeliği, oda ve borsa disiplin cezaları ile TOBB genel kurul ve organ seçimi yönetmeliklerindeki değişiklikler; enerji verimliliği yetki belgesi ve sertifika bedelleri, Enerji Verimliliği Kanunu, sivil havacılık ve Helal Akreditasyon Kurumu idari para cezalarına ilişkin tebliğler ile iki Özelleştirme İdaresi kararı yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -3277,7 +3277,101 @@ const ITEMS = [
   todo: ["1 Ocak'tan sonraki işler için teklif ve sözleşmelerinizi yeni tutarlarla güncelleyin", "Dahilde işleme kapsamındaki ihracatı ayrı satırdan (İHR-1-a) fiyatlandırın", "Tebliğdeki ihracat indirimini uyguladığınız müşterilerde oranı en çok %15 alın"],
   warn: "Tutarlar alt sınırdır ve KDV hariçtir. Tarifenin altında iş kabul edilemez; yalnızca tebliğde sayılan indirimler uygulanabilir.",
   dates: [["2026-12-30", "Resmî Gazete'de yayım"], ["2027-01-01", "Yeni tarifenin yürürlüğü"]],
-  src: [["Resmî Gazete, 30.12.2026, sayı 33476", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm"], ["Resmî Gazete, 2027 tarifesi (Ek-1 ve Ek-2)", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10-1.pdf"], ["İGMD, 2026 tarifesi, 30.12.2025, sayı 33123", "https://files.igmd.org.tr/doc/30122025-115638_2026-yili-asgari-ucretpdf.pdf"], ["Lexpera, ana tebliğin güncel metni", "https://www.lexpera.com.tr/mevzuat/tebligler/gumruk-musavirligi-ve-yetkilendirilmis-gumruk-musavirligi-asgari-ucret-tarifesine-iliskin-teblig"]] }
+  src: [["Resmî Gazete, 30.12.2026, sayı 33476", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm"], ["Resmî Gazete, 2027 tarifesi (Ek-1 ve Ek-2)", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10-1.pdf"], ["İGMD, 2026 tarifesi, 30.12.2025, sayı 33123", "https://files.igmd.org.tr/doc/30122025-115638_2026-yili-asgari-ucretpdf.pdf"], ["Lexpera, ana tebliğin güncel metni", "https://www.lexpera.com.tr/mevzuat/tebligler/gumruk-musavirligi-ve-yetkilendirilmis-gumruk-musavirligi-asgari-ucret-tarifesine-iliskin-teblig"]] },
+
+{ id: "smmm-ymm-asgari-ucret-tarifesi-2027", d: "2026-12-30", kind: "m", cat: ["muhasebe"], imp: "yuk",
+  kurum: "Gelir İdaresi Başkanlığı", tur: "Asgari ücret tarifesi", rg: "33476", yur: "1 Ocak 2027",
+  title: "Mali müşavirlerin 2027 asgari ücret tarifesi yayımlandı: tutarlar %27,83 arttı",
+  spot: "Serbest muhasebeci mali müşavir ve yeminli mali müşavirlerin 2027'de uygulayacağı asgari ücretler 1 Ocak'ta yürürlüğe giriyor. Birinci grup illerde KDV ve muhtasar beyannamesi ücreti 2.604 TL'den 3.329 TL'ye çıktı.",
+  key: { kv: "%27,83", ks: "2026 tarifesine göre artış; 2026 yeniden değerleme oranıyla aynı" },
+  body: [
+    "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi, 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımlandı. Tarife 3568 sayılı Kanun ve meslek ücretlerinin esaslarına ilişkin yönetmeliğe dayanıyor; tutarlar asgari sınırdır, taraflar daha yüksek ücrette anlaşabilir.",
+    "Birinci grup illerde işçi çalıştırmayan mükellefler için aylık defter tutma ücreti işletme defterinde 1.463 TL, hizmet işi yapan bilanço esaslı limited şirkette 4.610 TL, anonim şirkette 6.549 TL oldu. Ücretler il grubuna, işçi sayısına ve işin türüne göre değişiyor; aylık defter tutma ücretleri KDV dahil.",
+    "Yıllık gelir ve kurumlar vergisi beyannamesi ücreti 4.939 TL, anonim şirket kuruluşu 8.232 TL. Yeminli mali müşavirlerin tam tasdik ücreti en az kurumlar vergisi mükelleflerinde 237.810 TL, gelir vergisi mükelleflerinde 215.877 TL.",
+    "Dış ticaret işlemi olan işletmelerde tarifedeki ücrete %10 eklenecek. Nüfusu 50 binin altındaki ilçelerde maktu ücretlerde %25 indirim uygulanabilecek."
+  ],
+  tbl: { cap: "Seçilmiş kalemler, birinci grup iller (TL)", h: ["Hizmet", "2026", "2027"], r: [
+    ["İşletme defteri, işçi çalıştırmayan, aylık", "1.145", "1.463"],
+    ["Serbest meslek kazanç defteri, işçi çalıştırmayan, aylık", "1.773", "2.267"],
+    ["Bilanço esaslı limited şirket (hizmet), işçi çalıştırmayan, aylık", "3.606", "4.610"],
+    ["Bilanço esaslı anonim şirket (hizmet), işçi çalıştırmayan, aylık", "5.123", "6.549"],
+    ["KDV, ÖTV ve muhtasar beyannamesi", "2.604", "3.329"],
+    ["Yıllık gelir ve kurumlar vergisi beyannamesi", "3.864", "4.939"],
+    ["Şahıs işletmesi kuruluşu, işçi çalıştırmayan", "1.288", "1.646"],
+    ["Anonim şirket kuruluşu", "6.440", "8.232"],
+    ["YMM tam tasdik, kurumlar vergisi mükellefi (en az)", "186.036", "237.810"],
+    ["YMM tam tasdik, gelir vergisi mükellefi (en az)", "168.878", "215.877"]
+  ] },
+  who: ["Serbest muhasebeci mali müşavirler ve yeminli mali müşavirler", "Defter tutturan işletmeler ve şirketler", "Dış ticaret yapan firmalar"],
+  todo: ["1 Ocak 2027'den sonraki hizmetler için muhasebe sözleşmelerinizi ve ücret tekliflerinizi yeni tarifeye göre güncelleyin", "Dış ticaret işlemi olan müşterilerde tarifedeki %10 ilaveyi hesaba katın"],
+  dates: [["2026-12-30", "Resmî Gazete'de yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Resmî Gazete, 30.12.2026, sayı 33476", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm"], ["Memurlar.net, 30.12.2026", "https://www.memurlar.net/haber/1188849/2027-mali-musavirlik-asgari-ucret-tarifesi-yuzde-27-83-artti.html"], ["Foreks, 30.12.2026", "https://www.foreks.com/haber/detay/6b34573d40c5af52fdc48cea/PICNEWS/tr/muhasebeci-ve-mali-musavirlerin-2027-yili-asgari-ucret-tarifesi-belli-oldu-30-12-26/"], ["Eğitim Sistem, 30.12.2026", "https://www.egitimsistem.com/2027-mali-musavir-ucretleri-smmm-ymm-asgari-ucret-tarifesi-116629h.htm"], ["Müşavirler Kulübü, tarife metni", "https://musavirlerkulubu.com.tr/mevzuat/2027-yili-serbest-muhasebecilik-serbest-muhasebeci-mali-musavirlik-ve-yeminli-mali-musavirlik-asgari-ucret-tarifesi-qjCrw"]] },
+
+{ id: "iklim-kanunu-idari-para-cezalari-2027", d: "2026-12-30", kind: "m", cat: ["denetim"], imp: "yuk",
+  kurum: "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", tur: "Tebliğ 2027/1", rg: "33476", yur: "1 Ocak 2027",
+  title: "İklim Kanunu cezaları 2027'de %27,83 artıyor; bir fiil için üst sınır 80,2 milyon TL",
+  spot: "İklim Kanunu ve Türkiye Emisyon Ticaret Sistemi Yönetmeliği'ndeki idari para cezalarının 2027 tutarları yayımlandı. Doğrulanmış emisyon raporunu süresinde sunmamanın cezası 802.069 TL ile 8.020.693 TL arasında olacak.",
+  key: { old: "62.745.000 TL", neu: "80.206.933 TL", ks: "Bir fiil için uygulanabilecek en yüksek ceza" },
+  body: [
+    "7552 sayılı İklim Kanunu uyarınca uygulanacak idari para cezalarına ilişkin 2027/1 sayılı Tebliğ, 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımlandı. Cezalar, Vergi Usul Kanunu Genel Tebliği (Sıra No: 599) ile 2026 için belirlenen %27,83'lük yeniden değerleme oranıyla artırıldı ve 1 Ocak 2027'den itibaren uygulanacak.",
+    "Doğrulanmış sera gazı emisyon raporunu süresinde sunmayanlara 802.069 TL ile 8.020.693 TL arasında ceza verilecek; 2026'da bu aralık 627.450 TL ile 6.274.500 TL idi. Bilgi ve belge verme yükümlülüğüne aykırılık ya da yanıltıcı beyanda ceza 213.333 TL'den 272.703 TL'ye çıktı.",
+    "Emisyon izni olmadan faaliyet gösteren işletmelere, doğrulanmış emisyon raporu varsa ton karbondioksit eşdeğeri başına 8,02 TL, yoksa 1.604.138 TL ile 16.041.386 TL arasında ceza uygulanacak. Hidroflorokarbonların kotasız ya da kota aşılarak ithalinde ceza 1.604.138 TL.",
+    "Ozon tabakasını incelten maddeler ile florlu sera gazlarının mevzuata aykırı kullanımı ve piyasaya arzında ceza 4.010.346 TL. Bir fiil için uygulanabilecek üst sınır 62.745.000 TL'den 80.206.933 TL'ye çıktı."
+  ],
+  tbl: { cap: "Seçilmiş 2027 cezaları (TL)", h: ["İhlal", "Ceza"], r: [
+    ["Bilgi ve belge vermemek ya da yanıltıcı beyanda bulunmak", "272.703"],
+    ["Doğrulanmış emisyon raporunu süresinde sunmamak", "802.069 – 8.020.693"],
+    ["Emisyon izni olmadan faaliyet, doğrulanmış raporu olan işletme (ton CO2 eşdeğeri başına)", "8,02"],
+    ["Emisyon izni olmadan faaliyet, doğrulanmış raporu olmayan işletme", "1.604.138 – 16.041.386"],
+    ["Hidroflorokarbonların kotasız ya da kota aşılarak ithali", "1.604.138"],
+    ["Ozon tabakasını incelten maddelerin mevzuata aykırı kullanımı, ithalatı ya da piyasaya arzı", "4.010.346"],
+    ["Florlu sera gazlarının mevzuata aykırı kullanımı ya da piyasaya arzı", "4.010.346"],
+    ["Bir fiil için üst sınır", "80.206.933"]
+  ] },
+  who: ["Emisyon ticaret sistemi kapsamındaki tesisler", "Sera gazı emisyonu raporlayan sanayi işletmeleri", "Soğutucu gaz ve hidroflorokarbon ithalatçıları"],
+  todo: ["Emisyon izni, izleme ve raporlama yükümlülüklerinizi gözden geçirin; 1 Ocak 2027'den sonraki ihlallerde yeni tutarlar uygulanacak"],
+  dates: [["2026-12-30", "Yayım"], ["2027-01-01", "Yeni tutarların uygulanması"]],
+  src: [["Hukuki Haber, Tebliğ 2027/1 metni", "https://www.hukukihaber.net/7552-sayili-iklim-kanunu-uyarinca-uygulanacak-idari-para-cezalarina-iliskin-teblig-20271"], ["Eğitim Sistem, 30.12.2026", "https://www.egitimsistem.com/2027-iklim-kanunu-cezalari-emisyon-raporu-karbon-ceza-tutarlari-116633h.htm"], ["Ekotürk, 30.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-2027-yili-ucret-tarifeleri-idari-para-cezalari-ve-yeni-duzenlemeler"]] },
+
+{ id: "kgk-ucretleri-2027", d: "2026-12-30", kind: "m", cat: ["denetim"], imp: "yuk",
+  kurum: "Kamu Gözetimi Kurumu", tur: "Kurul kararı, 28.12.2026", rg: "33476", yur: "1 Ocak 2027",
+  title: "KGK'nın 2027 ücretleri belli oldu: denetçi belgesi 2.410 TL, kuruluş belgesi 24.096 TL",
+  spot: "Kamu Gözetimi Kurumu, bağımsız denetçi ve sürdürülebilirlik denetçisi belgeleri, mühür, yetkilendirme ve sınavlar için 2027'de alınacak ücretleri belirledi. Ücretler 1 Ocak 2027'den itibaren uygulanacak.",
+  key: { kv: "2.410 TL", ks: "Bağımsız denetçi ve sürdürülebilirlik denetçisi belgesi, ilk veriliş" },
+  body: [
+    "Kurulun 28 Aralık 2026 tarihli kararı 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımlandı. Karar 660 sayılı Kanun Hükmünde Kararname, Bağımsız Denetim Yönetmeliği ve Sürdürülebilirlik Denetimi Yönetmeliği'ne dayanıyor; ücretler 1 Ocak 2027'den yeni bir karar alınıncaya kadar uygulanacak.",
+    "Bağımsız denetçi belgesi ile sürdürülebilirlik denetçisi belgesinin ilk verilişi 2.410 TL, yenilenmesi 1.208 TL. Bağımsız denetçi kimliği 722 TL, mührü 2.812 TL.",
+    "Kamu yararını ilgilendiren kuruluşları (KAYİK) da denetleyecek bağımsız denetim kuruluşlarının belgesi 24.096 TL, diğerlerininki 12.048 TL. Sürdürülebilirlik alanında yetkili kuruluş belgesi 80.213 TL; denetimi üstlenen bağımsız denetçinin yetkilendirme ücreti 24.096 TL. KSRU lisanslama sınavı 1.534 TL, sınav sorularına ve sonuçlarına itiraz 250 TL."
+  ],
+  tbl: { cap: "2027 ücretleri (TL)", h: ["Belge", "İlk veriliş", "Yenileme"], r: [
+    ["Bağımsız denetçi kimliği", "722", "364"],
+    ["Bağımsız denetçi belgesi", "2.410", "1.208"],
+    ["Sürdürülebilirlik denetçisi belgesi", "2.410", "1.208"],
+    ["Bağımsız denetçi mührü", "2.812", "1.604"],
+    ["Bağımsız denetim kuruluşu belgesi (KAYİK dahil)", "24.096", "12.048"],
+    ["Bağımsız denetim kuruluşu belgesi (KAYİK hariç)", "12.048", "6.014"],
+    ["Sürdürülebilirlik alanında yetkili kuruluş belgesi", "80.213", "40.107"],
+    ["KSRU lisans belgesi", "6.392", "3.196"]
+  ] },
+  who: ["Bağımsız denetçiler", "Bağımsız denetim kuruluşları", "Sürdürülebilirlik denetçileri ve yetkili kuruluşlar"],
+  todo: ["2027'de belge, mühür, yetkilendirme ve sınav başvurularında yeni ücretleri esas alın"],
+  dates: [["2026-12-28", "Kurul kararı"], ["2026-12-30", "Yayım"], ["2027-01-01", "Yeni ücretlerin uygulanması"]],
+  src: [["Alomaliye, karar metni, 30.12.2026", "https://www.alomaliye.com/2026/12/30/kgknin-28-12-2026-tarihli-ve-75935942-050-01-04-01-48700-sayili-karari/"], ["Son Mühür, 30.12.2026", "https://www.sonmuhur.com/kgk-2027-yili-ucret-tarifesi-aciklandi-yeni-bedeller-belli-oldu"], ["Ekotürk, 30.12.2026", "https://www.ekoturk.com/gundem/resmi-gazetede-bugun-2027-yili-ucret-tarifeleri-idari-para-cezalari-ve-yeni-duzenlemeler"]] },
+
+{ id: "e-arsiv-basit-usul-isletme-esasi-2027", d: "2026-12-30", kind: "d", cat: ["vergi", "muhasebe"], imp: "yuk",
+  kurum: "GİB", tur: "VUK Genel Tebliği 509 ve 589", rg: null, yur: "1 Ocak 2027",
+  title: "Basit usul ve işletme esasında 3.000 TL'lik kâğıt fatura dönemi 31 Aralık'ta bitiyor",
+  spot: "Basit usulde vergilendirilen esnaf ile işletme hesabı esasına göre defter tutanlar, 1 Ocak 2027'den itibaren faturalarını tutarına bakılmaksızın e-Arşiv fatura olarak düzenleyecek. Bu mükellefler 2026'da vergiler dahil 3.000 TL'yi aşmayan faturaları kâğıt olarak kesebiliyordu.",
+  key: { kv: "1 Ocak 2027", ks: "Basit usul ve işletme esasında bütün faturalar e-Arşiv" },
+  body: [
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)'daki e-Arşiv fatura takvimi, 31 Aralık 2025 tarihli Resmî Gazete'de yayımlanan 589 sıra no.lu Tebliğ ile basit usulde ticari kazancı tespit edilen mükellefler ve işletme hesabı esasına göre defter tutanlar için bir yıl ertelenmişti. Bu mükellefler için geçiş 1 Ocak 2027'de tamamlanıyor.",
+    "2026 boyunca bu mükellefler vergiler dahil 3.000 TL'yi aşmayan faturaları kâğıt olarak düzenleyebiliyordu. 1 Ocak 2027'den itibaren fatura tutarına bakılmaksızın e-Arşiv fatura olarak düzenlenecek. Diğer mükelleflerde kâğıt fatura dönemi 1 Ocak 2026'da sona ermişti.",
+    "Fatura düzenlenmesi gerekmeyen satışlarda yazar kasa fişi geçerliliğini koruyor."
+  ],
+  who: ["Basit usulde vergilendirilen esnaf", "İşletme hesabı esasına göre defter tutanlar", "Mali müşavirler"],
+  todo: ["1 Ocak 2027'den itibaren faturaları tutarına bakmadan e-Arşiv fatura olarak düzenleyin"],
+  dates: [["2025-12-31", "589 sıra no.lu Tebliğin yayımı"], ["2026-12-31", "Kâğıt fatura döneminin son günü"], ["2027-01-01", "Bütün faturaların e-Arşiv düzenlenmesi"]],
+  src: [["Alomaliye, VUK Genel Tebliği 589 metni", "https://www.alomaliye.com/2025/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-589/"], ["Endeks24, 27.12.2026", "https://www.endeks24.com/esnafin-faturasinda-3-000-liralik-e-arsiv-siniri-1-ocak-ta-kalkiyor"]] }
 ];
 
 const LEAD = "imalat-sgk-prim-indirimi-2027-uzatma";
@@ -3314,11 +3408,14 @@ const DATES = [
   { d: "2026-12-31", t: "Irak'ta yumurta, tavuk, canlı hayvan ve ilaçta %0 oranı sona eriyor", s: "Genel oran 1 Aralık'tan beri %5", c: "distic", id: "irak-tek-oranli-gumruk-tarifesi" },
   { d: "2026-12-31", t: "Taksicilerde hasılat esaslı kazanç için başvuru son günü", s: "2027'den itibaren yararlanmak için; GVK Genel Tebliği 336", c: "vergi", id: "taksi-hasilat-esasli-kazanc" },
   { d: "2026-12-31", t: "Kâğıt envanter defterine dönüşte açılış tasdiki için önerilen son gün", s: "İSMMMO bilgilendirmesi; elektronik envanter 2027'de de isteğe bağlı", c: "muhasebe", id: "envanter-defteri-2027-kagida-donus-tasdik" },
+  { d: "2026-12-31", t: "Basit usul ve işletme esasında 3.000 TL'ye kadar kâğıt fatura döneminin son günü", s: "1 Ocak 2027'den itibaren bütün faturalar e-Arşiv; VUK Genel Tebliği 589", c: "vergi", id: "e-arsiv-basit-usul-isletme-esasi-2027" },
   { d: "2026-12-31", t: "Gümrük idareleri yıl sonu ihracat işlemleri için açık tutuluyor", s: "GGM yazısı; ihracat beyannamelerinin kapatma işlemleri geciktirilmeyecek", c: "gumruk", id: "ihracat-beyannameleri-yil-sonu-gumruk-acik-2026" },
   { d: "2027-01-01", t: "Gümrük Koçu 2027 çalışmaları başlıyor; kayıtlar sürüyor", s: "Gümrük Koçu - Ufuk Çetintaş ve Can'lı 7/24 Eğitim Merkezi: haftalık program takibi, görsel ders notları, mevzuat takibi, deneme ve performans analizi; iOS ve Android uygulaması. Bilgi ve kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-01-01", t: "Gümrük müşavirliğinde 2027 asgari ücret tarifesi başlıyor", s: "Genel artış %30; kesin ihracatta kara ve hava yolu 2.670 TL", c: "gumruk", id: "gumruk-musavirligi-asgari-ucret-tarifesi-2027" },
+  { d: "2027-01-01", t: "Mali müşavirlikte 2027 asgari ücret tarifesi başlıyor", s: "Tutarlar %27,83 arttı; KDV ve muhtasar beyannamesi 3.329 TL", c: "muhasebe", id: "smmm-ymm-asgari-ucret-tarifesi-2027" },
   { d: "2027-01-01", t: "2027 asgari ücreti uygulanmaya başlıyor", s: "Net 36.521,10 TL, brüt 42.966 TL; işverene aylık destek 2.270 TL", c: "muhasebe", id: "asgari-ucret-2027-36521" },
   { d: "2027-01-01", t: "Çevre Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; tehlikeli atıkta 89.401.676 TL'ye kadar", c: "denetim", id: "cevre-kanunu-idari-para-cezalari-2027" },
+  { d: "2027-01-01", t: "İklim Kanunu idari para cezaları %27,83 artıyor", s: "Tebliğ 2027/1; bir fiil için üst sınır 80.206.933 TL", c: "denetim", id: "iklim-kanunu-idari-para-cezalari-2027" },
   { d: "2027-01-01", t: "A.TR ve menşe ispat belgelerinde yeni bedeller uygulanıyor", s: "Genelge 2026/14; satış ve onay bedelleri 30 TL'den 40 TL'ye çıkıyor", c: "gumruk", id: "atr-mense-ispat-belgeleri-bedelleri-2027" },
   { d: "2027-01-01", t: "Gümrük laboratuvarlarında 2027 tahlil ücretleri uygulanıyor", s: "Genelge 2026/13; ikinci tahlilde numune başına 2.970 TL", c: "gumruk", id: "gumruk-laboratuvari-tahlil-ucretleri-2027" },
   { d: "2027-01-01", t: "Gümrükte 2027 usulsüzlük cezası ve fazla çalışma ücretleri", s: "Usulsüzlük cezası 1.909 TL; ihracatta saat başına fazla çalışma 176 TL", c: "gumruk", id: "gumruk-2027-usulsuzluk-fazla-calisma" },
@@ -3398,8 +3495,8 @@ const DATES = [
 ];
 
 const MARKET = {
-  asof: "28 Aralık kapanışı, kaynak Bloomberg HT",
-  items: [["USD/TRY", "51,65"], ["EUR/TRY", "55,20"], ["Gram altın", "5.969 TL"], ["BIST 100", "11.043,34", "28 Aralık kapanışı, %0,27 düşüş"]]
+  asof: "29 Aralık kapanışı, kaynak Bloomberg HT",
+  items: [["USD/TRY", "51,68"], ["EUR/TRY", "55,21"], ["Gram altın", "5.941 TL"], ["BIST 100", "11.475,92", "29 Aralık kapanışı, %3,92 yükseliş"]]
 };
 
 const SOURCES = [
