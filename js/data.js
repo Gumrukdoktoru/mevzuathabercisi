@@ -3343,7 +3343,7 @@ const ITEMS = [
     "Bağımsız denetçi belgesi ile sürdürülebilirlik denetçisi belgesinin ilk verilişi 2.410 TL. Mücbir sebeple yenilemede ya da eski belge iade edildiğinde 1.208 TL, belge zayi olup eskisi iade edilmediğinde 3.611 TL alınacak. Bağımsız denetçi kimliği 722 TL, mührü 2.812 TL; öteki belgelerde de yenileme ücreti eski belgenin iade edilip edilmemesine göre değişiyor.",
     "Kamu yararını ilgilendiren kuruluşları (KAYİK) da denetleyecek bağımsız denetim kuruluşlarının belgesi 24.096 TL, diğerlerininki 12.048 TL. Sürdürülebilirlik alanında yetkili bağımsız denetim kuruluşu belgesi 80.213 TL; denetimi üstlenen bağımsız denetçinin yetkilendirme ücreti 24.096 TL. KSRU lisanslama sınavı 1.534 TL, bu sınavın sorularına ve sonuçlarına itiraz 250 TL."
   ],
-  tbl: { cap: "2027 ücretleri (TL); iade sütunu mücbir sebebi de kapsar", h: ["Belge", "İlk veriliş", "Yenileme, eski belge iade", "Yenileme, zayi ve iadesiz"], r: [
+  tbl: { cap: "2027 ücretleri (TL); iadeli yenileme mücbir sebep hâlini de kapsar", h: ["Belge", "İlk veriliş", "Yenileme (iadeli)", "Yenileme (zayi, iadesiz)"], r: [
     ["Bağımsız denetçi kimliği", "722", "364", "1.208"],
     ["Bağımsız denetçi belgesi", "2.410", "1.208", "3.611"],
     ["Sürdürülebilirlik denetçisi belgesi", "2.410", "1.208", "3.611"],
