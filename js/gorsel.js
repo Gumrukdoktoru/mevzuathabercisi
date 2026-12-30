@@ -12,6 +12,7 @@
 "use strict";
 const OZEL = {
   "gumruk-musavirligi-asgari-ucret-tarifesi-2027": "alan/muhasebe-1",
+  "tarife-cetveli-2026-2027-karsilastirma": "konu/sarj-istasyonu",
   "ihale-borc-siniri": "kamu-1",
   "sgk-ihale-borc-genelgesi": "kamu-2",
   "deniz-hava-muafiyet-genelgesi": "konteyner-limani",
@@ -30,6 +31,8 @@ const OZEL = {
 /* Kelimeler Türkçe harfsiz ve küçük yazılır (ş → s, ı → i). Sıra önemlidir: özelden genele. */
 const KONULAR = [
   ["konu/laboratuvar", /laboratuvar|tahlil/],
+  ["konu/tarife-cetveli", /tarife cetvel|baglayici tarife|\bbtb\b/],
+  ["konu/sarj-istasyonu", /sarj istasyon/],
   ["konu/sinav", /\bsinav/],
   ["konu/akaryakit", /akaryakit|motorin|benzin|\blpg\b/],
   ["konu/taksi", /\btaksi(?!t)|dolmus/],
