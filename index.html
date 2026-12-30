@@ -618,7 +618,8 @@ a:hover > .img .art-svg,.img:hover .art-svg{transform:scale(1.03)}
 @media (max-width:640px){.sdb a{flex-wrap:wrap;gap:7px 10px;padding-top:11px;padding-bottom:12px}.sdb span{flex:1 1 100%;font-size:18px}}
 .sdk{display:inline-flex;font:700 12.5px/1 var(--sans);background:var(--red);color:#fff;border-radius:4px;padding:5px 8px}
 .tbl .grp th{background:var(--paper);color:var(--ink);font-size:14.5px;font-weight:700;padding:14px 14px 8px;border-bottom:1px solid var(--rule)}
-.tbl td.say{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl td.say,.tbl td.gtip{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:640px){.tbl td.gtip{white-space:normal}.tbl:has(.gtip) td,.tbl:has(.gtip) thead th{padding-left:9px;padding-right:9px}.tbl:has(.gtip) td{font-size:14px}}
 .tblw{scroll-margin-top:72px}
 .tblw.kisa .fz{display:none}
 .tbl-ac{display:block;width:100%;min-height:48px;border:0;border-top:1px solid var(--rule);background:var(--soft);color:var(--ink);font:600 15px var(--sans);cursor:pointer}

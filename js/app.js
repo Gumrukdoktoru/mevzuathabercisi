@@ -47,8 +47,12 @@ const asildi = x => !!(x.sonrasi && byId[x.sonrasi]);
 /* Taze haber: sitenin son güncellendiği gün ve önceki iki gün. Manşet slaytı ve kayan bant yalnızca bunlardan kurulur. */
 const TAZE_GUN = 3;
 const tazeSinir = pd(M.WEEK.to); tazeSinir.setDate(tazeSinir.getDate() - (TAZE_GUN - 1));
-/* Son dakika: haberde sonDakika: "SS:DD" varsa ve site o günden sonra güncellenmediyse kırmızı bantta görünür; ertesi günün güncellemesiyle kendiliğinden kalkar. */
-const sonDakika = x => !!x.sonDakika && x.d === M.WEEK.to && !asildi(x);
+/* Son dakika: haberde sonDakika varsa kırmızı bantta görünür. "SS:DD" haberin kendi günü demektir; Resmî Gazete
+   günü ile siteye giriş günü farklıysa "YYYY-AA-GG SS:DD" yazılır. Giriş gününden sonraki günün güncellemesiyle
+   kendiliğinden kalkar. Birden çok haberde varsa yalnızca en son giren gösterilir. */
+const sdGun = x => x.sonDakika.length > 5 ? x.sonDakika.slice(0, 10) : x.d, sdSaat = x => x.sonDakika.slice(-5);
+const SD = M.ITEMS.filter(x => x.sonDakika && sdGun(x) >= M.WEEK.to && !asildi(x)).sort((a, b) => sdGun(a) + sdSaat(a) < sdGun(b) + sdSaat(b) ? 1 : -1)[0];
+const sonDakika = x => x === SD;
 const GUNCEL = ALL.filter(x => !asildi(x)), TAZE = GUNCEL.filter(x => pd(x.d) >= tazeSinir);
 const cv = k => "var(--c-" + k + ")";
 const c0 = x => x.cat[0];
@@ -399,7 +403,9 @@ function pageArticle(id) {
       "</nav></article>";
 }
 
-/* Haber tablosu. Yalnızca ilk hücresi dolu satır ara başlıktır. Uzun tablo ilk satırlarıyla açılır, kalanı düğmeyle gelir. */
+/* Haber tablosu. Yalnızca ilk hücresi dolu satır ara başlıktır. Uzun tablo ilk satırlarıyla açılır, kalanı düğmeyle gelir.
+   12'li gümrük tarife kodu tek satırda durur; telefonda altıncı rakamdan sonra bölünür ki tablo yana taşmasın. */
+const KOD12 = /^\d{4}\.\d\d(\.\d\d){3}$/;
 const TABLO_KISA = 14, TABLO_UZUN = 20;
 function tablo(t) {
   if (!t) return "";
@@ -408,7 +414,7 @@ function tablo(t) {
     const c = uzun && i >= TABLO_KISA ? "fz" : "";
     return r.length > 1 && r.slice(1).every(v => v === "")
       ? '<tr class="grp ' + c + '"><th scope="colgroup" colspan="' + r.length + '">' + esc(r[0]) + "</th></tr>"
-      : "<tr" + (c ? ' class="' + c + '"' : "") + ">" + r.map(v => (/^%?\d[\d.,]*$/.test(v) ? '<td class="say">' : "<td>") + esc(v) + "</td>").join("") + "</tr>";
+      : "<tr" + (c ? ' class="' + c + '"' : "") + ">" + r.map(v => KOD12.test(v) ? '<td class="gtip">' + v.slice(0, 8) + "<wbr>" + v.slice(8) + "</td>" : (/^%?\d[\d.,]*$/.test(v) ? '<td class="say">' : "<td>") + esc(v) + "</td>").join("") + "</tr>";
   };
   return '<div class="tblw' + (uzun ? " kisa" : "") + '"><table class="tbl">' + (t.cap ? "<caption>" + esc(t.cap) + "</caption>" : "") +
     "<thead><tr>" + t.h.map(v => '<th scope="col">' + esc(v) + "</th>").join("") + "</tr></thead><tbody>" + t.r.map(satir).join("") + "</tbody></table>" +
@@ -471,10 +477,10 @@ function frame() {
 
 /* Son dakika bandı: her sayfada, menünün altında; haberin kendi sayfasında gizlenir. */
 function sonDakikaBandi() {
-  const el = $("#sondakika"), x = ALL.find(sonDakika);
+  const el = $("#sondakika"), x = SD;
   if (!el) return;
   el.hidden = !x || location.hash === href(x);
-  if (x && !el.firstChild) el.innerHTML = '<a class="wrap" href="' + href(x) + '"><b>Son dakika</b><time datetime="' + esc(x.d + "T" + x.sonDakika + "+03:00") + '">' + esc(x.sonDakika.replace(":", ".")) + "</time><span>" + esc(x.title) + "</span></a>";
+  if (x && !el.firstChild) el.innerHTML = '<a class="wrap" href="' + href(x) + '"><b>Son dakika</b><time datetime="' + esc(sdGun(x) + "T" + sdSaat(x) + "+03:00") + '">' + esc(sdSaat(x).replace(":", ".")) + "</time><span>" + esc(x.title) + "</span></a>";
 }
 
 /* Kayan bant: son gelişmeler ve piyasa kapanışları. Üzerine gelince ya da düğmeyle durur. */
