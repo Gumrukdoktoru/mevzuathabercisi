@@ -3340,18 +3340,18 @@ const ITEMS = [
   key: { kv: "2.410 TL", ks: "Bağımsız denetçi ve sürdürülebilirlik denetçisi belgesi, ilk veriliş" },
   body: [
     "Kurulun 28 Aralık 2026 tarihli kararı 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete'de yayımlandı. Karar 660 sayılı Kanun Hükmünde Kararname, Bağımsız Denetim Yönetmeliği ve Sürdürülebilirlik Denetimi Yönetmeliği'ne dayanıyor; ücretler 1 Ocak 2027'den yeni bir karar alınıncaya kadar uygulanacak.",
-    "Bağımsız denetçi belgesi ile sürdürülebilirlik denetçisi belgesinin ilk verilişi 2.410 TL, yenilenmesi 1.208 TL. Bağımsız denetçi kimliği 722 TL, mührü 2.812 TL.",
-    "Kamu yararını ilgilendiren kuruluşları (KAYİK) da denetleyecek bağımsız denetim kuruluşlarının belgesi 24.096 TL, diğerlerininki 12.048 TL. Sürdürülebilirlik alanında yetkili kuruluş belgesi 80.213 TL; denetimi üstlenen bağımsız denetçinin yetkilendirme ücreti 24.096 TL. KSRU lisanslama sınavı 1.534 TL, sınav sorularına ve sonuçlarına itiraz 250 TL."
+    "Bağımsız denetçi belgesi ile sürdürülebilirlik denetçisi belgesinin ilk verilişi 2.410 TL. Mücbir sebeple yenilemede ya da eski belge iade edildiğinde 1.208 TL, belge zayi olup eskisi iade edilmediğinde 3.611 TL alınacak. Bağımsız denetçi kimliği 722 TL, mührü 2.812 TL; öteki belgelerde de yenileme ücreti eski belgenin iade edilip edilmemesine göre değişiyor.",
+    "Kamu yararını ilgilendiren kuruluşları (KAYİK) da denetleyecek bağımsız denetim kuruluşlarının belgesi 24.096 TL, diğerlerininki 12.048 TL. Sürdürülebilirlik alanında yetkili bağımsız denetim kuruluşu belgesi 80.213 TL; denetimi üstlenen bağımsız denetçinin yetkilendirme ücreti 24.096 TL. KSRU lisanslama sınavı 1.534 TL, bu sınavın sorularına ve sonuçlarına itiraz 250 TL."
   ],
-  tbl: { cap: "2027 ücretleri (TL)", h: ["Belge", "İlk veriliş", "Yenileme"], r: [
-    ["Bağımsız denetçi kimliği", "722", "364"],
-    ["Bağımsız denetçi belgesi", "2.410", "1.208"],
-    ["Sürdürülebilirlik denetçisi belgesi", "2.410", "1.208"],
-    ["Bağımsız denetçi mührü", "2.812", "1.604"],
-    ["Bağımsız denetim kuruluşu belgesi (KAYİK dahil)", "24.096", "12.048"],
-    ["Bağımsız denetim kuruluşu belgesi (KAYİK hariç)", "12.048", "6.014"],
-    ["Sürdürülebilirlik alanında yetkili kuruluş belgesi", "80.213", "40.107"],
-    ["KSRU lisans belgesi", "6.392", "3.196"]
+  tbl: { cap: "2027 ücretleri (TL); iade sütunu mücbir sebebi de kapsar", h: ["Belge", "İlk veriliş", "Yenileme, eski belge iade", "Yenileme, zayi ve iadesiz"], r: [
+    ["Bağımsız denetçi kimliği", "722", "364", "1.208"],
+    ["Bağımsız denetçi belgesi", "2.410", "1.208", "3.611"],
+    ["Sürdürülebilirlik denetçisi belgesi", "2.410", "1.208", "3.611"],
+    ["Bağımsız denetçi mührü", "2.812", "1.604", "4.014"],
+    ["Bağımsız denetim kuruluşu belgesi (KAYİK dahil)", "24.096", "12.048", "36.112"],
+    ["Bağımsız denetim kuruluşu belgesi (KAYİK hariç)", "12.048", "6.014", "18.050"],
+    ["Sürdürülebilirlik alanında yetkili bağımsız denetim kuruluşu belgesi", "80.213", "40.107", "120.320"],
+    ["KSRU lisans belgesi", "6.392", "3.196", "9.587"]
   ] },
   who: ["Bağımsız denetçiler", "Bağımsız denetim kuruluşları", "Sürdürülebilirlik denetçileri ve yetkili kuruluşlar"],
   todo: ["2027'de belge, mühür, yetkilendirme ve sınav başvurularında yeni ücretleri esas alın"],
