@@ -76,7 +76,7 @@ enum SonDakika {
     }
 
     #if DEBUG
-    /// Sanal telefonda deneme: "-sonDakikaDene" ile açılınca sessiz izin alır, denetimi bir kez çalıştırır ve sonucu yazar.
+    /// Sanal telefonda deneme: "-sonDakikaDene" ile açılınca sessiz izin alır, denetimi bir kez çalıştırır ve sonucu Documents klasörüne yazar.
     static func dene() {
         guard ProcessInfo.processInfo.arguments.contains("-sonDakikaDene") else { return }
         Task {
@@ -84,10 +84,12 @@ enum SonDakika {
             let izin = (try? await m.requestAuthorization(options: [.alert, .sound, .provisional])) ?? false
             acik = true
             depo.removeObject(forKey: "sd-son")
-            do { try await denetle() } catch { NSLog("SONDAKIKA hata: %@", "\(error)") }
+            var hata = ""
+            do { try await denetle() } catch { hata = "\(error)" }
             try? await Task.sleep(nanoseconds: 700_000_000)
             let gelen = await m.deliveredNotifications().map { $0.request.content.body }
-            NSLog("SONDAKIKA izin=%d bildirim=%@", izin ? 1 : 0, gelen.joined(separator: " | "))
+            let sonuc = "izin=\(izin) bildirim=[\(gelen.joined(separator: " | "))] hata=[\(hata)]"
+            try? sonuc.write(to: URL.documentsDirectory.appending(path: "son-dakika-deneme.txt"), atomically: true, encoding: .utf8)
         }
     }
     #endif
