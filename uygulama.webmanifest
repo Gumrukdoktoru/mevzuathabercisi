@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Mevzuat Habercisi",
+  "short_name": "Mevzuat",
+  "description": "Gümrük, dış ticaret, vergi, muhasebe ve finansman mevzuatındaki değişiklikler her sabah telefonunuzda.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "/?kaynak=uygulama",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#173b35",
+  "theme_color": "#173b35",
+  "categories": ["news", "business"],
+  "icons": [
+    { "src": "/media/uygulama/simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/media/uygulama/simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/media/uygulama/simge-maske-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/media/uygulama/simge-maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Gümrük haberleri", "url": "/?kaynak=uygulama#kategori-gumruk", "icons": [{ "src": "/media/uygulama/simge-192.png", "sizes": "192x192" }] },
+    { "name": "Yaklaşan tarihler", "url": "/?kaynak=uygulama#takvim", "icons": [{ "src": "/media/uygulama/simge-192.png", "sizes": "192x192" }] },
+    { "name": "Kaydedilenler", "url": "/?kaynak=uygulama#kaydedilenler", "icons": [{ "src": "/media/uygulama/simge-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "/media/uygulama/ekran-1.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Ana sayfa" },
+    { "src": "/media/uygulama/ekran-2.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Haber sayfası" }
+  ]
+}

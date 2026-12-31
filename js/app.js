@@ -16,7 +16,9 @@ const P = {
   alert: '<path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
   play: '<path d="M8 5.5v13l11-6.5z"/>',
-  pause: '<path d="M8.5 5.5v13M15.5 5.5v13"/>'
+  pause: '<path d="M8.5 5.5v13M15.5 5.5v13"/>',
+  kayit: '<path d="M6.5 4h11v16.5L12 16.6l-5.5 3.9z"/>',
+  indir: '<path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/>'
 };
 const ic = (k, cls) => '<svg class="ic' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + P[k] + "</svg>";
 
@@ -403,6 +405,32 @@ function pageArticle(id) {
       "</nav></article>";
 }
 
+/* ── uygulama sayfaları: kaydedilenler, alanlar ve kurulum (bkz. js/uygulama.js) ── */
+const KAYIT = "mh-kayit";
+function kayitlar() { try { const a = JSON.parse(localStorage.getItem(KAYIT) || "[]"); return Array.isArray(a) ? a.filter(i => byId[i]) : []; } catch (e) { return []; } }
+function kaydetDegis(id) {
+  const a = kayitlar(), var_ = a.includes(id), y = var_ ? a.filter(i => i !== id) : [id].concat(a);
+  try { localStorage.setItem(KAYIT, JSON.stringify(y)); } catch (e) { toast("Kaydedilemedi; telefonun depolama izni kapalı"); return; }
+  toast(var_ ? "Kaydedilenlerden çıkarıldı" : "Kaydedildi");
+}
+function pageKayit() {
+  const L = kayitlar().map(i => byId[i]);
+  return '<section class="phead wrap">' + crumb([["Kaydedilenler"]]) + '<h1><span class="cb"></span>Kaydedilenler</h1><p class="lede">' + (L.length ? L.length + " haber. İnternet yokken de açılır." : "Sonra okumak istediğiniz haberler burada durur.") + '</p><div class="hr"></div></section>' +
+    '<section class="wrap" style="margin-top:6px">' + (L.length ? L.map(stRow).join("") : '<div class="empty" style="margin-top:20px">Henüz haber kaydetmediniz. Bir haberi açıp sağ üstteki yer imi düğmesine dokunun. <a href="#haberler">Haberlere git</a></div>') + "</section>";
+}
+function pageAlanlar() {
+  return '<section class="phead wrap">' + crumb([["Alanlar"]]) + '<h1><span class="cb"></span>Alanlar</h1><p class="lede">Son 7 gündeki gelişme sayısıyla.</p><div class="hr"></div></section>' +
+    '<section class="wrap"><ul class="alanlar">' + M.CATS.map(c => { const n = M.ITEMS.filter(x => x.cat.includes(c.k) && inWeek(x)).length; return '<li><a href="#kategori-' + c.k + '" style="--c:' + cv(c.k) + '"><i aria-hidden="true"></i><b>' + esc(c.ad) + "</b>" + (n ? "<small>" + n + " yeni</small>" : "") + ic("chev") + "</a></li>"; }).join("") +
+    '<li><a href="#bu-hafta" style="--c:var(--ink)"><i aria-hidden="true"></i><b>Son 7 gün panosu</b>' + ic("chev") + "</a></li></ul></section>";
+}
+function pageKurulum() {
+  const adim = L => '<ol class="kadim">' + L.map(t => "<li>" + t + "</li>").join("") + "</ol>";
+  const ios = '<section class="kur kur-ios"><h2>iPhone ve iPad</h2>' + adim(["Bu sayfayı <b>Safari</b> ile açın.", "<b>Paylaş</b> simgesine dokunun. Yeni iPhone\'larda önce adres çubuğunun yanındaki <b>üç nokta</b>, sonra <b>Paylaş</b>.", "Listeyi kaydırıp <b>Ana Ekrana Ekle</b>\'yi seçin.", "<b>Ekle</b>\'ye dokunun. Simge ana ekranınıza gelir."]) + "</section>";
+  const and = '<section class="kur kur-android"><h2>Android</h2><button type="button" class="kbtn" data-kur>' + ic("indir") + 'Uygulamayı yükle</button><div class="kelle">' + adim(["Bu sayfayı <b>Chrome</b> ile açın.", "Sağ üstteki <b>üç nokta</b>ya dokunun.", "<b>Ana ekrana ekle</b>\'yi, ardından <b>Yükle</b>\'yi seçin."]) + "</div></section>";
+  return '<section class="phead wrap">' + crumb([["Uygulama"]]) + '<h1><span class="cb"></span>Telefonunuza yükleyin</h1><p class="lede">Haberler ana ekranınızdaki simgeden açılır, internet yokken de okunur. Ücretsizdir, üyelik istemez.</p><div class="hr"></div></section>' +
+    '<section class="wrap kurlar">' + and + ios + '<p class="kdip">Bağlantıyı WhatsApp ya da Instagram içinde açtıysanız önce sayfayı Safari ya da Chrome\'da açın; yükleme seçeneği yalnızca orada çıkar.</p></section>';
+}
+
 /* Haber tablosu. Yalnızca ilk hücresi dolu satır ara başlıktır. Uzun tablo ilk satırlarıyla açılır, kalanı düğmeyle gelir.
    12'li gümrük tarife kodu tek satırda durur; telefonda altıncı rakamdan sonra bölünür ki tablo yana taşmasın. */
 const KOD12 = /^\d{4}\.\d\d(\.\d\d){3}$/;
@@ -462,10 +490,10 @@ function frame() {
   $("#tbrg").innerHTML = '<i aria-hidden="true"></i>Resmî Gazete ' + esc(rgNo(LASTDAY));
   ticker();
   const links = M.CATS.map(c => '<a href="#kategori-' + c.k + '" data-r="kategori-' + c.k + '" style="--c:' + cv(c.k) + '"><i aria-hidden="true"></i>' + esc(NAVN[c.k] || c.ad) + '</a>').join("");
-  const extra = '<a href="#takvim" data-r="takvim">Takvim</a>';
+  const extra = '<a href="#takvim" data-r="takvim">Takvim</a>', kur = '<a href="#uygulama" data-r="uygulama">Uygulamayı yükle</a>';
   $("#catnav").innerHTML = '<a href="#ana" data-r="ana">Ana sayfa</a><a href="#haberler" data-r="haberler">Tüm haberler</a><a href="#bu-hafta" data-r="bu-hafta">Son 7 gün</a>' +
     '<span class="nav-topics">' + M.CATS.filter(c => ["gumruk", "distic", "vergi"].includes(c.k)).map(c => '<a href="#kategori-' + c.k + '" data-r="kategori-' + c.k + '">' + esc(c.ad) + '</a>').join("") + '</span><span class="nav-extra">' + extra + '</span><details class="areas"><summary><span class="wide-label">Haber alanları</span><span class="narrow-label">Menü</span></summary>' +
-    '<div class="areas-panel">' + links + '<div class="mobile-links">' + extra + '</div></div></details>';
+    '<div class="areas-panel">' + links + '<div class="mobile-links">' + extra + kur + '</div></div></details>';
   const areas = $(".areas");
   areas.addEventListener("click", e => { if (e.target.closest("a")) areas.open = false; });
   document.addEventListener("click", e => { if (!areas.contains(e.target)) areas.open = false; });
@@ -569,7 +597,7 @@ function route() {
   let h = (location.hash || "#ana").slice(1);
   if (h === "hafta") h = "bu-hafta";
   /* Kaynaklar bölümü sitede gösterilmiyor; eski #kaynaklar adresi ana sayfayı açar. */
-  if (["takvim", "haberler", "bu-hafta", "ana"].indexOf(h) >= 0) return { r: h };
+  if (["takvim", "haberler", "bu-hafta", "ana", "kaydedilenler", "alanlar", "uygulama"].indexOf(h) >= 0) return { r: h };
   if (h.indexOf("haber-") === 0 && byId[h.slice(6)]) return { r: "haber", id: h.slice(6) };
   if (h.indexOf("kategori-") === 0 && CAT[h.slice(9)]) return { r: "kategori", k: h.slice(9) };
   return { r: "ana" };
@@ -584,6 +612,9 @@ function render(keepScroll) {
   if (R.r === "bu-hafta") { html = pageWeek(); title = "Son 7 gün, " + M.WEEK.label + " | Mevzuat Habercisi"; }
   else if (R.r === "haberler") { html = pageList(); title = "Tüm haberler | Mevzuat Habercisi"; }
   else if (R.r === "takvim") { html = pageTakvim(); title = "Yaklaşan tarihler | Mevzuat Habercisi"; }
+  else if (R.r === "kaydedilenler") { html = pageKayit(); title = "Kaydedilenler | Mevzuat Habercisi"; }
+  else if (R.r === "alanlar") { html = pageAlanlar(); title = "Alanlar | Mevzuat Habercisi"; }
+  else if (R.r === "uygulama") { html = pageKurulum(); title = "Telefonunuza yükleyin | Mevzuat Habercisi"; }
   else if (R.r === "kategori") { html = pageCat(R.k); title = CAT[R.k].ad + " haberleri | Mevzuat Habercisi"; }
   else if (R.r === "haber") { html = pageArticle(R.id); title = byId[R.id].title + " | Mevzuat Habercisi"; }
   else { html = pageHome(); title = "Mevzuat Habercisi | Gümrük, dış ticaret, vergi ve finansman mevzuatı"; }
@@ -592,6 +623,10 @@ function render(keepScroll) {
   document.title = title;
   const navKey = R.r === "kategori" ? "kategori-" + R.k : R.r === "haber" ? "kategori-" + c0(byId[R.id]) : R.r;
   $$("#catnav a").forEach(a => a.getAttribute("data-r") === navKey ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  document.body.dataset.r = R.r;
+  const sekme = R.r === "kategori" || R.r === "bu-hafta" ? "alanlar" : R.r;
+  $$("#sekmeler a").forEach(a => a.hash === "#" + sekme ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  kaydetDurum(R);
   const pr = $("#progress");
   pr.style.display = R.r === "haber" ? "block" : "none";
   if (R.r === "haber") pr.style.setProperty("--c", cv(c0(byId[R.id])));
@@ -604,6 +639,12 @@ function render(keepScroll) {
   initMotion(main);
   onScroll();
 }
+
+function kaydetDurum(R) {
+  const b = $("#ub-kaydet"), v = R.r === "haber" && kayitlar().includes(R.id);
+  b.setAttribute("aria-pressed", v); b.setAttribute("aria-label", v ? "Kaydedilenlerden çıkar" : "Haberi kaydet");
+}
+$("#ub-kaydet").addEventListener("click", () => { const R = route(); if (R.r === "haber") { kaydetDegis(R.id); kaydetDurum(R); } });
 
 function wire(R) {
   const vp = $("#vplay");
