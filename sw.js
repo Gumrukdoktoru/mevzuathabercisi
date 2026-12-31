@@ -28,29 +28,36 @@ async function agdan(istek, ad) {
   return y;
 }
 
-async function sayfa(e, u) {
-  const ad = anahtar(u), kopya = async () => (await caches.match(ad)) || (await caches.match("/"));
-  const ag = agdan(e.request, ad);
+/* Ağ yanıtını en çok BEKLE kadar bekler; gecikirse ya da hata verirse önbellekteki kopyayı, o da yoksa ağın sonucunu verir. */
+async function yaris(e, ag, kopya, kopyada) {
   e.waitUntil(ag.catch(() => {}));
-  const gec = new Promise(r => setTimeout(r, BEKLE, null));
+  let k = null;
   try {
-    const y = await Promise.race([ag, gec]);
+    const y = await Promise.race([ag, new Promise(r => setTimeout(r, BEKLE, null))]);
     if (y) return y;
-    const k = await kopya();
-    if (k) { eski.add(e.resultingClientId); return k; }
-    return await ag;
+    k = await kopya();
   } catch (h) {
-    const k = await kopya();
+    k = await kopya();
     if (!k) throw h;
-    eski.add(e.resultingClientId);
-    return k;
   }
+  if (!k) return ag;
+  if (kopyada) kopyada();
+  return k;
 }
 
+/* Kaydı olmayan alt sayfa çevrimdışıyken uygulamadaki karşılığına yönlenir: /haber/<id>/ → /#haber-<id>, /alan/<alan>/ → /#kategori-<alan>. */
+async function sayfaKopyasi(u) {
+  const k = await caches.match(anahtar(u));
+  if (k || u.pathname === "/") return k;
+  const m = /^\/(haber|alan)\/([^/]+)/.exec(u.pathname);
+  return Response.redirect(new URL("/#" + (m ? (m[1] === "haber" ? "haber-" : "kategori-") + m[2] : "haberler"), self.location.origin).href, 302);
+}
+const sayfa = (e, u) => yaris(e, agdan(e.request, anahtar(u)), () => sayfaKopyasi(u), () => eski.add(e.resultingClientId));
+
 async function betik(e, u) {
-  if (eski.has(e.clientId)) { const k = await caches.match(u.pathname); if (k) return k; }
-  try { return await agdan(e.request, u.pathname); }
-  catch (h) { const k = await caches.match(u.pathname); if (k) return k; throw h; }
+  const kopya = () => caches.match(u.pathname);
+  if (eski.has(e.clientId)) { const k = await kopya(); if (k) return k; }
+  return yaris(e, agdan(e.request, u.pathname), kopya);
 }
 
 /* Yazı tipi, logo ve fotoğraf: önbellekte varsa oradan. */
