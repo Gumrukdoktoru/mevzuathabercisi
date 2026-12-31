@@ -38,4 +38,6 @@
     <!-- Permissions -->
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Bu izin olmadan sayfa her zaman "çevrimiçi" sanıyor ve "İnternet yok" satırı çıkmıyor. Kullanıcıya sorulmaz. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 </manifest>

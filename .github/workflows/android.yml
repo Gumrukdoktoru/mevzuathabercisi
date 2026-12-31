@@ -1,11 +1,12 @@
-name: Uygulamayı derle ve dene
+name: Android uygulamasını derle ve dene
 on:
   push:
     branches: [uygulama]
+    paths-ignore: ["ios/**", "araclar/ios-*", ".github/workflows/ios.yml", "**.md"]
 permissions:
   contents: read
 concurrency:
-  group: uygulama-derleme
+  group: uygulama-android
   cancel-in-progress: true
 jobs:
   android:
@@ -33,20 +34,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: android-ekran, path: ekran/ }
-  ios:
-    runs-on: macos-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 24, cache: npm }
-      - run: npm ci && npx cap sync ios
-      - name: iOS uygulamasını derle ve sanal iPhone'da dene
-        timeout-minutes: 20
-        run: bash araclar/ios-dene.sh
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: ios-ekran, path: ekran/ }
   cikti-android:
     # Son derlemenin çıktıları uygulama-cikti dalında durur; dal her seferinde baştan yazılır.
     needs: android
@@ -64,20 +51,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -q -m "Derleme ${{ github.run_number }} (${GITHUB_SHA::7})"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" uygulama-cikti
-  cikti-ios:
-    # Son derlemenin çıktıları uygulama-cikti-ios dalında durur; dal her seferinde baştan yazılır.
-    needs: ios
-    if: ${{ !cancelled() }}
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: cikti, pattern: "ios-*" }
-      - env: { GH_TOKEN: "${{ github.token }}" }
-        run: |
-          cd cikti && git init -q -b uygulama-cikti-ios
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -q -m "Derleme ${{ github.run_number }} (${GITHUB_SHA::7})"
-          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" uygulama-cikti-ios

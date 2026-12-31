@@ -25,15 +25,32 @@ adb install -r cikti/Mevzuat-Habercisi.apk; adb logcat -c
 adb shell svc wifi disable; adb shell svc data disable; sleep 4
 ac; sleep 2; cek 0-acilis; sleep 10; cek 1-baglanti-yok
 adb shell svc wifi enable; adb shell svc data enable; agbekle; sleep 30; cek 2-ana
-# alt sekme çubuğu: ekranın altından 60 dp yukarısı, beş eşit sütun
-read -r G Y < <(adb shell wm size | tail -1 | sed 's/.*: //; s/x/ /' | tr -d '\r'); D=$(adb shell wm density | tail -1 | sed 's/.*: //' | tr -d '\r'); T=$((Y - 55*D/160))
-adb shell input tap $((G*3/10)) $T; sleep 4; cek 3-haberler
-adb shell input swipe $((G/2)) $((Y*3/4)) $((G/2)) $((Y/4)) 400; sleep 2; adb shell input tap $((G/3)) $((Y/2)); sleep 4; cek 4-haber
-adb shell input keyevent 4; sleep 3; cek 5-geri-tusu
-adb shell input tap $((G*9/10)) $T; sleep 3; cek 6-alanlar
-adb shell input tap $((G/10)) $T; sleep 3
+# 2) ekrandaki yazıya ya da erişilebilirlik adına göre dokunur; bulamazsa söyler
+dokun(){
+  for n in 1 2 3; do
+    adb shell uiautomator dump /sdcard/e.xml >/dev/null 2>&1 || true; adb exec-out cat /sdcard/e.xml > /tmp/e.xml || true
+    N=$(python3 - "$1" <<'P'
+import re,sys
+for m in re.finditer(r'<node [^>]*>',open('/tmp/e.xml',encoding='utf8',errors='replace').read()):
+    d=dict(re.findall(r'([a-z-]+)="([^"]*)"',m[0]))
+    if sys.argv[1] in (d.get('text',''),d.get('content-desc','')) or d.get('text','').startswith(sys.argv[1]):
+        a,b,c,e=map(int,re.findall(r'\d+',d['bounds']))
+        if c>a and e>b: print((a+c)//2,(b+e)//2); break
+P
+)
+    [ -n "$N" ] && { adb shell input tap $N; echo "DOKUNDU: $1 ($N)"; return 0; }; sleep 2
+  done; echo "BULUNAMADI: $1"; }
+onde(){ adb shell dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity" || true; }
+dokun "Haberler"; sleep 4; cek 3-haberler
+dokun "2027 gümrük tarife cetveli"; sleep 4; cek 4-haber
+dokun "Haberi kaydet"; sleep 2; cek 5-kaydedildi
+dokun "Haberi paylaş"; sleep 4; onde; cek 6-paylas; adb shell input keyevent 4; sleep 2
+adb shell input keyevent 4; sleep 3; cek 7-geri-tusu
+dokun "Kaydedilenler"; sleep 3; cek 8-kaydedilenler
+dokun "Ana sayfa"; sleep 3
+# 3) internetsiz yeniden açılış
 adb shell am force-stop com.mevzuathabercin.app; adb shell svc wifi disable; adb shell svc data disable; sleep 5
-ac; sleep 15; cek 7-internetsiz
+ac; sleep 15; cek 9-internetsiz; onde
 adb logcat -d | grep -iE "chromium|capacitor|AndroidRuntime" | grep -viE "cronet|StrictMode|tile_manager" | tail -400 > ekran/android-kayit.txt || true
 adb shell dumpsys package com.google.android.webview | grep versionName | head -1 || true
 adb emu kill || true; pkill -f qemu-system || true
