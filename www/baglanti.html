@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Uygulama ilk kez internetsiz açılırsa görünür. Sonraki açılışlarda sitenin kendi önbelleği devreye girer. -->
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Bağlantı yok</title>
+<style>
+@font-face{font-family:NR;font-weight:600;src:url(nr-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:NR;font-weight:600;src:url(nr-latin-ext-600.woff2) format("woff2");unicode-range:U+0100-02BA}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:calc(24px + env(safe-area-inset-top)) 28px calc(24px + env(safe-area-inset-bottom));background:#173b35;color:#fcfbf8;font:400 17px/1.5 -apple-system,Roboto,sans-serif;text-align:center}
+img{width:92px;height:92px;border-radius:21px;box-shadow:0 10px 30px #0006}
+h1{margin:10px 0 0;font:600 31px/1.12 NR,Georgia,serif}p{margin:0;max-width:30ch;color:#d5e0da}
+button{margin-top:12px;min-height:52px;padding:0 30px;border:0;border-radius:6px;background:#e6c06a;color:#10302a;font:600 17px/1 -apple-system,Roboto,sans-serif}
+</style></head><body>
+<img src="simge.png" alt=""><h1>İnternet bağlantısı yok</h1><p>Haberleri ilk kez açmak için bağlantı gerekir. Sonra internetsiz de okuyabilirsiniz.</p>
+<button type="button" id="b">Yeniden dene</button>
+<script>
+var A="https://mevzuathabercin.com/?kaynak=uygulama";function ac(){location.replace(A)}
+document.getElementById("b").addEventListener("click",ac);window.addEventListener("online",ac);
+</script></body></html>

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Uygulamayı sanal Android telefonda kurar, açar, sekmelere dokunur ve internetsiz yeniden açar.
+set -euo pipefail
+mkdir -p ekran
+echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules >/dev/null
+sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+B="$ANDROID_HOME/cmdline-tools/latest/bin"; S="system-images;android-36;google_apis;x86_64"
+yes | "$B/sdkmanager" --install "emulator" "platform-tools" "$S" >/dev/null
+export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+echo no | "$B/avdmanager" create avd -n telefon -k "$S" -d pixel_7 --force >/dev/null
+nohup emulator -avd telefon -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 > ekran/emulator.log 2>&1 &
+adb wait-for-device; for i in $(seq 1 120); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
+adb shell settings put global window_animation_scale 0; adb shell wm size
+cek(){ adb exec-out screencap -p > "ekran/android-$1.png"; }
+ac(){ adb shell am start -W -n com.mevzuathabercin.app/.MainActivity; }
+adb install -r cikti/Mevzuat-Habercisi.apk; adb logcat -c
+ac; sleep 2; cek 0-acilis; sleep 28; cek 1-ana
+# alt sekme çubuğu: ekranın altından 60 dp yukarısı, beş eşit sütun
+read -r G Y < <(adb shell wm size | tail -1 | sed 's/.*: //; s/x/ /' | tr -d '\r'); D=$(adb shell wm density | tail -1 | sed 's/.*: //' | tr -d '\r'); T=$((Y - 55*D/160))
+adb shell input tap $((G*3/10)) $T; sleep 4; cek 2-haberler
+adb shell input swipe $((G/2)) $((Y*3/4)) $((G/2)) $((Y/4)) 400; sleep 2; adb shell input tap $((G/3)) $((Y/2)); sleep 4; cek 3-haber
+adb shell input keyevent 4; sleep 3; cek 4-geri-tusu
+adb shell input tap $((G*9/10)) $T; sleep 3; cek 5-alanlar
+adb shell am force-stop com.mevzuathabercin.app; adb shell svc wifi disable; adb shell svc data disable; sleep 5
+ac; sleep 15; cek 6-internetsiz
+adb logcat -d | grep -iE "chromium|capacitor|AndroidRuntime" | tail -150 > ekran/android-kayit.txt || true
+adb shell dumpsys package com.google.android.webview | grep versionName | head -1 || true
+adb emu kill || true

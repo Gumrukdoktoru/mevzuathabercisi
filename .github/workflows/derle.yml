@@ -1,0 +1,47 @@
+name: Uygulamayı derle ve dene
+on:
+  push:
+    branches: [uygulama]
+permissions:
+  contents: read
+concurrency:
+  group: uygulama-derleme
+  cancel-in-progress: true
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci && npx cap sync android
+      - name: Android paketini derle
+        env: { SURUM_NO: "${{ github.run_number }}" }
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          cd android && chmod +x gradlew && ./gradlew --no-daemon assembleDebug bundleRelease
+          mkdir -p "$GITHUB_WORKSPACE/cikti" && cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/cikti/Mevzuat-Habercisi.apk"
+          ls -la "$GITHUB_WORKSPACE/cikti" app/build/outputs/bundle/release
+      - uses: actions/upload-artifact@v4
+        with: { name: android-paket, path: cikti/Mevzuat-Habercisi.apk }
+      - name: Sanal telefonda dene
+        run: bash araclar/android-dene.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: android-ekran, path: ekran/ }
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npx cap sync ios
+      - name: iOS uygulamasını derle ve sanal iPhone'da dene
+        run: bash araclar/ios-dene.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ios-ekran, path: ekran/ }

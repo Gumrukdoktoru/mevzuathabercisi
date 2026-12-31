@@ -1,0 +1,30 @@
+{
+  "appId": "com.mevzuathabercin.app",
+  "appName": "Mevzuat Habercisi",
+  "webDir": "www",
+  "appendUserAgent": "MevzuatHabercisiApp/1.0",
+  "backgroundColor": "#173b35",
+  "server": {
+    "url": "https://mevzuathabercin.com/?kaynak=uygulama",
+    "errorPath": "baglanti.html",
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 2500,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#173b35",
+      "showSpinner": false
+    },
+    "SystemBars": {
+      "style": "DARK",
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}
