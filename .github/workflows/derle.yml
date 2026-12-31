@@ -45,3 +45,20 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: ios-ekran, path: ekran/ }
+  cikti:
+    # Son derlemenin paketi ve ekran görüntüleri uygulama-cikti dalında durur; dal her seferinde baştan yazılır.
+    needs: [android, ios]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: cikti }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cd cikti && git init -q -b uygulama-cikti
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Derleme ${{ github.run_number }} (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" uygulama-cikti
