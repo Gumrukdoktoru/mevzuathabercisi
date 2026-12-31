@@ -9,7 +9,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 
 ## Neye dokunulur, neye dokunulmaz
 
-- Tasarım ve arayüz değişiklikleri: `index.html` (CSS), `js/app.js` ve `js/gorsel.js` (haber fotoğrafı seçimi).
+- Tasarım ve arayüz değişiklikleri: `index.html` (CSS), `js/app.js`, `js/uygulama.js` (telefon uygulaması) ve `js/gorsel.js` (haber fotoğrafı seçimi).
 - `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` her sabah otomatik güncellenir. Bu dosyaları tasarım çalışmasında değiştirmeyin; aksi hâlde ertesi sabahki güncellemeyle çakışır.
 - `js/data.js` içindeki veri yapısını (alan adları: `WEEK`, `DAYS`, `ITEMS`, `LEAD`, `TOP`, `GUMRUK_LEAD`, `ARCHIVE_PICKS`, `TILES`, `DATES`, `MARKET`, `SOURCES`, `CATS`, `IMP`) değiştirmeyin. Yeni bir alana ihtiyaç varsa önce çekme isteğinde önerin; `araclar/kontrol.js`, `araclar/make_vdata.js` ve `araclar/GUNLUK-GUNCELLEME.md` birlikte güncellenmelidir.
 - `araclar/` klasöründeki dosyalar günlük güncellemenin parçasıdır; değiştirirseniz nedenini çekme isteğinde açıkça yazın.
@@ -20,7 +20,7 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Dış kütüphane, çerçeve, derleme adımı veya CDN yok. Site düz HTML, CSS ve JavaScript'tir; dosyalar olduğu gibi yayınlanır.
 - Harici kaynaktan yazı tipi, görsel ya da betik yüklenmez. Görseller SVG olarak koda gömülür veya depoya eklenir.
 - Tarayıcı depolaması (`localStorage`, `sessionStorage`) yalnızca `try/catch` içinde kullanılır.
-- Gezinme hash ile çalışır: `#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaynaklar`. Bu adresler korunmalıdır; `#kaynaklar` artık ana sayfayı açar.
+- Gezinme hash ile çalışır: `#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaydedilenler`, `#alanlar`, `#uygulama`, `#kaynaklar`. Bu adresler korunmalıdır; `#kaynaklar` artık ana sayfayı açar.
 
 ## Tasarım ilkeleri
 
@@ -45,6 +45,16 @@ Bu dosya, depoda çalışan her ajanın uyacağı kuralları anlatır. Önce `RE
 - Mevzuat metinleri fıkra numarasıyla ("Md. 3/2" gibi) gösterilmez.
 - Kaynaklar bölümü sitede hiçbir yerde gösterilmez: üst menüde, alt bilgide, haber sayfalarında ve `araclar/seo.js`'in ürettiği sayfalarda kaynak listesi, kaynak ağı sayfası ya da “Kaynakları gör” düğmesi yoktur. Kaynak bağlantıları yalnızca doğrulama için `js/data.js` içindeki `src` ve `SOURCES` alanlarında tutulur.
 - Telefonda (390 px) yatay taşma olmamalı; klavyeyle gezinme ve odak görünürlüğü korunmalı; `prefers-reduced-motion` dikkate alınmalı.
+
+## Telefon uygulaması
+
+Site telefona uygulama olarak kurulur (`uygulama.webmanifest`, `sw.js`, `js/uygulama.js`); mağaza uygulaması da aynı canlı siteyi açar. Bu yüzden sitede yapılan her değişiklik uygulamaya kendiliğinden yansır, ayrı sürüm gerekmez.
+
+- Ana ekrandan ya da mağaza uygulamasından açılınca `<html>` öğesine `uyg` sınıfı gelir. Alt sekme çubuğu, üst çubuk, kaydet ve paylaş düğmeleri yalnızca `.uyg` altında görünür; tarayıcıdaki site bunlardan etkilenmez. Yeni bir arayüz parçası ikisinde de denenir: tarayıcı kimliğine `MevzuatHabercisiApp` eklenince uygulama düzeni açılır.
+- `sw.js` haberi her zaman önce ağdan ister; önbellek yalnızca bağlantı yokken ya da sayfa 6 saniyede açılmazsa kullanılır. Günlük güncellemede `sw.js` değiştirilmez. Yeni bir betik ya da yazı tipi dosyası eklenirse `ILK` listesine yazılır ve `KABUK` adındaki sayı artırılır.
+- Uygulama öne gelince `js/data.js` dosyasının ilk 8 KB'ındaki `updated` alanı okunur ve değiştiyse sayfa yenilenir. Bu yüzden gün içinde haber eklenince `WEEK.updated` mutlaka yeni saatle değiştirilir ve `WEEK` dosyanın başında kalır.
+- Uygulama simgesi `media/uygulama/` klasöründedir: koyu yeşil zeminde “MH”, altında altın çizgi. § işareti uygulama simgesi olarak kullanılmaz.
+- Kaydedilen haberler yalnızca kullanıcının telefonunda durur (`mh-kayit`).
 
 ## İçerik kuralları (haber eklenecekse)
 
@@ -86,7 +96,7 @@ Haber fotoğrafları: seçim kuralları `js/gorsel.js` içindedir; hem site hem 
 ### Tasarım değişiklikleri
 
 - `js/data.js`, `media/intro.mp4` ve `media/poster.jpg` dosyalarının değiştirilmesini P1 say.
-- Telefonda (390 px) yatay taşma, konsol hatası, kırık hash adresi (`#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaynaklar`) ya da dış kaynaktan yüklenen dosya P1'dir.
+- Telefonda (390 px) yatay taşma, konsol hatası, kırık hash adresi (`#ana`, `#bu-hafta`, `#haberler`, `#kategori-<alan>`, `#haber-<id>`, `#takvim`, `#kaydedilenler`, `#alanlar`, `#uygulama`, `#kaynaklar`) ya da dış kaynaktan yüklenen dosya P1'dir.
 
 ## Review guidelines
 

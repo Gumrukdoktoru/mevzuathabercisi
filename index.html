@@ -17,13 +17,21 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="apple-touch-icon" href="media/logo-192.png">
+<link rel="manifest" href="/uygulama.webmanifest">
+<link rel="apple-touch-icon" href="/media/uygulama/simge-180.png">
+<meta name="theme-color" content="#173b35">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mevzuat">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="alternate" type="application/xml" title="Site haritası" href="/sitemap.xml">
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "Mevzuat Habercisi", "alternateName": "Mevzuat Habercin", "url": "https://mevzuathabercin.com/", "inLanguage": "tr-TR", "description": "Gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim alanındaki mevzuat değişiklikleri her sabah: ayrıntılı haberler, son 7 günün panosu ve yaklaşan tarihler."}, {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "Mevzuat Habercisi", "url": "https://mevzuathabercin.com/", "logo": {"@type": "ImageObject", "url": "https://mevzuathabercin.com/media/logo-512.png", "width": 512, "height": 512}, "email": "iletisim@mevzuathabercin.com", "areaServed": "TR", "knowsLanguage": "tr"}]</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect x=%221%22 y=%221%22 width=%2246%22 height=%2246%22 rx=%2211%22 fill=%22%230E1630%22/%3E%3Ctext x=%2224%22 y=%2234%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-weight=%22700%22 font-size=%2228%22 fill=%22%23FFD43B%22%3E%C2%A7%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/nr-latin-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/px-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{if(localStorage.getItem("mh-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<script>try{if(localStorage.getItem("mh-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}
+/* Ana ekrandan ya da mağaza uygulamasından açıldıysa uygulama düzeni (js/uygulama.js) */
+try{var c=window.Capacitor;if((c&&c.isNativePlatform&&c.isNativePlatform())||/MevzuatHabercisiApp/.test(navigator.userAgent)||navigator.standalone===true||matchMedia("(display-mode: standalone)").matches){document.documentElement.classList.add("uyg");document.querySelector("meta[name=viewport]").content+=", viewport-fit=cover"}}catch(e){}</script>
 <style>
 @font-face{font-family:Newsreader;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/nr-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Newsreader;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/nr-latin-ext-400.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -779,6 +787,66 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
   .foot .cols>div:first-child{grid-column:1/-1}
   .sech h2{font-size:23px}
 }
+/* ── Telefon uygulaması ──
+   .uyg: site ana ekrandan ya da mağaza uygulamasından açıldı. Bu bölüm tarayıcıdaki siteyi değiştirmez. */
+.ubar,.sekmeler{display:none}
+.cevrimdisi{margin:0;padding:9px var(--pad);background:var(--i-usul-bg);color:var(--i-usul);font:600 13.5px/1.35 var(--sans);text-align:center}
+.yenile{position:fixed;left:50%;bottom:calc(24px + var(--alt,0px));transform:translateX(-50%);z-index:240;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 15px/1 var(--sans);padding:14px 22px;box-shadow:0 8px 24px #101c1940;cursor:pointer;white-space:nowrap}
+.cevrimdisi[hidden],.yenile[hidden]{display:none}
+.alanlar{list-style:none;margin:0;padding:0}
+.alanlar a{display:flex;align-items:center;gap:14px;min-height:58px;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.alanlar i{flex:none;width:12px;height:12px;border-radius:3px;background:var(--c)}
+.alanlar b{flex:1;font:600 20px/1.2 var(--serif)}
+.alanlar small{font:600 13px/1 var(--sans);color:var(--ink-2)}
+.alanlar .ic{width:18px;height:18px;color:var(--ink-3)}
+.kurlar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 44px;padding-top:26px}
+.kur h2{margin:0 0 14px;font:600 25px/1.15 var(--serif)}
+.kadim{margin:0;padding:0;list-style:none;counter-reset:k}
+.kadim li{counter-increment:k;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--rule);font-size:17px;line-height:1.45;color:var(--text)}
+.kadim li::before{content:counter(k);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:600 15px/1 var(--sans)}
+:root[data-theme="dark"] .kadim li::before{background:var(--soft-2)}
+.kbtn{display:none;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border:0;border-radius:6px;background:var(--brand);color:#fff;font:600 17px/1 var(--sans);cursor:pointer}
+:root[data-theme="dark"] .kbtn{background:var(--accent);color:#0d1614}
+.kurulur .kbtn{display:flex}.kurulur .kelle{display:none}
+.kdip{grid-column:1/-1;margin:6px 0 0;color:var(--ink-2);font-size:15px;max-width:68ch}
+@media(max-width:720px){.kurlar{grid-template-columns:minmax(0,1fr)}[data-cihaz="ios"] .kur-ios{order:-1}}
+
+.uyg{--ust:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px));--dip:max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px));--alt:calc(58px + var(--dip));-webkit-tap-highlight-color:transparent}
+.uyg body{padding-bottom:var(--alt);overscroll-behavior-y:contain}
+.uyg body::before{height:calc(var(--ust) + 4px);background:linear-gradient(var(--brand),var(--brand)) top/100% var(--ust) no-repeat,var(--stripe)}
+.uyg body::after{content:"";position:fixed;inset:0 0 auto;height:var(--ust);background:var(--brand);z-index:95}
+.uyg .progress{top:var(--ust);z-index:96}
+.uyg .catnav,.uyg [href="#uygulama"],.uyg .foot .cols,.uyg #copy{display:none}
+.uyg .toast{bottom:calc(18px + var(--alt))}
+.uyg .sekmeler{position:fixed;inset:auto 0 0;z-index:90;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:var(--dip);background:var(--paper);border-top:1px solid var(--rule-2)}
+.sekmeler a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;height:57px;font:500 11px/1 var(--sans);letter-spacing:-.01em;color:var(--ink-3);text-decoration:none;border-top:2px solid transparent}
+.sekmeler .ic{width:23px;height:23px;stroke-width:1.7}
+.sekmeler a[aria-current]{color:var(--accent);font-weight:600;border-top-color:var(--accent)}
+.sekmeler a[aria-current] .ic{stroke-width:2.1}
+/* Ana sayfada gazetenin başlığı, öteki sayfalarda ince üst çubuk */
+.uyg body:not([data-r="ana"]) .ubar{display:block;position:sticky;top:var(--ust);z-index:85;background:var(--bg);border-bottom:1px solid var(--rule)}
+.uyg body:not([data-r="ana"]) :is(.topbar,.ticker,.mast .brand,.mast .yon){display:none}
+.uyg body:not([data-r="ana"]):not([data-r="haberler"]) .mast{display:none}
+.uyg body[data-r="haberler"] .mast{border:0}
+.ubar .wrap{display:flex;align-items:center;gap:4px;min-height:54px;padding-inline:max(8px,calc(var(--pad) - 8px))}
+.ubar button{flex:none;display:none;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+.ubar button .ic{width:24px;height:24px}
+.ubar button:active{background:var(--soft)}
+[data-r="haber"] .ubar button,[data-r="kategori"] #ub-geri,[data-r="bu-hafta"] #ub-geri,[data-r="uygulama"] #ub-geri{display:grid}
+#ub-kaydet[aria-pressed="true"]{color:var(--accent)}
+#ub-kaydet[aria-pressed="true"] path{fill:currentColor}
+.ub-ad{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding-left:8px;text-decoration:none;color:var(--ink)}
+.ub-ad img{width:auto;height:34px}
+.ub-ad .wm{font-size:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.03em}
+[data-r="haber"] .ub-ad,[data-r="kategori"] .ub-ad,[data-r="bu-hafta"] .ub-ad{padding-left:0}
+:root[data-theme="dark"] .ub-ad img{height:28px;padding:3px 5px}
+.uyg body:not([data-r="ana"]) .sdb a{flex-wrap:nowrap;gap:10px;padding-top:8px;padding-bottom:8px}
+.uyg body:not([data-r="ana"]) .sdb time{display:none}
+.uyg body:not([data-r="ana"]) .sdb span{flex:1 1 auto;min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.uyg #icerik,.uyg #article-sources{scroll-margin-top:calc(62px + var(--ust))}
+.uyg .crumb{display:none}
+@media(min-width:900px){.uyg .sekmeler{padding-inline:calc(50vw - 380px)}}
+@media(display-mode:standalone){.uyg .splash,.uyg #splash{padding-top:var(--ust)}}
 </style>
 </head>
 <body>
@@ -790,6 +858,13 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
   <div class="bar" aria-hidden="true"><i id="sbar"></i></div>
 </div>
 
+<div class="ubar" id="ubar"><div class="wrap">
+  <button type="button" id="ub-geri" aria-label="Geri"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <a class="ub-ad" href="#ana" aria-label="Can'lı 7/24 Eğitim Merkezi, Mevzuat Habercisi, ana sayfa"><img class="lg" src="media/logo/canli-724.webp" width="486" height="279" alt=""><span class="wm">Mevzuat <em>Habercisi</em></span></a>
+  <button type="button" id="ub-kaydet" aria-label="Haberi kaydet" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16.5L12 16.6l-5.5 3.9z"/></svg></button>
+  <button type="button" id="ub-paylas" aria-label="Haberi paylaş"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5V4M8 7.5 12 3.5l4 4M7 11H5.5v9.5h13V11H17"/></svg></button>
+</div></div>
+<p class="cevrimdisi" id="cevrimdisi" role="status" hidden></p>
 <div class="topbar"><div class="wrap">
   <span class="tb-date" id="tbdate"></span>
   <span class="tb-rg" id="tbrg"></span>
@@ -823,12 +898,20 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
   <div class="cols">
     <div><span class="wm">Mevzuat Habercisi</span><p>Gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim mevzuatındaki değişiklikleri her sabah sade bir dille özetler.</p></div>
     <div><h4>Alanlar</h4><ul id="fcats"></ul></div>
-    <div><h4>Sayfalar</h4><ul><li><a href="#ana">Ana sayfa</a></li><li><a href="#bu-hafta">Son 7 gün</a></li><li><a href="#haberler">Tüm haberler</a></li><li><a href="#takvim">Takvim</a></li></ul></div>
+    <div><h4>Sayfalar</h4><ul><li><a href="#ana">Ana sayfa</a></li><li><a href="#bu-hafta">Son 7 gün</a></li><li><a href="#haberler">Tüm haberler</a></li><li><a href="#takvim">Takvim</a></li><li><a href="#uygulama">Uygulamayı yükle</a></li></ul></div>
     <div><h4>Bilgi</h4><ul><li>Her sabah güncellenir</li><li><a href="/haberler/">Haber arşivi</a></li><li><a href="mailto:iletisim@mevzuathabercin.com">iletisim@mevzuathabercin.com</a></li></ul></div>
   </div>
   <p class="fine">Özetler bilgilendirme amaçlıdır; işlemlerde Resmî Gazete ve kurumun yayımladığı metni esas alın. mevzuathabercin.com</p>
 </div></footer>
 
+<button type="button" class="yenile" id="yenile" hidden>Yeni haberler var, yenile</button>
+<nav class="sekmeler" id="sekmeler" aria-label="Uygulama menüsü">
+  <a href="#ana"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4.5 20 11v8.5h-5.5V14h-5v5.5H4z"/></svg>Ana sayfa</a>
+  <a href="#haberler"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1M7.5 9h6M7.5 12.5h6M7.5 16h4"/></svg>Haberler</a>
+  <a href="#takvim"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6h15v14h-15zM4.5 10.5h15M8.5 3.5V8M15.5 3.5V8"/></svg>Takvim</a>
+  <a href="#kaydedilenler"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16.5L12 16.6l-5.5 3.9z"/></svg>Kaydedilenler</a>
+  <a href="#alanlar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z"/></svg>Alanlar</a>
+</nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="progress" id="progress" aria-hidden="true"><i></i></div>
 <script>
@@ -841,5 +924,6 @@ if(d)delete r.dataset.theme;else r.dataset.theme="dark";try{localStorage.setItem
 <script src="js/art.js"></script>
 <script src="js/gorsel.js"></script>
 <script src="js/app.js"></script>
+<script src="js/uygulama.js"></script>
 </body>
 </html>
