@@ -8,6 +8,6 @@ Uygulama canlı siteyi (https://mevzuathabercin.com) açar. Haberler ve tasarım
 - `capacitor.config.json`: açılan adres, açılış ekranı ve sistem çubukları.
 - `www/baglanti.html`: ilk açılışta internet yoksa görünen ekran.
 - `araclar/`: sanal telefonda deneme betikleri.
-- Her gönderimde GitHub uygulamayı derler, sanal Android telefonda ve iPhone'da açıp ekran görüntüsü alır. Paket ve görüntüler `uygulama-cikti` dalına konur.
+- Her gönderimde GitHub uygulamayı derler, sanal Android telefonda ve iPhone'da açıp ekran görüntüsü alır. Android paketi ve görüntüleri `uygulama-cikti`, iPhone görüntüleri `uygulama-cikti-ios` dalına konur.
 
 İmza dosyaları (`.jks`, `.keystore`, `.p12`, `.p8`) bu depoya konmaz; depo herkese açıktır.

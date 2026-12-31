@@ -12,7 +12,7 @@ import json,sys
 d=json.load(sys.stdin)["devices"]; a=[(k,x) for k in sorted(d) if "iOS" in k for x in d[k] if x["name"].startswith("iPhone")]
 p=[x for k,x in a if "Pro" in x["name"] and "Max" not in x["name"]] or [x for k,x in a]
 print(p[-1]["udid"]); print(p[-1]["name"],file=sys.stderr)')
-xcrun simctl boot "$U"; { perl -e 'alarm 780; exec @ARGV' xcrun simctl bootstatus "$U" -b | grep -E 'Status=4|Finished' || true; }
+xcrun simctl boot "$U"; { perl -e 'alarm 540; exec @ARGV' xcrun simctl bootstatus "$U" -b | grep -E 'Status=4|Finished' || true; }
 xcrun simctl install "$U" /tmp/dd/Build/Products/Debug-iphonesimulator/App.app
 xcrun simctl launch "$U" com.mevzuathabercin.app; sleep 3; cek 0-acilis
 sleep 45; cek 1-ana
