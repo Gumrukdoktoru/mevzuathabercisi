@@ -5,7 +5,7 @@ mkdir -p ekran
 echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules >/dev/null
 sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
 B="$ANDROID_HOME/cmdline-tools/latest/bin"; S="system-images;android-36;google_apis;x86_64"
-yes | "$B/sdkmanager" --install "emulator" "platform-tools" "$S" >/dev/null
+{ yes || true; } | "$B/sdkmanager" --install "emulator" "platform-tools" "$S" >/dev/null
 export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
 echo no | "$B/avdmanager" create avd -n telefon -k "$S" -d pixel_7 --force >/dev/null
 nohup emulator -avd telefon -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 > ekran/emulator.log 2>&1 &
