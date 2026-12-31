@@ -116,7 +116,7 @@ function bildirim(B) {
     const id = String(v && v.id || "");
     if (!/^[a-z0-9-]+$/.test(id)) return;
     if (window.MH.ITEMS.some(x => x.id === id)) location.hash = "#haber-" + id;
-    else if (!/[?&]b=/.test(location.search)) location.replace("/?kaynak=uygulama&b=1#haber-" + id);
+    else if (new URLSearchParams(location.search).get("b") !== id) location.replace("/?kaynak=uygulama&b=" + id + "#haber-" + id);
   });
 }
 
