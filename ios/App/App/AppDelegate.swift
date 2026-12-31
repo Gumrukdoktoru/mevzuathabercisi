@@ -3,6 +3,10 @@ import Capacitor
 
 class AppDelegate: NSObject, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+        SonDakika.kaydol()
+        #if DEBUG
+        SonDakika.dene()
+        #endif
         return true
     }
 

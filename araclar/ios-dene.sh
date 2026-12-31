@@ -17,4 +17,7 @@ xcrun simctl install "$U" /tmp/dd/Build/Products/Debug-iphonesimulator/App.app
 xcrun simctl launch "$U" com.mevzuathabercin.app; sleep 3; cek 0-acilis
 sleep 45; cek 1-ana
 perl -e 'alarm 60; exec @ARGV' xcrun simctl spawn "$U" log show --last 2m --predicate 'process == "App"' --style compact 2>/dev/null | grep -iE "capacitor|webkit|error" | tail -80 > ekran/ios-kayit.txt || true
+xcrun simctl terminate "$U" com.mevzuathabercin.app || true
+xcrun simctl launch "$U" com.mevzuathabercin.app -sonDakikaDene; sleep 20; cek 2-bildirim-acik
+perl -e 'alarm 60; exec @ARGV' xcrun simctl spawn "$U" log show --last 2m --predicate 'eventMessage CONTAINS "SONDAKIKA"' --style compact | tee -a ekran/ios-kayit.txt || true
 xcrun simctl shutdown "$U"

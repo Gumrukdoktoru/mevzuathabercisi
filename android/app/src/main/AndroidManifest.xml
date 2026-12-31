@@ -24,6 +24,12 @@
 
         </activity>
 
+        <!-- Son dakika denetimi; yalnızca sistem başlatabilir. -->
+        <service
+            android:name=".SonDakikaGorevi"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
@@ -40,4 +46,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- Bu izin olmadan sayfa her zaman "çevrimiçi" sanıyor ve "İnternet yok" satırı çıkmıyor. Kullanıcıya sorulmaz. -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Son dakika bildirimi: izin yalnızca kullanıcı bildirimleri açınca istenir. İkincisi, telefon yeniden başlayınca denetimin sürmesi içindir. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 </manifest>

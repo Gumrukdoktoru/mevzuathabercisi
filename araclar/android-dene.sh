@@ -31,16 +31,28 @@ dokun(){
     adb shell uiautomator dump /sdcard/e.xml >/dev/null 2>&1 || true; adb exec-out cat /sdcard/e.xml > /tmp/e.xml || true
     N=$(python3 - "$1" <<'P'
 import re,sys
+a=sys.argv[1]; N=[]
 for m in re.finditer(r'<node [^>]*>',open('/tmp/e.xml',encoding='utf8',errors='replace').read()):
-    d=dict(re.findall(r'([a-z-]+)="([^"]*)"',m[0]))
-    if sys.argv[1] in (d.get('text',''),d.get('content-desc','')) or d.get('text','').startswith(sys.argv[1]):
-        a,b,c,e=map(int,re.findall(r'\d+',d['bounds']))
-        if c>a and e>b: print((a+c)//2,(b+e)//2); break
+    d=dict(re.findall(r'([a-z-]+)="([^"]*)"',m[0])); y,c=d.get('text',''),d.get('content-desc','')
+    x1,y1,x2,y2=map(int,re.findall(r'\d+',d['bounds']))
+    if x2>x1 and y2>y1 and (a in (y,c) or y.startswith(a)): N.append((a not in (y,c),(x1+x2)//2,(y1+y2)//2))
+if N: print(*sorted(N,key=lambda n:n[0])[0][1:])
 P
 )
     [ -n "$N" ] && { adb shell input tap $N; echo "DOKUNDU: $1 ($N)"; return 0; }; sleep 2
   done; echo "BULUNAMADI: $1"; }
 onde(){ adb shell dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity" || true; }
+# son dakika bildirimi: aç, izin ver, haberi "görülmedi" yap, denetimi elle çalıştır, bildirime dokun
+P=com.mevzuathabercin.app
+dokun "Bildirimleri aç"; sleep 3; cek b1-izin; dokun "Allow"; sleep 3; cek b2-acildi
+adb shell input keyevent HOME; sleep 3; adb shell am kill $P; sleep 2
+adb shell run-as $P cat shared_prefs/son-dakika.xml; adb shell "run-as $P sed -i /name=.son./d shared_prefs/son-dakika.xml"
+adb shell cmd jobscheduler run -f $P 724; sleep 10
+echo "BILDIRIM: $(adb shell dumpsys notification --noredact | grep -m1 'android.text=')"
+adb shell cmd statusbar expand-notifications; sleep 3; cek b3-bildirim; dokun "2027 gümrük tarife cetveli"; sleep 15; onde; cek b4-haber
+adb shell input keyevent HOME; sleep 2; adb shell am kill $P; adb shell cmd jobscheduler run -f $P 724; sleep 8
+echo "IKINCI DENETIMDE BILDIRIM SAYISI: $(adb shell dumpsys notification --noredact | grep -c 'channel=son-dakika')"
+ac; sleep 8; dokun "Ana sayfa"; sleep 3
 dokun "Haberler"; sleep 4; cek 3-haberler
 dokun "2027 gümrük tarife cetveli"; sleep 4; cek 4-haber
 dokun "Haberi kaydet"; sleep 2; cek 5-kaydedildi
