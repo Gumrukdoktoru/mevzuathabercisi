@@ -1,0 +1,1 @@
+SONDAKIKA: izin=true bildirim=[2027 gümrük tarife cetveli yayımlandı: 245 yeni kod açıldı, 126 kod kalktı] hata=[]
