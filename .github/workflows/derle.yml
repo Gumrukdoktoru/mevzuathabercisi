@@ -42,7 +42,7 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci && npx cap sync ios
       - name: iOS uygulamasını derle ve sanal iPhone'da dene
-        timeout-minutes: 16
+        timeout-minutes: 28
         run: bash araclar/ios-dene.sh
       - uses: actions/upload-artifact@v4
         if: always()

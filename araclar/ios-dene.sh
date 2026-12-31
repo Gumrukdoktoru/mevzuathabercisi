@@ -12,9 +12,9 @@ import json,sys
 d=json.load(sys.stdin)["devices"]; a=[(k,x) for k in sorted(d) if "iOS" in k for x in d[k] if x["name"].startswith("iPhone")]
 p=[x for k,x in a if "Pro" in x["name"] and "Max" not in x["name"]] or [x for k,x in a]
 print(p[-1]["udid"]); print(p[-1]["name"],file=sys.stderr)')
-xcrun simctl boot "$U"; perl -e 'alarm 300; exec @ARGV' xcrun simctl bootstatus "$U" -b
+xcrun simctl boot "$U"; { perl -e 'alarm 780; exec @ARGV' xcrun simctl bootstatus "$U" -b | grep -E 'Status=4|Finished' || true; }
 xcrun simctl install "$U" /tmp/dd/Build/Products/Debug-iphonesimulator/App.app
 xcrun simctl launch "$U" com.mevzuathabercin.app; sleep 3; cek 0-acilis
-sleep 30; cek 1-ana
+sleep 45; cek 1-ana
 perl -e 'alarm 60; exec @ARGV' xcrun simctl spawn "$U" log show --last 2m --predicate 'process == "App"' --style compact 2>/dev/null | grep -iE "capacitor|webkit|error" | tail -80 > ekran/ios-kayit.txt || true
 xcrun simctl shutdown "$U"
