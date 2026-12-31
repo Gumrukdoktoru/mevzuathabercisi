@@ -1,0 +1,343 @@
+12-31 13:56:22.713  1196  2288 W chromium: [1231/135622.712106:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-31 13:56:28.947  2488  2488 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~tQ_zYjJyNnMMX3C3wGsfsg==/com.google.android.webview-EwzYDVA7P3SW_qqaBBt9lw==/WebViewGoogle.apk): ok
+12-31 13:56:29.069  2488  2572 I chromium: [1231/135629.054512:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:56:29.074  2488  2572 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:56:29.185   554   590 I ActivityManager: Start proc 2576:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-31 13:56:29.439   554  1807 I ActivityManager: Start proc 2592:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.mevzuathabercin.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 13:56:29.491  1535  2602 W chromium: [1231/135629.491784:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-31 13:56:29.561  2592  2592 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:56:29.724  1535  2603 W chromium: 
+12-31 13:56:29.960  2488  2624 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-31 13:56:30.122  2607  2657 D nativeloader: Load /data/app/~~gOrCjUFG-e6XKdyeANe0og==/com.android.chrome-9mra8sFgfjIc_NlBfNqGww==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~gOrCjUFG-e6XKdyeANe0og==/com.android.chrome-9mra8sFgfjIc_NlBfNqGww==/Chrome.apk): ok
+12-31 13:56:30.534  2488  2488 D Capacitor: Starting BridgeActivity
+12-31 13:56:30.585  2488  2488 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 13:56:30.590  2488  2488 D Capacitor: Registering plugin instance: WebView
+12-31 13:56:30.592  2488  2488 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 13:56:30.594  2488  2488 D Capacitor: Registering plugin instance: SystemBars
+12-31 13:56:30.596  2488  2488 D Capacitor: Registering plugin instance: SonDakika
+12-31 13:56:30.610  2488  2488 D Capacitor: Registering plugin instance: App
+12-31 13:56:30.612  2488  2488 D Capacitor: Registering plugin instance: Share
+12-31 13:56:30.662  2488  2488 D Capacitor: Registering plugin instance: SplashScreen
+12-31 13:56:30.728  2488  2488 W Capacitor: Unable to read file at path public/plugins
+12-31 13:56:30.766  2488  2488 W Capacitor: Invalid url, using fallback
+12-31 13:56:30.771  2488  2488 D Capacitor: Loading app at https://mevzuathabercin.com/?kaynak=uygulama
+12-31 13:56:30.890  2488  2488 D Capacitor: App started
+12-31 13:56:30.900  2488  2488 D Capacitor/AppPlugin: Firing change: true
+12-31 13:56:30.900  2488  2488 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:56:30.900  2488  2488 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:56:30.900  2488  2488 D Capacitor: App resumed
+12-31 13:56:31.057  2592  2621 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-31 13:56:31.058  2592  2621 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-31 13:56:31.338  2488  2629 D Capacitor: Handling local request: https://localhost/baglanti.html
+12-31 13:56:31.415  2488  2488 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-31 13:56:31.415  2488  2488 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-31 13:56:31.527  2424  2700 W chromium: [1231/135631.527545:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-31 13:56:32.794  2592  2621 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-31 13:56:32.817  2592  2621 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:56:32.889  2592  2621 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:56:44.753   554   590 I ActivityManager: Start proc 3441:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-31 13:56:44.789  2592  2621 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-31 13:56:44.931  2592  2621 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:56:45.101  2592  2621 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:56:45.447  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845709, pluginId: App, methodName: addListener
+12-31 13:56:45.447  2488  3464 V Capacitor: callback: 74845709, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 13:56:45.450  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845710, pluginId: SplashScreen, methodName: hide
+12-31 13:56:45.450  2488  3464 V Capacitor: callback: 74845710, pluginId: SplashScreen, methodName: hide, methodData: {}
+12-31 13:56:45.452  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845711, pluginId: SonDakika, methodName: goruldu
+12-31 13:56:45.452  2488  3464 V Capacitor: callback: 74845711, pluginId: SonDakika, methodName: goruldu, methodData: {"id":"tarife-cetveli-2027"}
+12-31 13:56:45.454  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845712, pluginId: SonDakika, methodName: durum
+12-31 13:56:45.454  2488  3464 V Capacitor: callback: 74845712, pluginId: SonDakika, methodName: durum, methodData: {}
+12-31 13:56:45.455  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845713, pluginId: SonDakika, methodName: addListener
+12-31 13:56:45.455  2488  3464 V Capacitor: callback: 74845713, pluginId: SonDakika, methodName: addListener, methodData: {"eventName":"haberAc"}
+12-31 13:56:45.534  3441  3441 W JobService: onNetworkChanged() not implemented in org.chromium.android_webview.nonembedded.AwComponentUpdateService. Must override in a subclass.
+12-31 13:56:45.791  3441  3517 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-636771938:56)
+12-31 13:56:46.450  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:56:46.450  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:56:46.450  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:56:46.450  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:56:46.450  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:56:46.716  2488  2488 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:56:46.717  2488  2488 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:56:46.717  2488  2488 I Capacitor/Console: File:  - Line 323 - Msg: {"acik":false,"izin":"sor"}
+12-31 13:56:47.509  1535  3620 W chromium: 
+12-31 13:57:18.231  3885  3885 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:57:18.240  3885  3885 I AndroidRuntime: Using default boot image
+12-31 13:57:18.240  3885  3885 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:57:18.767  3885  3885 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:57:18.992  3885  3885 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:57:20.451  2592  2621 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:57:20.513  3885  3885 D AndroidRuntime: Shutting down VM
+12-31 13:57:23.744  3946  3946 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:57:23.750  3946  3946 I AndroidRuntime: Using default boot image
+12-31 13:57:23.751  3946  3946 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:57:23.883  3946  3946 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:57:23.960  3946  3946 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:57:39.321  3946  3946 D AndroidRuntime: Shutting down VM
+12-31 13:57:40.846  2488  3464 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 74845714, pluginId: SonDakika, methodName: ac
+12-31 13:57:40.846  2488  3464 V Capacitor: callback: 74845714, pluginId: SonDakika, methodName: ac, methodData: {"id":"tarife-cetveli-2027"}
+12-31 13:57:40.856  2488  2488 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:57:41.196  2488  2488 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-31 13:57:41.196  2488  2488 D Capacitor/AppPlugin: No listeners found for event pause
+12-31 13:57:41.196  2488  2488 D Capacitor: App paused
+12-31 13:57:45.766  1334  1896 W chromium: [1231/135745.766606:WARNING:spdy_session.cc(2979)] Received HEADERS for invalid stream 3
+12-31 13:57:46.145  4191  4191 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:57:46.164  4191  4191 I AndroidRuntime: Using default boot image
+12-31 13:57:46.173  4191  4191 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:57:46.355  4191  4191 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:57:46.419  4191  4191 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:57:47.743  4191  4191 D AndroidRuntime: Shutting down VM
+12-31 13:57:49.243  2488  2488 D Capacitor: Unable to find a Capacitor plugin to handle permission requestCode, trying Cordova plugins 167520831
+12-31 13:57:49.278  2488  2488 D Capacitor/AppPlugin: Firing change: true
+12-31 13:57:49.278  2488  2488 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:57:49.278  2488  2488 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:57:49.278  2488  2488 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-31 13:57:49.278  2488  2488 D Capacitor/AppPlugin: No listeners found for event resume
+12-31 13:57:49.278  2488  2488 D Capacitor: App resumed
+12-31 13:57:49.454  2488  2488 I Capacitor/Console: File:  - Line 323 - Msg: {"acik":true,"izin":"var"}
+12-31 13:57:49.791  2488  4251 I CapacitorCookies: Getting cookies at: 'https://mevzuathabercin.com/haber/son-dakika.json'
+12-31 13:57:57.554  2488  2488 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-31 13:57:57.564  2488  2488 D Capacitor/AppPlugin: No listeners found for event pause
+12-31 13:57:57.564  2488  2488 D Capacitor: App paused
+12-31 13:57:59.230   554  1800 I ActivityManager: Killing 2592:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i0 (adj 0): isolated not needed
+12-31 13:58:01.196   554   590 I ActivityManager: Start proc 4302:com.mevzuathabercin.app/u0a209 for service {com.mevzuathabercin.app/com.mevzuathabercin.app.SonDakikaGorevi}
+12-31 13:58:01.627  1535  1729 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~tQ_zYjJyNnMMX3C3wGsfsg==/com.google.android.webview-EwzYDVA7P3SW_qqaBBt9lw==/WebViewGoogle.apk): ok
+12-31 13:58:01.628  1535  4357 I chromium: [1231/135801.628857:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:58:01.629  1535  4357 I chromium: [1231/135801.629062:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:58:01.725   554   590 I ActivityManager: Start proc 4362:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 13:58:01.904  4362  4362 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:58:03.516   554   651 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{f418f75 #u0a209/724 com.mevzuathabercin.app/.SonDakikaGorevi u=0 s=10209 TIME=+14m45s758ms:+29m45s758ms NET PERIODIC PERSISTED READY}
+12-31 13:58:03.899  4302  4409 I SonDakika: Bildirim gösterildi: tarife-cetveli-2027
+12-31 13:58:16.135  4528  4528 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:58:16.158  4528  4528 I AndroidRuntime: Using default boot image
+12-31 13:58:16.158  4528  4528 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:58:16.311  4528  4528 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:58:16.453  4528  4528 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:58:17.832  4528  4528 D AndroidRuntime: Shutting down VM
+12-31 13:58:20.791  4302  4302 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~tQ_zYjJyNnMMX3C3wGsfsg==/com.google.android.webview-EwzYDVA7P3SW_qqaBBt9lw==/WebViewGoogle.apk): ok
+12-31 13:58:20.811  4302  4574 E chromium: [1231/135820.811184:ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+12-31 13:58:20.811  4302  4574 I chromium: [1231/135820.811523:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:58:21.145   554  1804 I ActivityManager: Start proc 4594:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {com.mevzuathabercin.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 13:58:21.179  4594  4594 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:58:21.205  4302  4302 D Capacitor: Starting BridgeActivity
+12-31 13:58:21.231  4302  4302 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 13:58:21.242  4302  4302 D Capacitor: Registering plugin instance: WebView
+12-31 13:58:21.244  4302  4302 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 13:58:21.246  4302  4302 D Capacitor: Registering plugin instance: SystemBars
+12-31 13:58:21.252  4302  4302 D Capacitor: Registering plugin instance: SonDakika
+12-31 13:58:21.255  4302  4302 V Capacitor/SonDakikaPlugin: Notifying listeners for event haberAc
+12-31 13:58:21.256  4302  4302 D Capacitor/SonDakikaPlugin: No listeners found for event haberAc
+12-31 13:58:21.256  4302  4302 D Capacitor: Registering plugin instance: App
+12-31 13:58:21.258  4302  4302 D Capacitor: Registering plugin instance: Share
+12-31 13:58:21.269  4302  4302 D Capacitor: Registering plugin instance: SplashScreen
+12-31 13:58:21.311  4302  4302 W Capacitor: Unable to read file at path public/plugins
+12-31 13:58:21.492  4302  4302 W Capacitor: Invalid url, using fallback
+12-31 13:58:21.496  4302  4302 D Capacitor: Loading app at https://mevzuathabercin.com/?kaynak=uygulama
+12-31 13:58:21.537  4594  4606 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-31 13:58:21.537  4594  4606 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-31 13:58:21.544  4302  4302 D Capacitor: App started
+12-31 13:58:21.547  4302  4302 D Capacitor/AppPlugin: Firing change: true
+12-31 13:58:21.547  4302  4302 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:58:21.547  4302  4302 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:58:21.547  4302  4302 D Capacitor: App resumed
+12-31 13:58:22.166  4594  4606 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-31 13:58:22.234  4594  4606 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:58:22.449  4594  4606 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:58:22.800  4302  4302 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:22.802  4302  4630 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 25831904, pluginId: App, methodName: addListener
+12-31 13:58:22.802  4302  4630 V Capacitor: callback: 25831904, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 13:58:22.805  4302  4302 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:22.807  4302  4630 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 25831905, pluginId: SplashScreen, methodName: hide
+12-31 13:58:22.807  4302  4630 V Capacitor: callback: 25831905, pluginId: SplashScreen, methodName: hide, methodData: {}
+12-31 13:58:22.811  4302  4302 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:22.813  4302  4630 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 25831906, pluginId: SonDakika, methodName: goruldu
+12-31 13:58:22.813  4302  4630 V Capacitor: callback: 25831906, pluginId: SonDakika, methodName: goruldu, methodData: {"id":"tarife-cetveli-2027"}
+12-31 13:58:22.814  4302  4302 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:22.814  4302  4630 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 25831907, pluginId: SonDakika, methodName: durum
+12-31 13:58:22.816  4302  4630 V Capacitor: callback: 25831907, pluginId: SonDakika, methodName: durum, methodData: {}
+12-31 13:58:22.826  4302  4630 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 25831908, pluginId: SonDakika, methodName: addListener
+12-31 13:58:22.826  4302  4630 V Capacitor: callback: 25831908, pluginId: SonDakika, methodName: addListener, methodData: {"eventName":"haberAc"}
+12-31 13:58:22.849  4302  4607 V Capacitor/SonDakikaPlugin: Notifying listeners for event haberAc
+12-31 13:58:23.078  4302  4302 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:23.468  4302  4302 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:58:23.469  4302  4302 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:58:27.598  4302  4302 I Capacitor/Console: File:  - Line 323 - Msg: {"acik":true,"izin":"var"}
+12-31 13:58:27.598  4302  4302 I Capacitor/Console: File:  - Line 323 - Msg: {"id":"tarife-cetveli-2027"}
+12-31 13:58:33.113   554   658 D ActivityManager: freezing 4362 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:58:34.402  4302  4302 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-31 13:58:34.402  4302  4302 D Capacitor/AppPlugin: No listeners found for event pause
+12-31 13:58:34.402  4302  4302 D Capacitor: App paused
+12-31 13:58:34.429   554   651 D ActivityManager: sync unfroze 4362 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
+12-31 13:58:35.781  4302  4302 D Capacitor/AppPlugin: Firing change: false
+12-31 13:58:35.781  4302  4302 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:58:35.786  4302  4302 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:58:35.787  4302  4302 D Capacitor: App stopped
+12-31 13:58:35.788  4302  4302 D Capacitor: Saving instance state!
+12-31 13:58:37.456   554   571 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 4594) has died: fg  SVC 
+12-31 13:58:39.477   554   590 I ActivityManager: Start proc 4718:com.mevzuathabercin.app/u0a209 for service {com.mevzuathabercin.app/com.mevzuathabercin.app.SonDakikaGorevi}
+12-31 13:58:47.616   554   578 W ProcessStats: Tracking association SourceState{1fa7381 com.google.android.googlequicksearchbox:search/10144 BTop #6989} whose proc state 2 is better than process ProcessState{b279c7 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/10144 pkg=com.google.android.googlequicksearchbox} proc state 14 (21 skipped)
+12-31 13:58:48.505  4718  4718 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~tQ_zYjJyNnMMX3C3wGsfsg==/com.google.android.webview-EwzYDVA7P3SW_qqaBBt9lw==/WebViewGoogle.apk): ok
+12-31 13:58:48.513  4718  4754 E chromium: [ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+12-31 13:58:48.513  4718  4754 I chromium: [INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 13:58:48.611   554  1803 I ActivityManager: Start proc 4757:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i3 for  {com.mevzuathabercin.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 13:58:48.648  4757  4757 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:58:48.735  4718  4718 D Capacitor: Starting BridgeActivity
+12-31 13:58:48.748  4718  4718 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 13:58:48.752  4718  4718 D Capacitor: Registering plugin instance: WebView
+12-31 13:58:48.753  4718  4718 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 13:58:48.754  4718  4718 D Capacitor: Registering plugin instance: SystemBars
+12-31 13:58:48.758  4718  4718 D Capacitor: Registering plugin instance: SonDakika
+12-31 13:58:48.761  4718  4718 V Capacitor/SonDakikaPlugin: Notifying listeners for event haberAc
+12-31 13:58:48.761  4718  4718 D Capacitor/SonDakikaPlugin: No listeners found for event haberAc
+12-31 13:58:48.761  4718  4718 D Capacitor: Registering plugin instance: App
+12-31 13:58:48.763  4718  4718 D Capacitor: Registering plugin instance: Share
+12-31 13:58:48.764  4718  4718 D Capacitor: Registering plugin instance: SplashScreen
+12-31 13:58:48.788  4718  4718 W Capacitor: Unable to read file at path public/plugins
+12-31 13:58:48.800  4718  4718 W Capacitor: Invalid url, using fallback
+12-31 13:58:48.804  4718  4718 D Capacitor: Loading app at https://mevzuathabercin.com/?kaynak=uygulama
+12-31 13:58:48.833  4718  4718 D Capacitor: App started
+12-31 13:58:48.839  4757  4780 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-31 13:58:48.840  4718  4718 D Capacitor/AppPlugin: Firing change: true
+12-31 13:58:48.840  4718  4718 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:58:48.841  4718  4718 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:58:48.841  4718  4718 D Capacitor: App resumed
+12-31 13:58:48.841  4757  4780 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-31 13:58:49.667  4757  4780 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-31 13:58:49.694  4757  4780 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:58:49.788  4757  4780 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:58:49.877  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:49.881  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681548, pluginId: App, methodName: addListener
+12-31 13:58:49.882  4718  4809 V Capacitor: callback: 45681548, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 13:58:49.883  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:49.884  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681549, pluginId: SplashScreen, methodName: hide
+12-31 13:58:49.884  4718  4809 V Capacitor: callback: 45681549, pluginId: SplashScreen, methodName: hide, methodData: {}
+12-31 13:58:49.888  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681550, pluginId: SonDakika, methodName: goruldu
+12-31 13:58:49.889  4718  4809 V Capacitor: callback: 45681550, pluginId: SonDakika, methodName: goruldu, methodData: {"id":"tarife-cetveli-2027"}
+12-31 13:58:49.891  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681551, pluginId: SonDakika, methodName: durum
+12-31 13:58:49.891  4718  4809 V Capacitor: callback: 45681551, pluginId: SonDakika, methodName: durum, methodData: {}
+12-31 13:58:49.891  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681552, pluginId: SonDakika, methodName: addListener
+12-31 13:58:49.892  4718  4809 V Capacitor: callback: 45681552, pluginId: SonDakika, methodName: addListener, methodData: {"eventName":"haberAc"}
+12-31 13:58:49.894  4718  4790 V Capacitor/SonDakikaPlugin: Notifying listeners for event haberAc
+12-31 13:58:50.055  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:50.055  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:50.056  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:58:50.081  4718  4718 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:58:50.081  4718  4718 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 13:58:50.082  4718  4718 I Capacitor/Console: File:  - Line 323 - Msg: {"acik":true,"izin":"var"}
+12-31 13:58:50.082  4718  4718 I Capacitor/Console: File:  - Line 323 - Msg: {"id":"tarife-cetveli-2027"}
+12-31 13:58:55.628  4818  4818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:58:55.632  4818  4818 I AndroidRuntime: Using default boot image
+12-31 13:58:55.632  4818  4818 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:58:55.695  4818  4818 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:58:55.724  4818  4818 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:58:56.776  4818  4818 D AndroidRuntime: Shutting down VM
+12-31 13:58:56.792  4757  4780 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 13:58:59.716  4840  4840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:58:59.719  4840  4840 I AndroidRuntime: Using default boot image
+12-31 13:58:59.719  4840  4840 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:58:59.774  4840  4840 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:58:59.800  4840  4840 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:00.876  4840  4840 D AndroidRuntime: Shutting down VM
+12-31 13:59:05.046  4865  4865 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:05.050  4865  4865 I AndroidRuntime: Using default boot image
+12-31 13:59:05.053  4865  4865 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:05.230  4865  4865 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:05.285  4865  4865 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:10.993   554   658 D ActivityManager: freezing 4362 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 13:59:22.913  4865  4865 D AndroidRuntime: Shutting down VM
+12-31 13:59:28.512  4897  4897 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:28.516  4897  4897 I AndroidRuntime: Using default boot image
+12-31 13:59:28.516  4897  4897 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:28.577  4897  4897 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:28.605  4897  4897 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:30.141  4897  4897 D AndroidRuntime: Shutting down VM
+12-31 13:59:35.605  4924  4924 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:35.608  4924  4924 I AndroidRuntime: Using default boot image
+12-31 13:59:35.608  4924  4924 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:35.667  4924  4924 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:35.693  4924  4924 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:36.769  4924  4924 D AndroidRuntime: Shutting down VM
+12-31 13:59:40.542  4951  4951 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:40.546  4951  4951 I AndroidRuntime: Using default boot image
+12-31 13:59:40.546  4951  4951 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:40.603  4951  4951 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:40.633  4951  4951 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:41.690  4951  4951 D AndroidRuntime: Shutting down VM
+12-31 13:59:42.581  4718  4718 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 13:59:42.582  4718  4809 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 45681553, pluginId: Share, methodName: share
+12-31 13:59:42.583  4718  4809 V Capacitor: callback: 45681553, pluginId: Share, methodName: share, methodData: {"title":"2027 gümrük tarife cetveli yayımlandı: 245 yeni kod açıldı, 126 kod kalktı","text":"2027 gümrük tarife cetveli yayımlandı: 245 yeni kod açıldı, 126 kod kalktı","url":"https:\/\/mevzuathabercin.com\/haber\/tarife-cetveli-2027\/","dialogTitle":"Haberi paylaş"}
+12-31 13:59:42.603  4718  4718 V Capacitor/AppPlugin: Notifying listeners for event pause
+12-31 13:59:42.604  4718  4718 D Capacitor/AppPlugin: No listeners found for event pause
+12-31 13:59:42.604  4718  4718 D Capacitor: App paused
+12-31 13:59:46.931  4718  4718 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 741241144
+12-31 13:59:46.932  4718  4718 D Capacitor: Sending plugin error: {"save":false,"callbackId":"45681553","pluginId":"Share","methodName":"share","success":false,"error":{"message":"Share canceled"}}
+12-31 13:59:46.932  4718  4718 D Capacitor/AppPlugin: Firing change: true
+12-31 13:59:46.932  4718  4718 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 13:59:46.932  4718  4718 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 13:59:46.932  4718  4718 V Capacitor/AppPlugin: Notifying listeners for event resume
+12-31 13:59:46.932  4718  4718 D Capacitor/AppPlugin: No listeners found for event resume
+12-31 13:59:46.932  4718  4718 D Capacitor: App resumed
+12-31 13:59:46.944  4718  4718 E Capacitor/Console: File:  - Line 320 - Msg: [object Object]
+12-31 13:59:48.953  4718  4718 V Capacitor/AppPlugin: Notifying listeners for event backButton
+12-31 13:59:48.955  4718  4718 I Capacitor/Console: File:  - Line 323 - Msg: {"canGoBack":true}
+12-31 13:59:52.337  5036  5036 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:52.340  5036  5036 I AndroidRuntime: Using default boot image
+12-31 13:59:52.341  5036  5036 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:52.400  5036  5036 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:52.426  5036  5036 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:53.972  5036  5036 D AndroidRuntime: Shutting down VM
+12-31 13:59:58.247  5064  5064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:59:58.250  5064  5064 I AndroidRuntime: Using default boot image
+12-31 13:59:58.250  5064  5064 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:59:58.309  5064  5064 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-31 13:59:58.336  5064  5064 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 13:59:59.359  5064  5064 D AndroidRuntime: Shutting down VM
+12-31 14:00:03.349   554  1804 I ActivityManager: Killing 4757:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i3 (adj 0): isolated not needed
+12-31 14:00:03.681   554  1263 D ActivityManager: sync unfroze 4362 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
+12-31 14:00:03.842   554   571 W ProcessStats: Tracking association SourceState{1fa7381 com.google.android.googlequicksearchbox:search/10144 BTop #7102} whose proc state 2 is better than process ProcessState{b279c7 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/10144 pkg=com.google.android.googlequicksearchbox} proc state 14 (9 skipped)
+12-31 14:00:09.894  5141  5141 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~tQ_zYjJyNnMMX3C3wGsfsg==/com.google.android.webview-EwzYDVA7P3SW_qqaBBt9lw==/WebViewGoogle.apk): ok
+12-31 14:00:09.897  5141  5167 E chromium: [1231/140009.897621:ERROR:variations_seed_loader.cc(37)] Seed missing signature.
+12-31 14:00:09.898  5141  5167 I chromium: [1231/140009.898900:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-31 14:00:09.929   554  1807 I ActivityManager: Start proc 5173:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i4 for  {com.mevzuathabercin.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 14:00:09.940  5141  5171 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-31 14:00:09.988  5173  5173 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 14:00:10.024  5141  5141 D Capacitor: Starting BridgeActivity
+12-31 14:00:10.038  5141  5141 D Capacitor: Registering plugin instance: CapacitorCookies
+12-31 14:00:10.040  5141  5141 D Capacitor: Registering plugin instance: WebView
+12-31 14:00:10.042  5141  5141 D Capacitor: Registering plugin instance: CapacitorHttp
+12-31 14:00:10.043  5141  5141 D Capacitor: Registering plugin instance: SystemBars
+12-31 14:00:10.045  5141  5141 D Capacitor: Registering plugin instance: SonDakika
+12-31 14:00:10.051  5141  5141 D Capacitor: Registering plugin instance: App
+12-31 14:00:10.053  5141  5141 D Capacitor: Registering plugin instance: Share
+12-31 14:00:10.054  5141  5141 D Capacitor: Registering plugin instance: SplashScreen
+12-31 14:00:10.076  5141  5141 W Capacitor: Unable to read file at path public/plugins
+12-31 14:00:10.090  5141  5141 W Capacitor: Invalid url, using fallback
+12-31 14:00:10.092  5141  5141 D Capacitor: Loading app at https://mevzuathabercin.com/?kaynak=uygulama
+12-31 14:00:10.121  5173  5201 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-31 14:00:10.121  5173  5201 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-31 14:00:10.128  5141  5141 D Capacitor: App started
+12-31 14:00:10.131  5141  5141 D Capacitor/AppPlugin: Firing change: true
+12-31 14:00:10.131  5141  5141 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-31 14:00:10.131  5141  5141 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-31 14:00:10.131  5141  5141 D Capacitor: App resumed
+12-31 14:00:10.356  5173  5201 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-31 14:00:10.394  5173  5201 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 14:00:10.551  5141  5141 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 14:00:10.553  5141  5220 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 31017311, pluginId: App, methodName: addListener
+12-31 14:00:10.553  5141  5220 V Capacitor: callback: 31017311, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-31 14:00:10.554  5141  5220 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 31017312, pluginId: SplashScreen, methodName: hide
+12-31 14:00:10.555  5141  5220 V Capacitor: callback: 31017312, pluginId: SplashScreen, methodName: hide, methodData: {}
+12-31 14:00:10.555  5141  5141 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 14:00:10.556  5141  5141 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 14:00:10.557  5141  5220 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 31017313, pluginId: SonDakika, methodName: goruldu
+12-31 14:00:10.557  5141  5220 V Capacitor: callback: 31017313, pluginId: SonDakika, methodName: goruldu, methodData: {"id":"tarife-cetveli-2027"}
+12-31 14:00:10.559  5141  5141 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 14:00:10.559  5141  5220 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 31017314, pluginId: SonDakika, methodName: durum
+12-31 14:00:10.559  5141  5220 V Capacitor: callback: 31017314, pluginId: SonDakika, methodName: durum, methodData: {}
+12-31 14:00:10.560  5141  5141 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-31 14:00:10.560  5141  5220 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 31017315, pluginId: SonDakika, methodName: addListener
+12-31 14:00:10.560  5141  5220 V Capacitor: callback: 31017315, pluginId: SonDakika, methodName: addListener, methodData: {"eventName":"haberAc"}
+12-31 14:00:10.567  5173  5201 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 14:00:13.294  5141  5141 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 14:00:13.294  5141  5141 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+12-31 14:00:13.294  5141  5141 I Capacitor/Console: File:  - Line 323 - Msg: {"acik":true,"izin":"var"}
+12-31 14:00:20.818   554   658 D ActivityManager: freezing 4362 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
