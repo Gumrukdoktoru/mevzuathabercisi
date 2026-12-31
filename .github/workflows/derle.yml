@@ -28,6 +28,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: android-paket, path: cikti/Mevzuat-Habercisi.apk }
       - name: Sanal telefonda dene
+        timeout-minutes: 14
         run: bash araclar/android-dene.sh
       - uses: actions/upload-artifact@v4
         if: always()
@@ -41,6 +42,7 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci && npx cap sync ios
       - name: iOS uygulamasını derle ve sanal iPhone'da dene
+        timeout-minutes: 16
         run: bash araclar/ios-dene.sh
       - uses: actions/upload-artifact@v4
         if: always()
