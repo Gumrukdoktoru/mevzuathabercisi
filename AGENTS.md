@@ -55,6 +55,7 @@ Site telefona uygulama olarak kurulur (`uygulama.webmanifest`, `sw.js`, `js/uygu
 - Uygulama öne gelince `js/data.js` dosyasının ilk 8 KB'ındaki `updated` alanı okunur ve değiştiyse sayfa yenilenir. Bu yüzden gün içinde haber eklenince `WEEK.updated` mutlaka yeni saatle değiştirilir ve `WEEK` dosyanın başında kalır.
 - Uygulama simgesi `media/uygulama/` klasöründedir: koyu yeşil zeminde “MH”, altında altın çizgi. § işareti uygulama simgesi olarak kullanılmaz.
 - Kaydedilen haberler yalnızca kullanıcının telefonunda durur (`mh-kayit`).
+- Son dakika bildirimi yalnızca mağaza uygulamasında vardır ve kullanıcı açarsa çalışır. Uygulama arka planda `haber/son-dakika.json` dosyasını okur; dosyayı `araclar/seo.js` üretir, içinde o an kırmızı bantta duran haber vardır. Bildirim yalnızca `sonDakika` alanı olan haber için gider. Düğmeler `index.html` içinde `#bildirim` ve `#bil-ayar`, davranış `js/uygulama.js` içindedir; mağaza uygulamasının kaynağı `uygulama` dalındadır.
 
 ## İçerik kuralları (haber eklenecekse)
 
