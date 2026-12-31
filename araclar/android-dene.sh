@@ -44,13 +44,15 @@ P
 onde(){ adb shell dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity" || true; }
 # son dakika bildirimi: aç, izin ver, haberi "görülmedi" yap, denetimi elle çalıştır, bildirime dokun
 P=com.mevzuathabercin.app
+# uygulamayı arka planda bitirir (force-stop kurulu denetimi de silerdi)
+bitir(){ adb shell input keyevent HOME; sleep 3; adb shell "run-as $P kill -9 \$(pidof $P)" || true; sleep 2; echo "CALISAN SUREC: [$(adb shell pidof $P || true)]"; }
 dokun "Bildirimleri aç"; sleep 3; cek b1-izin; dokun "Allow"; sleep 3; cek b2-acildi
-adb shell input keyevent HOME; sleep 3; adb shell am kill $P; sleep 2
+bitir
 adb shell run-as $P cat shared_prefs/son-dakika.xml; adb shell "run-as $P sed -i /name=.son./d shared_prefs/son-dakika.xml"
 adb shell cmd jobscheduler run -f $P 724; sleep 10
-echo "BILDIRIM: $(adb shell dumpsys notification --noredact | grep -m1 'android.text=')"
+echo "BILDIRIM: $(adb shell dumpsys notification --noredact | grep 'android.text=' | grep -i tarife || echo yok)"
 adb shell cmd statusbar expand-notifications; sleep 3; cek b3-bildirim; dokun "2027 gümrük tarife cetveli"; sleep 15; onde; cek b4-haber
-adb shell input keyevent HOME; sleep 2; adb shell am kill $P; adb shell cmd jobscheduler run -f $P 724; sleep 8
+bitir; adb shell cmd jobscheduler run -f $P 724; sleep 8
 echo "IKINCI DENETIMDE BILDIRIM SAYISI: $(adb shell dumpsys notification --noredact | grep -c 'channel=son-dakika')"
 ac; sleep 8; dokun "Ana sayfa"; sleep 3
 dokun "Haberler"; sleep 4; cek 3-haberler
@@ -63,6 +65,6 @@ dokun "Ana sayfa"; sleep 3
 # 3) internetsiz yeniden açılış
 adb shell am force-stop com.mevzuathabercin.app; adb shell svc wifi disable; adb shell svc data disable; sleep 5
 ac; sleep 15; cek 9-internetsiz; onde
-adb logcat -d | grep -iE "chromium|capacitor|AndroidRuntime" | grep -viE "cronet|StrictMode|tile_manager" | tail -400 > ekran/android-kayit.txt || true
+adb logcat -d | grep -iE "chromium|capacitor|AndroidRuntime|SonDakika" | grep -viE "cronet|StrictMode|tile_manager" | tail -400 > ekran/android-kayit.txt || true
 adb shell dumpsys package com.google.android.webview | grep versionName | head -1 || true
 adb emu kill || true; pkill -f qemu-system || true

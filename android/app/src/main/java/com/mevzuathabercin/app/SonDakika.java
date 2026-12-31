@@ -12,6 +12,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.os.Build;
+import android.util.Log;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.core.content.ContextCompat;
@@ -103,6 +104,7 @@ final class SonDakika {
         Instant zaman = OffsetDateTime.parse(x.getString("zaman")).toInstant();
         if (Duration.between(zaman, Instant.now()).toHours() >= 24) return;
         goster(c, id, baslik);
+        Log.i("SonDakika", "Bildirim gösterildi: " + id);
         ayar(c).edit().putString("son", id).apply();
     }
 
