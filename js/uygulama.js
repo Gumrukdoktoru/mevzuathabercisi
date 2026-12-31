@@ -77,10 +77,54 @@ $("#sekmeler").addEventListener("click", e => {
   if (a && a.getAttribute("aria-current") === "page" && a.hash === (location.hash || "#ana")) { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
 });
 
+/* ── son dakika bildirimi: yalnızca mağaza uygulamasında ──
+   Uygulama arka planda /haber/son-dakika.json dosyasına bakar ve yeni bir son dakika haberi varsa bildirim gösterir. Sunucuya hiçbir bilgi gitmez. */
+function bildirim(B) {
+  if (!B) return;
+  const kart = $("#bildirim"), soru = $("#bil-soru"), dug = $("#bil-dugme"), notu = $("#bil-not"), HAYIR = "mh-bildirim";
+  const reddetti = () => { try { return localStorage.getItem(HAYIR) === "hayir"; } catch (h) { return false; } };
+  const reddet = () => { try { localStorage.setItem(HAYIR, "hayir"); } catch (h) {} };
+  const bant = () => { const a = $("#sondakika a"); return a ? a.hash.slice(7) : ""; };
+  let d = { acik: false, izin: "sor" }, yeniAcildi = false;
+  const ciz = () => {
+    dug.setAttribute("aria-checked", d.acik);
+    notu.textContent = !d.acik && d.izin === "yok" ? "Bildirimler telefonun ayarlarından kapalı. Düğmeye dokununca ayarlar açılır." : "Önemli bir karar yayımlanınca telefonunuza haber gelir. Telefonun güç ayarına göre bildirim biraz gecikebilir.";
+    if (!yeniAcildi) kart.hidden = d.acik || d.izin === "yok" || reddetti();
+    $("#bil-ayar").hidden = false;
+  };
+  const iste = async f => { try { d = await f() || d; } catch (h) {} ciz(); };
+  const ac = () => iste(() => B.ac({ id: bant() }));
+  $("#bil-ac").addEventListener("click", async () => {
+    await ac();
+    if (!d.acik) return;
+    yeniAcildi = true; kart.hidden = false; soru.nextElementSibling.hidden = true;
+    soru.textContent = "Bildirimler açıldı. Alanlar sekmesinden kapatabilirsiniz.";
+    setTimeout(() => { yeniAcildi = false; ciz(); }, 6000);
+  });
+  $("#bil-hayir").addEventListener("click", () => { reddet(); ciz(); });
+  dug.addEventListener("click", () => {
+    if (d.acik) { reddet(); iste(() => B.kapat()); }
+    else if (d.izin === "yok") B.ayarlar();
+    else ac();
+  });
+  /* Uygulamada zaten görülen son dakika haberi için ayrıca bildirim gelmez. */
+  const bak = () => { if (document.hidden) return; if (bant()) B.goruldu({ id: bant() }).catch(() => {}); iste(() => B.durum()); };
+  document.addEventListener("visibilitychange", bak);
+  bak();
+  /* Bildirime dokununca haber açılır; açık duran sayfada o haber henüz yoksa sayfa yeniden yüklenir. */
+  B.addListener("haberAc", v => {
+    const id = String(v && v.id || "");
+    if (!/^[a-z0-9-]+$/.test(id)) return;
+    if (window.MH.ITEMS.some(x => x.id === id)) location.hash = "#haber-" + id;
+    else if (!/[?&]b=/.test(location.search)) location.replace("/?kaynak=uygulama&b=1#haber-" + id);
+  });
+}
+
 /* ── mağaza uygulaması (Capacitor) ── */
 if (cap) {
   const App = eklenti("App"), Perde = eklenti("SplashScreen");
   if (App) App.addListener("backButton", () => { if (/^(#ana)?$/.test(location.hash)) App.minimizeApp(); else geri(); });
   if (Perde) Perde.hide();
+  bildirim(eklenti("SonDakika"));
 }
 })();

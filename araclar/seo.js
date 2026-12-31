@@ -5,6 +5,7 @@
      haber/<id>/index.html     her haber için ayrı, JavaScript gerektirmeyen sayfa
      alan/<alan>/index.html    sekiz alanın haber listesi
      haberler/index.html       bütün haberlerin arşivi
+     haber/son-dakika.json     o an geçerli son dakika haberi; mağaza uygulaması bildirim için bunu okur
      sitemap.xml               ana sayfa, liste sayfaları ve bütün haberler
    Sayfalar js/data.js'ten okunur; haber görseli js/gorsel.js kurallarıyla seçilir. */
 "use strict";
@@ -237,6 +238,10 @@ ALL.forEach(x => {
   if (!/^[a-z0-9-]+$/.test(x.id)) { console.error("HATA: geçersiz haber kimliği: " + x.id); process.exit(1); }
   yaz("haber/" + x.id + "/index.html", haberSayfasi(x));
 });
+/* Son dakika bildirimi: kural js/app.js'teki kırmızı bantla aynıdır; geçerli haber yoksa "haber" alanı null olur. */
+const sdGun = x => x.sonDakika.length > 5 ? x.sonDakika.slice(0, 10) : x.d;
+const SD = ALL.filter(x => x.sonDakika && sdGun(x) >= M.WEEK.to && !asildi(x)).sort((a, b) => (sdGun(a) + a.sonDakika.slice(-5) < sdGun(b) + b.sonDakika.slice(-5) ? 1 : -1))[0];
+yaz("haber/son-dakika.json", JSON.stringify({ haber: SD ? { id: SD.id, baslik: SD.title, zaman: sdGun(SD) + "T" + SD.sonDakika.slice(-5) + ":00+03:00" } : null }) + "\n");
 M.CATS.forEach(c => yaz("alan/" + c.k + "/index.html", alanSayfasi(c.k)));
 yaz("haberler/index.html", arsivSayfasi());
 

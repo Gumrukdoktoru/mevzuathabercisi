@@ -845,6 +845,25 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
 .uyg body:not([data-r="ana"]) .sdb span{flex:1 1 auto;min-width:0;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .uyg #icerik,.uyg #article-sources{scroll-margin-top:calc(62px + var(--ust))}
 .uyg .crumb{display:none}
+/* Son dakika bildirimi: yalnızca mağaza uygulamasında, js/uygulama.js açar */
+.bilk,.bila{display:none}
+[data-r="ana"] .bilk:not([hidden]),[data-r="alanlar"] .bila:not([hidden]){display:block}
+.bilk{background:var(--soft);border-bottom:1px solid var(--rule)}
+.bilk .wrap{padding-top:16px;padding-bottom:14px}
+.bilk p{margin:0 0 12px;font:600 18px/1.35 var(--serif);color:var(--ink);text-wrap:pretty}
+.bilk .wrap>div{display:flex;flex-wrap:wrap;gap:4px 8px}
+.bilk .wrap>div[hidden]{display:none}
+.bilk button{min-height:46px;padding:0 18px;border:0;border-radius:6px;background:none;color:var(--ink-2);font:600 16px/1 var(--sans);cursor:pointer}
+#bil-ac{background:var(--brand);color:#fff}
+:root[data-theme="dark"] #bil-ac{background:var(--accent);color:#0d1614}
+.bila{padding-top:30px;padding-bottom:34px}
+.bila button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:58px;padding:0;border:0;border-top:3px solid var(--ink);background:none;color:var(--ink);text-align:left;cursor:pointer}
+.bila b{font:600 20px/1.2 var(--serif)}
+.bila i{flex:none;position:relative;width:52px;height:32px;border-radius:16px;background:var(--ink-3);transition:background .18s}
+.bila i::after{content:"";position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .18s}
+.bila [aria-checked="true"] i{background:var(--accent)}.bila [aria-checked="true"] i::after{transform:translateX(20px)}
+.bila p{margin:4px 0 0;font-size:16px;color:var(--ink-2);max-width:60ch}
+@media(prefers-reduced-motion:reduce){.bila i,.bila i::after{transition:none}}
 @media(min-width:900px){.uyg .sekmeler{padding-inline:calc(50vw - 380px)}}
 @media(display-mode:standalone){.uyg .splash,.uyg #splash{padding-top:var(--ust)}}
 </style>
@@ -887,8 +906,17 @@ a:hover > .img .news-photo,.img:hover .news-photo{transform:scale(1.045)}
 <nav class="catnav" aria-label="Ana menü"><div class="wrap" id="catnav"></div></nav>
 <div class="ticker" id="ticker" role="region" aria-label="Son gelişmeler ve piyasa kapanışları"></div>
 <div class="sdb" id="sondakika" role="region" aria-label="Son dakika" hidden></div>
+<div class="bilk" id="bildirim" role="region" aria-label="Son dakika bildirimi" hidden><div class="wrap">
+  <p id="bil-soru">Son dakika haberleri telefonunuza bildirim olarak gelsin mi?</p>
+  <div><button type="button" id="bil-ac">Bildirimleri aç</button><button type="button" id="bil-hayir">Şimdi değil</button></div>
+</div></div>
 
 <main id="icerik" tabindex="-1"><noscript><div class="wrap" style="padding-top:32px;padding-bottom:32px"><p>Haberlerin tamamı <a href="/haberler/">haber arşivinde</a>: gümrük, dış ticaret, vergi, muhasebe, finansman, lojistik, depolama ve denetim alanlarındaki mevzuat değişiklikleri.</p></div></noscript></main>
+
+<section class="bila wrap" id="bil-ayar" aria-labelledby="bil-ad" hidden>
+  <button type="button" role="switch" aria-checked="false" id="bil-dugme" aria-describedby="bil-not"><b id="bil-ad">Son dakika bildirimi</b><i aria-hidden="true"></i></button>
+  <p id="bil-not"></p>
+</section>
 
 <footer class="foot"><div class="wrap">
   <div class="kunye">
