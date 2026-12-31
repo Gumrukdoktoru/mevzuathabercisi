@@ -7,10 +7,12 @@ sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
 B="$ANDROID_HOME/cmdline-tools/latest/bin"; S="system-images;android-35;google_apis;x86_64"
 { yes || true; } | "$B/sdkmanager" --install "emulator" "platform-tools" "$S" >/dev/null
 export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+export ANDROID_AVD_HOME="$HOME/.android/avd"; mkdir -p "$ANDROID_AVD_HOME" # telefon tanımı aynı klasöre yazılsın ve oradan okunsun
 adb(){ timeout 90 "$ANDROID_HOME/platform-tools/adb" "$@"; } # yanıt vermeyen telefon denemeyi kilitlemesin
 emulator -accel-check || true; df -h / | tail -1
 echo no | "$B/avdmanager" create avd -n telefon -k "$S" -d pixel_7 --force >/dev/null
 nohup emulator -avd telefon -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 > ekran/emulator.log 2>&1 &
+sleep 5; pgrep -f qemu-system >/dev/null || { cat ekran/emulator.log; exit 1; }
 adb wait-for-device || { tail -40 ekran/emulator.log; adb devices; }
 for i in $(seq 1 80); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
 [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] || { tail -60 ekran/emulator.log; exit 1; }

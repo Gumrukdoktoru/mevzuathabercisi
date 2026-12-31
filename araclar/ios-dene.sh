@@ -2,6 +2,8 @@
 # iOS uygulamasını imzasız derler, sanal iPhone'da açar ve ekran görüntüsü alır.
 set -euo pipefail; PS4='+${SECONDS}s '; set -x
 mkdir -p ekran; xcodebuild -version
+# ekran görüntüsü komutu bazen takılıyor: 40 saniye sınır, üç deneme
+cek(){ for i in 1 2 3; do perl -e 'alarm 40; exec @ARGV' xcrun simctl io "$U" screenshot "ekran/ios-$1.png" && return 0; sleep 5; done; return 0; }
 cd ios/App
 xcodebuild -project App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build | tail -40
 cd ../..
@@ -12,7 +14,7 @@ p=[x for k,x in a if "Pro" in x["name"] and "Max" not in x["name"]] or [x for k,
 print(p[-1]["udid"]); print(p[-1]["name"],file=sys.stderr)')
 xcrun simctl boot "$U"; perl -e 'alarm 300; exec @ARGV' xcrun simctl bootstatus "$U" -b
 xcrun simctl install "$U" /tmp/dd/Build/Products/Debug-iphonesimulator/App.app
-xcrun simctl launch "$U" com.mevzuathabercin.app; sleep 3; xcrun simctl io "$U" screenshot ekran/ios-0-acilis.png
-sleep 30; xcrun simctl io "$U" screenshot ekran/ios-1-ana.png
+xcrun simctl launch "$U" com.mevzuathabercin.app; sleep 3; cek 0-acilis
+sleep 30; cek 1-ana
 perl -e 'alarm 60; exec @ARGV' xcrun simctl spawn "$U" log show --last 2m --predicate 'process == "App"' --style compact 2>/dev/null | grep -iE "capacitor|webkit|error" | tail -80 > ekran/ios-kayit.txt || true
 xcrun simctl shutdown "$U"
