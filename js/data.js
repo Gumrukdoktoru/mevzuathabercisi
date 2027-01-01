@@ -3,7 +3,7 @@ window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
 const WEEK = { from: "2026-12-26", to: "2027-01-01", label: "26 Aralık 2026 – 1 Ocak 2027", rgCount: 6, kurumCount: 15, srcCount: 97,
-  updated: "1 Ocak 2027, 06:16", note: "2027 ithalat rejimiyle 157 üründe gümrük vergisinin getirilmesi ya da artırılması, filmaşin ve kâğıt-kartonda korunma önlemleri, ithalatta 26 ürün grubunda gözetim düzenlemesi ve 2027 ithalat denetimi tebliğleri, 2027 gelir vergisi tarifesinde ilk dilimin 240 bin TL'ye çıkması, basit usulde e-Arşiv zorunluluğunun 2028'e ertelenip 2027 sınırının 5.000 TL olması, iştirak hissesi satış kazancında kurumlar vergisi istisnasının %0'a inmesi, 2027 gümrük tarife cetvelinin 245 yeni kodla yayımlanması, akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak olması, sigarada ÖTV oranının %40'a inip maktu verginin 28,05 TL'ye çıkması, MTV ve damga vergisinin %27,83 artması, gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30, mali müşavirlik tarifesinin %27,83 artırılması, AB ile YYS karşılıklı tanıma kararının 1 Ocak'ta yürürlüğe girmesi, Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi, devlet tahvili ve kira sertifikalarındaki stopaj avantajının 2027 sonuna uzatılması, geçici vergi beyannamelerinin yalnızca e-Beyan'dan alınması ve A.TR ile menşe ispat belgesi bedellerinin 40 TL'ye çıkması haftanın öne çıkanları." };
+  updated: "1 Ocak 2027, 06:20", note: "2027 ithalat rejimiyle 157 üründe gümrük vergisinin getirilmesi ya da artırılması, filmaşin ve kâğıt-kartonda korunma önlemleri, ithalatta 26 ürün grubunda gözetim düzenlemesi ve 2027 ithalat denetimi tebliğleri, 2027 gelir vergisi tarifesinde ilk dilimin 240 bin TL'ye çıkması, basit usulde e-Arşiv zorunluluğunun 2028'e ertelenip 2027 sınırının 5.000 TL olması, iştirak hissesi satış kazancında kurumlar vergisi istisnasının %0'a inmesi, 2027 gümrük tarife cetvelinin 245 yeni kodla yayımlanması, akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak olması, sigarada ÖTV oranının %40'a inip maktu verginin 28,05 TL'ye çıkması, MTV ve damga vergisinin %27,83 artması, gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30, mali müşavirlik tarifesinin %27,83 artırılması, AB ile YYS karşılıklı tanıma kararının 1 Ocak'ta yürürlüğe girmesi, Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi, devlet tahvili ve kira sertifikalarındaki stopaj avantajının 2027 sonuna uzatılması, geçici vergi beyannamelerinin yalnızca e-Beyan'dan alınması ve A.TR ile menşe ispat belgesi bedellerinin 40 TL'ye çıkması haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -3770,160 +3770,7 @@ const ITEMS = [
   src: [["Bigpara, 30.12.2026", "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/ihracatciyi-sevindiren-karar-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak_ID102314792/"], ["Milli Gazete, 30.12.2026", "https://www.milligazete.com.tr/turkiye-ab-ticaretinde-yeni-donem"], ["FFK Partner Hukuk, 12025 sayılı Karar değerlendirmesi", "https://www.ffkpartnerhukuk.com.tr/?p=42771"]] },
 
 /* ───────── 31 ARALIK ───────── */
-{ id: "kv-istirak-satis-kazanci-istisnasi-sifir-12188", d: "2026-12-31", kind: "m", cat: ["vergi", "muhasebe"], imp: "yuk",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12188", rg: "33477", yur: "Yayım günü",
-  title: "İştirak hissesi satış kazancında kurumlar vergisi istisnası %50'den %0'a indi",
-  spot: "Şirketlerin en az iki tam yıl elinde tuttuğu iştirak hisselerinin satışından doğan kazançta uygulanan istisna oranı sıfırlandı. Bu satışlardan doğan kazancın tamamı kurumlar vergisine tabi olacak.",
-  key: { old: "%50", neu: "%0", ks: "İştirak hissesi satış kazancında kurumlar vergisi istisna oranı" },
-  body: [
-    "12188 sayılı Cumhurbaşkanı Kararı 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Karar, Kurumlar Vergisi Kanunu'nun 5. maddesindeki satış kazancı istisnasının oranını %0 olarak belirledi. İstisna hükmü kanundan çıkarılmadı; yalnızca oranı sıfırlandı.",
-    "İstisna, en az iki tam yıl aktifte tutulan iştirak hisseleri, kurucu senetleri, intifa senetleri, rüçhan hakları ve ilgili girişim sermayesi yatırım fonu katılma paylarının satışından doğan kazançları kapsıyordu. Kanunda %75 olarak yazılı oran, Kasım 2024'teki kararla %50'ye indirilmişti.",
-    "Endeks24'ün örneğine göre 1 milyon TL'lik satış kazancında daha önce 500 bin TL istisna edilip kalan tutar üzerinden %25 oranıyla 125 bin TL vergi çıkıyordu; yeni oranla, başka bir indirim ya da istisna yoksa vergi 250 bin TL olacak. Taşınmaz satış kazançları bu istisnadan 2023'te 7456 sayılı Kanun'la çıkarılmıştı; karar taşınmazlara ilişkin bir hüküm içermiyor."
-  ],
-  who: ["Holdingler ve iştirak portföyü olan şirketler", "Birleşme ve satın almalarda satıcı konumundaki şirketler", "Mali müşavirler"],
-  todo: ["Planladığınız iştirak hissesi satışlarında kurumlar vergisi hesabını istisna uygulamadan yeniden yapın"],
-  dates: [["2026-12-31", "Yayım ve yürürlük"]],
-  src: [["Endeks24, 31.12.2026", "https://www.endeks24.com/sirketlerin-istirak-satisinda-vergi-istisnasi-kalkti-oran-yuzde-50-den-sifira-indi"], ["Patronlar Dünyası, 31.12.2026", "https://www.patronlardunyasi.com/sirketlerin-en-az-iki-yil-elinde-tuttugu-istirak-hisselerinin-satis-kazancina-uygulanan-kurumlar-vergisi-istisnasi-yuzde-sifira-indirildi"], ["Ekonomim, 31.12.2026", "https://www.ekonomim.com/ekonomi/kurumlar-vergisi-ve-stopajda-yeni-duzenleme-istisna-orani-ve-uygulama-suresi-degisti-haberi-940808"]] },
-
-{ id: "akaryakit-otv-otomatik-artis-yok-2027-ilk-yari", d: "2026-12-31", kind: "m", cat: ["vergi", "lojistik"], imp: "kolay",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12186", rg: "33477", yur: "4 Ocak 2027",
-  title: "Akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak",
-  spot: "ÖTV Kanunu'na ekli (I) sayılı listedeki maktu tutarların üretici fiyatlarına göre güncellenmesi 2027'nin ilk yarısında uygulanmayacak. Benzin, motorin ve LPG'de ÖTV tutarları Ocak'ta kendiliğinden artmayacak.",
-  key: { kv: "16,2777 TL", ks: "95 oktan benzinde litre başına ÖTV; Ocak'ta otomatik artış yok" },
-  body: [
-    "30 Aralık tarihli 12186 sayılı Cumhurbaşkanı Kararı'na göre ÖTV Kanunu'nun 12. maddesindeki güncelleme hükmü, (I) sayılı listedeki ve Cumhurbaşkanınca en son belirlenen maktu tutarlar için 2027 yılı Ocak–Haziran döneminde uygulanmayacak. Karar 4 Ocak 2027'de yürürlüğe giriyor.",
-    "(I) sayılı liste benzin, motorin, LPG, doğal gaz ve fuel oil gibi enerji ürünleriyle madeni yağ, solvent ve baz yağ gibi ürünleri kapsıyor. Litre başına ÖTV, 16 Aralık'ta 12131 sayılı kararla belirlenen tutarlarda kalıyor: 95 oktan benzinde 16,2777 TL, 98 oktanda 16,9937 TL, motorinde 16,0166 TL.",
-    "Endeks24'ün Temmuz–Kasım üretici fiyatlarındaki %9,44'lük artışa dayanan hesabına göre güncelleme uygulansaydı vergi KDV dahil litrede benzinde 1,84 TL, motorinde 1,81 TL artacaktı. Karar pompa fiyatını düşürmüyor, yalnızca bu artışı önlüyor. Temmuz–Aralık 2026 döneminde de 11488 sayılı kararla otomatik artış uygulanmamıştı."
-  ],
-  tbl: { cap: "Litre başına ÖTV (12131 sayılı Karar)", h: ["Ürün", "ÖTV"], r: [["95 oktan benzin", "16,2777 TL"], ["98 oktan benzin", "16,9937 TL"], ["Motorin", "16,0166 TL"]] },
-  who: ["Nakliye ve filo işletmeleri", "Akaryakıt dağıtıcıları ve bayiler", "Madeni yağ ve solvent kullanan sanayiciler"],
-  todo: ["2027'nin ilk yarısı için yakıt ve navlun bütçesi yaparken Ocak'ta otomatik ÖTV artışı olmayacağını hesaba katın"],
-  dates: [["2026-12-31", "Yayım"], ["2027-01-04", "Yürürlük"], ["2027-06-30", "Otomatik artışın uygulanmayacağı dönemin sonu"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/akaryakit-dogal-gaz-ve-madeni-yaglarda-2027nin-ilk-yarisinda-otomatik-otv-artisi-uygulanmayacak-karar-sayisi-12186/"], ["Endeks24, 31.12.2026", "https://www.endeks24.com/akaryakitta-ocak-otv-zammi-durduruldu-benzinde-vergi-16-28-lirada-kaldi"]] },
-
-{ id: "arge-posta-kargo-tek-maktu-vergi-12193", d: "2026-12-31", kind: "m", cat: ["gumruk"], imp: "usul",
-  kurum: "Cumhurbaşkanlığı ve Ticaret Bakanlığı", tur: "Cumhurbaşkanı Kararı 12193", rg: "33477", yur: "1 Ocak 2027",
-  title: "Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi",
-  spot: "Gümrük Kanunu'nun uygulanmasına ilişkin kararda değişiklik yapıldı. Araştırma ve geliştirme faaliyetlerinde kullanılmak üzere gelen, brüt 30 kilogramı ve 30 avroyu aşmayan eşyadan 1 Ocak'tan itibaren tek ve maktu vergi alınacak.",
-  key: { kv: "30 avro", ks: "Ar-Ge eşyasında tek ve maktu vergi sınırı; brüt ağırlık en çok 30 kg" },
-  body: [
-    "12193 sayılı Cumhurbaşkanı Kararı, 2009/15481 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Gümrük Kanununun Bazı Maddelerinin Uygulanması Hakkında Karar'ın 62. maddesine iki hüküm ekledi. Bilimsel ve teknolojik araştırma, geliştirme ve benzeri faaliyetlerde kullanılmak üzere posta ya da hızlı kargoyla gelen, brüt ağırlığı 30 kilogramı ve değeri 30 avroyu geçmeyen, ticari miktar ve nitelik taşımayan eşyadan tek ve maktu vergi alınacak.",
-    "Vergi aynı maddedeki oranlarla hesaplanıyor: doğrudan AB ülkelerinden gelen eşyada %30, diğer ülkelerden gelende %60; ÖTV Kanunu'na ekli (IV) sayılı listedeki mallarda bunlara %20 ekleniyor. Eşyanın tanımını, cins ve türlerini ve bu eşyayı ithal edebilecek kişileri Ticaret Bakanlığı belirleyecek.",
-    "Kararla basitleştirilmiş gümrük beyanı kapsamı da genişledi; 65. ve 104. madde kapsamındaki bazı eşya ile Beşinci Kısım hükümleriyle muafiyet tanınan ve Bakanlıkça belirlenen diğer eşya eklendi. Alomaliye, düzenlemenin yurt dışından yapılan bütün bireysel alışverişlerde 30 avro sınırını yeniden getirmediğini ve vergi muafiyeti sağlamadığını vurguluyor."
-  ],
-  who: ["Ar-Ge yapan firmalar ve kurumlar", "Posta ve hızlı kargo şirketleri", "Gümrük müşavirleri"],
-  todo: ["Eşya ve ithalatçı tanımını belirleyecek Ticaret Bakanlığı düzenlemesini izleyin"],
-  dates: [["2026-12-31", "Yayım"], ["2027-01-01", "Yürürlük"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/ar-ge-amacli-yurt-disi-alisverislerinde-30-avroya-kadar-gumruk-kolayligi-getirildi-karar-sayisi-12193/"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b358ed28e9c854476983805/PICNEWS/tr/ar-ge-icin-kargoyla-urun-getirenler-dikkat-gumrukte-kural-degisiyor-31-12-26/"]] },
-
-{ id: "yassi-celik-damping-otomotiv-muafiyet-degisiklik", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "usul",
-  kurum: "Ticaret Bakanlığı", tur: "Tebliğ (2026/17'de değişiklik)", rg: "33477", yur: "Yayım günü; muafiyet usulü 30 Ocak 2027",
-  title: "Yassı çelik damping önleminde otomotive yönelik muafiyet kuralları yeniden düzenlendi",
-  spot: "Çin ve Kore menşeli yassı çeliğe uygulanan dampinge karşı önlemde, yalnızca otomotiv imalatında kullanılacak bazı özel çeliklere muafiyet eklendi. Muaf ithalatta gümrük idareleri Serbest Dolaşıma Giriş Tebliği'ndeki usulü uygulayacak.",
-  key: { kv: "3 GTİP", ks: "Otomotiv imalatı şartıyla muafiyete eklenen çelikler" },
-  body: [
-    "Ticaret Bakanlığı, 16 Haziran 2026'da yürürlüğe giren 2026/17 sayılı İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ'i değiştirdi. 2026/17 sayılı Tebliğ, Çin ve Kore menşeli soğuk haddelenmiş, galvaniz kaplı ve boyalı yassı çeliğe CIF bedelin %10,48'i ile %32,40'ı arasında önlem getirmişti.",
-    "Tebliğe eklenen maddeyle yağlayıcı fosfat (LP) yüzey işlemli çelikler (7210.49.00.90.11), 780 MPa ve üzeri ileri yüksek dayanımlı çelikler (7225.50.80.00.12) ve bu özellikleri taşıyan 7225.92.00.00.10 pozisyonundaki çelikler, yalnızca motorlu kara taşıtı ve binek otomobil imalatında kullanılması şartıyla önlemden muaf ithal edilebilecek. Tebliğin ekindeki tablo da yenilendi.",
-    "Levha haddehanesinde haddelenmiş saclar, 1.620 mm'den geniş ve otomotiv imalatında kullanılacak ürünler, muaf pos-mac ürünleri ve kaplamasında %90'dan az çinko bulunan boyanmamış ürünler için muafiyet hükümleri de yeniden yazıldı; bu ürünlerin muaf ithalatında gümrük idareleri Serbest Dolaşıma Giriş Tebliği'nin (Seri No: 18) ilgili hükmünü uygulayacak. Bu değişiklik yayımı izleyen 30. gün, diğer hükümler yayım günü yürürlüğe giriyor."
-  ],
-  who: ["Otomotiv üreticileri ve yan sanayi", "Çelik ithalatçıları", "Gümrük müşavirleri"],
-  todo: ["Muaf ithalat yapacaksanız eşyanın GTİP'ini ve kullanım şartını tebliğin yenilenen ekiyle karşılaştırın"],
-  dates: [["2026-06-16", "2026/17 sayılı Tebliğ"], ["2026-12-31", "Değişikliğin yayımı ve eklenen muafiyetler"], ["2027-01-30", "Muafiyet usulüne ilişkin hükmün yürürlüğü"]],
-  src: [["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-haksiz-rekabetin-onlenmesine-iliskin-teblig-teblig-no-202617de-degisiklik-yapilmasina-dair-teblig-TyF5O"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b3591ea8e9c85447698380b/PICNEWS/tr/otomotiv-sanayisinin-kullandigi-bazi-celik-urunlerinin-ithalatinda-muafiyet-duzenlemesi-31-12-26/"], ["TİM, 2026/17 sayılı Tebliğ, 16.06.2026", "https://tim.org.tr/tr/cin-ve-kore-menseli-bazi-celik-urunlerine-damping-onlemi-getirildi"]] },
-
-{ id: "karpuz-gozetimi-kalkiyor-kayda-alma-2027", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "usul",
-  kurum: "Ticaret Bakanlığı", tur: "Gözetim tebliğleri (2020/8 kaldırıldı, 2022/1 değişti)", rg: "33477", yur: "1 Ocak 2027",
-  title: "Karpuz ithalatındaki gözetim kalkıyor; kayda alınan eşya listesine yeni satırlar eklendi",
-  spot: "Ticaret Bakanlığı, 2020'den beri karpuz ithalatında uygulanan gözetimi 1 Ocak'tan itibaren kaldırdı. Aynı gün yürürlüğe girecek bir başka tebliğle kayda alınan eşya listesi genişledi; kayıt belgesi başvurusunda aranan bir belgedeki süre 1 yıldan 3 yıla çıktı.",
-  key: { old: "1 yıl", neu: "3 yıl", ks: "Kayıt belgesi başvuru ekindeki belgede aranan süre" },
-  body: [
-    "15 Mayıs 2020 tarihli 2020/8 sayılı İthalatta Gözetim Uygulanmasına İlişkin Tebliğ, karpuz (0807.11.00.00.00) ithalatında gözetim uygulanmasını öngörüyordu. 31 Aralık'ta yayımlanan tebliğle 2020/8 sayılı Tebliğ 1 Ocak 2027'de yürürlükten kalkıyor.",
-    "2022/1 sayılı Tebliğ'in ekindeki Kayda Alınan Eşya Listesi'ne 0306.95, 0804.40.00.00.00, 1006.40 ve 2008.19 satırlarının ardından yeni satırlar eklendi. Eklenen satırların eşya tanımları tebliğin ekinde yer alıyor.",
-    "Aynı tebliğin Ek-2'sinde, kayıt belgesi başvurusuna eklenecek belgelerden birinde geçen \"1 yıl\" ifadesi \"3 yıl\" olarak değiştirildi. Bu değişiklikler de 1 Ocak 2027'de yürürlüğe giriyor."
-  ],
-  who: ["Meyve, sebze ve gıda ithalatçıları", "Gümrük müşavirleri"],
-  todo: ["1 Ocak'tan sonraki ithalatınızda eşyanın kayda alınan eşya listesinde olup olmadığını tebliğin ekinden kontrol edin"],
-  dates: [["2026-12-31", "Yayım"], ["2027-01-01", "Yürürlük"]],
-  src: [["Müşavirler Kulübü, 2020/8 sayılı Tebliğin kaldırılması", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-20208in-yururlukten-kaldirilmasina-dair-teblig-PHBBt"], ["Müşavirler Kulübü, 2022/1 sayılı Tebliğde değişiklik", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-20221de-degisiklik-yapilmasina-dair-teblig-rPYRa"], ["KPMG, 2020/8 sayılı Tebliğ", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/ithalatta-gozetim-uygulanmasina-iliskin-teblig/751"]] },
-
-{ id: "dibs-kira-sertifikasi-stopaj-2027-uzatma-12187", d: "2026-12-31", kind: "m", cat: ["vergi", "finans"], imp: "kolay",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12187", rg: "33477", yur: "Yayım günü",
-  title: "Devlet tahvili, Hazine bonosu ve kira sertifikalarında stopaj avantajı 2027 sonuna uzatıldı",
-  spot: "Gelir Vergisi Kanunu'nun geçici 67. maddesi kapsamında bu menkul kıymetlere tanınan özel tevkifat uygulamasının süresi bir yıl uzatıldı. Uzatma, 1 Ocak 2027'den itibaren edinilen kıymetlerin gelirlerine uygulanacak.",
-  key: { old: "31.12.2026", neu: "31.12.2027", ks: "Stopaj avantajının bitiş tarihi" },
-  body: [
-    "12187 sayılı Cumhurbaşkanı Kararı, 2006/10731 sayılı Bakanlar Kurulu Kararı'nın eki kararın geçici 4. maddesindeki \"31/12/2026\" ibaresini \"31/12/2027\" olarak değiştirdi. Karar yayımı günü yürürlüğe girdi.",
-    "Kapsamda devlet tahvilleri, Hazine bonoları ve 4749 sayılı Kanun uyarınca kurulan varlık kiralama şirketlerinin ihraç ettiği kira sertifikaları var. Karar tevkifat oranlarını değiştirmiyor, yalnızca uygulama süresini uzatıyor.",
-    "Uzatılan hüküm, 1 Ocak 2027'den itibaren edinilen bu kıymetlerden elde edilen gelir ve kazançlara uygulanacak."
-  ],
-  who: ["Bankalar ve aracı kurumlar", "Yatırım fonları ve portföy yöneticileri", "Devlet tahvili ve kira sertifikası yatırımcıları"],
-  todo: ["2027'de edinilecek devlet tahvili, Hazine bonosu ve kira sertifikalarında tevkifatı uzatılan geçici madde hükmüne göre hesaplayın"],
-  dates: [["2026-12-31", "Yayım ve yürürlük"], ["2027-12-31", "Uzatılan sürenin sonu"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/gvk-gecici-67-madde-tevkifat-oranlarina-iliskin-karar-karar-sayisi-12187/"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b358ce040c5af52fdc495e8/PICNEWS/tr/devlet-tahvili-ve-hazine-bonolarinda-stopaj-avantaji-2027-sonuna-kadar-uzatildi-31-12-26/"]] },
-
-{ id: "sigara-otv-yuzde-40-maktu-28-05-tl", d: "2026-12-31", kind: "m", cat: ["vergi"], imp: "yuk",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12185", rg: "33477", yur: "4 Ocak 2027",
-  title: "Sigarada ÖTV oranı %40'a indi, maktu vergi 28,05 TL'ye çıktı",
-  spot: "ÖTV Kanunu'na ekli (III) sayılı listenin (B) cetvelindeki sigara ve bazı tütün ürünlerinde nispi oran %42'den %40'a indi, maktu tutar 23,7404 TL'den 28,05 TL'ye çıktı. Karar 4 Ocak'ta yürürlüğe giriyor.",
-  key: { old: "23,7404 TL", neu: "28,0500 TL", ks: "Sigarada maktu ÖTV tutarı" },
-  body: [
-    "12185 sayılı Cumhurbaşkanı Kararı, tütün içeren sigaralar, tütün yerine geçen maddelerden yapılmış sigaralar, enfiye ve çiğneme tütünü ile 24.03 pozisyonundaki bazı mamul tütünlerin ÖTV oranını %40, maktu vergi tutarını 28,0500 TL olarak belirledi.",
-    "Endeks24'e göre nispi oran %42'den %40'a inerken 20'lik paket başına maktu vergi 23,7404 TL'den 28,05 TL'ye çıkıyor; artış paket başına 4,31 TL. Kararda asgari maktu vergi için yeni bir tutar yok.",
-    "Kapsamdaki ürünlerde ÖTV Kanunu'nun 12. maddesindeki, tutarların üretici fiyatlarına göre güncellenmesini öngören hüküm 2027 yılı Ocak–Haziran döneminde uygulanmayacak. Paket fiyatlarını üretici şirketler belirliyor."
-  ],
-  who: ["Tütün ürünleri üreticileri ve ithalatçıları", "Toptan ve perakende satıcılar", "Mali müşavirler"],
-  todo: ["4 Ocak 2027'den itibaren ÖTV hesabında yeni oranı ve maktu tutarı kullanın"],
-  dates: [["2026-12-31", "Yayım"], ["2027-01-04", "Yürürlük"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/bazi-mallarda-otv-oranlari-ve-maktu-vergi-tutarlari-yeniden-belirlendi-karar-sayisi-12185/"], ["Endeks24, 31.12.2026", "https://www.endeks24.com/sigarada-otv-orani-dusuyor-paket-basina-sabit-vergi-28-05-liraya-cikiyor"], ["Yeniçağ, 31.12.2026", "https://www.yenicaggazetesi.com/resmi-gazetede-yayimlandi-sigarada-otv-duzenlemesi-akaryakitta-vergi-artisina-6-ay-ara-1100743h.htm"]] },
-
-{ id: "teknopark-arge-uzaktan-calisma-2028-12189", d: "2026-12-31", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12189", rg: "33477", yur: "1 Ocak 2027",
-  title: "Teknopark ve Ar-Ge merkezlerinde uzaktan çalışmaya stopaj teşviki 2028 sonuna uzatıldı",
-  spot: "Teknoloji geliştirme bölgeleri ile Ar-Ge ve tasarım merkezlerinde çalışanların bölge ve merkez dışında geçirdiği sürelerin gelir vergisi stopajı teşvikine konu edilme oranları 2027 ve 2028 için belirlendi.",
-  key: { kv: "%80", ks: "1 Nisan 2027–31 Aralık 2028 arasında bütün personel için oran" },
-  body: [
-    "12189 sayılı Cumhurbaşkanı Kararı, 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu'nun geçici 2. maddesi ile 5746 sayılı Kanun'un 3. maddesine dayanıyor ve 1 Ocak 2027'de yürürlüğe giriyor.",
-    "1 Ocak–31 Mart 2027 arasında bölge ve merkez dışında geçen sürelerin teşvike konu edilme oranı bilişim personeli için %100, diğer personel için %75. 1 Nisan 2027'den 31 Aralık 2028'e kadar bütün personel için oran %80.",
-    "Oran, teşvike konu toplam personel sayısına ya da toplam çalışma sürelerine uygulanıyor. Bilişim personelinin kapsamını Sanayi ve Teknoloji Bakanlığı belirliyor."
-  ],
-  tbl: { h: ["Dönem", "Bilişim personeli", "Diğer personel"], r: [["1 Ocak–31 Mart 2027", "%100", "%75"], ["1 Nisan 2027–31 Aralık 2028", "%80", "%80"]] },
-  who: ["Teknopark firmaları", "Ar-Ge ve tasarım merkezleri", "Bordro ve muhasebe birimleri"],
-  todo: ["Uzaktan çalışan personelin stopaj teşviki hesabında 1 Nisan 2027'den itibaren %80 oranını kullanın"],
-  dates: [["2027-01-01", "Yürürlük"], ["2027-04-01", "Bütün personel için %80"], ["2028-12-31", "Uygulamanın sonu"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/teknoparklar-ile-ar-ge-ve-tasarim-merkezlerinde-uzaktan-calisma-tesviki-2028-sonuna-kadar-uzatildi-karar-sayisi-12189/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/ar-ge-ve-teknoloji-merkezlerinde-uzaktan-calisma-tesvikine-yeni-duzenleme/976763"]] },
-
-{ id: "halkbank-esnaf-kredisi-yuzde-33-harcama-sarti-2027", d: "2026-12-31", kind: "m", cat: ["finans"], imp: "yuk",
-  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12192", rg: "33477", yur: "1 Ocak 2027",
-  title: "Esnaf kredisinde 2027 şartı: tutarın en az %33'ü faturayla ya da ticari kartla kullanılacak",
-  spot: "Halkbank'ın Hazine faiz destekli esnaf işletme kredilerinde, 2027'de kullandırılacak kredinin en az üçte biri faturalı harcamaya ya da ticari karta yönlendirilecek. Kesinti, ücret ve komisyonların toplamına %2 sınırı geldi.",
-  key: { kv: "%33", ks: "İşletme kredisinin faturayla ya da ticari kartla kullanılacak asgari payı" },
-  body: [
-    "12192 sayılı Cumhurbaşkanı Kararı, Halkbank'ın esnaf ve sanatkârlara Hazine faiz destekli kredi kullandırmasına ilişkin 9436 sayılı Kararı değiştirdi ve 1 Ocak 2027'de yürürlüğe giriyor.",
-    "1 Ocak–31 Aralık 2027 arasında kullandırılacak işletme kredilerinde iki yöntemden biri uygulanacak. Kredinin en az %33'ü ya e-fatura ya da fatura kayıt sistemiyle düzenlenmiş faturayla belgelenen harcamalar için, faturanın iptal süresi dolduktan sonra alacaklılara aktarılacak ya da ticari karta artı bakiye olarak yüklenecek. Ticari kartta nakit çekim ve nakit avans kullanılamayacak.",
-    "Şart sağlanmazsa, fatura iptal edilirse ya da gerçek mal veya hizmet alımına dayanmayan işlemlerle kredinin nakde çevrildiği tespit edilirse kredi kullandırım tarihinden itibaren Hazine faiz desteğinden çıkarılacak ve ödenen destek geri alınacak. Banka ve kooperatiflerin tahsil edeceği kesinti, ücret ve komisyonların toplamı kredi tutarının %2'sini geçemeyecek; bloke, sermaye ve risk payı kesintileri bu sınırın dışında."
-  ],
-  who: ["Esnaf ve sanatkârlar", "Esnaf ve sanatkârlar kredi ve kefalet kooperatifleri", "Mali müşavirler"],
-  todo: ["2027'de işletme kredisi kullanacaksanız kredinin en az %33'ünü e-fatura ya da fatura kayıt sistemiyle belgelenen harcamalarda ya da ticari kartla kullanın", "Kredi kapsamındaki faturaları iptal etmeyin; iptal, faiz desteğinin geri alınmasına yol açar"],
-  dates: [["2027-01-01", "Yürürlük"], ["2027-12-31", "Harcama şartının uygulanacağı dönemin sonu"]],
-  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/halkbankin-esnaf-ve-sanatkarlara-yonelik-hazine-faiz-destekli-kredilerinde-degisiklik-karar-sayisi-12192/"], ["CNBC-e, 31.12.2026", "https://www.cnbce.com/haberler/esnaf-kredilerinde-yeni-donem-kredinin-en-az-yuzde-33u-harcamalarda-kullanilacak-h45199"]] },
-
-{ id: "isyerlerinde-acil-durumlar-oed-zorunlulugu", d: "2026-12-31", kind: "m", cat: ["muhasebe"], imp: "yuk",
-  kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33477", yur: "Yayım günü; şok cihazı kademeli",
-  title: "100 ve üzeri çalışanı olan işyerlerine şok cihazı zorunluluğu; ilk kademe 1 Ocak'ta",
-  spot: "İşyerlerinde Acil Durumlar Hakkında Yönetmelik değişti. 100 ve üzeri çalışanı olan işyerleri taşınabilir otomatik şok cihazı bulunduracak; yükümlülük 500 ve üzeri çalışanda 1 Ocak 2027'de, 100–199 çalışanda 2029'da başlıyor.",
-  key: { kv: "500+", ks: "1 Ocak 2027'den itibaren şok cihazı bulunduracak işyerleri (çalışan sayısı)" },
-  body: [
-    "Çalışma ve Sosyal Güvenlik Bakanlığının yönetmelik değişikliği 31 Aralık'ta yayımlanıp yürürlüğe girdi. 100 ve üzeri çalışanı olan işyerleri taşınabilir otomatik şok cihazı (OED) bulunduracak ve cihazı acil durum planına ekleyecek. Patlayıcı ortam oluşabilecek yerlerde ve yer altı maden işyerlerinin çalışma alanlarında cihaz kullanılmayacak, güvenli alanlarda tutulacak.",
-    "Yükümlülük kademeli başlıyor: 500 ve üzeri çalışanı olan işyerlerinde 1 Ocak 2027, 200–499 çalışanda 1 Ocak 2028, 100–199 çalışanda 1 Ocak 2029.",
-    "Maden işyerleri dışında yangın tatbikatı her yıl yapılacak; diğer acil durumlar için ek tatbikat çok tehlikeli işyerlerinde en geç 2, tehlikeli işyerlerinde 4, az tehlikeli işyerlerinde 6 yılda bir yapılacak. Mevcut acil durum planları bir yıl içinde revize edilecek."
-  ],
-  tbl: { cap: "Şok cihazı yükümlülüğünün başlangıcı", h: ["Çalışan sayısı", "Başlangıç"], r: [["500 ve üzeri", "1 Ocak 2027"], ["200–499", "1 Ocak 2028"], ["100–199", "1 Ocak 2029"]] },
-  who: ["100 ve üzeri çalışanı olan işverenler", "İş güvenliği uzmanları ve işyeri hekimleri", "İnsan kaynakları birimleri"],
-  todo: ["Çalışan sayınıza göre şok cihazı yükümlülüğünün başlangıç tarihini belirleyin", "Cihazı acil durum planına ekleyin ve görünür, kolay erişilir bir yere yerleştirin", "Mevcut acil durum planınızı bir yıl içinde revize edin", "Yangın tatbikatını her yıl yapın"],
-  dates: [["2026-12-31", "Yayım ve yürürlük"], ["2027-01-01", "500 ve üzeri çalışanda şok cihazı"], ["2028-01-01", "200–499 çalışanda şok cihazı"], ["2029-01-01", "100–199 çalışanda şok cihazı"]],
-  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/31/isyerlerinde-acil-durumlar-hakkinda-yonetmelikte-degisiklik/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/isyerlerinde-yeni-donem-100-ve-uzeri-calisani-olan-yerlere-otomatik-sok-cihazi-zorunlulugu/976775"]] },
-
-/* ───────── 31 ARALIK (MÜKERRER SAYILAR) ───────── */
+/* Akşama kadar çıkan mükerrer sayılar */
 { id: "ithalat-rejimi-2027-157-urun-12203", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
   kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararları 12203 ve 12204", rg: "33477 (3. mükerrer)", yur: "1 Ocak 2027",
   title: "2027 ithalat rejimi yayımlandı: 157 üründe gümrük vergisi getirildi ya da artırıldı",
@@ -4090,13 +3937,166 @@ const ITEMS = [
   ],
   who: ["Sürdürülebilirlik denetçisi adayları", "Bağımsız denetim kuruluşları"],
   dates: [["2026-12-28", "Kurul kararı"], ["2026-12-31", "Resmî Gazete'de yayım"], ["2027-12-31", "Muafiyetin son günü"]],
-  src: [["MuhasebeTR, karar metni", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7312"], ["Son Dakika (AA), 31.12.2026", "https://www.sondakika.com/ekonomi/haber-surdurulebilirlik-denetciliginde-mesleki-egitim-20580817/"], ["Alomaliye, karar", "https://www.alomaliye.com/2026/12/31/surdurulebilirlik-mesleki-egitim-sartina-iliskin-muafiyet-suresinin-uzatilmasi/"]] }
+  src: [["MuhasebeTR, karar metni", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7312"], ["Son Dakika (AA), 31.12.2026", "https://www.sondakika.com/ekonomi/haber-surdurulebilirlik-denetciliginde-mesleki-egitim-20580817/"], ["Alomaliye, karar", "https://www.alomaliye.com/2026/12/31/surdurulebilirlik-mesleki-egitim-sartina-iliskin-muafiyet-suresinin-uzatilmasi/"]] },
+
+{ id: "kv-istirak-satis-kazanci-istisnasi-sifir-12188", d: "2026-12-31", kind: "m", cat: ["vergi", "muhasebe"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12188", rg: "33477", yur: "Yayım günü",
+  title: "İştirak hissesi satış kazancında kurumlar vergisi istisnası %50'den %0'a indi",
+  spot: "Şirketlerin en az iki tam yıl elinde tuttuğu iştirak hisselerinin satışından doğan kazançta uygulanan istisna oranı sıfırlandı. Bu satışlardan doğan kazancın tamamı kurumlar vergisine tabi olacak.",
+  key: { old: "%50", neu: "%0", ks: "İştirak hissesi satış kazancında kurumlar vergisi istisna oranı" },
+  body: [
+    "12188 sayılı Cumhurbaşkanı Kararı 31 Aralık 2026 tarihli ve 33477 sayılı Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi. Karar, Kurumlar Vergisi Kanunu'nun 5. maddesindeki satış kazancı istisnasının oranını %0 olarak belirledi. İstisna hükmü kanundan çıkarılmadı; yalnızca oranı sıfırlandı.",
+    "İstisna, en az iki tam yıl aktifte tutulan iştirak hisseleri, kurucu senetleri, intifa senetleri, rüçhan hakları ve ilgili girişim sermayesi yatırım fonu katılma paylarının satışından doğan kazançları kapsıyordu. Kanunda %75 olarak yazılı oran, Kasım 2024'teki kararla %50'ye indirilmişti.",
+    "Endeks24'ün örneğine göre 1 milyon TL'lik satış kazancında daha önce 500 bin TL istisna edilip kalan tutar üzerinden %25 oranıyla 125 bin TL vergi çıkıyordu; yeni oranla, başka bir indirim ya da istisna yoksa vergi 250 bin TL olacak. Taşınmaz satış kazançları bu istisnadan 2023'te 7456 sayılı Kanun'la çıkarılmıştı; karar taşınmazlara ilişkin bir hüküm içermiyor."
+  ],
+  who: ["Holdingler ve iştirak portföyü olan şirketler", "Birleşme ve satın almalarda satıcı konumundaki şirketler", "Mali müşavirler"],
+  todo: ["Planladığınız iştirak hissesi satışlarında kurumlar vergisi hesabını istisna uygulamadan yeniden yapın"],
+  dates: [["2026-12-31", "Yayım ve yürürlük"]],
+  src: [["Endeks24, 31.12.2026", "https://www.endeks24.com/sirketlerin-istirak-satisinda-vergi-istisnasi-kalkti-oran-yuzde-50-den-sifira-indi"], ["Patronlar Dünyası, 31.12.2026", "https://www.patronlardunyasi.com/sirketlerin-en-az-iki-yil-elinde-tuttugu-istirak-hisselerinin-satis-kazancina-uygulanan-kurumlar-vergisi-istisnasi-yuzde-sifira-indirildi"], ["Ekonomim, 31.12.2026", "https://www.ekonomim.com/ekonomi/kurumlar-vergisi-ve-stopajda-yeni-duzenleme-istisna-orani-ve-uygulama-suresi-degisti-haberi-940808"]] },
+
+{ id: "akaryakit-otv-otomatik-artis-yok-2027-ilk-yari", d: "2026-12-31", kind: "m", cat: ["vergi", "lojistik"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12186", rg: "33477", yur: "4 Ocak 2027",
+  title: "Akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak",
+  spot: "ÖTV Kanunu'na ekli (I) sayılı listedeki maktu tutarların üretici fiyatlarına göre güncellenmesi 2027'nin ilk yarısında uygulanmayacak. Benzin, motorin ve LPG'de ÖTV tutarları Ocak'ta kendiliğinden artmayacak.",
+  key: { kv: "16,2777 TL", ks: "95 oktan benzinde litre başına ÖTV; Ocak'ta otomatik artış yok" },
+  body: [
+    "30 Aralık tarihli 12186 sayılı Cumhurbaşkanı Kararı'na göre ÖTV Kanunu'nun 12. maddesindeki güncelleme hükmü, (I) sayılı listedeki ve Cumhurbaşkanınca en son belirlenen maktu tutarlar için 2027 yılı Ocak–Haziran döneminde uygulanmayacak. Karar 4 Ocak 2027'de yürürlüğe giriyor.",
+    "(I) sayılı liste benzin, motorin, LPG, doğal gaz ve fuel oil gibi enerji ürünleriyle madeni yağ, solvent ve baz yağ gibi ürünleri kapsıyor. Litre başına ÖTV, 16 Aralık'ta 12131 sayılı kararla belirlenen tutarlarda kalıyor: 95 oktan benzinde 16,2777 TL, 98 oktanda 16,9937 TL, motorinde 16,0166 TL.",
+    "Endeks24'ün Temmuz–Kasım üretici fiyatlarındaki %9,44'lük artışa dayanan hesabına göre güncelleme uygulansaydı vergi KDV dahil litrede benzinde 1,84 TL, motorinde 1,81 TL artacaktı. Karar pompa fiyatını düşürmüyor, yalnızca bu artışı önlüyor. Temmuz–Aralık 2026 döneminde de 11488 sayılı kararla otomatik artış uygulanmamıştı."
+  ],
+  tbl: { cap: "Litre başına ÖTV (12131 sayılı Karar)", h: ["Ürün", "ÖTV"], r: [["95 oktan benzin", "16,2777 TL"], ["98 oktan benzin", "16,9937 TL"], ["Motorin", "16,0166 TL"]] },
+  who: ["Nakliye ve filo işletmeleri", "Akaryakıt dağıtıcıları ve bayiler", "Madeni yağ ve solvent kullanan sanayiciler"],
+  todo: ["2027'nin ilk yarısı için yakıt ve navlun bütçesi yaparken Ocak'ta otomatik ÖTV artışı olmayacağını hesaba katın"],
+  dates: [["2026-12-31", "Yayım"], ["2027-01-04", "Yürürlük"], ["2027-06-30", "Otomatik artışın uygulanmayacağı dönemin sonu"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/akaryakit-dogal-gaz-ve-madeni-yaglarda-2027nin-ilk-yarisinda-otomatik-otv-artisi-uygulanmayacak-karar-sayisi-12186/"], ["Endeks24, 31.12.2026", "https://www.endeks24.com/akaryakitta-ocak-otv-zammi-durduruldu-benzinde-vergi-16-28-lirada-kaldi"]] },
+
+{ id: "arge-posta-kargo-tek-maktu-vergi-12193", d: "2026-12-31", kind: "m", cat: ["gumruk"], imp: "usul",
+  kurum: "Cumhurbaşkanlığı ve Ticaret Bakanlığı", tur: "Cumhurbaşkanı Kararı 12193", rg: "33477", yur: "1 Ocak 2027",
+  title: "Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi",
+  spot: "Gümrük Kanunu'nun uygulanmasına ilişkin kararda değişiklik yapıldı. Araştırma ve geliştirme faaliyetlerinde kullanılmak üzere gelen, brüt 30 kilogramı ve 30 avroyu aşmayan eşyadan 1 Ocak'tan itibaren tek ve maktu vergi alınacak.",
+  key: { kv: "30 avro", ks: "Ar-Ge eşyasında tek ve maktu vergi sınırı; brüt ağırlık en çok 30 kg" },
+  body: [
+    "12193 sayılı Cumhurbaşkanı Kararı, 2009/15481 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Gümrük Kanununun Bazı Maddelerinin Uygulanması Hakkında Karar'ın 62. maddesine iki hüküm ekledi. Bilimsel ve teknolojik araştırma, geliştirme ve benzeri faaliyetlerde kullanılmak üzere posta ya da hızlı kargoyla gelen, brüt ağırlığı 30 kilogramı ve değeri 30 avroyu geçmeyen, ticari miktar ve nitelik taşımayan eşyadan tek ve maktu vergi alınacak.",
+    "Vergi aynı maddedeki oranlarla hesaplanıyor: doğrudan AB ülkelerinden gelen eşyada %30, diğer ülkelerden gelende %60; ÖTV Kanunu'na ekli (IV) sayılı listedeki mallarda bunlara %20 ekleniyor. Eşyanın tanımını, cins ve türlerini ve bu eşyayı ithal edebilecek kişileri Ticaret Bakanlığı belirleyecek.",
+    "Kararla basitleştirilmiş gümrük beyanı kapsamı da genişledi; 65. ve 104. madde kapsamındaki bazı eşya ile Beşinci Kısım hükümleriyle muafiyet tanınan ve Bakanlıkça belirlenen diğer eşya eklendi. Alomaliye, düzenlemenin yurt dışından yapılan bütün bireysel alışverişlerde 30 avro sınırını yeniden getirmediğini ve vergi muafiyeti sağlamadığını vurguluyor."
+  ],
+  who: ["Ar-Ge yapan firmalar ve kurumlar", "Posta ve hızlı kargo şirketleri", "Gümrük müşavirleri"],
+  todo: ["Eşya ve ithalatçı tanımını belirleyecek Ticaret Bakanlığı düzenlemesini izleyin"],
+  dates: [["2026-12-31", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/ar-ge-amacli-yurt-disi-alisverislerinde-30-avroya-kadar-gumruk-kolayligi-getirildi-karar-sayisi-12193/"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b358ed28e9c854476983805/PICNEWS/tr/ar-ge-icin-kargoyla-urun-getirenler-dikkat-gumrukte-kural-degisiyor-31-12-26/"]] },
+
+{ id: "yassi-celik-damping-otomotiv-muafiyet-degisiklik", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Tebliğ (2026/17'de değişiklik)", rg: "33477", yur: "Yayım günü; muafiyet usulü 30 Ocak 2027",
+  title: "Yassı çelik damping önleminde otomotive yönelik muafiyet kuralları yeniden düzenlendi",
+  spot: "Çin ve Kore menşeli yassı çeliğe uygulanan dampinge karşı önlemde, yalnızca otomotiv imalatında kullanılacak bazı özel çeliklere muafiyet eklendi. Muaf ithalatta gümrük idareleri Serbest Dolaşıma Giriş Tebliği'ndeki usulü uygulayacak.",
+  key: { kv: "3 GTİP", ks: "Otomotiv imalatı şartıyla muafiyete eklenen çelikler" },
+  body: [
+    "Ticaret Bakanlığı, 16 Haziran 2026'da yürürlüğe giren 2026/17 sayılı İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ'i değiştirdi. 2026/17 sayılı Tebliğ, Çin ve Kore menşeli soğuk haddelenmiş, galvaniz kaplı ve boyalı yassı çeliğe CIF bedelin %10,48'i ile %32,40'ı arasında önlem getirmişti.",
+    "Tebliğe eklenen maddeyle yağlayıcı fosfat (LP) yüzey işlemli çelikler (7210.49.00.90.11), 780 MPa ve üzeri ileri yüksek dayanımlı çelikler (7225.50.80.00.12) ve bu özellikleri taşıyan 7225.92.00.00.10 pozisyonundaki çelikler, yalnızca motorlu kara taşıtı ve binek otomobil imalatında kullanılması şartıyla önlemden muaf ithal edilebilecek. Tebliğin ekindeki tablo da yenilendi.",
+    "Levha haddehanesinde haddelenmiş saclar, 1.620 mm'den geniş ve otomotiv imalatında kullanılacak ürünler, muaf pos-mac ürünleri ve kaplamasında %90'dan az çinko bulunan boyanmamış ürünler için muafiyet hükümleri de yeniden yazıldı; bu ürünlerin muaf ithalatında gümrük idareleri Serbest Dolaşıma Giriş Tebliği'nin (Seri No: 18) ilgili hükmünü uygulayacak. Bu değişiklik yayımı izleyen 30. gün, diğer hükümler yayım günü yürürlüğe giriyor."
+  ],
+  who: ["Otomotiv üreticileri ve yan sanayi", "Çelik ithalatçıları", "Gümrük müşavirleri"],
+  todo: ["Muaf ithalat yapacaksanız eşyanın GTİP'ini ve kullanım şartını tebliğin yenilenen ekiyle karşılaştırın"],
+  dates: [["2026-06-16", "2026/17 sayılı Tebliğ"], ["2026-12-31", "Değişikliğin yayımı ve eklenen muafiyetler"], ["2027-01-30", "Muafiyet usulüne ilişkin hükmün yürürlüğü"]],
+  src: [["Müşavirler Kulübü, tebliğ metni", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-haksiz-rekabetin-onlenmesine-iliskin-teblig-teblig-no-202617de-degisiklik-yapilmasina-dair-teblig-TyF5O"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b3591ea8e9c85447698380b/PICNEWS/tr/otomotiv-sanayisinin-kullandigi-bazi-celik-urunlerinin-ithalatinda-muafiyet-duzenlemesi-31-12-26/"], ["TİM, 2026/17 sayılı Tebliğ, 16.06.2026", "https://tim.org.tr/tr/cin-ve-kore-menseli-bazi-celik-urunlerine-damping-onlemi-getirildi"]] },
+
+{ id: "karpuz-gozetimi-kalkiyor-kayda-alma-2027", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "usul",
+  kurum: "Ticaret Bakanlığı", tur: "Gözetim tebliğleri (2020/8 kaldırıldı, 2022/1 değişti)", rg: "33477", yur: "1 Ocak 2027",
+  title: "Karpuz ithalatındaki gözetim kalkıyor; kayda alınan eşya listesine yeni satırlar eklendi",
+  spot: "Ticaret Bakanlığı, 2020'den beri karpuz ithalatında uygulanan gözetimi 1 Ocak'tan itibaren kaldırdı. Aynı gün yürürlüğe girecek bir başka tebliğle kayda alınan eşya listesi genişledi; kayıt belgesi başvurusunda aranan bir belgedeki süre 1 yıldan 3 yıla çıktı.",
+  key: { old: "1 yıl", neu: "3 yıl", ks: "Kayıt belgesi başvuru ekindeki belgede aranan süre" },
+  body: [
+    "15 Mayıs 2020 tarihli 2020/8 sayılı İthalatta Gözetim Uygulanmasına İlişkin Tebliğ, karpuz (0807.11.00.00.00) ithalatında gözetim uygulanmasını öngörüyordu. 31 Aralık'ta yayımlanan tebliğle 2020/8 sayılı Tebliğ 1 Ocak 2027'de yürürlükten kalkıyor.",
+    "2022/1 sayılı Tebliğ'in ekindeki Kayda Alınan Eşya Listesi'ne 0306.95, 0804.40.00.00.00, 1006.40 ve 2008.19 satırlarının ardından yeni satırlar eklendi. Eklenen satırların eşya tanımları tebliğin ekinde yer alıyor.",
+    "Aynı tebliğin Ek-2'sinde, kayıt belgesi başvurusuna eklenecek belgelerden birinde geçen \"1 yıl\" ifadesi \"3 yıl\" olarak değiştirildi. Bu değişiklikler de 1 Ocak 2027'de yürürlüğe giriyor."
+  ],
+  who: ["Meyve, sebze ve gıda ithalatçıları", "Gümrük müşavirleri"],
+  todo: ["1 Ocak'tan sonraki ithalatınızda eşyanın kayda alınan eşya listesinde olup olmadığını tebliğin ekinden kontrol edin"],
+  dates: [["2026-12-31", "Yayım"], ["2027-01-01", "Yürürlük"]],
+  src: [["Müşavirler Kulübü, 2020/8 sayılı Tebliğin kaldırılması", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-20208in-yururlukten-kaldirilmasina-dair-teblig-PHBBt"], ["Müşavirler Kulübü, 2022/1 sayılı Tebliğde değişiklik", "https://musavirlerkulubu.com.tr/mevzuat/ithalatta-gozetim-uygulanmasina-iliskin-teblig-teblig-no-20221de-degisiklik-yapilmasina-dair-teblig-rPYRa"], ["KPMG, 2020/8 sayılı Tebliğ", "https://kpmgvergi.com/yayinlar/mali-bultenler/gumruk/ithalatta-gozetim-uygulanmasina-iliskin-teblig/751"]] },
+
+{ id: "dibs-kira-sertifikasi-stopaj-2027-uzatma-12187", d: "2026-12-31", kind: "m", cat: ["vergi", "finans"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12187", rg: "33477", yur: "Yayım günü",
+  title: "Devlet tahvili, Hazine bonosu ve kira sertifikalarında stopaj avantajı 2027 sonuna uzatıldı",
+  spot: "Gelir Vergisi Kanunu'nun geçici 67. maddesi kapsamında bu menkul kıymetlere tanınan özel tevkifat uygulamasının süresi bir yıl uzatıldı. Uzatma, 1 Ocak 2027'den itibaren edinilen kıymetlerin gelirlerine uygulanacak.",
+  key: { old: "31.12.2026", neu: "31.12.2027", ks: "Stopaj avantajının bitiş tarihi" },
+  body: [
+    "12187 sayılı Cumhurbaşkanı Kararı, 2006/10731 sayılı Bakanlar Kurulu Kararı'nın eki kararın geçici 4. maddesindeki \"31/12/2026\" ibaresini \"31/12/2027\" olarak değiştirdi. Karar yayımı günü yürürlüğe girdi.",
+    "Kapsamda devlet tahvilleri, Hazine bonoları ve 4749 sayılı Kanun uyarınca kurulan varlık kiralama şirketlerinin ihraç ettiği kira sertifikaları var. Karar tevkifat oranlarını değiştirmiyor, yalnızca uygulama süresini uzatıyor.",
+    "Uzatılan hüküm, 1 Ocak 2027'den itibaren edinilen bu kıymetlerden elde edilen gelir ve kazançlara uygulanacak."
+  ],
+  who: ["Bankalar ve aracı kurumlar", "Yatırım fonları ve portföy yöneticileri", "Devlet tahvili ve kira sertifikası yatırımcıları"],
+  todo: ["2027'de edinilecek devlet tahvili, Hazine bonosu ve kira sertifikalarında tevkifatı uzatılan geçici madde hükmüne göre hesaplayın"],
+  dates: [["2026-12-31", "Yayım ve yürürlük"], ["2027-12-31", "Uzatılan sürenin sonu"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/gvk-gecici-67-madde-tevkifat-oranlarina-iliskin-karar-karar-sayisi-12187/"], ["Foreks, 31.12.2026", "https://www.foreks.com/haber/detay/6b358ce040c5af52fdc495e8/PICNEWS/tr/devlet-tahvili-ve-hazine-bonolarinda-stopaj-avantaji-2027-sonuna-kadar-uzatildi-31-12-26/"]] },
+
+{ id: "sigara-otv-yuzde-40-maktu-28-05-tl", d: "2026-12-31", kind: "m", cat: ["vergi"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12185", rg: "33477", yur: "4 Ocak 2027",
+  title: "Sigarada ÖTV oranı %40'a indi, maktu vergi 28,05 TL'ye çıktı",
+  spot: "ÖTV Kanunu'na ekli (III) sayılı listenin (B) cetvelindeki sigara ve bazı tütün ürünlerinde nispi oran %42'den %40'a indi, maktu tutar 23,7404 TL'den 28,05 TL'ye çıktı. Karar 4 Ocak'ta yürürlüğe giriyor.",
+  key: { old: "23,7404 TL", neu: "28,0500 TL", ks: "Sigarada maktu ÖTV tutarı" },
+  body: [
+    "12185 sayılı Cumhurbaşkanı Kararı, tütün içeren sigaralar, tütün yerine geçen maddelerden yapılmış sigaralar, enfiye ve çiğneme tütünü ile 24.03 pozisyonundaki bazı mamul tütünlerin ÖTV oranını %40, maktu vergi tutarını 28,0500 TL olarak belirledi.",
+    "Endeks24'e göre nispi oran %42'den %40'a inerken 20'lik paket başına maktu vergi 23,7404 TL'den 28,05 TL'ye çıkıyor; artış paket başına 4,31 TL. Kararda asgari maktu vergi için yeni bir tutar yok.",
+    "Kapsamdaki ürünlerde ÖTV Kanunu'nun 12. maddesindeki, tutarların üretici fiyatlarına göre güncellenmesini öngören hüküm 2027 yılı Ocak–Haziran döneminde uygulanmayacak. Paket fiyatlarını üretici şirketler belirliyor."
+  ],
+  who: ["Tütün ürünleri üreticileri ve ithalatçıları", "Toptan ve perakende satıcılar", "Mali müşavirler"],
+  todo: ["4 Ocak 2027'den itibaren ÖTV hesabında yeni oranı ve maktu tutarı kullanın"],
+  dates: [["2026-12-31", "Yayım"], ["2027-01-04", "Yürürlük"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/bazi-mallarda-otv-oranlari-ve-maktu-vergi-tutarlari-yeniden-belirlendi-karar-sayisi-12185/"], ["Endeks24, 31.12.2026", "https://www.endeks24.com/sigarada-otv-orani-dusuyor-paket-basina-sabit-vergi-28-05-liraya-cikiyor"], ["Yeniçağ, 31.12.2026", "https://www.yenicaggazetesi.com/resmi-gazetede-yayimlandi-sigarada-otv-duzenlemesi-akaryakitta-vergi-artisina-6-ay-ara-1100743h.htm"]] },
+
+{ id: "teknopark-arge-uzaktan-calisma-2028-12189", d: "2026-12-31", kind: "m", cat: ["vergi", "muhasebe"], imp: "kolay",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12189", rg: "33477", yur: "1 Ocak 2027",
+  title: "Teknopark ve Ar-Ge merkezlerinde uzaktan çalışmaya stopaj teşviki 2028 sonuna uzatıldı",
+  spot: "Teknoloji geliştirme bölgeleri ile Ar-Ge ve tasarım merkezlerinde çalışanların bölge ve merkez dışında geçirdiği sürelerin gelir vergisi stopajı teşvikine konu edilme oranları 2027 ve 2028 için belirlendi.",
+  key: { kv: "%80", ks: "1 Nisan 2027–31 Aralık 2028 arasında bütün personel için oran" },
+  body: [
+    "12189 sayılı Cumhurbaşkanı Kararı, 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu'nun geçici 2. maddesi ile 5746 sayılı Kanun'un 3. maddesine dayanıyor ve 1 Ocak 2027'de yürürlüğe giriyor.",
+    "1 Ocak–31 Mart 2027 arasında bölge ve merkez dışında geçen sürelerin teşvike konu edilme oranı bilişim personeli için %100, diğer personel için %75. 1 Nisan 2027'den 31 Aralık 2028'e kadar bütün personel için oran %80.",
+    "Oran, teşvike konu toplam personel sayısına ya da toplam çalışma sürelerine uygulanıyor. Bilişim personelinin kapsamını Sanayi ve Teknoloji Bakanlığı belirliyor."
+  ],
+  tbl: { h: ["Dönem", "Bilişim personeli", "Diğer personel"], r: [["1 Ocak–31 Mart 2027", "%100", "%75"], ["1 Nisan 2027–31 Aralık 2028", "%80", "%80"]] },
+  who: ["Teknopark firmaları", "Ar-Ge ve tasarım merkezleri", "Bordro ve muhasebe birimleri"],
+  todo: ["Uzaktan çalışan personelin stopaj teşviki hesabında 1 Nisan 2027'den itibaren %80 oranını kullanın"],
+  dates: [["2027-01-01", "Yürürlük"], ["2027-04-01", "Bütün personel için %80"], ["2028-12-31", "Uygulamanın sonu"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/teknoparklar-ile-ar-ge-ve-tasarim-merkezlerinde-uzaktan-calisma-tesviki-2028-sonuna-kadar-uzatildi-karar-sayisi-12189/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/ar-ge-ve-teknoloji-merkezlerinde-uzaktan-calisma-tesvikine-yeni-duzenleme/976763"]] },
+
+{ id: "halkbank-esnaf-kredisi-yuzde-33-harcama-sarti-2027", d: "2026-12-31", kind: "m", cat: ["finans"], imp: "yuk",
+  kurum: "Cumhurbaşkanlığı", tur: "Cumhurbaşkanı Kararı 12192", rg: "33477", yur: "1 Ocak 2027",
+  title: "Esnaf kredisinde 2027 şartı: tutarın en az %33'ü faturayla ya da ticari kartla kullanılacak",
+  spot: "Halkbank'ın Hazine faiz destekli esnaf işletme kredilerinde, 2027'de kullandırılacak kredinin en az üçte biri faturalı harcamaya ya da ticari karta yönlendirilecek. Kesinti, ücret ve komisyonların toplamına %2 sınırı geldi.",
+  key: { kv: "%33", ks: "İşletme kredisinin faturayla ya da ticari kartla kullanılacak asgari payı" },
+  body: [
+    "12192 sayılı Cumhurbaşkanı Kararı, Halkbank'ın esnaf ve sanatkârlara Hazine faiz destekli kredi kullandırmasına ilişkin 9436 sayılı Kararı değiştirdi ve 1 Ocak 2027'de yürürlüğe giriyor.",
+    "1 Ocak–31 Aralık 2027 arasında kullandırılacak işletme kredilerinde iki yöntemden biri uygulanacak. Kredinin en az %33'ü ya e-fatura ya da fatura kayıt sistemiyle düzenlenmiş faturayla belgelenen harcamalar için, faturanın iptal süresi dolduktan sonra alacaklılara aktarılacak ya da ticari karta artı bakiye olarak yüklenecek. Ticari kartta nakit çekim ve nakit avans kullanılamayacak.",
+    "Şart sağlanmazsa, fatura iptal edilirse ya da gerçek mal veya hizmet alımına dayanmayan işlemlerle kredinin nakde çevrildiği tespit edilirse kredi kullandırım tarihinden itibaren Hazine faiz desteğinden çıkarılacak ve ödenen destek geri alınacak. Banka ve kooperatiflerin tahsil edeceği kesinti, ücret ve komisyonların toplamı kredi tutarının %2'sini geçemeyecek; bloke, sermaye ve risk payı kesintileri bu sınırın dışında."
+  ],
+  who: ["Esnaf ve sanatkârlar", "Esnaf ve sanatkârlar kredi ve kefalet kooperatifleri", "Mali müşavirler"],
+  todo: ["2027'de işletme kredisi kullanacaksanız kredinin en az %33'ünü e-fatura ya da fatura kayıt sistemiyle belgelenen harcamalarda ya da ticari kartla kullanın", "Kredi kapsamındaki faturaları iptal etmeyin; iptal, faiz desteğinin geri alınmasına yol açar"],
+  dates: [["2027-01-01", "Yürürlük"], ["2027-12-31", "Harcama şartının uygulanacağı dönemin sonu"]],
+  src: [["Alomaliye, karar metni", "https://www.alomaliye.com/2026/12/31/halkbankin-esnaf-ve-sanatkarlara-yonelik-hazine-faiz-destekli-kredilerinde-degisiklik-karar-sayisi-12192/"], ["CNBC-e, 31.12.2026", "https://www.cnbce.com/haberler/esnaf-kredilerinde-yeni-donem-kredinin-en-az-yuzde-33u-harcamalarda-kullanilacak-h45199"]] },
+
+{ id: "isyerlerinde-acil-durumlar-oed-zorunlulugu", d: "2026-12-31", kind: "m", cat: ["muhasebe"], imp: "yuk",
+  kurum: "Çalışma ve Sosyal Güvenlik Bakanlığı", tur: "Yönetmelik değişikliği", rg: "33477", yur: "Yayım günü; şok cihazı kademeli",
+  title: "100 ve üzeri çalışanı olan işyerlerine şok cihazı zorunluluğu; ilk kademe 1 Ocak'ta",
+  spot: "İşyerlerinde Acil Durumlar Hakkında Yönetmelik değişti. 100 ve üzeri çalışanı olan işyerleri taşınabilir otomatik şok cihazı bulunduracak; yükümlülük 500 ve üzeri çalışanda 1 Ocak 2027'de, 100–199 çalışanda 2029'da başlıyor.",
+  key: { kv: "500+", ks: "1 Ocak 2027'den itibaren şok cihazı bulunduracak işyerleri (çalışan sayısı)" },
+  body: [
+    "Çalışma ve Sosyal Güvenlik Bakanlığının yönetmelik değişikliği 31 Aralık'ta yayımlanıp yürürlüğe girdi. 100 ve üzeri çalışanı olan işyerleri taşınabilir otomatik şok cihazı (OED) bulunduracak ve cihazı acil durum planına ekleyecek. Patlayıcı ortam oluşabilecek yerlerde ve yer altı maden işyerlerinin çalışma alanlarında cihaz kullanılmayacak, güvenli alanlarda tutulacak.",
+    "Yükümlülük kademeli başlıyor: 500 ve üzeri çalışanı olan işyerlerinde 1 Ocak 2027, 200–499 çalışanda 1 Ocak 2028, 100–199 çalışanda 1 Ocak 2029.",
+    "Maden işyerleri dışında yangın tatbikatı her yıl yapılacak; diğer acil durumlar için ek tatbikat çok tehlikeli işyerlerinde en geç 2, tehlikeli işyerlerinde 4, az tehlikeli işyerlerinde 6 yılda bir yapılacak. Mevcut acil durum planları bir yıl içinde revize edilecek."
+  ],
+  tbl: { cap: "Şok cihazı yükümlülüğünün başlangıcı", h: ["Çalışan sayısı", "Başlangıç"], r: [["500 ve üzeri", "1 Ocak 2027"], ["200–499", "1 Ocak 2028"], ["100–199", "1 Ocak 2029"]] },
+  who: ["100 ve üzeri çalışanı olan işverenler", "İş güvenliği uzmanları ve işyeri hekimleri", "İnsan kaynakları birimleri"],
+  todo: ["Çalışan sayınıza göre şok cihazı yükümlülüğünün başlangıç tarihini belirleyin", "Cihazı acil durum planına ekleyin ve görünür, kolay erişilir bir yere yerleştirin", "Mevcut acil durum planınızı bir yıl içinde revize edin", "Yangın tatbikatını her yıl yapın"],
+  dates: [["2026-12-31", "Yayım ve yürürlük"], ["2027-01-01", "500 ve üzeri çalışanda şok cihazı"], ["2028-01-01", "200–499 çalışanda şok cihazı"], ["2029-01-01", "100–199 çalışanda şok cihazı"]],
+  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/31/isyerlerinde-acil-durumlar-hakkinda-yonetmelikte-degisiklik/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/isyerlerinde-yeni-donem-100-ve-uzeri-calisani-olan-yerlere-otomatik-sok-cihazi-zorunlulugu/976775"]] }
 
 ];
 
-const LEAD = "kv-istirak-satis-kazanci-istisnasi-sifir-12188";
-const TOP = ["ithalat-rejimi-2027-157-urun-12203", "gelir-vergisi-tarifesi-2027-337", "tarife-cetveli-2027", "e-arsiv-basit-usul-5000-tl-2027-603"];
-const GUMRUK_LEAD = "ithalat-rejimi-2027-157-urun-12203";
+const LEAD = "ithalat-rejimi-2027-157-urun-12203";
+const TOP = ["kv-istirak-satis-kazanci-istisnasi-sifir-12188", "gelir-vergisi-tarifesi-2027-337", "e-arsiv-basit-usul-5000-tl-2027-603", "kagit-karton-korunma-onlemi-12213"];
+const GUMRUK_LEAD = "tarife-cetveli-2027";
 const ARCHIVE_PICKS = ["tasfiye-esyasi-ek-mali-yukumluluk-12153", "ikinci-el-arac-4-ay-km-sarti-kaldirildi", "birlesik-krallik-skdm-1-ocak-2027-basliyor", "asgari-ucret-2027-36521"];
 
 const TILES = [
