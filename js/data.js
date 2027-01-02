@@ -1,9 +1,9 @@
-/* mevzuathabercisi.com — içerik verisi (26 Aralık 2026 – 1 Ocak 2027 haftası ve arşiv) */
+/* mevzuathabercisi.com — içerik verisi (27 Aralık 2026 – 2 Ocak 2027 haftası ve arşiv) */
 window.MH = (function () {
 
 /* Kayan 7 günlük pencere. Günlük güncellemede from/to/label/updated ve DAYS birlikte güncellenir. */
-const WEEK = { from: "2026-12-26", to: "2027-01-01", label: "26 Aralık 2026 – 1 Ocak 2027", rgCount: 6, kurumCount: 15, srcCount: 97,
-  updated: "1 Ocak 2027, 06:20", note: "2027 ithalat rejimiyle 157 üründe gümrük vergisinin getirilmesi ya da artırılması, filmaşin ve kâğıt-kartonda korunma önlemleri, ithalatta 26 ürün grubunda gözetim düzenlemesi ve 2027 ithalat denetimi tebliğleri, 2027 gelir vergisi tarifesinde ilk dilimin 240 bin TL'ye çıkması, basit usulde e-Arşiv zorunluluğunun 2028'e ertelenip 2027 sınırının 5.000 TL olması, iştirak hissesi satış kazancında kurumlar vergisi istisnasının %0'a inmesi, 2027 gümrük tarife cetvelinin 245 yeni kodla yayımlanması, akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak olması, sigarada ÖTV oranının %40'a inip maktu verginin 28,05 TL'ye çıkması, MTV ve damga vergisinin %27,83 artması, gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30, mali müşavirlik tarifesinin %27,83 artırılması, AB ile YYS karşılıklı tanıma kararının 1 Ocak'ta yürürlüğe girmesi, Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi, devlet tahvili ve kira sertifikalarındaki stopaj avantajının 2027 sonuna uzatılması, geçici vergi beyannamelerinin yalnızca e-Beyan'dan alınması ve A.TR ile menşe ispat belgesi bedellerinin 40 TL'ye çıkması haftanın öne çıkanları." };
+const WEEK = { from: "2026-12-27", to: "2027-01-02", label: "27 Aralık 2026 – 2 Ocak 2027", rgCount: 6, kurumCount: 17, srcCount: 109,
+  updated: "2 Ocak 2027, 06:40", note: "2027 ithalat rejimiyle 157 üründe gümrük vergisinin getirilmesi ya da artırılması, filmaşin ve kâğıt-kartonda korunma önlemleri, ithalatta 26 ürün grubunda gözetim düzenlemesi ve 2027 ithalat denetimi tebliğleri, 2027 gelir vergisi tarifesinde ilk dilimin 240 bin TL'ye çıkması, basit usulde e-Arşiv zorunluluğunun 2028'e ertelenip 2027 sınırının 5.000 TL olması, iştirak hissesi satış kazancında kurumlar vergisi istisnasının %0'a inmesi, 2027 gümrük tarife cetvelinin 245 yeni kodla yayımlanması, akaryakıtta Ocak–Haziran 2027 döneminde otomatik ÖTV artışı yapılmayacak olması, sigarada ÖTV oranının %40'a inip maktu verginin 28,05 TL'ye çıkması, MTV ve damga vergisinin %27,83 artması, gümrük müşavirliği asgari ücret tarifesinin 2027 için genel olarak %30, mali müşavirlik tarifesinin %27,83 artırılması, AB ile YYS karşılıklı tanıma kararının 1 Ocak'ta yürürlüğe girmesi, Ar-Ge için posta ve hızlı kargoyla gelen 30 avroya kadar eşyaya tek ve maktu vergi, devlet tahvili ve kira sertifikalarındaki stopaj avantajının 2027 sonuna uzatılması, geçici vergi beyannamelerinin yalnızca e-Beyan'dan alınması, A.TR ile menşe ispat belgesi bedellerinin 40 TL'ye çıkması, fatura düzenleme ve doğrudan gider yazma sınırının 15.000 TL olması, BDDK'nın kredi ve değerleme eşiklerini yükseltmesi, AB ormansızlaşma tüzüğünün büyük ve orta işletmeler için uygulanmaya başlaması, köprü ve otoyol ücretlerinin artması ve ticari geç ödemelerde temerrüt faizinin %41'e inmesi haftanın öne çıkanları." };
 
 const CATS = [
   { k: "gumruk",   ad: "Gümrük" },
@@ -19,13 +19,13 @@ const CATS = [
 const IMP = { yuk: "Yükümlülük", usul: "Usul", bilgi: "Bilgi", kolay: "Kolaylık" };
 
 const DAYS = [
-  { d: "2026-12-26", rg: "33472", note: "İzmir'de kentsel dönüşüm kapsamında yapım yardımına ilişkin Cumhurbaşkanı kararı, bir atama kararı, Orman Kanunu ek 15. maddesinin uygulanmasına dair yönetmelik, iki Sayıştay yönetmeliği değişikliği, 2027 bilirkişilik asgari ücret tarifesi, Hukuk Muhakemeleri Kanunu gider avansı ve tanık ücret tarifeleri ile içme suyu arıtma tesislerini işletecek personelin eğitimi ve sertifikalandırılmasına ilişkin tebliğ yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-27", rg: "33473", note: "Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği, Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği ile EPDK'nın 17 ve 24 Aralık tarihli kurul kararları (organize sanayi bölgelerinin elektrik dağıtım bedelleri, 2027 serbest tüketici limiti ve doğal gaz iletim tarifesi gibi enerji piyasası kararları) yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-28", rg: "33474", note: "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği, Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği, İstanbul Arel Üniversitesi Ana Yönetmeliğinde değişiklik ile ön lisans ve lisans yönetmeliği ve Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği yayımlandı; takip alanlarının dışında." },
   { d: "2026-12-29", rg: "33475", note: "İcra ve İflâs Kanunu uyarınca elektronik ortamda yapılacak satışlara ilişkin yönetmelikte değişiklik, Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik, uluslararası sağlık turizmi yönetmeliğinde değişiklik, 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi ve kamu konutlarının 2027 kira bedellerini belirleyen Milli Emlak Genel Tebliği (Sıra No: 429) yayımlandı; takip alanlarının dışında. Yargı bölümünde Danıştay Dördüncü Dairesine ait bir karar yer aldı." },
   { d: "2026-12-30", rg: "33476 ve mükerrer", note: "Yurt dışından getirilen bazı cihazlardan alınan TRT maktu ücretlerinin 2027'de değişmeden uygulanmasına, kamu kurumlarının anlaşma yapmadan alabileceği mal ve hizmetlerin parasal limitlerine ve kamu kurumlarının mal ve hizmetlerinden ücretsiz ya da indirimli yararlanmaya ilişkin üç Cumhurbaşkanı kararı; taşınmaz değerleme raporu verilerinin Tapu ve Kadastro Genel Müdürlüğüne elektronik gönderimi, Hasta Hakları Yönetmeliği, oda ve borsa disiplin cezaları ile TOBB genel kurul ve organ seçimi yönetmeliklerindeki değişiklikler; enerji verimliliği yetki belgesi ve sertifika bedelleri, Enerji Verimliliği Kanunu, sivil havacılık ve Helal Akreditasyon Kurumu idari para cezalarına ilişkin tebliğler ile iki Özelleştirme İdaresi kararı yayımlandı; takip alanlarının dışında." },
-  { d: "2026-12-31", rg: "33477 ve mükerrer", note: "Türkiye-AB IPA III 2025-2027 Çok Yıllı Programı ve 2022 Yıllık Eylem Programı finansman anlaşmalarına ilişkin kararlar, Ziraat Bankası, Tarım Kredi Kooperatifleri ve Ziraat Katılım Bankası aracılığıyla tarımsal üretime faiz ve kâr payı destekli kredi kararları, kırsal kalkınma destekleri kararı, KKTC ve yurt dışı gündeliklerine ilişkin karar, Anayasa Mahkemesi üyeliğine seçim kararı, Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliği ile Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğindeki değişiklikler, Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi, SGK Sağlık Uygulama Tebliği değişikliği, Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı, EPDK kararları ve bir Yargıtay Üçüncü Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında. BM Güvenlik Konseyi kararlarına dayalı malvarlığı dondurma listesinde de 12194 sayılı Kararla değişiklik yapıldı. Akşama kadar çıkan mükerrer sayılarda 7600 sayılı 2027 Yılı Merkezi Yönetim Bütçe Kanunu, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasına ilişkin anlaşmayı onaylayan 7602 sayılı Kanun, 2027–2031 Resmi İstatistik Programı, Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği ile Esnaf ve Sanatkârların Kayıt Ücreti ve Yıllık Aidat Yönetmeliği değişiklikleri, Kamu Sosyal Tesislerine İlişkin Tebliğ, SPK'nın 2027 gayrimenkul değerleme asgari ücret tarifesi ile harç, emlak, veraset ve intikal, özel iletişim vergisi ve ÖTV tebliğleri de yer aldı." },
-  { d: "2027-01-01", rg: "yayımlanmadı", note: "1 Ocak yılbaşı genel tatili olduğu için Resmî Gazete yayımlanmadı. 31 Aralık akşamına kadar çıkan mükerrer sayılardaki düzenlemeler 31 Aralık gününde yer alıyor." }
+  { d: "2026-12-31", rg: "33477 ve mükerrer", note: "Türkiye-AB IPA III 2025-2027 Çok Yıllı Programı ve 2022 Yıllık Eylem Programı finansman anlaşmalarına ilişkin kararlar, Ziraat Bankası, Tarım Kredi Kooperatifleri ve Ziraat Katılım Bankası aracılığıyla tarımsal üretime faiz ve kâr payı destekli kredi kararları, kırsal kalkınma destekleri kararı, KKTC ve yurt dışı gündeliklerine ilişkin karar, Anayasa Mahkemesi üyeliğine seçim kararı, Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliği ile Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğindeki değişiklikler, Hukuk Muhakemeleri Kanunu Hakem Ücret Tarifesi, SGK Sağlık Uygulama Tebliği değişikliği, Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı, EPDK kararları ve bir Yargıtay Üçüncü Hukuk Dairesi kararı yayımlandı; takip alanlarının dışında. BM Güvenlik Konseyi kararlarına dayalı malvarlığı dondurma listesinde de 12194 sayılı Kararla değişiklik yapıldı. Akşama kadar çıkan mükerrer sayılarda 7600 sayılı 2027 Yılı Merkezi Yönetim Bütçe Kanunu, Türk Devletleri Teşkilatı Sivil Koruma Mekanizmasına ilişkin anlaşmayı onaylayan 7602 sayılı Kanun, 2027–2031 Resmi İstatistik Programı, Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği ile Esnaf ve Sanatkârların Kayıt Ücreti ve Yıllık Aidat Yönetmeliği değişiklikleri, Kamu Sosyal Tesislerine İlişkin Tebliğ, SPK'nın 2027 gayrimenkul değerleme asgari ücret tarifesi ile harç, emlak, özel iletişim vergisi ve ÖTV tebliğleri de yer aldı." },
+  { d: "2027-01-01", rg: "yayımlanmadı", note: "1 Ocak yılbaşı genel tatili olduğu için Resmî Gazete yayımlanmadı. 31 Aralık akşamına kadar çıkan mükerrer sayılardaki düzenlemeler 31 Aralık gününde yer alıyor." },
+  { d: "2027-01-02", rg: "33478", note: "Türkiye İlaç ve Tıbbi Cihaz Kurumunun Müdahaleli Olmayan Araştırmaların Kurumsal Değerlendirme Etik Kurulları Yönetmeliği yayımlandı; takip alanlarının dışında." }
 ];
 
 /* kind: m = mevzuat değişikliği, g = ekonomi gündemi */
@@ -3769,6 +3769,39 @@ const ITEMS = [
   dates: [["2026-12-30", "Bakanlık duyurusu"], ["2027-01-01", "Yürürlük"]],
   src: [["Bigpara, 30.12.2026", "https://bigpara.hurriyet.com.tr/haberler/ekonomi-haberleri/ihracatciyi-sevindiren-karar-ab-ticaretinde-yeni-donem-gumruk-islemleri-hizlanacak-maliyetler-azalacak_ID102314792/"], ["Milli Gazete, 30.12.2026", "https://www.milligazete.com.tr/turkiye-ab-ticaretinde-yeni-donem"], ["FFK Partner Hukuk, 12025 sayılı Karar değerlendirmesi", "https://www.ffkpartnerhukuk.com.tr/?p=42771"]] },
 
+{ id: "bddk-degerleme-kredi-esikleri-2027-11630", d: "2026-12-30", kind: "m", cat: ["finans", "denetim"], imp: "kolay",
+  kurum: "BDDK", tur: "Kurul Kararı 11630", rg: null, yur: "1 Ocak 2027",
+  title: "Kredide bağımsız denetim raporu eşiği 600 milyon, derecelendirme eşiği 2 milyar TL oldu",
+  spot: "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları 1 Ocak 2027'den itibaren yükseltti. İki ayrı gayrimenkul değerleme raporu artık 30 milyon TL'yi aşan işlemlerde aranacak; sınırlar sonraki yıllarda yeniden değerleme oranında güncellenecek.",
+  key: { old: "200 milyon TL", neu: "600 milyon TL", ks: "Kredi tahsisinde bağımsız denetimli finansal tablo istenen toplam risk tutarı" },
+  body: [
+    "BDDK'nın 30 Aralık 2026 tarihli ve 11630 sayılı Kurul Kararı ile bankaların değerleme hizmeti alması, kredi işlemleri ve derecelendirme kuruluşlarına ilişkin üç yönetmelikteki parasal sınırlar artırıldı. Karar 1 Ocak 2027'de yürürlüğe girdi.",
+    "Bankacılık sektöründeki toplam risk tutarı 600 milyon TL'yi aşan firmalardan kredi tahsisinde bağımsız denetimden geçmiş finansal tablolar, bağımsız denetim raporu, analiz tablosu ve kurumsal yönetim uyum raporu istenecek; sınır önceden 200 milyon TL idi. Kredi derecelendirme notu alma zorunluluğunda eşik 750 milyon TL'den 2 milyar TL'ye çıktı.",
+    "Gayrimenkullerde iki ayrı değerleme raporu alınması gereken tutar 10 milyon TL'den 30 milyon TL'ye yükseldi. İki rapor arasındaki fark %20'yi aşarsa üçüncü bir değerleme kuruluşundan rapor alınacak; bu oran önceden %10'du.",
+    "Kurul aksini belirlemedikçe bu tutarlar sonraki yıllarda Vergi Usul Kanunu uyarınca ilan edilen yeniden değerleme oranında artırılacak ve milyon liranın tam katlarına aşağı yuvarlanacak."
+  ],
+  tbl: { cap: "BDDK'nın yükselttiği parasal sınırlar", h: ["Konu", "Önceki", "1 Ocak 2027'den itibaren"], r: [["İki ayrı gayrimenkul değerleme raporu", "10 milyon TL", "30 milyon TL"], ["Üçüncü değerleme raporu gerektiren fark", "%10", "%20"], ["Bağımsız denetimli finansal tablo istenen toplam risk", "200 milyon TL", "600 milyon TL"], ["Kredi derecelendirme notu zorunluluğu (toplam risk)", "750 milyon TL", "2 milyar TL"]] },
+  who: ["Banka kredisi kullanan şirketler", "Bankalar", "Bağımsız denetim ve gayrimenkul değerleme kuruluşları"],
+  todo: ["Bankacılık sektöründeki toplam riskinizi yeni eşiklerle karşılaştırın; bağımsız denetim raporu ve derecelendirme notu isteğinin sizi kapsayıp kapsamadığını kontrol edin"],
+  dates: [["2026-12-30", "Kurul kararı"], ["2027-01-01", "Yürürlük"]],
+  src: [["Son Dakika (AA), 30.12.2026", "https://www.sondakika.com/ekonomi/haber-bankalarin-degerleme-ve-kredi-esikleri-bddk-20576872/"], ["Paratic, 30.12.2026", "https://paratic.com/bddkdan-bankacilik-islemlerinde-yeni-limitler/"]] },
+
+{ id: "ab-ormansizlasma-tuzugu-eudr-uygulama-2026", d: "2026-12-30", kind: "m", cat: ["distic"], imp: "yuk",
+  kurum: "Avrupa Komisyonu", tur: "Tüzük (AB) 2023/1115", rg: null, yur: "30 Aralık 2026",
+  title: "AB'nin ormansızlaşma tüzüğü büyük ve orta işletmeler için uygulanmaya başladı",
+  spot: "Sığır, kakao, kahve, palm yağı, kauçuk, soya ve ahşap ile bunlardan yapılan ürünleri AB pazarına sunan büyük ve orta işletmeler 30 Aralık 2026'dan itibaren ürünün ormansızlaşmaya yol açmadığını göstermek zorunda. AB'ye bu ürünleri satan Türk firmalarından kaynak ve konum bilgisi istenebilecek.",
+  key: { kv: "30 Aralık 2026", ks: "Büyük ve orta işletmeler için uygulamanın başladığı gün" },
+  body: [
+    "AB'nin ormansızlaşmadan arındırılmış ürünlere ilişkin tüzüğü (EUDR) büyük ve orta ölçekli işletmeler için 30 Aralık 2026'da uygulanmaya başladı. Avrupa Komisyonu'na göre AB Ahşap Tüzüğü kapsamında zaten yükümlü olan mikro ve küçük işletmeler de aynı tarihte kapsama girdi; diğer mikro ve küçük işletmeler için başlangıç 30 Haziran 2027. Kapsama sonradan eklenen ürünlerde tarih 30 Aralık 2027.",
+    "Kapsamda sığır, kakao, kahve, palm yağı, kauçuk, soya ve ahşap ile tüzüğün ekinde sayılan bazı ürünler var. Bu ürünleri AB pazarına sunan ya da AB'den ihraç eden işletmeler, ürünün 31 Aralık 2020'den sonra ormansızlaşan ya da bozulan araziden gelmediğini ve üretim ülkesinin mevzuatına uygun üretildiğini durum tespitiyle gösterecek. Hasat alanının coğrafi konumunu içeren beyan AB'nin bilgi sistemine verilecek. Ülkeler düşük, standart ve yüksek risk olarak sınıflandırılıyor; denetimin yoğunluğu bu sınıfa göre değişiyor.",
+    "Sanayi Gazetesi'nin haberine göre yükümlülük çoğunlukla AB'deki ithalatçıda; ancak ahşap ve mobilya, kauçuk ürünleri ve tarım-gıda tedarikçisi Türk firmalarından müşterileri arazi konumu, üretim dönemi ve yasal belgeler isteyebilir. Belge eksikliği ticareti aksatabilir.",
+    "Uygulama 2024/3234 ve 2025/2650 sayılı tüzüklerle iki kez ertelenmişti. 2025/2650 sayılı Tüzük, AB'deki aşağı akış işletmelerinin durum tespiti beyanı verme yükümlülüğünü kaldırdı ve kitap, gazete gibi basılı ürünleri kapsam dışına çıkardı."
+  ],
+  who: ["AB'ye ahşap ve mobilya ihraç edenler", "Kauçuk ürünleri üreticileri", "Kakao, kahve, soya, palm yağı ve sığır ürünleri içeren gıda ihracatçıları"],
+  todo: ["AB'deki müşterilerinizin isteyebileceği arazi konumu, üretim dönemi ve yasal belgeleri tedarikçilerinizden toplayın", "Ürünlerinizin tüzüğün ekindeki listede yer alıp almadığını kontrol edin"],
+  dates: [["2026-12-30", "Büyük ve orta işletmeler için uygulama"], ["2027-06-30", "Mikro ve küçük işletmeler için uygulama"], ["2027-12-30", "Kapsama sonradan eklenen ürünler"]],
+  src: [["Avrupa Komisyonu, EUDR sayfası", "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"], ["Sanayi Gazetesi, 31.12.2026", "https://sanayigazetesi.com.tr/dis-ticaret/avrupanin-ormansizlasma-kurali-basladi-turk-ihracatcisini-ne-bekliyor-274972"], ["Stibbe, 2025/2650 sayılı Tüzük değişiklikleri", "https://www.stibbe.com/publications-and-insights/the-amended-eudr-what-has-changed-and-what-has-remained"]] },
+
 /* ───────── 31 ARALIK ───────── */
 /* Akşama kadar çıkan mükerrer sayılar */
 { id: "ithalat-rejimi-2027-157-urun-12203", d: "2026-12-31", kind: "m", cat: ["gumruk", "distic"], imp: "yuk",
@@ -4090,14 +4123,82 @@ const ITEMS = [
   who: ["100 ve üzeri çalışanı olan işverenler", "İş güvenliği uzmanları ve işyeri hekimleri", "İnsan kaynakları birimleri"],
   todo: ["Çalışan sayınıza göre şok cihazı yükümlülüğünün başlangıç tarihini belirleyin", "Cihazı acil durum planına ekleyin ve görünür, kolay erişilir bir yere yerleştirin", "Mevcut acil durum planınızı bir yıl içinde revize edin", "Yangın tatbikatını her yıl yapın"],
   dates: [["2026-12-31", "Yayım ve yürürlük"], ["2027-01-01", "500 ve üzeri çalışanda şok cihazı"], ["2028-01-01", "200–499 çalışanda şok cihazı"], ["2029-01-01", "100–199 çalışanda şok cihazı"]],
-  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/31/isyerlerinde-acil-durumlar-hakkinda-yonetmelikte-degisiklik/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/isyerlerinde-yeni-donem-100-ve-uzeri-calisani-olan-yerlere-otomatik-sok-cihazi-zorunlulugu/976775"]] }
+  src: [["Alomaliye, yönetmelik metni", "https://www.alomaliye.com/2026/12/31/isyerlerinde-acil-durumlar-hakkinda-yonetmelikte-degisiklik/"], ["Döviz.com, 31.12.2026", "https://haber.doviz.com/gundem-haberleri/isyerlerinde-yeni-donem-100-ve-uzeri-calisani-olan-yerlere-otomatik-sok-cihazi-zorunlulugu/976775"]] },
+
+{ id: "vuk-had-tutarlar-2027-602", d: "2026-12-31", kind: "m", cat: ["vergi", "muhasebe"], imp: "usul",
+  kurum: "GİB", tur: "VUK Genel Tebliği 602", rg: "33477 (5. mükerrer)", yur: "1 Ocak 2027",
+  title: "Fatura düzenleme ve doğrudan gider yazma sınırı 2027'de 15.000 TL oldu",
+  spot: "Vergi Usul Kanunu'ndaki maktu had ve tutarlar %27,83 artırıldı. Bilanço esasına geçiş hadleri yükseldi; sermaye şirketlerinde birinci derece usulsüzlük cezası 44.000 TL, fatura vermeme ya da almamada ilk tespit cezası 21.000 TL oldu.",
+  key: { old: "12.000 TL", neu: "15.000 TL", ks: "Fatura düzenleme ve doğrudan gider yazma sınırı" },
+  body: [
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 602) 31 Aralık 2026 tarihli Resmî Gazete'nin beşinci mükerrer sayısında yayımlandı. Kanundaki maktu had ve tutarlar 2026 yeniden değerleme oranı olan %27,83 oranında artırıldı; yeni tutarlar 1 Ocak 2027'den itibaren uygulanıyor.",
+    "Fatura kullanma mecburiyeti sınırı ile doğrudan gider yazılabilecek demirbaş ve peştamallık tutarı 12.000 TL'den 15.000 TL'ye, şüpheli alacak tutarı 25.000 TL'den 31.000 TL'ye çıktı. Bilanço esasına göre defter tutma hadleri yıllık alışta 3.100.000 TL, satışta 4.400.000 TL, gayrisafi iş hasılatında 1.500.000 TL oldu.",
+    "Sermaye şirketlerinde birinci derece usulsüzlük cezası 35.000 TL'den 44.000 TL'ye yükseldi. Fatura ve benzeri belgelerin verilmemesi ya da alınmamasında ilk tespit cezası 17.000 TL'den 21.000 TL'ye, bir takvim yılında her belge türü için toplam ceza üst sınırı 17.000.000 TL'den 21.000.000 TL'ye çıktı. İzaha davet kapsamındaki sahte ya da yanıltıcı belge tutarı sınırı 870.000 TL'den 1.100.000 TL'ye yükseldi.",
+    "Tarhiyat öncesi ve sonrası uzlaşmada usulsüzlük ve özel usulsüzlük cezalarına ilişkin sınır 50.000 TL olarak belirlendi."
+  ],
+  tbl: { cap: "Öne çıkan VUK had ve tutarları", h: ["Kalem", "2026", "2027"], r: [["Fatura kullanma mecburiyeti", "12.000 TL", "15.000 TL"], ["Doğrudan gider yazılabilecek demirbaş", "12.000 TL", "15.000 TL"], ["Şüpheli alacak", "25.000 TL", "31.000 TL"], ["Bilanço esası: yıllık alış", "2.500.000 TL", "3.100.000 TL"], ["Bilanço esası: yıllık satış", "3.500.000 TL", "4.400.000 TL"], ["Bilanço esası: gayrisafi iş hasılatı", "1.200.000 TL", "1.500.000 TL"], ["Usulsüzlük cezası, sermaye şirketi (I. derece)", "35.000 TL", "44.000 TL"], ["Fatura vermeme ya da almama, ilk tespit", "17.000 TL", "21.000 TL"], ["Belge türü başına yıllık ceza üst sınırı", "17.000.000 TL", "21.000.000 TL"], ["İzaha davet: sahte ya da yanıltıcı belge sınırı", "870.000 TL", "1.100.000 TL"]] },
+  who: ["Bütün mükellefler", "Mali müşavirler", "Muhasebe birimleri"],
+  todo: ["Muhasebe programınızdaki fatura ve demirbaş sınırlarını 1 Ocak 2027'den itibaren 15.000 TL olarak güncelleyin", "Bilanço esasına geçiş hadlerini 2027 alış, satış ve hasılat tutarlarıyla karşılaştırın"],
+  dates: [["2026-12-31", "Yayım (5. mükerrer)"], ["2027-01-01", "Yeni tutarların uygulanması"]],
+  src: [["Alomaliye, tebliğ metni, 31.12.2026", "https://www.alomaliye.com/2026/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-602/"], ["Eriş YMM, 31.12.2026", "https://www.erisymm.com/2026/12/31/vergi-usul-kanunundaki-had-ve-tutarlar-2027-icin-belirlendi-vuk-genel-tebligi-sira-no-602/"], ["MuhasebeTR, tebliğ metni", "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7310"], ["Alomaliye, 2026 tutarları (VUK Genel Tebliği 588)", "https://www.alomaliye.com/2025/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-588/"]] },
+
+{ id: "veraset-intikal-vergisi-2027-58", d: "2026-12-31", kind: "m", cat: ["vergi"], imp: "bilgi",
+  kurum: "Hazine ve Maliye Bakanlığı", tur: "Veraset ve İntikal Vergisi Kanunu Genel Tebliği 58", rg: "33477 (5. mükerrer)", yur: "1 Ocak 2027",
+  title: "Mirasta vergi istisnası 2027'de kişi başına 3.716.191 TL oldu",
+  spot: "Veraset ve intikal vergisinde istisna tutarları ve tarife dilimleri %27,83 artırıldı. Bağış gibi karşılıksız edinimlerde ve çekiliş ikramiyelerinde istisna 85.563 TL oldu.",
+  key: { old: "2.907.136 TL", neu: "3.716.191 TL", ks: "Mirasta eş ve çocukların her birine isabet eden hisse için istisna" },
+  body: [
+    "Veraset ve İntikal Vergisi Kanunu Genel Tebliği (Seri No: 58) 31 Aralık 2026 tarihli Resmî Gazete'nin beşinci mükerrer sayısında yayımlandı. Tutarlar 2026 yeniden değerleme oranı olan %27,83 esas alınarak belirlendi ve 1 Ocak 2027'den itibaren uygulanıyor.",
+    "Mirasta eş ile evlatlıklar dahil çocukların her birine isabet eden hisse için istisna 2.907.136 TL'den 3.716.191 TL'ye, çocuk yoksa eşe isabet eden hisse için 5.817.845 TL'den 7.436.951 TL'ye çıktı. Bağış gibi ivazsız intikallerde ve yarışma, çekiliş ya da şans oyunu ikramiyelerinde istisna 66.935 TL'den 85.563 TL'ye yükseldi.",
+    "Vergi tarifesinde ilk dilim 3.800.000 TL oldu. Veraset yoluyla intikallerde oranlar %1 ile %10, ivazsız intikallerde %10 ile %30 arasında; en yüksek oran 69.700.000 TL'yi aşan kısma uygulanıyor."
+  ],
+  tbl: { cap: "2027 veraset ve intikal vergisi tarifesi", h: ["Matrah dilimi", "Veraset yoluyla", "İvazsız intikal"], r: [["İlk 3.800.000 TL", "%1", "%10"], ["Sonraki 8.900.000 TL", "%3", "%15"], ["Sonraki 19.000.000 TL", "%5", "%20"], ["Sonraki 38.000.000 TL", "%7", "%25"], ["69.700.000 TL'yi aşan kısım", "%10", "%30"]] },
+  who: ["Mirasçılar", "Bağış yapanlar ve bağış alanlar", "Mali müşavirler"],
+  todo: ["2027'de gerçekleşen miras ve bağışlarda vergi hesabını yeni istisna tutarları ve tarifeye göre yapın"],
+  dates: [["2026-12-31", "Yayım (5. mükerrer)"], ["2027-01-01", "Yürürlük"]],
+  src: [["Alomaliye, tebliğ metni, 31.12.2026", "https://www.alomaliye.com/2026/12/31/2027-yili-veraset-ve-intikal-vergisi/"], ["Endeks24, 31.12.2026", "https://www.endeks24.com/veraset-ve-intikal-vergisi-2027-miras-istisnasi"], ["Memurlar.net", "https://www.memurlar.net/haber/1189082/mirasta-vergi-istisnasi-2027-de-3-7-milyon-liraya-cikti.html"]] },
+
+
+/* ───────── 1 OCAK ───────── */
+{ id: "kopru-otoyol-gecis-ucretleri-2027", d: "2027-01-01", kind: "d", cat: ["lojistik"], imp: "yuk",
+  kurum: "Karayolları Genel Müdürlüğü", tur: "Geçiş ücreti tarifesi", rg: null, yur: "1 Ocak 2027",
+  title: "Köprü ve otoyol ücretleri arttı: KGM yollarında %27,12, özel işletmelerde %10,26",
+  spot: "15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinde otomobil geçişi 59 TL'den 75 TL'ye, Osmangazi ve 1915 Çanakkale köprülerinde 1.170 TL'den 1.290 TL'ye çıktı. Beşinci sınıf araçta 1915 Çanakkale geçişi 6.130 TL oldu.",
+  key: { old: "59 TL", neu: "75 TL", ks: "15 Temmuz ve Fatih Sultan Mehmet köprülerinde otomobil geçişi" },
+  body: [
+    "Karayolları Genel Müdürlüğü'nün (KGM) yeni geçiş ücreti tarifesi 1 Ocak 2027 saat 00.00'da yürürlüğe girdi. Euronews ve Diken'in haberlerine göre KGM'nin işlettiği otoyol ve köprülerde artış %27,12, kamu-özel işbirliği (KÖİ) modeliyle özel şirketlerin işlettiği yollarda %10,26.",
+    "15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinde birinci sınıf araç ücreti 59 TL'den 75 TL'ye, Yavuz Sultan Selim Köprüsü'nde 110 TL'den 125 TL'ye, Osmangazi ve 1915 Çanakkale köprülerinde 1.170 TL'den 1.290 TL'ye çıktı. Beşinci sınıf araçlarda yeni ücret 15 Temmuz ve FSM'de 562 TL, Yavuz Sultan Selim'de 975 TL, Osmangazi'de 4.100 TL, 1915 Çanakkale'de 6.130 TL.",
+    "Otoyollarda ücret giriş ve çıkış noktasına ve araç sınıfına göre değişiyor; ayrıntılı tarife KGM'nin internet sitesinde. Haberler.com'un aktardığı tarifeye göre birinci sınıf araç için Gebze–Orhangazi–İzmir otoyolunda 1.715 TL, Ankara–Niğde'de 1.020 TL, Anadolu Otoyolu'nda (Çamlıca–Akıncı) 432 TL ödeniyor."
+  ],
+  tbl: { cap: "Köprü geçiş ücretleri, KDV dahil", h: ["Köprü", "1. sınıf, önceki", "1. sınıf, yeni", "5. sınıf, yeni"], r: [["15 Temmuz Şehitler ve Fatih Sultan Mehmet", "59 TL", "75 TL", "562 TL"], ["Yavuz Sultan Selim", "110 TL", "125 TL", "975 TL"], ["Osmangazi", "1.170 TL", "1.290 TL", "4.100 TL"], ["1915 Çanakkale", "1.170 TL", "1.290 TL", "6.130 TL"]] },
+  who: ["Nakliye ve lojistik firmaları", "Filo işletmeleri", "Sürücüler"],
+  todo: ["Güzergâhınızdaki otoyolların araç sınıfına göre yeni ücretlerini KGM'nin internet sitesindeki tarifeden kontrol edin"],
+  dates: [["2027-01-01", "Yeni tarifenin yürürlüğü"]],
+  src: [["Euronews, 1.1.2027", "https://tr.euronews.com/2027/01/01/otoyol-ve-kopru-gecis-ucretlerine-zam-yeni-tarifeler-yururluge-girdi"], ["Diken, 1.1.2027", "https://www.diken.com.tr/otoyol-ve-kopru-gecis-ucretlerine-zam-geldi/"], ["Haberler.com, 1.1.2027", "https://www.haberler.com/haber/kopru-ve-otoyol-ucretleri-2027-zamli-kopru-gecis-20582312-haberi/"], ["Sözcü, 1.1.2027", "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320"]] },
+
+/* ───────── 2 OCAK ───────── */
+{ id: "gec-odeme-temerrut-faizi-2027-yuzde-41", d: "2027-01-02", kind: "m", cat: ["finans", "muhasebe"], imp: "bilgi",
+  kurum: "Merkez Bankası", tur: "Tebliğ", rg: "33478", yur: "1 Ocak 2027",
+  title: "Ticari geç ödemelerde temerrüt faizi %41'e indi; asgari giderim tutarı 2.190 TL",
+  spot: "Mal ve hizmet tedarikinde sözleşmede temerrüt faizi kararlaştırılmamışsa geç ödemelere 2027'de yıllık %41 faiz uygulanacak. Alacaklının tahsil masrafları için isteyebileceği asgari tutar 2.020 TL'den 2.190 TL'ye çıktı.",
+  key: { old: "%43", neu: "%41", ks: "Mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faizi" },
+  body: [
+    "Merkez Bankası'nın mal ve hizmet tedarikinde geç ödemelerde uygulanacak temerrüt faiz oranı ile alacağın tahsili masrafları için talep edilebilecek asgari giderim tutarına ilişkin tebliği 2 Ocak 2027 tarihli Resmî Gazete'de yayımlandı. Oran ve tutar 1 Ocak 2027'den itibaren geçerli.",
+    "Türk Ticaret Kanunu'nun 1530. maddesine dayanan düzenlemeye göre sözleşmede temerrüt faizi öngörülmemişse ya da ilgili sözleşme hükümleri geçersizse geç ödemelere yıllık %41 faiz uygulanacak. Alacaklı, tahsil masrafları için borçludan en az 2.190 TL giderim talep edebilecek.",
+    "Merkez Bankası'nın yayımladığı tabloya göre oran 2026'da %43, 2025'te %53,25; asgari giderim tutarı 2026'da 2.020 TL, 2025'te 1.475 TL idi."
+  ],
+  tbl: { cap: "Türk Ticaret Kanunu'na göre geç ödeme temerrüt faizi ve asgari giderim tutarı", h: ["Yıl", "Yıllık temerrüt faizi", "Asgari giderim tutarı"], r: [["2025", "%53,25", "1.475 TL"], ["2026", "%43", "2.020 TL"], ["2027", "%41", "2.190 TL"]] },
+  who: ["Mal ve hizmet tedarik eden işletmeler", "Alacak takibi yapan finans ve muhasebe birimleri", "Avukatlar"],
+  todo: ["Sözleşmesinde temerrüt faizi bulunmayan mal ve hizmet alacaklarınızda 2027 için yıllık %41 oranını esas alın", "Geç ödenen alacaklarda tahsil masrafları için en az 2.190 TL giderim talep edebileceğinizi hesaba katın"],
+  dates: [["2027-01-01", "Oranın ve tutarın geçerlilik başlangıcı"], ["2027-01-02", "Yayım"]],
+  src: [["Ekonomim, 2.1.2027", "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138"], ["Ekotürk, 2.1.2027", "https://www.ekoturk.com/ekonomi-verileri/resmi-gazetede-bugun-tcmb-ticari-islemlerde-temerrut-faizini-yuzde-41-olarak-belirledi"], ["Merkez Bankası, TTK 1530 uyarınca belirlenen oranlar", "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Piyasa%2BVerileri/TTK%2BMd.%2B1530"], ["Bloomberg HT, Resmî Gazete'de bugün (02.01.2027)", "https://www.bloomberght.com/resmi-gazete-de-bugun-02012027-3799429"]] }
 
 ];
 
 const LEAD = "ithalat-rejimi-2027-157-urun-12203";
 const TOP = ["kv-istirak-satis-kazanci-istisnasi-sifir-12188", "gelir-vergisi-tarifesi-2027-337", "e-arsiv-basit-usul-5000-tl-2027-603", "kagit-karton-korunma-onlemi-12213"];
 const GUMRUK_LEAD = "tarife-cetveli-2027";
-const ARCHIVE_PICKS = ["tasfiye-esyasi-ek-mali-yukumluluk-12153", "ikinci-el-arac-4-ay-km-sarti-kaldirildi", "birlesik-krallik-skdm-1-ocak-2027-basliyor", "asgari-ucret-2027-36521"];
+const ARCHIVE_PICKS = ["tasfiye-esyasi-ek-mali-yukumluluk-12153", "envanter-defteri-2027-kagida-donus-tasdik", "birlesik-krallik-skdm-1-ocak-2027-basliyor", "asgari-ucret-2027-36521"];
 
 const TILES = [
   { id: "kv-istirak-satis-kazanci-istisnasi-sifir-12188", c: "vergi", v: "%0", old: "%50", l: "İştirak hissesi satış kazancında kurumlar vergisi istisnası" },
@@ -4120,6 +4221,7 @@ const DATES = [
   { d: "2026-12-28", t: "Yazar kasa muafiyeti ve entegrasyon taslağına görüş bildirme son günü", s: "GİB tebliğ taslağı; mesai bitimine kadar 65.sube@gelirler.gov.tr", c: "vergi", id: "yn-okc-muafiyet-entegrasyon-taslagi" },
   { d: "2026-12-29", t: "AB ve Litvanya ile ticarette yaşanan sorunlar için görüş bildirme son günü", s: "DAİB duyurusu; görüşler TİM'e, Ticaret Bakanı'nın Ocak'taki Litvanya ziyareti öncesi", c: "distic", id: "ab-litvanya-ticari-sorunlar-gorus-29-aralik" },
   { d: "2026-12-30", t: "Vergi borçluları listesinin ilanında son gün", s: "GİB internet sitesinde 16–30 Aralık; 79.211 mükellef", c: "vergi", id: "vergi-borclulari-listesi-2026" },
+  { d: "2026-12-30", t: "AB ormansızlaşma tüzüğü büyük ve orta işletmeler için uygulanmaya başladı", s: "Sığır, kakao, kahve, palm yağı, kauçuk, soya ve ahşap ürünlerinde durum tespiti beyanı", c: "distic", id: "ab-ormansizlasma-tuzugu-eudr-uygulama-2026" },
   { d: "2026-12-31", t: "Taksi mali cihazını kullanmaya başlama son günü", s: "GİB süreyi 25 Aralık'tan uzattı; 591 Sıra No.lu VUK Genel Tebliği", c: "vergi", id: "taksi-mali-cihaz-31-aralik" },
   { d: "2026-12-31", t: "Döviz dönüşüm desteğinde 100 milyon TL üst sınırlı son çeyrek sona eriyor", s: "Satış limitine 0,25 katsayısı bu döneme kadar uygulanıyor", c: "finans", id: "doviz-donusum-destegi-100-milyon" },
   { d: "2026-12-31", t: "2027 kanuni faizine esas reeskont oranının belirleneceği gün", s: "Oran değişmezse kanuni faiz %29,4, ticari temerrüt faizi %37,75", c: "finans", id: "reeskont-avans-faizi-aralik-2026" },
@@ -4175,6 +4277,8 @@ const DATES = [
   { d: "2027-01-01", t: "Karpuz ithalatındaki gözetim kalkıyor", s: "Kayda alınan eşya listesindeki değişiklikler de yürürlüğe giriyor", c: "distic", id: "karpuz-gozetimi-kalkiyor-kayda-alma-2027" },
   { d: "2027-01-01", t: "500 ve üzeri çalışanı olan işyerlerinde şok cihazı zorunlu", s: "İşyerlerinde Acil Durumlar Hakkında Yönetmelik; 200–499 çalışanda 2028", c: "muhasebe", id: "isyerlerinde-acil-durumlar-oed-zorunlulugu" },
   { d: "2027-01-01", t: "Esnaf kredisinde %33 harcama şartı başlıyor", s: "Halkbank Hazine faiz destekli işletme kredileri; fatura ya da ticari kart", c: "finans", id: "halkbank-esnaf-kredisi-yuzde-33-harcama-sarti-2027" },
+  { d: "2027-01-01", t: "Bankalarda yeni kredi ve değerleme eşikleri yürürlüğe giriyor", s: "BDDK Kararı 11630; bağımsız denetimli finansal tablo için toplam risk eşiği 600 milyon TL", c: "finans", id: "bddk-degerleme-kredi-esikleri-2027-11630" },
+  { d: "2027-01-01", t: "Fatura ve doğrudan gider yazma sınırı 15.000 TL oluyor", s: "VUK Genel Tebliği 602; usulsüzlük cezaları %27,83 arttı", c: "vergi", id: "vuk-had-tutarlar-2027-602" },
   { d: "2027-01-04", t: "Akaryakıtta otomatik ÖTV artışını durduran karar yürürlüğe giriyor", s: "Ocak–Haziran 2027; 12186 sayılı Karar", c: "lojistik", id: "akaryakit-otv-otomatik-artis-yok-2027-ilk-yari" },
   { d: "2027-01-04", t: "Sigarada %40 ÖTV ve 28,05 TL maktu vergi uygulanıyor", s: "12185 sayılı Karar", c: "vergi", id: "sigara-otv-yuzde-40-maktu-28-05-tl" },
   { d: "2027-01-04", t: "AB döşek soruşturmasında kapsam notlarına görüş bildirme son günü", s: "Ayrı satılan yay üniteleri ve tanıma uyan yatak pedleri kapsam dışı sayıldı", c: "distic", id: "ab-dosek-damping-sorusturmasi" },
@@ -4204,6 +4308,7 @@ const DATES = [
   { d: "2027-04-01", t: "Teknopark ve Ar-Ge merkezlerinde uzaktan çalışmada tek oran %80", s: "31 Aralık 2028'e kadar; 12189 sayılı Karar", c: "vergi", id: "teknopark-arge-uzaktan-calisma-2028-12189" },
   { d: "2027-04-30", ay: true, t: "Can'lı 7/24 gümrük müşavir yardımcılığı online eğitimi başlıyor", s: "Nisan 2027, bayram sonrası; Zoom üzerinden canlı dersler, eğitmen Harun Altınsoy; 2027'de yalnızca bir kez düzenlenecek. Ön kayıt: Can Yılmaz, 0538 456 45 35", c: "gumruk", u: "https://www.canliegitimmerkezi.com" },
   { d: "2027-06-11", t: "Araç sigortalarında çağrı merkezi ve kayıt sistemi hükümleri yürürlüğe giriyor", s: "SEDDK hasar ve tazminat yönetmeliği; yayımdan 6 ay sonra", c: "finans", id: "motorlu-arac-sigortasi-hasar-tazminat" },
+  { d: "2027-06-30", t: "AB ormansızlaşma tüzüğü mikro ve küçük işletmeler için uygulanmaya başlıyor", s: "AB Ahşap Tüzüğü kapsamında olmayan işletmeler; büyük ve orta işletmelerde 30 Aralık 2026'da başladı", c: "distic", id: "ab-ormansizlasma-tuzugu-eudr-uygulama-2026" },
   { d: "2027-06-30", t: "Ukrayna plakalı kişisel taşıtlara tanınan sürenin sonu", s: "GGM 24 Aralık 2026 tarihli yazısıyla uzatıldı; başvuru en yakın gümrük idaresine", c: "gumruk", id: "ukrayna-plakali-tasit-sure-uzatimi-haziran-2027" },
   { d: "2027-07-01", t: "Araç kiralama işletmeleri için yetki belgesi son günü", s: "Platform sözleşmelerinin uyumu da aynı tarihe kadar", c: "lojistik", id: "arac-kiralama-yonetmeligi-yururluk" },
   { d: "2027-07-01", t: "İkinci el araçta 4 ay kuralı ve ilan fiyatı sınırı sona eriyor", s: "Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik; km şartı kaldırıldı", c: "denetim", id: "ikinci-el-arac-4-ay-km-sarti-kaldirildi" },
